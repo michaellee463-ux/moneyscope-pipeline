@@ -2,7 +2,8 @@
 # One-time (per cloud run) environment setup. Safe to re-run.
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
-PIP="pip install --quiet --break-system-packages"
+PY="${PYTHON:-python3}"
+PIP="$PY -m pip install --quiet --break-system-packages"
 
 # Python deps (voice, audio, encode, thumbnail)
 $PIP kokoro-onnx soundfile librosa pyloudnorm imageio-ffmpeg pillow numpy fonttools
@@ -10,7 +11,7 @@ $PIP kokoro-onnx soundfile librosa pyloudnorm imageio-ffmpeg pillow numpy fontto
 # Blender: apt first (cloud Linux), else the bpy wheel from PyPI
 if ! command -v blender >/dev/null && [ ! -x /Applications/Blender.app/Contents/MacOS/Blender ]; then
   if command -v apt-get >/dev/null; then
-    (sudo -n true 2>/dev/null && SUDO=sudo || SUDO="")
+    if [ "$(id -u)" = 0 ]; then SUDO=""; elif sudo -n true 2>/dev/null; then SUDO=sudo; else SUDO=""; fi
     $SUDO apt-get update -qq && $SUDO apt-get install -y -qq blender >/dev/null || true
   fi
   command -v blender >/dev/null || $PIP bpy || echo "WARNING: no Blender and no bpy wheel"
