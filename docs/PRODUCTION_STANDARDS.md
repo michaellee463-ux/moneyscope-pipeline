@@ -4,16 +4,20 @@ The daily task reads this file at the start of every run and follows it exactly.
 If a rule here cannot be met, the run does **not** post; it writes a failure note (see the end).
 
 ## 1. Topic
-- Pick the most viral personal-finance topic available **today**: seasonal moments (tax season, Black Friday/holidays, new contribution limits, Social Security COLA, Fed rate decisions, back-to-school) and current news.
-- Format: "money math you can see". Shocking true numbers, scale comparisons, side-by-side ladders (pay in full vs. minimum payment, $5/day invested for 40 years, rent vs. buy, median vs. average).
+- **Channel focus (owner's standing rule, Nov 29, 2026): investing and growing wealth for the normal person.** Not a loans-and-interest channel.
+  - Core lanes: compounding and time (starting at 25 vs 35), what small monthly amounts grow into, retirement accounts (401(k), employer match, IRA, Roth vs traditional, contribution limits, catch-up), HSAs, how fees drag on growth over decades, diversified low-cost index investing *as a concept*, dollar-cost averaging / time in the market, emergency fund and high-yield savings vs inflation, Treasury bills and I bonds (how they work, current rates), Social Security and retirement timing, net worth and retirement savings by age (Fed SCF), the cost of waiting.
+  - Debt, loans and interest-cost videos: **at most one in seven**, and only when framed around wealth (e.g. what that interest could have grown into). Never two in a row. Check `posted.md` before choosing one.
+  - Within these lanes, pick the most viral angle available **today**: seasonal moments (new contribution limits, Social Security COLA, tax season, year-end, Fed rate decisions) and current news, plus what vidIQ shows.
+- Format: "money math you can see". Shocking true numbers, scale comparisons, side-by-side ladders ($200/month from 25 vs 35, a 1% fee over 30 years, match vs no match, median vs average).
+- **Growth rates:** any assumed return must be labelled on screen as an example ("Example: 7% a year, not guaranteed"), preferably shown at 2–3 rates side by side. Never present a return as expected, typical or promised unless it comes from a primary source and is labelled as historical.
 - **The most extreme TRUE number is on screen at frame 1**, at full value (no count-up on the hook).
 - Some videos open with a cliffhanger wh-question.
-- Recurring series: **"The Real Cost of…"** and **"What If You Invested…"**, plus many one-offs. Roughly 2 series episodes per week.
+- Recurring series: **"What If You Invested…"** (main series) and **"The Real Cost of…"** (now framed as opportunity cost: what a habit, fee or delay costs in lost growth), plus one-offs. Roughly 2 series episodes per week.
 - Never repeat a topic in `posted.md` (same core comparison = repeat, even with new numbers, unless the data year changed and the hook is new).
-- **Never**: individual stock, fund or crypto picks; "buy X"; guaranteed returns; get-rich-quick claims. Teach the math and the trade-off.
+- **Never**: individual stock, fund, ETF or crypto picks or tickers; "buy X"; guaranteed returns; get-rich-quick claims; market predictions. Teach the math and the trade-off.
 
 ## 2. Accuracy (non-negotiable)
-- Every number comes from a **primary source** (Census, BLS, IRS, SSA, Federal Reserve, BEA, Treasury, CFPB, FDIC…) read in this run, using the most recent year available.
+- Every number comes from a **primary source** (Census, BLS, IRS, SSA, Federal Reserve incl. SCF, BEA, Treasury/TreasuryDirect, SEC Investor.gov, CFPB, FDIC…) read in this run, using the most recent year available.
 - Label the year on screen (scene `tag`). Never mix years in one comparison without saying so on screen.
 - All math runs in code: add helpers to `pipeline/moneymath.py`, put every computed value in `spec.checks` (expression + expected value). `pipeline/verify.py` must pass; it fails on any number that is not a sourced fact, a computed check, or an explained constant.
 - If a number cannot be verified, cut it. Examples/hypotheticals (e.g. "$35 a month") must be labelled as an example on screen.
