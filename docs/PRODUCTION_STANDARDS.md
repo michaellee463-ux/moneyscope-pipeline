@@ -39,10 +39,10 @@ If a rule here cannot be met, the run does **not** post; it writes a failure not
 ## 5. Post text
 - YouTube title ≤ 70 characters, curiosity + number. Shorts type, not made for kids, public, AI-content declaration on (synthetic voice).
 - Description: the math in bullets, how the math works, hashtags, then **Sources:** (name, release date, figure, URL), and it **ends with "Not financial advice."**
-- TikTok caption: hook line, the key number with source + year, a wh-question, 4–6 hashtags, Source line, ends with "Not financial advice."
+- TikTok caption: hook line, the key number with source + year, a wh-question, the line `▶ More money math on YouTube: search "MoneyScope" 💸`, 4–6 hashtags (include #moneytok #personalfinance #moneyscope; no #shorts), Source line, ends with "Not financial advice." Under 2,200 characters.
 
 ## 6. Posting
-- Posting time **4:00 PM America/New_York** on both platforms. If TikTok flags spam/pacing, post TikTok at 5:00 PM (≥ 1 h apart).
+- Posting time **4:00 PM America/New_York** on both platforms (YouTube + TikTok, every video). If TikTok flags spam/pacing, post TikTok at 5:00 PM (≥ 1 h apart).
 - Media URL: commit the MP4 + thumbnail, then use the **commit-pinned raw URL** `https://raw.githubusercontent.com/<owner>/<repo>/<sha>/<path>`. Never `/main/`.
 - Destinations come **only** from `config/publish.json`. Never post to Explorer Man (Metricool brand 7928588, YouTube `UCxg5spwhAkHj7STl7kJswrg`, TikTok `Explorerman-s4r`). If a destination ID is not in `config/publish.json` → do not post.
 - Before scheduling, count this month's published + pending posts for the posting service. If the plan limit would be hit → stop and leave a note.

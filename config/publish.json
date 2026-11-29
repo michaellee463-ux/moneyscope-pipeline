@@ -21,7 +21,7 @@
     }
   },
   "metricool": {
-    "_note": "Brand MoneyScope only. Auto-publishes (no approval step). TikTok is skipped until tiktok_connected is true.",
+    "_note": "Brand MoneyScope only (YouTube + TikTok 'MoneyScope', connected 2026-11-28). Auto-publishes (no approval step). Before posting, getBrandSettings must show brand 8429668 with tiktokData 'MoneyScope'; never 'explorermans4r'.",
     "brand_id": 8429668,
     "youtube_channel_id": "UCBFUkbS5HzFmqqbdLAbw3Qw",
     "youtube": {
@@ -31,7 +31,7 @@
       "madeForKids": false,
       "isAiGeneratedContent": false
     },
-    "tiktok_connected": false,
+    "tiktok_connected": true,
     "tiktok": {
       "privacyOption": "PUBLIC_TO_EVERYONE",
       "disableComment": false,
@@ -41,7 +41,8 @@
       "commercialContentOwnBrand": false,
       "autoAddMusic": false,
       "isAigc": true
-    }
+    },
+    "tiktok_account": "MoneyScope"
   },
   "forbidden": {
     "metricool_brand_ids": [
@@ -51,7 +52,8 @@
       "UCxg5spwhAkHj7STl7kJswrg"
     ],
     "tiktok_account_ids": [
-      "_000z5ouJiBGPJMvCV4Ql0dxCZWiOD-MeSE9"
+      "_000z5ouJiBGPJMvCV4Ql0dxCZWiOD-MeSE9",
+      "explorermans4r"
     ],
     "names": [
       "Explorerman",
