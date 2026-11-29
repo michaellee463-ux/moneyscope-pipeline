@@ -19,7 +19,8 @@ If a rule here cannot be met, the run does **not** post; it writes a failure not
 - If a number cannot be verified, cut it. Examples/hypotheticals (e.g. "$35 a month") must be labelled as an example on screen.
 
 ## 3. Script and voice
-- Length: final video 61–90 s. Hook sentence first, CTA last ("Follow MoneyScope for …").
+- Schedule: a Short every day except Wednesday, which gets a long-form 16:9 video (1920x1080, 3–6 min, chapters, 1280x720 thumbnail). See docs/DAILY_TASK_PROMPT.md.
+- Length: final Short 61–90 s. Hook sentence first, CTA last ("Follow MoneyScope for …").
 - Spoken text (`say`) writes every number as words ("twenty-two point three six percent"); captions (`caption`) use numerals.
 - Questions: **wh-questions only** (why/what/where/which/how). No yes/no, tag ("right?") or fragment questions; rewrite those as statements. `voice.py` enforces this.
 - Kokoro TTS, voice **am_puck**, speed **1.0**, model files only from the kokoro-onnx GitHub release (`pipeline/setup.sh`). Never try Hugging Face first.
