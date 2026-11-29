@@ -35,6 +35,18 @@ def future_value_daily(amount_per_day, annual_rate_pct, years):
     return float(bal)
 
 
+def amortize(principal, apr_pct, months):
+    """Standard fixed-payment installment loan (e.g. a car loan): monthly rate
+    APR/12, level payment P*r/(1-(1+r)^-n). Returns payment, total and interest
+    (unrounded; round only for display)."""
+    P = float(principal)
+    r = float(apr_pct) / 100 / 12
+    n = int(months)
+    pay = P / n if r == 0 else P * r / (1 - (1 + r) ** -n)
+    total = pay * n
+    return {"payment": pay, "total_paid": total, "interest": total - P}
+
+
 if __name__ == "__main__":
     import json
     out = {p: payoff(1000, 22.36, p) for p in (1000, 100, 50, 35)}

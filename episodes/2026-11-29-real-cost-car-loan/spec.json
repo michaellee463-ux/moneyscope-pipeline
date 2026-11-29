@@ -1,0 +1,495 @@
+{
+ "slug": "2026-11-29-real-cost-car-loan",
+ "series": "The Real Cost of…",
+ "topic": "The real cost of the average new car loan ($41,705, 67 months, 6.3%)",
+ "post_at_et": "2026-11-29T16:00:00-05:00",
+ "sentences": [
+  {
+   "say": "A new car loan on average terms costs almost fifty thousand dollars to pay off.",
+   "caption": "At average loan terms: $49,577 to pay off",
+   "kind": "hook"
+  },
+  {
+   "say": "The loan itself is only forty-one thousand seven hundred five.",
+   "caption": "The loan itself: $41,705"
+  },
+  {
+   "say": "The other seven thousand eight hundred seventy-two dollars is interest.",
+   "caption": "The other $7,872 is interest",
+   "kind": "reveal"
+  },
+  {
+   "say": "What does a lower payment really cost?",
+   "caption": "What does a lower payment REALLY cost?",
+   "kind": "question"
+  },
+  {
+   "say": "Federal Reserve data for finance companies puts the average loan at sixty-seven months and six point three percent.",
+   "caption": "Federal Reserve figures: 67 months at 6.3%"
+  },
+  {
+   "say": "That is about seven hundred forty dollars every month, for five years and seven months.",
+   "caption": "About $740 every month, for 5 years, 7 months",
+   "kind": "reveal"
+  },
+  {
+   "say": "Take the same loan at the same rate over forty-eight months, and the payment is nine hundred eighty-five dollars.",
+   "caption": "48 months: $985 a month"
+  },
+  {
+   "say": "Stretch it to sixty months, and it drops to eight hundred twelve.",
+   "caption": "60 months: $812 a month"
+  },
+  {
+   "say": "At seventy-two months, it is under seven hundred.",
+   "caption": "72 months: $697 a month"
+  },
+  {
+   "say": "At eighty-four months, it is just six hundred fifteen.",
+   "caption": "84 months: $615 a month"
+  },
+  {
+   "say": "But the total interest climbs from five thousand five hundred eighty-four dollars to almost ten thousand.",
+   "caption": "Example interest: $5,584 → $9,977",
+   "kind": "reveal"
+  },
+  {
+   "say": "That is four thousand three hundred ninety-three dollars more in interest, to pay three hundred seventy dollars less each month.",
+   "caption": "$4,393 more interest, for $370 less a month",
+   "kind": "reveal"
+  },
+  {
+   "say": "A lower monthly payment is not a lower price.",
+   "caption": "A lower monthly payment is not a lower price",
+   "kind": "reveal"
+  },
+  {
+   "say": "How long is your car loan?",
+   "caption": "How long is YOUR car loan?",
+   "kind": "question"
+  },
+  {
+   "say": "Follow MoneyScope for more money math you can see.",
+   "caption": "Follow MONEYSCOPE for more money math"
+  }
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "type": "big_number",
+   "count_to": 49577,
+   "prefix": "$",
+   "suffix": "",
+   "decimals": 0,
+   "label": "BORROW $41,705. PAY BACK:",
+   "sub": "67 months at 6.3% · finance companies",
+   "color": "red",
+   "tag": "Example loan at Fed G.19 average terms (finance cos., Q2 2026) · our math"
+  },
+  {
+   "at": 1,
+   "type": "compare",
+   "left": {
+    "label": "YOU BORROW",
+    "value": "$41,705",
+    "color": "green"
+   },
+   "right": {
+    "label": "YOU PAY BACK",
+    "value": "$49,577",
+    "color": "red"
+   },
+   "tag": "Example loan at Fed G.19 average terms (finance cos., Q2 2026) · our math"
+  },
+  {
+   "at": 2,
+   "type": "big_number",
+   "count_to": 7872,
+   "prefix": "$",
+   "suffix": "",
+   "decimals": 0,
+   "label": "TOTAL INTEREST",
+   "sub": "$49,577 paid − $41,705 borrowed",
+   "color": "red",
+   "tag": "Example loan at Fed G.19 average terms (finance cos., Q2 2026) · our math"
+  },
+  {
+   "at": 3,
+   "type": "title",
+   "badge": "THE REAL COST OF…",
+   "lines": [
+    "A LOWER",
+    "PAYMENT"
+   ],
+   "color": "gold"
+  },
+  {
+   "at": 4,
+   "type": "title",
+   "badge": "FED G.19 AVERAGES · FINANCE COS. · Q2 2026",
+   "lines": [
+    "$41,705",
+    "67 MONTHS",
+    "6.3% RATE"
+   ],
+   "color": "gold",
+   "tag": "Q2 2026 · Federal Reserve G.19 (finance cos.)"
+  },
+  {
+   "at": 5,
+   "type": "big_number",
+   "count_to": 740,
+   "prefix": "$",
+   "suffix": "/MO",
+   "decimals": 0,
+   "label": "MONTHLY PAYMENT",
+   "sub": "67 months = 5 years, 7 months",
+   "color": "gold",
+   "tag": "Example loan at Fed G.19 average terms (finance cos., Q2 2026) · our math"
+  },
+  {
+   "at": 6,
+   "type": "ladder",
+   "title": "EXAMPLE: $41,705 LOAN AT 6.3%",
+   "rows": [
+    {
+     "reveal_at": 6,
+     "label": "48 MONTHS",
+     "detail": "TOTAL INTEREST: $5,584",
+     "value": 5584.1,
+     "value_text": "$985/MO",
+     "color": "green"
+    },
+    {
+     "reveal_at": 7,
+     "label": "60 MONTHS",
+     "detail": "TOTAL INTEREST: $7,021",
+     "value": 7021.3,
+     "value_text": "$812/MO",
+     "color": "gold"
+    },
+    {
+     "reveal_at": 8,
+     "label": "72 MONTHS",
+     "detail": "TOTAL INTEREST: $8,486",
+     "value": 8485.74,
+     "value_text": "$697/MO",
+     "color": "gold"
+    },
+    {
+     "reveal_at": 9,
+     "label": "84 MONTHS",
+     "detail": "TOTAL INTEREST: $9,977",
+     "value": 9977.3,
+     "value_text": "$615/MO",
+     "color": "red"
+    }
+   ],
+   "tag": "Same 6.3% rate at every term; real rates vary · Fed G.19 inputs, Q2 2026"
+  },
+  {
+   "at": 10,
+   "type": "compare",
+   "left": {
+    "label": "48 MO INTEREST",
+    "value": "$5,584",
+    "color": "green"
+   },
+   "right": {
+    "label": "84 MO INTEREST",
+    "value": "$9,977",
+    "color": "red"
+   },
+   "tag": "Example: $41,705 at the same 6.3% rate · Fed G.19 inputs, Q2 2026"
+  },
+  {
+   "at": 11,
+   "type": "big_number",
+   "count_to": 4393,
+   "prefix": "+$",
+   "suffix": "",
+   "decimals": 0,
+   "label": "EXAMPLE: 84 VS. 48 MONTHS",
+   "sub": "more interest, for $370/month less",
+   "color": "red",
+   "tag": "Example: same 6.3% rate; real rates vary · Fed G.19 inputs, Q2 2026"
+  },
+  {
+   "at": 12,
+   "type": "statement",
+   "lines": [
+    "A LOWER",
+    "PAYMENT",
+    "IS NOT A",
+    "LOWER PRICE"
+   ],
+   "color": "gold"
+  },
+  {
+   "at": 13,
+   "type": "statement",
+   "lines": [
+    "HOW LONG",
+    "IS YOUR",
+    "CAR LOAN?",
+    "48 · 60 · 72 · 84"
+   ],
+   "color": "white"
+  },
+  {
+   "at": 14,
+   "type": "end_card",
+   "lines": [
+    "FOLLOW",
+    "MONEYSCOPE"
+   ],
+   "sub": "How long is YOUR car loan?",
+   "tag": "Not financial advice."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Finance companies, new car loans: amount financed (average, dollars), 2026 Q2, not seasonally adjusted",
+   "value": "$41,705",
+   "source": "Federal Reserve G.19 Consumer Credit, released Nov 6, 2026",
+   "url": "https://www.federalreserve.gov/releases/g19/current/default.htm"
+  },
+  {
+   "claim": "Finance companies, new car loans: maturity (average, months), 2026 Q2, not seasonally adjusted",
+   "value": "67 months",
+   "source": "Federal Reserve G.19 Consumer Credit, released Nov 6, 2026",
+   "url": "https://www.federalreserve.gov/releases/g19/current/default.htm"
+  },
+  {
+   "claim": "Finance companies, new car loans: interest rate (average, percent), 2026 Q2, not seasonally adjusted",
+   "value": "6.3%",
+   "source": "Federal Reserve G.19 Consumer Credit, released Nov 6, 2026",
+   "url": "https://www.federalreserve.gov/releases/g19/current/default.htm"
+  }
+ ],
+ "math": {
+  "script": "pipeline/moneymath.py",
+  "function": "amortize",
+  "principal": 41705,
+  "apr": 6.3,
+  "months": 67,
+  "example_terms": [
+   48,
+   60,
+   72,
+   84
+  ]
+ },
+ "thumbnail": {
+  "kicker": "NEW CAR LOAN AT AVERAGE TERMS: +$7,872 INTEREST",
+  "left": {
+   "value": "$41,705",
+   "label": "YOU BORROW",
+   "color": "green",
+   "bar": 41705
+  },
+  "right": {
+   "value": "$49,577",
+   "label": "YOU PAY BACK",
+   "color": "red",
+   "bar": 49577.25
+  },
+  "footer": "67 mo at 6.3% · Fed G.19 finance cos., Q2 2026"
+ },
+ "metadata": {
+  "using_vidiq": "Using vidIQ: this month's biggest personal-finance Shorts breakouts are car-cost videos (the hidden cost of buying a car, down payments, cost to own), \"car loans\" has high US search volume and \"car loans explained\" is low competition, and our own credit-card-interest Short underperformed. So today's episode takes the series to the average new car loan, puts the pay-back total ($49,577) on frame one, with the $41,705 loan as its label, and uses \"Car Loans Explained\" in the title.",
+  "youtube_title": "A $41,705 Car Loan Can Cost $49,577 to Pay Off | Car Loans Explained",
+  "youtube_tags": [
+   "car loans",
+   "car loans explained",
+   "car loan",
+   "car payment",
+   "auto loan",
+   "new car loan",
+   "car loan interest",
+   "monthly car payment",
+   "84 month car loan",
+   "72 month car loan",
+   "personal finance",
+   "money math",
+   "shorts"
+  ],
+  "hashtags": [
+   "#CarLoans",
+   "#CarLoan",
+   "#CarPayment",
+   "#PersonalFinance",
+   "#MoneyMath",
+   "#Shorts"
+  ],
+  "description": "Car loans explained with real numbers: what does a new car loan on average terms really cost? Federal Reserve data for finance companies (Q2 2026, the latest quarter with finance-company figures in the Nov 6, 2026 release) shows averages of $41,705 financed, 67 months and a 6.3% interest rate. For one loan on those terms, if every scheduled payment is made:\n\n• Monthly payment: about $740\n• Total paid back over 67 months (5 years, 7 months): $49,577\n• Interest: $7,872\n\nExample: the same $41,705 at the same 6.3% rate, over different loan lengths:\n• 48 months: $985 a month, $5,584 interest\n• 60 months: $812 a month, $7,021 interest\n• 72 months: $697 a month, $8,486 interest\n• 84 months: $615 a month, $9,977 interest\n\nGoing from 48 to 84 months cuts the payment by $370 a month and adds $4,393 of interest. A lower monthly payment is not a lower price.\n\nHow the math works: a standard fixed-payment loan. The monthly rate is the annual rate ÷ 12, and the payment is the level amount that brings the balance to zero on the last payment. Dollar figures are rounded to the nearest dollar; interest is worked out from the unrounded payment, so a rounded payment times the number of months will be a few dollars off. The Federal Reserve figures are averages for new car loans at finance companies (the rate and loan length are weighted by amount financed), so bank and credit union loans are not included, and the Fed publishes the three averages separately; putting them into one loan is our simplification. The loan-length comparison is an example that keeps the rate at 6.3% for every term; real rates vary by lender, term and credit. This is the loan only: insurance, fuel and maintenance are extra. If a year-end car deal is on your list, this is the math behind the monthly payment.\n\n#CarLoans #CarLoan #CarPayment #PersonalFinance #MoneyMath #Shorts\n\nSources:\nFederal Reserve, G.19 Consumer Credit, released Nov 6, 2026, Terms of Credit: finance companies (new car loans), Q2 2026 (not seasonally adjusted): amount financed $41,705; maturity 67 months; interest rate 6.3%. Fed series titles: Average Amount Financed for New Car Loans at Finance Companies; Average Maturity and Average Finance Rate of New Car Loans at Finance Companies, Amount of Finance Weighted. https://www.federalreserve.gov/releases/g19/current/default.htm\n\nNot financial advice.",
+  "tiktok_caption": "A new car loan on average terms costs $49,577 to pay off. The loan itself is only $41,705.\n\nFederal Reserve G.19 averages for finance companies (Q2 2026): $41,705 financed, over 67 months, at 6.3%. On those terms that is about $740 a month, and $7,872 of what you pay back is interest.\n\nExample at the same 6.3% rate: stretch that loan from 48 to 84 months and the payment drops $370 a month, but the interest grows by $4,393. A lower monthly payment is not a lower price.\n\nHow long is YOUR car loan?\n\n▶ More money math on YouTube: search \"MoneyScope\" 💸\n\n#moneytok #personalfinance #moneyscope #carloan #carpayment #carbuying\n\nSource: Federal Reserve G.19 Consumer Credit, released Nov 6, 2026 (finance companies, new car loans, Q2 2026).\n\nNot financial advice."
+ },
+ "checks": [
+  {
+   "expr": "round(amortize(41705, 6.3, 67)['payment'])",
+   "expect": 740,
+   "why": "monthly payment at the Fed averages ($739.96)"
+  },
+  {
+   "expr": "round(amortize(41705, 6.3, 67)['total_paid'])",
+   "expect": 49577,
+   "why": "total paid back over 67 months ($49,577.25; spoken in the hook as 'almost fifty thousand')"
+  },
+  {
+   "expr": "round(amortize(41705, 6.3, 67)['interest'])",
+   "expect": 7872,
+   "why": "interest over 67 months"
+  },
+  {
+   "expr": "round(amortize(41705, 6.3, 67)['total_paid']) - 41705",
+   "expect": 7872,
+   "why": "shown as $49,577 − $41,705"
+  },
+  {
+   "expr": "round(amortize(41705, 6.3, 67)['total_paid'], 2)",
+   "expect": 49577.25,
+   "why": "thumbnail bar length"
+  },
+  {
+   "expr": "67 // 12",
+   "expect": 5,
+   "why": "67 months = 5 full years"
+  },
+  {
+   "expr": "67 % 12",
+   "expect": 7,
+   "why": "…plus 7 months"
+  },
+  {
+   "expr": "round(amortize(41705, 6.3, 48)['payment'])",
+   "expect": 985,
+   "why": "example: payment at 48 months"
+  },
+  {
+   "expr": "round(amortize(41705, 6.3, 48)['interest'])",
+   "expect": 5584,
+   "why": "example: total interest at 48 months"
+  },
+  {
+   "expr": "round(amortize(41705, 6.3, 48)['interest'], 2)",
+   "expect": 5584.1,
+   "why": "bar length, 48 months"
+  },
+  {
+   "expr": "round(amortize(41705, 6.3, 60)['payment'])",
+   "expect": 812,
+   "why": "example: payment at 60 months"
+  },
+  {
+   "expr": "round(amortize(41705, 6.3, 60)['interest'])",
+   "expect": 7021,
+   "why": "example: total interest at 60 months"
+  },
+  {
+   "expr": "round(amortize(41705, 6.3, 60)['interest'], 2)",
+   "expect": 7021.3,
+   "why": "bar length, 60 months"
+  },
+  {
+   "expr": "round(amortize(41705, 6.3, 72)['payment'])",
+   "expect": 697,
+   "why": "example: payment at 72 months ($697.09; spoken as 'under seven hundred')"
+  },
+  {
+   "expr": "round(amortize(41705, 6.3, 72)['interest'])",
+   "expect": 8486,
+   "why": "example: total interest at 72 months"
+  },
+  {
+   "expr": "round(amortize(41705, 6.3, 72)['interest'], 2)",
+   "expect": 8485.74,
+   "why": "bar length, 72 months"
+  },
+  {
+   "expr": "round(amortize(41705, 6.3, 84)['payment'])",
+   "expect": 615,
+   "why": "example: payment at 84 months"
+  },
+  {
+   "expr": "round(amortize(41705, 6.3, 84)['interest'])",
+   "expect": 9977,
+   "why": "example: total interest at 84 months ($9,977.30; spoken as 'almost ten thousand')"
+  },
+  {
+   "expr": "round(amortize(41705, 6.3, 84)['interest'], 2)",
+   "expect": 9977.3,
+   "why": "bar length, 84 months"
+  },
+  {
+   "expr": "round(amortize(41705, 6.3, 84)['interest'] - amortize(41705, 6.3, 48)['interest'])",
+   "expect": 4393,
+   "why": "extra interest, 84 vs 48 months"
+  },
+  {
+   "expr": "round(amortize(41705, 6.3, 84)['interest']) - round(amortize(41705, 6.3, 48)['interest'])",
+   "expect": 4393,
+   "why": "same, from the rounded figures on screen ($9,977 − $5,584)"
+  },
+  {
+   "expr": "round(amortize(41705, 6.3, 48)['payment'] - amortize(41705, 6.3, 84)['payment'])",
+   "expect": 370,
+   "why": "payment difference, 48 vs 84 months"
+  },
+  {
+   "expr": "round(amortize(41705, 6.3, 48)['payment']) - round(amortize(41705, 6.3, 84)['payment'])",
+   "expect": 370,
+   "why": "same, from the rounded figures on screen ($985 − $615)"
+  }
+ ],
+ "allowed_numbers": [
+  {
+   "n": 41705,
+   "why": "sourced amount financed (facts)"
+  },
+  {
+   "n": 67,
+   "why": "sourced maturity in months (facts)"
+  },
+  {
+   "n": 6.3,
+   "why": "sourced interest rate (facts)"
+  },
+  {
+   "n": 48,
+   "why": "example loan length in months"
+  },
+  {
+   "n": 60,
+   "why": "example loan length in months"
+  },
+  {
+   "n": 72,
+   "why": "example loan length in months"
+  },
+  {
+   "n": 84,
+   "why": "example loan length in months"
+  },
+  {
+   "n": 12,
+   "why": "months per year; monthly rate = annual rate / 12"
+  },
+  {
+   "n": 2,
+   "why": "Q2 (data quarter)"
+  },
+  {
+   "n": 2026,
+   "why": "data year"
+  },
+  {
+   "n": 19,
+   "why": "G.19 release name"
+  },
+  {
+   "n": 6,
+   "why": "release date Nov 6"
+  }
+ ]
+}
