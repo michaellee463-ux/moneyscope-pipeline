@@ -14,3 +14,5 @@ Updated every run from vidIQ research (step 3 of docs/DAILY_TASK_PROMPT.md). Ste
 ## Log
 - 2026-11-29: credits 25 → 5 left (4 lookups). Analytics: ZGnwZUSg9Fc 1,019 views / 61.5% AVP; N_-RmyytgQM 3 views / 29.6%. Outliers + trending: car-cost and debt-payoff Shorts dominate. Keyword: "car loans explained" low competition. Chose "The Real Cost of… the average new car loan" ($41,705 → $49,577, G.19 finance cos. Q2 2026), payoff on frame 1, "Car Loans Explained" in title.
 - 2026-11-29 (later): owner redirected the channel to investing / growing wealth for normal people; standards §1 and the daily prompt updated.
+
+- 2026-11-30: Michael: "the voice is choppy" (millionaire video). Cause: 0.4-0.6 s gaps after every short sentence plus stretched commas = 24% of the track was silence. Fix: natural comma pauses, ~0.12 s sentence gaps (0.25 s after hook/reveal), merge very short sentences. Now ~14% silence. Write ~200-215 words to stay at 61-75 s.

@@ -27,23 +27,23 @@
    "caption": "Your FIRST $100K: 6 years, 8 months"
   },
   {
-   "say": "That feels slow.",
-   "caption": "That feels slow."
-  },
-  {
-   "say": "But watch what happens next.",
-   "caption": "But watch what happens next."
+   "say": "That feels slow, but watch what happens next.",
+   "caption": "That feels slow. But watch what happens next."
   },
   {
    "say": "The second hundred thousand takes four years and five months.",
    "caption": "The SECOND $100K: 4 years, 5 months"
   },
   {
-   "say": "The fifth takes two years and four months.",
+   "say": "The third takes three years and five months, and the fourth, two years and nine months.",
+   "caption": "THIRD: 3 years, 5 months. FOURTH: 2 years, 9 months"
+  },
+  {
+   "say": "The fifth takes just two years and four months.",
    "caption": "The FIFTH: 2 years, 4 months"
   },
   {
-   "say": "And the last hundred thousand takes just fifteen months.",
+   "say": "And the last hundred thousand takes only fifteen months.",
    "caption": "The LAST $100K: just 15 months",
    "kind": "reveal"
   },
@@ -55,6 +55,10 @@
   {
    "say": "Because your money starts earning money, and that growth gets bigger every year.",
    "caption": "Your money starts earning money, and it grows every year"
+  },
+  {
+   "say": "In the last stretch, growth alone adds over five thousand dollars a month, more than five times what you put in.",
+   "caption": "In the last stretch, growth alone adds over $5,000 a month, 5x what you put in"
   },
   {
    "say": "You reach one million dollars in twenty-seven years and seven months.",
@@ -131,11 +135,27 @@
      "color": "red"
     },
     {
-     "reveal_at": 7,
+     "reveal_at": 6,
      "label": "SECOND $100K",
      "detail": "",
      "value": 53,
      "value_text": "4 YR 5 MO",
+     "color": "gold"
+    },
+    {
+     "reveal_at": 7,
+     "label": "THIRD $100K",
+     "detail": "",
+     "value": 41,
+     "value_text": "3 YR 5 MO",
+     "color": "gold"
+    },
+    {
+     "reveal_at": 7,
+     "label": "FOURTH $100K",
+     "detail": "",
+     "value": 33,
+     "value_text": "2 YR 9 MO",
      "color": "gold"
     },
     {
@@ -155,7 +175,8 @@
      "color": "green"
     }
    ],
-   "tag": "Example: $1,000/mo at 7% a year, not guaranteed · our math"
+   "tag": "Example: $1,000/mo at 7% a year, not guaranteed · our math",
+   "row_gap": 1.6
   },
   {
    "at": 10,
@@ -170,6 +191,17 @@
   },
   {
    "at": 12,
+   "type": "statement",
+   "lines": [
+    "GROWTH ALONE",
+    "$5,000+",
+    "A MONTH"
+   ],
+   "color": "green",
+   "tag": "Last $100K, $1,000/mo at 7% (example) · our math"
+  },
+  {
+   "at": 13,
    "type": "big_number",
    "count_to": 1000000,
    "prefix": "$",
@@ -181,7 +213,7 @@
    "tag": "Example: $1,000/mo at 7% a year, not guaranteed · our math"
   },
   {
-   "at": 13,
+   "at": 14,
    "type": "compare",
    "left": {
     "label": "YOU PUT IN",
@@ -196,12 +228,12 @@
    "tag": "Example: $1,000/mo at 7% a year, not guaranteed · our math"
   },
   {
-   "at": 15,
+   "at": 16,
    "type": "ladder",
    "title": "$1,000/MO: YEARS TO $1M",
    "rows": [
     {
-     "reveal_at": 15,
+     "reveal_at": 16,
      "label": "AT 5%",
      "detail": "EXAMPLE RATE",
      "value": 395,
@@ -209,7 +241,7 @@
      "color": "red"
     },
     {
-     "reveal_at": 15,
+     "reveal_at": 16,
      "label": "AT 7%",
      "detail": "EXAMPLE RATE",
      "value": 331,
@@ -217,7 +249,7 @@
      "color": "gold"
     },
     {
-     "reveal_at": 16,
+     "reveal_at": 17,
      "label": "AT 10%",
      "detail": "EXAMPLE RATE",
      "value": 270,
@@ -228,7 +260,7 @@
    "tag": "Example rates, not guaranteed · our math"
   },
   {
-   "at": 17,
+   "at": 18,
    "type": "statement",
    "lines": [
     "FUTURE DOLLARS",
@@ -239,7 +271,7 @@
    "color": "white"
   },
   {
-   "at": 18,
+   "at": 19,
    "type": "statement",
    "lines": [
     "THE HARDEST",
@@ -249,7 +281,7 @@
    "color": "gold"
   },
   {
-   "at": 19,
+   "at": 20,
    "type": "end_card",
    "lines": [
     "FOLLOW",
@@ -310,7 +342,7 @@
    "#MoneyMath",
    "#Shorts"
   ],
-  "description": "How long does it take to become a millionaire? Faster than you think, once you get going.\n\nExample: invest $1,000 a month and it grows 7% a year (an example rate, not a promise):\n• First $100K: 6 years, 8 months\n• Second $100K: 4 years, 5 months\n• Fifth $100K: 2 years, 4 months\n• Last $100K: just 15 months\n• $1,000,000 in 27 years, 7 months. Only $331,000 is money you put in; about $673,000 is growth.\n\nSame $1,000 a month at other example rates:\n• 5%: 32 years, 11 months\n• 10%: 22 years, 6 months\n\nWhy it speeds up: your money starts earning money, and that growth is bigger every year. The hardest part is the first $100K.\n\nHow the math works: $1,000 added at the end of each month, growth compounded monthly at the yearly rate ÷ 12, counted until the balance first reaches each milestone. These are future dollars (not adjusted for inflation), before taxes and fees. Real returns go up and down and are never guaranteed.\n\nWhich $100K are you on? 👇\n\n#Millionaire #CompoundInterest #Investing #PersonalFinance #MoneyMath #Shorts\n\nSources: MoneyScope calculation using the standard monthly compound-growth formula described above; example rates only.\n\nNot financial advice.",
+  "description": "How long does it take to become a millionaire? Faster than you think, once you get going.\n\nExample: invest $1,000 a month and it grows 7% a year (an example rate, not a promise):\n• First $100K: 6 years, 8 months\n• Second $100K: 4 years, 5 months\n• Third $100K: 3 years, 5 months\n• Fourth $100K: 2 years, 9 months\n• Fifth $100K: 2 years, 4 months\n• Last $100K: just 15 months\n• $1,000,000 in 27 years, 7 months. Only $331,000 is money you put in; about $673,000 is growth.\n\nSame $1,000 a month at other example rates:\n• 5%: 32 years, 11 months\n• 10%: 22 years, 6 months\n\nWhy it speeds up: your money starts earning money, and that growth is bigger every year. In the last $100K, growth alone adds over $5,000 a month, more than 5x what you put in. The hardest part is the first $100K.\n\nHow the math works: $1,000 added at the end of each month, growth compounded monthly at the yearly rate ÷ 12, counted until the balance first reaches each milestone. These are future dollars (not adjusted for inflation), before taxes and fees. Real returns go up and down and are never guaranteed.\n\nWhich $100K are you on? 👇\n\n#Millionaire #CompoundInterest #Investing #PersonalFinance #MoneyMath #Shorts\n\nSources: MoneyScope calculation using the standard monthly compound-growth formula described above; example rates only.\n\nNot financial advice.",
   "tiktok_caption": "How long does it take to become a millionaire? Faster than you think.\n\nExample: $1,000 a month at 7% a year (not guaranteed). Your first $100K takes 6 years, 8 months. The last $100K takes just 15 months. $1,000,000 in 27 years, 7 months, and only $331,000 of it is money you put in.\n\nWhich $100K are you on?\n\n▶ More money math on YouTube: search \"MoneyScope\" 💸\n\n#moneytok #personalfinance #moneyscope #investing #compoundinterest #millionaire\n\nSource: MoneyScope calculation (monthly compounding, example rates). Future dollars, before taxes and fees.\n\nNot financial advice.",
   "pinned_comment": "Which $100K are you on? 👇"
  },
@@ -424,6 +456,46 @@
    "expr": "270 % 12",
    "expect": 6,
    "why": "+6 months = 22 and a half"
+  },
+  {
+   "expr": "months_to_target(1000, 7, 300000) - months_to_target(1000, 7, 200000)",
+   "expect": 41,
+   "why": "third $100K, months"
+  },
+  {
+   "expr": "41 // 12",
+   "expect": 3,
+   "why": "3 years"
+  },
+  {
+   "expr": "41 % 12",
+   "expect": 5,
+   "why": "+5 months"
+  },
+  {
+   "expr": "months_to_target(1000, 7, 400000) - months_to_target(1000, 7, 300000)",
+   "expect": 33,
+   "why": "fourth $100K, months"
+  },
+  {
+   "expr": "33 // 12",
+   "expect": 2,
+   "why": "2 years"
+  },
+  {
+   "expr": "33 % 12",
+   "expect": 9,
+   "why": "+9 months"
+  },
+  {
+   "expr": "900000 * 7 // 1200 > 5000",
+   "expect": true,
+   "why": "past $900K (the last $100K), monthly growth at 7% is $5,250+"
+  },
+  {
+   "expr": "900000 * 7 // 1200 > 5 * 1000",
+   "expect": true,
+   "why": "$5,250+ is more than 5x the $1,000 deposit"
   }
  ],
  "allowed_numbers": [
@@ -462,6 +534,10 @@
   {
    "n": 12,
    "why": "months per year"
+  },
+  {
+   "n": 5000,
+   "why": "monthly growth in the last $100K is over $5,000 (checked)"
   }
  ]
 }

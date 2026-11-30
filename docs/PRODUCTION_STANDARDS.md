@@ -29,7 +29,7 @@ If a rule here cannot be met, the run does **not** post; it writes a failure not
 - Questions: **wh-questions only** (why/what/where/which/how). No yes/no, tag ("right?") or fragment questions; rewrite those as statements. `voice.py` enforces this.
 - Kokoro TTS, voice **am_puck**, speed **1.0**, model files only from the kokoro-onnx GitHub release (`pipeline/setup.sh`). Never try Hugging Face first.
 - One synth call per **whole sentence**. Never split at commas. Never pitch-bend. Never peak-normalize phrases.
-- Pauses: comma ≈ 0.22 s (≈ 0.12 s inside spoken numbers); 0.30–0.45 s between sentences; 0.50–0.65 s after the hook, questions and big reveals (`kind`: hook / question / reveal).
+- Pauses (Michael, Nov 30 2026: "the voice is choppy"): keep the model's own comma pauses (no stretching); ~0.12 s added between sentences, ~0.25 s after the hook, questions and big reveals (`kind`: hook / question / reveal). Narration should flow; total silence under ~15% of the track. Merge very short sentences rather than stacking them. Short tight pauses shorten the video, so plan about 200-215 spoken words for 61-75 s.
 - Every sentence levelled to the same loudness, then one compressor + limiter on the whole narration. Final mix −16 LUFS (±1), true peak ≤ −1 dBFS. Music low underneath (17 dB under voice).
 - Read `build/phonemes.txt` every run and fix any word that is mis-phonemized (respell it in `say`).
 - `audio.py` QC must pass: no question > 1 dB louder than its neighbours, no clicks at pauses, no clipping, peak ≤ −1 dBFS.

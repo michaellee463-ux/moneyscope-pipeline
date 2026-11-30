@@ -402,7 +402,7 @@ for k, sc in enumerate(scenes):
         visible(ttl, t0, t1, pop=False)
         maxv = max(r["value"] for r in sc["rows"])
         for j, r in enumerate(sc["rows"]):
-            y = 4.0 - j * 2.2
+            y = 4.0 - j * sc.get("row_gap", 2.2)
             ta = S[r["reveal_at"]]["start"] - 0.05
             lab = text(r["label"], 0.55, r["color"], x=-4.1, y=y, align="LEFT", max_w=4.5)
             det = text(r["detail"], 0.34, "dim", x=-4.1, y=y - 0.62, align="LEFT", max_w=8.2)

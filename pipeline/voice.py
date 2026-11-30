@@ -3,8 +3,10 @@
 Rules (see docs/PRODUCTION_STANDARDS.md):
 - never split a sentence at commas into separate synth calls
 - never pitch-shift, never peak-normalize phrases
-- lengthen the model's own comma silences (~0.22 s, ~0.12 s inside numbers)
-- sentence gaps 0.30-0.45 s; 0.50-0.65 s after hook / questions / reveals
+- keep the model's own comma pauses (never stretch them: Michael, Nov 30 2026,
+  "the voice is choppy")
+- tight sentence gaps (~0.12 s added; ~0.25 s after hook / question / reveal) so
+  the narration flows; trim_edges already leaves ~0.08 s of natural tail/lead
 - level every sentence to the same loudness, then one compressor + limiter
 
 Usage: python voice.py <episode_dir>
@@ -27,10 +29,10 @@ VOICE = "am_puck"
 SPEED = 1.0
 SR = 24000
 
-COMMA_PAUSE = 0.22
-NUMBER_COMMA_PAUSE = 0.12
+COMMA_PAUSE = 0.0          # 0 = keep the model's natural comma pause (lengthen_commas never shortens)
+NUMBER_COMMA_PAUSE = 0.0
 SENTENCE_LEVEL_LUFS = -20.0
-PAUSE_BY_KIND = {"normal": 0.38, "hook": 0.60, "question": 0.58, "reveal": 0.62, "last": 0.0}
+PAUSE_BY_KIND = {"normal": 0.12, "hook": 0.25, "question": 0.22, "reveal": 0.28, "last": 0.0}
 
 NUMBER_WORDS = set(
     "zero one two three four five six seven eight nine ten eleven twelve thirteen "
@@ -214,7 +216,7 @@ def main(ep):
         kind = s.get("kind", "normal")
         if i == n - 1:
             kind = "last"
-        pause = s.get("pause_after", PAUSE_BY_KIND.get(kind, 0.38))
+        pause = s.get("pause_after", PAUSE_BY_KIND.get(kind, 0.12))
         start = t
         out.append(y)
         t += len(y) / SR
