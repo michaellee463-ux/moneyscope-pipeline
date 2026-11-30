@@ -20,7 +20,7 @@ FFMPEG = imageio_ffmpeg.get_ffmpeg_exe()
 TARGET_LUFS = -16.0
 PEAK_LIMIT_DB = -1.5        # limiter ceiling; spec requires <= -1 dBFS
 MUSIC_BELOW_VOICE_DB = 17.0  # music sits well under the narration
-TAIL_S = 1.6                 # music outro after last word
+TAIL_S = 2.8                 # music outro after last word (1.6 s sounded cut off: Michael, Nov 30 2026)
 
 
 def ff(*args):
@@ -125,7 +125,7 @@ def make_music(duration, seed):
             hat = np.diff(hat, prepend=0) * np.exp(-tt * 80) * 0.02
             out[a:z] += hat[:, None]
     # intro fade + outro fade
-    fi, fo = int(0.3 * SR), int(1.4 * SR)
+    fi, fo = int(0.3 * SR), int(2.4 * SR)
     out[:fi] *= np.linspace(0, 1, fi)[:, None]
     out[-fo:] *= np.linspace(1, 0, fo)[:, None]
     return out
