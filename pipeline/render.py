@@ -66,7 +66,7 @@ def fr(t):
 bpy.ops.wm.read_factory_settings(use_empty=True)
 scn = bpy.context.scene
 scn.render.engine = "CYCLES"
-scn.cycles.samples = 12
+scn.cycles.samples = int(os.environ.get("MS_SAMPLES", "12"))
 scn.cycles.use_adaptive_sampling = False
 scn.cycles.use_denoising = False
 scn.cycles.max_bounces = 0

@@ -47,6 +47,28 @@ def amortize(principal, apr_pct, months):
     return {"payment": pay, "total_paid": total, "interest": total - P}
 
 
+def months_to_target(monthly, annual_rate_pct, target):
+    """Months of end-of-month deposits, compounded monthly at annual_rate/12,
+    until the balance first reaches target."""
+    r = float(annual_rate_pct) / 100 / 12
+    bal, m = 0.0, 0
+    while bal < target:
+        bal = bal * (1 + r) + monthly
+        m += 1
+        if m > 2400:
+            raise ValueError("too long")
+    return m
+
+
+def balance_after(monthly, annual_rate_pct, months):
+    """Balance after `months` end-of-month deposits, compounded monthly."""
+    r = float(annual_rate_pct) / 100 / 12
+    bal = 0.0
+    for _ in range(int(months)):
+        bal = bal * (1 + r) + monthly
+    return bal
+
+
 if __name__ == "__main__":
     import json
     out = {p: payoff(1000, 22.36, p) for p in (1000, 100, 50, 35)}
