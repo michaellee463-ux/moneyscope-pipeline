@@ -1,0 +1,467 @@
+{
+ "slug": "2026-11-30-what-if-max-401k-2027",
+ "series": "What If You Invested…",
+ "topic": "What if you maxed the 2027 401(k) limit ($25,500) for 30 years, plus the $1,000 increase alone and catch-up limits by age",
+ "post_at_et": "2026-11-30T16:00:00-05:00",
+ "sentences": [
+  {
+   "say": "Max out the new four oh one k limit for thirty years, and at an example seven percent a year, you could have two point five nine million dollars.",
+   "caption": "Max the new 401(k) limit for 30 years. Example at 7% a year: $2.59 MILLION",
+   "kind": "hook"
+  },
+  {
+   "say": "What if you cannot afford to max it out?",
+   "caption": "What if you can't afford to max it out?",
+   "kind": "question"
+  },
+  {
+   "say": "The I R S raised the twenty twenty-seven limit by one thousand dollars, to twenty-five thousand five hundred.",
+   "caption": "IRS raised the 2027 limit by $1,000, to $25,500"
+  },
+  {
+   "say": "Maxing out takes two thousand one hundred twenty-five dollars a month.",
+   "caption": "To max out: $2,125 a month"
+  },
+  {
+   "say": "Over thirty years, you put in seven hundred sixty-five thousand dollars.",
+   "caption": "30 years: you put in $765,000"
+  },
+  {
+   "say": "At an example five percent, that grows to about one point seven seven million.",
+   "caption": "Example at 5%: $1.77M"
+  },
+  {
+   "say": "At seven percent, it is two point five nine million.",
+   "caption": "Example at 7%: $2.59M"
+  },
+  {
+   "say": "At nine percent, it is about three point eight nine million, and none of these rates is guaranteed.",
+   "caption": "Example at 9%: $3.89M. No rate is guaranteed",
+   "kind": "reveal"
+  },
+  {
+   "say": "If you are fifty or older, your limit is thirty-four thousand dollars.",
+   "caption": "Age 50 or older: $34,000 limit"
+  },
+  {
+   "say": "From sixty to sixty-three, it is thirty-seven thousand two hundred fifty.",
+   "caption": "Ages 60–63: $37,250 limit",
+   "kind": "reveal"
+  },
+  {
+   "say": "What if you invested just one thousand dollars a year, the size of that increase?",
+   "caption": "What if you invested just $1,000 a year?",
+   "kind": "question"
+  },
+  {
+   "say": "After thirty years at the same example seven percent, that grows to one hundred one thousand six hundred sixty-four dollars.",
+   "caption": "30 years at an example 7%: $101,664",
+   "kind": "reveal"
+  },
+  {
+   "say": "What percent of your paycheck goes into your four oh one k?",
+   "caption": "What % of YOUR paycheck goes into your 401(k)?",
+   "kind": "question"
+  },
+  {
+   "say": "Follow MoneyScope for more money math you can see.",
+   "caption": "Follow MONEYSCOPE for more money math"
+  }
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "type": "big_number",
+   "count_to": 2.59,
+   "prefix": "$",
+   "suffix": "M",
+   "decimals": 2,
+   "label": "EXAMPLE: 7% A YEAR · NOT GUARANTEED",
+   "sub": "max the 2027 401(k) limit for 30 years",
+   "color": "green",
+   "tag": "2027 limit: IRS IR-2026-136 · EXAMPLE rate, NOT GUARANTEED · our math"
+  },
+  {
+   "at": 1,
+   "type": "title",
+   "badge": "WHAT IF YOU INVESTED…",
+   "lines": [
+    "FAR LESS",
+    "THAN",
+    "THE MAX?"
+   ],
+   "color": "gold"
+  },
+  {
+   "at": 2,
+   "type": "big_number",
+   "count_to": 25500,
+   "prefix": "$",
+   "suffix": "",
+   "decimals": 0,
+   "label": "NEW 2027 401(K) LIMIT",
+   "sub": "up $1,000 from $24,500 in 2026",
+   "color": "gold",
+   "tag": "2027 limit · IRS IR-2026-136 (Nov 12, 2026)"
+  },
+  {
+   "at": 3,
+   "type": "big_number",
+   "count_to": 2125,
+   "prefix": "$",
+   "suffix": "/MO",
+   "decimals": 0,
+   "label": "TO MAX IT OUT",
+   "sub": "$25,500 ÷ 12 months",
+   "color": "gold",
+   "tag": "2027 limit · IRS IR-2026-136 (Nov 12, 2026) · our math"
+  },
+  {
+   "at": 4,
+   "type": "big_number",
+   "count_to": 765000,
+   "prefix": "$",
+   "suffix": "",
+   "decimals": 0,
+   "label": "YOU PUT IN OVER 30 YEARS",
+   "sub": "$25,500 a year × 30 years",
+   "color": "gold",
+   "tag": "2027 IRS limit held flat (real limits usually rise); no employer match · our math"
+  },
+  {
+   "at": 5,
+   "type": "ladder",
+   "title": "EXAMPLE: MAX THE 2027 LIMIT FOR 30 YEARS",
+   "rows": [
+    {
+     "reveal_at": 5,
+     "label": "5% A YEAR",
+     "detail": "$765,000 IN → $1,768,550",
+     "value": 1768550,
+     "value_text": "$1.77M",
+     "color": "gold"
+    },
+    {
+     "reveal_at": 6,
+     "label": "7% A YEAR",
+     "detail": "$765,000 IN → $2,592,438",
+     "value": 2592438,
+     "value_text": "$2.59M",
+     "color": "green"
+    },
+    {
+     "reveal_at": 7,
+     "label": "9% A YEAR",
+     "detail": "$765,000 IN → $3,890,330",
+     "value": 3890330,
+     "value_text": "$3.89M",
+     "color": "green"
+    }
+   ],
+   "tag": "EXAMPLE rates, NOT GUARANTEED · compounded monthly · no fees, taxes, inflation · our math"
+  },
+  {
+   "at": 8,
+   "type": "ladder",
+   "title": "2027 401(K) LIMITS BY AGE",
+   "rows": [
+    {
+     "reveal_at": 8,
+     "label": "UNDER 50",
+     "detail": "STANDARD LIMIT",
+     "value": 25500,
+     "value_text": "$25,500",
+     "color": "gold"
+    },
+    {
+     "reveal_at": 8,
+     "label": "AGE 50+",
+     "detail": "INCLUDES $8,500 CATCH-UP",
+     "value": 34000,
+     "value_text": "$34,000",
+     "color": "green"
+    },
+    {
+     "reveal_at": 9,
+     "label": "AGES 60–63",
+     "detail": "INCLUDES $11,750 CATCH-UP",
+     "value": 37250,
+     "value_text": "$37,250",
+     "color": "green"
+    }
+   ],
+   "tag": "2027 limits · IRS IR-2026-136 (Nov 12, 2026)"
+  },
+  {
+   "at": 10,
+   "type": "title",
+   "badge": "WHAT IF YOU INVESTED…",
+   "lines": [
+    "JUST",
+    "$1,000 A YEAR?"
+   ],
+   "color": "gold",
+   "tag": "$1,000 = the 2027 limit increase · IRS IR-2026-136 (Nov 12, 2026)"
+  },
+  {
+   "at": 11,
+   "type": "big_number",
+   "count_to": 101664,
+   "prefix": "$",
+   "suffix": "",
+   "decimals": 0,
+   "label": "EXAMPLE: 7% A YEAR · NOT GUARANTEED",
+   "sub": "$1,000 a year for 30 years",
+   "color": "green",
+   "tag": "EXAMPLE rate, NOT GUARANTEED · compounded monthly · no fees, taxes, inflation · our math"
+  },
+  {
+   "at": 12,
+   "type": "statement",
+   "lines": [
+    "WHAT % OF",
+    "YOUR PAYCHECK",
+    "GOES INTO",
+    "YOUR 401(K)?"
+   ],
+   "color": "white"
+  },
+  {
+   "at": 13,
+   "type": "end_card",
+   "lines": [
+    "FOLLOW",
+    "MONEYSCOPE"
+   ],
+   "sub": "What % of YOUR paycheck goes into your 401(k)?",
+   "tag": "Not financial advice."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "2027 IRA contribution limit (unchanged)",
+   "value": "$7,500",
+   "source": "IRS News Release IR-2026-136, Nov. 12, 2026",
+   "url": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500"
+  },
+  {
+   "claim": "2027 elective deferral limit for 401(k), 403(b), governmental 457 plans and the TSP",
+   "value": "$25,500",
+   "source": "IRS News Release IR-2026-136, Nov. 12, 2026",
+   "url": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500"
+  },
+  {
+   "claim": "2026 elective deferral limit (prior year)",
+   "value": "$24,500",
+   "source": "IRS News Release IR-2026-136, Nov. 12, 2026",
+   "url": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500"
+  },
+  {
+   "claim": "2027 catch-up contribution limit, age 50 and over",
+   "value": "$8,500",
+   "source": "IRS News Release IR-2026-136, Nov. 12, 2026",
+   "url": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500"
+  },
+  {
+   "claim": "2027 total for participants 50 and over (generally)",
+   "value": "$34,000",
+   "source": "IRS News Release IR-2026-136, Nov. 12, 2026",
+   "url": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500"
+  },
+  {
+   "claim": "2027 higher catch-up limit for ages 60, 61, 62 and 63 (SECURE 2.0)",
+   "value": "$11,750",
+   "source": "IRS News Release IR-2026-136, Nov. 12, 2026",
+   "url": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500"
+  }
+ ],
+ "math": {
+  "script": "pipeline/moneymath.py",
+  "function": "fv_monthly",
+  "annual": 25500,
+  "rates": [
+   5,
+   7,
+   9
+  ],
+  "years": 30
+ },
+ "thumbnail": {
+  "kicker": "MAX THE 2027 401(K) LIMIT FOR 30 YEARS",
+  "left": {
+   "value": "$765,000",
+   "label": "YOU PUT IN",
+   "color": "gold",
+   "bar": 765000
+  },
+  "right": {
+   "value": "$2.59M",
+   "label": "EXAMPLE AT 7%",
+   "color": "green",
+   "bar": 2592438
+  },
+  "footer": "EXAMPLE: 7% a year · NOT GUARANTEED"
+ },
+ "metadata": {
+  "using_vidiq": "Using vidIQ: credits are out until the free plan resets in late December, so no paid lookups ran, and Metricool analytics has no MoneyScope rows yet. Web trend searches show the new IRS 2027 401(k) limit is widely covered this month, and the last two videos were debt topics, so today is an investing episode in the main series, with the example payoff on frame one and \"2027 401(k) Limit\" in the title.",
+  "youtube_title": "What If You Maxed the 2027 401(k) Limit for 30 Years? Example: $2.59M",
+  "youtube_tags": [
+   "401k",
+   "401k limit 2027",
+   "2027 401k contribution limit",
+   "401k contribution limits",
+   "max out 401k",
+   "401k catch up contribution",
+   "compound interest",
+   "retirement savings",
+   "investing for beginners",
+   "what if you invested",
+   "personal finance",
+   "money math",
+   "shorts"
+  ],
+  "hashtags": [
+   "#401k",
+   "#Investing",
+   "#Retirement",
+   "#PersonalFinance",
+   "#MoneyMath",
+   "#Shorts"
+  ],
+  "description": "What if you invested the new 2027 401(k) limit for 30 years? The IRS raised the 401(k) contribution limit for 2027 to $25,500, up $1,000 from $24,500 in 2026. Here is the money math, using example growth rates (not guaranteed):\n\n• Maxing it out: $2,125 a month ($25,500 ÷ 12)\n• Put in over 30 years: $765,000\n• Example 5% a year: about $1.77M ($1,768,550)\n• Example 7% a year: about $2.59M ($2,592,438)\n• Example 9% a year: about $3.89M ($3,890,330)\n\nWhat if you can't max it? The $1,000 increase alone, invested every year for 30 years at an example 7%, grows to $101,664.\n\n2027 limits by age (IRS):\n• Under 50: $25,500\n• Age 50+: $34,000 (includes the $8,500 catch-up)\n• Ages 60–63: $37,250 ($25,500 + the $11,750 higher catch-up; total is our math)\n\nHow the math works: the yearly amount is split into 12 equal monthly contributions made at the end of each month, and the example annual rate is divided by 12 and compounded monthly. The limit is held flat at $25,500 for all 30 years (real limits usually rise over time). Employer matching, taxes, fees and inflation are left out. The 5%, 7% and 9% rates are examples only: real returns vary, can be negative in some years, and no rate is guaranteed. The 401(k) limit is the employee contribution limit and also applies to 403(b), governmental 457 plans and the federal Thrift Savings Plan.\n\n#401k #Investing #Retirement #PersonalFinance #MoneyMath #Shorts\n\nSources:\nIRS News Release IR-2026-136, released Nov. 12, 2026, \"401(k) limit increases to $25,500 for 2027, IRA limit remains $7,500\": 2027 employee contribution limit $25,500 (2026: $24,500); catch-up age 50+ $8,500 (total $34,000); higher catch-up ages 60–63 $11,750. https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500\n\nNot financial advice.",
+  "tiktok_caption": "Max the new 2027 401(k) limit for 30 years and, at an example 7% a year, you could have $2.59M. Not guaranteed.\n\nThe IRS set the 2027 401(k) limit at $25,500 (IRS IR-2026-136, Nov 12, 2026), up $1,000. That is $2,125 a month, and $765,000 put in over 30 years. Example rates: 5% → $1.77M, 7% → $2.59M, 9% → $3.89M.\n\nWhat if you can't max it? Just $1,000 a year for 30 years at an example 7% grows to $101,664.\n\nWhat % of YOUR paycheck goes into your 401(k)?\n\n▶ More money math on YouTube: search \"MoneyScope\" 💸\n\n#moneytok #personalfinance #moneyscope #401k #investing #retirement\n\nSource: IRS News Release IR-2026-136, Nov 12, 2026 (2027 401(k) limits). Our math: monthly contributions, compounded monthly, limit held flat; no employer match, fees, taxes or inflation. Example rates, not guaranteed.\n\nNot financial advice.",
+  "pinned_comment": "What percent of YOUR paycheck goes into your 401(k) right now?"
+ },
+ "checks": [
+  {
+   "expr": "25500 - 24500",
+   "expect": 1000,
+   "why": "2027 limit increase"
+  },
+  {
+   "expr": "25500 / 12",
+   "expect": 2125,
+   "why": "monthly amount to max the 2027 limit"
+  },
+  {
+   "expr": "25500 * 30",
+   "expect": 765000,
+   "why": "contributions over 30 years at a flat $25,500"
+  },
+  {
+   "expr": "round(fv_monthly(25500, 5, 30))",
+   "expect": 1768550,
+   "why": "example 5%: 30 years of $2,125/month, monthly compounding"
+  },
+  {
+   "expr": "round(fv_monthly(25500, 5, 30) / 1e6, 2)",
+   "expect": 1.77,
+   "why": "example 5% in millions"
+  },
+  {
+   "expr": "round(fv_monthly(25500, 7, 30))",
+   "expect": 2592438,
+   "why": "example 7%: 30 years of $2,125/month, monthly compounding"
+  },
+  {
+   "expr": "round(fv_monthly(25500, 7, 30) / 1e6, 2)",
+   "expect": 2.59,
+   "why": "example 7% in millions"
+  },
+  {
+   "expr": "round(fv_monthly(25500, 9, 30))",
+   "expect": 3890330,
+   "why": "example 9%: 30 years of $2,125/month, monthly compounding"
+  },
+  {
+   "expr": "round(fv_monthly(25500, 9, 30) / 1e6, 2)",
+   "expect": 3.89,
+   "why": "example 9% in millions"
+  },
+  {
+   "expr": "round(fv_monthly(1000, 7, 30))",
+   "expect": 101664,
+   "why": "the $1,000 increase invested yearly (monthly) for 30 years at example 7%"
+  },
+  {
+   "expr": "25500 + 8500",
+   "expect": 34000,
+   "why": "age 50+ total limit"
+  },
+  {
+   "expr": "25500 + 11750",
+   "expect": 37250,
+   "why": "ages 60-63 total limit"
+  }
+ ],
+ "allowed_numbers": [
+  {
+   "n": 401,
+   "why": "401(k) plan name"
+  },
+  {
+   "n": 30,
+   "why": "example horizon in years"
+  },
+  {
+   "n": 5,
+   "why": "example rate %"
+  },
+  {
+   "n": 7,
+   "why": "example rate %"
+  },
+  {
+   "n": 9,
+   "why": "example rate %"
+  },
+  {
+   "n": 12,
+   "why": "months per year"
+  },
+  {
+   "n": 136,
+   "why": "IRS release number IR-2026-136"
+  },
+  {
+   "n": 2026,
+   "why": "release year / prior-year limit"
+  },
+  {
+   "n": 2027,
+   "why": "limit year"
+  },
+  {
+   "n": 50,
+   "why": "catch-up age"
+  },
+  {
+   "n": 60,
+   "why": "higher catch-up age range start"
+  },
+  {
+   "n": 63,
+   "why": "higher catch-up age range end"
+  },
+  {
+   "n": 403,
+   "why": "403(b) plan name"
+  },
+  {
+   "n": 457,
+   "why": "457 plan name"
+  },
+  {
+   "n": 1000000.0,
+   "why": "millions"
+  },
+  {
+   "n": 2,
+   "why": "SECURE 2.0 law name"
+  },
+  {
+   "n": 0,
+   "why": "SECURE 2.0 law name"
+  }
+ ]
+}

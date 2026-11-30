@@ -1,0 +1,254 @@
+{
+ "sentences": [
+  {
+   "say": "Max out the new four oh one k limit for thirty years, and at an example seven percent a year, you could have two point five nine million dollars.",
+   "caption": "Max the new 401(k) limit for 30 years. Example at 7% a year: $2.59 MILLION",
+   "kind": "hook"
+  },
+  {
+   "say": "What if you cannot afford to max it out?",
+   "caption": "What if you can't afford to max it out?",
+   "kind": "question"
+  },
+  {
+   "say": "The I R S raised the twenty twenty-seven limit by one thousand dollars, to twenty-five thousand five hundred.",
+   "caption": "IRS raised the 2027 limit by $1,000, to $25,500"
+  },
+  {
+   "say": "Maxing out takes two thousand one hundred twenty-five dollars a month.",
+   "caption": "To max out: $2,125 a month"
+  },
+  {
+   "say": "Over thirty years, you put in seven hundred sixty-five thousand dollars.",
+   "caption": "30 years: you put in $765,000"
+  },
+  {
+   "say": "At an example five percent, that grows to about one point seven seven million.",
+   "caption": "Example at 5%: $1.77M"
+  },
+  {
+   "say": "At seven percent, it is two point five nine million.",
+   "caption": "Example at 7%: $2.59M"
+  },
+  {
+   "say": "At nine percent, it is about three point eight nine million, and none of these rates is guaranteed.",
+   "caption": "Example at 9%: $3.89M. No rate is guaranteed",
+   "kind": "reveal"
+  },
+  {
+   "say": "If you are fifty or older, your limit is thirty-four thousand dollars.",
+   "caption": "Age 50 or older: $34,000 limit"
+  },
+  {
+   "say": "From sixty to sixty-three, it is thirty-seven thousand two hundred fifty.",
+   "caption": "Ages 60–63: $37,250 limit",
+   "kind": "reveal"
+  },
+  {
+   "say": "What if you invested just one thousand dollars a year, the size of that increase?",
+   "caption": "What if you invested just $1,000 a year?",
+   "kind": "question"
+  },
+  {
+   "say": "After thirty years at the same example seven percent, that grows to one hundred one thousand six hundred sixty-four dollars.",
+   "caption": "30 years at an example 7%: $101,664",
+   "kind": "reveal"
+  },
+  {
+   "say": "What percent of your paycheck goes into your four oh one k?",
+   "caption": "What % of YOUR paycheck goes into your 401(k)?",
+   "kind": "question"
+  },
+  {
+   "say": "Follow MoneyScope for more money math you can see.",
+   "caption": "Follow MONEYSCOPE for more money math"
+  }
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "type": "big_number",
+   "count_to": 2.59,
+   "prefix": "$",
+   "suffix": "M",
+   "decimals": 2,
+   "label": "EXAMPLE: 7% A YEAR · NOT GUARANTEED",
+   "sub": "max the 2027 401(k) limit for 30 years",
+   "color": "green",
+   "tag": "2027 limit: IRS IR-2026-136 · EXAMPLE rate, NOT GUARANTEED · our math"
+  },
+  {
+   "at": 1,
+   "type": "title",
+   "badge": "WHAT IF YOU INVESTED…",
+   "lines": [
+    "FAR LESS",
+    "THAN",
+    "THE MAX?"
+   ],
+   "color": "gold"
+  },
+  {
+   "at": 2,
+   "type": "big_number",
+   "count_to": 25500,
+   "prefix": "$",
+   "suffix": "",
+   "decimals": 0,
+   "label": "NEW 2027 401(K) LIMIT",
+   "sub": "up $1,000 from $24,500 in 2026",
+   "color": "gold",
+   "tag": "2027 limit · IRS IR-2026-136 (Nov 12, 2026)"
+  },
+  {
+   "at": 3,
+   "type": "big_number",
+   "count_to": 2125,
+   "prefix": "$",
+   "suffix": "/MO",
+   "decimals": 0,
+   "label": "TO MAX IT OUT",
+   "sub": "$25,500 ÷ 12 months",
+   "color": "gold",
+   "tag": "2027 limit · IRS IR-2026-136 (Nov 12, 2026) · our math"
+  },
+  {
+   "at": 4,
+   "type": "big_number",
+   "count_to": 765000,
+   "prefix": "$",
+   "suffix": "",
+   "decimals": 0,
+   "label": "YOU PUT IN OVER 30 YEARS",
+   "sub": "$25,500 a year × 30 years",
+   "color": "gold",
+   "tag": "2027 IRS limit held flat (real limits usually rise); no employer match · our math"
+  },
+  {
+   "at": 5,
+   "type": "ladder",
+   "title": "EXAMPLE: MAX THE 2027 LIMIT FOR 30 YEARS",
+   "rows": [
+    {
+     "reveal_at": 5,
+     "label": "5% A YEAR",
+     "detail": "$765,000 IN → $1,768,550",
+     "value": 1768550,
+     "value_text": "$1.77M",
+     "color": "gold"
+    },
+    {
+     "reveal_at": 6,
+     "label": "7% A YEAR",
+     "detail": "$765,000 IN → $2,592,438",
+     "value": 2592438,
+     "value_text": "$2.59M",
+     "color": "green"
+    },
+    {
+     "reveal_at": 7,
+     "label": "9% A YEAR",
+     "detail": "$765,000 IN → $3,890,330",
+     "value": 3890330,
+     "value_text": "$3.89M",
+     "color": "green"
+    }
+   ],
+   "tag": "EXAMPLE rates, NOT GUARANTEED · compounded monthly · no fees, taxes, inflation · our math"
+  },
+  {
+   "at": 8,
+   "type": "ladder",
+   "title": "2027 401(K) LIMITS BY AGE",
+   "rows": [
+    {
+     "reveal_at": 8,
+     "label": "UNDER 50",
+     "detail": "STANDARD LIMIT",
+     "value": 25500,
+     "value_text": "$25,500",
+     "color": "gold"
+    },
+    {
+     "reveal_at": 8,
+     "label": "AGE 50+",
+     "detail": "INCLUDES $8,500 CATCH-UP",
+     "value": 34000,
+     "value_text": "$34,000",
+     "color": "green"
+    },
+    {
+     "reveal_at": 9,
+     "label": "AGES 60–63",
+     "detail": "INCLUDES $11,750 CATCH-UP",
+     "value": 37250,
+     "value_text": "$37,250",
+     "color": "green"
+    }
+   ],
+   "tag": "2027 limits · IRS IR-2026-136 (Nov 12, 2026)"
+  },
+  {
+   "at": 10,
+   "type": "title",
+   "badge": "WHAT IF YOU INVESTED…",
+   "lines": [
+    "JUST",
+    "$1,000 A YEAR?"
+   ],
+   "color": "gold",
+   "tag": "$1,000 = the 2027 limit increase · IRS IR-2026-136 (Nov 12, 2026)"
+  },
+  {
+   "at": 11,
+   "type": "big_number",
+   "count_to": 101664,
+   "prefix": "$",
+   "suffix": "",
+   "decimals": 0,
+   "label": "EXAMPLE: 7% A YEAR · NOT GUARANTEED",
+   "sub": "$1,000 a year for 30 years",
+   "color": "green",
+   "tag": "EXAMPLE rate, NOT GUARANTEED · compounded monthly · no fees, taxes, inflation · our math"
+  },
+  {
+   "at": 12,
+   "type": "statement",
+   "lines": [
+    "WHAT % OF",
+    "YOUR PAYCHECK",
+    "GOES INTO",
+    "YOUR 401(K)?"
+   ],
+   "color": "white"
+  },
+  {
+   "at": 13,
+   "type": "end_card",
+   "lines": [
+    "FOLLOW",
+    "MONEYSCOPE"
+   ],
+   "sub": "What % of YOUR paycheck goes into your 401(k)?",
+   "tag": "Not financial advice."
+  }
+ ],
+ "youtube_title": "What If You Maxed the 2027 401(k) Limit for 30 Years? Example: $2.59M",
+ "thumbnail": {
+  "kicker": "MAX THE 2027 401(K) LIMIT FOR 30 YEARS",
+  "left": {
+   "value": "$765,000",
+   "label": "YOU PUT IN",
+   "color": "gold",
+   "bar": 765000
+  },
+  "right": {
+   "value": "$2.59M",
+   "label": "EXAMPLE AT 7%",
+   "color": "green",
+   "bar": 2592438
+  },
+  "footer": "EXAMPLE: 7% a year · NOT GUARANTEED"
+ },
+ "pinned_comment": "What percent of YOUR paycheck goes into your 401(k) right now?"
+}
