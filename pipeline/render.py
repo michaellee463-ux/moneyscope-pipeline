@@ -402,12 +402,16 @@ for k, sc in enumerate(scenes):
         visible(ttl, t0, t1, pop=False)
         maxv = max(r["value"] for r in sc["rows"])
         for j, r in enumerate(sc["rows"]):
-            y = 4.0 - j * sc.get("row_gap", 2.2)
+            gap = sc.get("row_gap", 2.2)
+            compact = gap < 2.0  # many rows: bar right under the label, detail under the bar
+            y = (4.6 if compact else 4.0) - j * gap
             ta = S[r["reveal_at"]]["start"] - 0.05
-            lab = text(r["label"], 0.55, r["color"], x=-4.1, y=y, align="LEFT", max_w=4.5)
-            det = text(r["detail"], 0.34, "dim", x=-4.1, y=y - 0.62, align="LEFT", max_w=8.2)
-            bar = rect(7.0 * r["value"] / maxv, 0.42, r["color"], x=-4.1, y=y - 1.3, anchor="left")
-            val = text(r["value_text"], 0.6, "white", x=4.1, y=y, align="RIGHT", max_w=3.6)
+            lab = text(r["label"], 0.5 if compact else 0.55, r["color"], x=-4.1, y=y, align="LEFT", max_w=4.5)
+            det = text(r["detail"], 0.3 if compact else 0.34, "dim", x=-4.1,
+                       y=y - (1.0 if compact else 0.62), align="LEFT", max_w=8.2)
+            bar = rect(7.0 * r["value"] / maxv, 0.3 if compact else 0.42, r["color"], x=-4.1,
+                       y=y - (0.62 if compact else 1.3), anchor="left")
+            val = text(r["value_text"], 0.55 if compact else 0.6, "white", x=4.1, y=y, align="RIGHT", max_w=3.6)
             visible(lab, ta, t1)
             visible(det, ta + 0.1, t1, pop=False)
             visible(bar, ta + 0.05, t1, pop=False)
