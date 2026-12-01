@@ -66,6 +66,9 @@ def balance_after(monthly, annual_rate_pct, months):
     bal = 0.0
     for _ in range(int(months)):
         bal = bal * (1 + r) + monthly
+    return bal
+
+
 def fv_monthly(annual_contribution, annual_rate_pct, years):
     """Invest annual_contribution/12 at the END of every month, growing at
     annual_rate_pct/12 per month (an EXAMPLE rate, never a promise).

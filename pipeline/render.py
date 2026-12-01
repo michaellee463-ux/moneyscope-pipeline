@@ -630,13 +630,13 @@ for k, sc in enumerate(scenes):
             visible(val, ta + 0.68, t1)
             if "badge" in r:
                 tb = sent_t(r.get("badge_at", r["reveal_at"]), r.get("badge_frac", 0.3))
-                bt = text(r["badge"], 0.34, "bg", x=x + bw / 2, y=base + max(h, r.get("ghost", 0) / maxv * (top - base)) + 1.25, z=0.3, max_w=2.4)
+                bt = text(r["badge"], 0.34, "bg", x=x + bw / 2, y=base + max(h, r.get("ghost", 0) / maxv * (top - base)) + 1.15, z=0.3, max_w=2.2)
                 bpy.context.view_layer.update()
-                bx = rect(bt.dimensions.x + 0.3, 0.55, r.get("badge_color", "gold"), x=bt.location.x, y=bt.location.y, z=0.25)
+                bx = rect(bt.dimensions.x + 0.3, 0.5, r.get("badge_color", "gold"), x=bt.location.x, y=bt.location.y, z=0.25)
                 visible(bx, tb, t1)
                 visible(bt, tb, t1)
         if sc.get("note"):
-            nt = text(sc["note"], 0.3, "dim", y=5.6, max_w=8.4)
+            nt = text(sc["note"], 0.3, "dim", y=5.8, max_w=8.4)
             visible(nt, t0 + 0.3, t1, pop=False)
     elif typ == "stacks":
         ttl = text(sc["title"], 0.42, "white", y=6.3, max_w=8.4)

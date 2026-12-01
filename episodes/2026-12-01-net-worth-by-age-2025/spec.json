@@ -6,7 +6,7 @@
  "sentences": [
   {
    "say": "Down twenty-three percent after inflation: the typical, or median, family under thirty-five is worth thirty-three thousand dollars.",
-   "caption": "Under 35: net worth DOWN 23% → $33,000",
+   "caption": "Under 35: DOWN 23% to $33,000",
    "kind": "hook"
   },
   {
@@ -32,21 +32,21 @@
    "caption": "75+ up 37% since 2022, mostly retirement accounts"
   },
   {
-   "say": "The average family has one point two four million dollars, but the typical family has two hundred sixteen thousand, since the richest pull the average up.",
+   "say": "The average family has about one point two four million dollars, but the typical family has about two hundred sixteen thousand, since the richest pull the average up.",
    "caption": "Average $1.24M vs typical $215,900",
    "kind": "reveal"
   },
   {
-   "say": "Now invest two hundred dollars a month from age twenty-five, at an example seven percent a year, not guaranteed.",
+   "say": "Now picture two hundred dollars a month invested from age twenty-five, at an example seven percent a year, not guaranteed.",
    "caption": "$200/mo from age 25 at an EXAMPLE 7%"
   },
   {
-   "say": "By thirty-five, that's about thirty-four thousand six hundred, more than the typical under-thirty-five family.",
-   "caption": "By 35: ~$34,600, above the under-35 median"
+   "say": "By thirty-five, that's about thirty-four thousand six hundred before inflation, more than today's typical under-thirty-five family.",
+   "caption": "By 35: ~$34,600 (before inflation), above today's under-35 median"
   },
   {
-   "say": "By sixty-five, it's about five hundred twenty-five thousand, more than the typical family seventy-five and older.",
-   "caption": "By 65: ~$525,000, more than the 75+ median",
+   "say": "By sixty-five, it's about five hundred twenty-five thousand before inflation, more than today's typical family seventy-five and older.",
+   "caption": "By 65: ~$525,000 (before inflation), more than today's 75+ median",
    "kind": "reveal"
   },
   {
@@ -87,7 +87,7 @@
    "at": 2,
    "type": "bar_chart",
    "title": "TYPICAL (MEDIAN) NET WORTH BY AGE",
-   "note": "faded bars = 2022, in 2025 dollars",
+   "note": "faded bar = 2022, in 2025 dollars",
    "rows": [
     {
      "reveal_at": 2,
@@ -143,7 +143,7 @@
      "ghost": 367300,
      "ghost_at": 5,
      "ghost_frac": 0.0,
-     "badge": "+37%",
+     "badge": "+37% vs 2022",
      "badge_color": "green",
      "badge_at": 5,
      "badge_frac": 0.15
@@ -218,7 +218,7 @@
      "end_text": "7%: $34,617"
     }
    ],
-   "tag": "Example math: monthly deposits, monthly compounding · rates not guaranteed"
+   "tag": "Example math: monthly deposits, monthly compounding · not guaranteed · before inflation, taxes, fees"
   },
   {
    "at": 9,
@@ -285,7 +285,7 @@
     "y": 5.0,
     "x": 0.0
    },
-   "tag": "Example math: $200/mo, monthly compounding · 75+ median: Federal Reserve SCF 2025"
+   "tag": "Example math: $200/mo, monthly compounding · before inflation, taxes, fees · 75+ median: Fed SCF 2025"
   },
   {
    "at": 10,
@@ -664,8 +664,8 @@
    "#MoneyMath",
    "#Shorts"
   ],
-  "description": "The Federal Reserve's newest Survey of Consumer Finances (2025 data, released October 2026) shows typical net worth by age, and the youngest families went backward.\n\nTypical (median) family net worth by age of the head of household, 2025 dollars:\n• Under 35: $33,000 (down 23% from $42,700 in 2022, after inflation)\n• 35–44: $155,600\n• 45–54: $253,700\n• 55–64: $411,900\n• 65–74: $431,300\n• 75 and older: $504,900 (up 37% from $367,300; the Fed says mainly from higher retirement-account values)\n\nAverage vs typical: the average (mean) family is worth $1.24 million, but the typical (median) family $215,900. A few very wealthy families pull the average up, so the median is the better \"where do I rank\" number.\n\nThe money math (example only): $200 a month invested from age 25, at example rates that are not guaranteed:\n• By 35 (you put in $24,000): 5% → $31,056 · 7% → $34,617 · 9% → $38,703\n• By 65 (you put in $96,000): 5% → $305,204 · 7% → $524,963 · 9% → $936,264\n\nHow the math works: $200 deposited at the end of every month, with the example annual rate divided by 12 and compounded monthly. Taxes, fees and inflation are left out. Real returns vary year to year, can be negative, and no rate is guaranteed. Net worth figures are for families (households) by the age of the reference person.\n\nWhich age bracket are you in, and how close are you to typical? 👇\n\n#NetWorth #PersonalFinance #Investing #CompoundInterest #MoneyMath #Shorts\n\nSources:\nFederal Reserve Board, \"Changes in U.S. Family Finances from 2022 to 2025: Evidence from the Survey of Consumer Finances,\" October 2026, Table 2 (median and mean net worth by age, thousands of 2025 dollars) and footnote 18. https://www.federalreserve.gov/publications/files/scf26.pdf\nExample growth: MoneyScope calculation (monthly compounding).\n\nNot financial advice.",
-  "tiktok_caption": "Net worth by age, new 2025 Fed data 📊 The typical family under 35 is worth $33,000, down 23% after inflation. 75 and older: $504,900.\n\n$200 a month from age 25 at an example 7% (not guaranteed) → about $525,000 by 65.\n\nWhich age bracket are you in, and how close are you to typical? 👇\n\n▶ More money math on YouTube: search \"MoneyScope\" 💸\n\n#moneytok #personalfinance #networth #investing #moneyscope\n\nSource: Federal Reserve, Survey of Consumer Finances 2025 (Oct 2026), Table 2.\n\nNot financial advice.",
+  "description": "The Federal Reserve's newest Survey of Consumer Finances (2025 data, released October 2026) shows typical net worth by age, and the youngest families went backward.\n\nTypical (median) family net worth by age of the survey's reference person, 2025 dollars:\n• Under 35: $33,000 (down 23% from $42,700 in 2022, after inflation)\n• 35–44: $155,600\n• 45–54: $253,700\n• 55–64: $411,900\n• 65–74: $431,300\n• 75 and older: $504,900 (up 37% from $367,300; the Fed says mainly from higher retirement-account values)\n\nAverage vs typical: the average (mean) family is worth $1.24 million, but the typical (median) family $215,900. A few very wealthy families pull the average up, so the median is the better \"where do I rank\" number.\n\nThe money math (example only): $200 a month invested from age 25, at example rates that are not guaranteed, before inflation, taxes and fees (so these future dollars are not directly comparable to today's medians):\n• By 35 (you put in $24,000): 5% → $31,056 · 7% → $34,617 · 9% → $38,703\n• By 65 (you put in $96,000): 5% → $305,204 · 7% → $524,963 · 9% → $936,264\n\nHow the math works: $200 deposited at the end of every month, with the example annual rate divided by 12 and compounded monthly. Taxes, fees and inflation are left out. Real returns vary year to year, can be negative, and no rate is guaranteed. Net worth figures are for families (households) by the age of the reference person.\n\nWhich age bracket are you in, and how close are you to typical? 👇\n\n#NetWorth #PersonalFinance #Investing #CompoundInterest #MoneyMath #Shorts\n\nSources:\nFederal Reserve Board, \"Changes in U.S. Family Finances from 2022 to 2025: Evidence from the Survey of Consumer Finances,\" October 2026, Table 2 (median and mean net worth by age, thousands of 2025 dollars) and footnote 18. https://www.federalreserve.gov/publications/files/scf26.pdf\nExample growth: MoneyScope calculation (monthly compounding).\n\nNot financial advice.",
+  "tiktok_caption": "Net worth by age, new 2025 Fed data 📊 The typical family under 35 is worth $33,000, down 23% after inflation. 75 and older: $504,900.\n\n$200 a month from age 25 at an example 7% (not guaranteed, before inflation, taxes and fees) → about $525,000 by 65.\n\nWhich age bracket are you in, and how close are you to typical? 👇\n\n▶ More money math on YouTube: search \"MoneyScope\" 💸\n\n#moneytok #personalfinance #networth #investing #moneyscope\n\nSource: Federal Reserve, Survey of Consumer Finances 2025 (Oct 2026), Table 2.\n\nNot financial advice.",
   "pinned_comment": "Which age bracket are you in? 👇"
  }
 }
