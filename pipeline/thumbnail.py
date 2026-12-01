@@ -105,11 +105,13 @@ def main(ep):
         d.rectangle([x0, base_y - h, x0 + 500, base_y], fill=C[side["color"]])
         vf = fit(d, side["value"], 500, 150)
         vw = d.textlength(side["value"], font=vf)
-        d.text((x0 + 250 - vw / 2, base_y - h - 175), side["value"], font=vf, fill=C[side["color"]],
+        short = h < 70  # bar too short to hold its label: label goes above the bar in white
+        d.text((x0 + 250 - vw / 2, base_y - h - 175 - (55 if short else 0)), side["value"], font=vf, fill=C[side["color"]],
                stroke_width=6, stroke_fill=C["navy"])
         lf = ImageFont.truetype(FONT, 44)
         lw = d.textlength(side["label"], font=lf)
-        d.text((x0 + 250 - lw / 2, base_y - 62), side["label"], font=lf, fill=C["navy"])
+        d.text((x0 + 250 - lw / 2, base_y - h - 62 if short else base_y - 62), side["label"], font=lf,
+               fill=C["white"] if short else C["navy"])
     # arrow between
     d.polygon([(600, 360), (650, 395), (600, 430)], fill=C["white"])
     ff = ImageFont.truetype(FONT, 30)
