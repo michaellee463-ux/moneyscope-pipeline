@@ -184,13 +184,13 @@ def rect(w, h, color, x=0.0, y=0.0, z=-0.01, anchor="center"):
 
 
 def alpha_key(ob, f, v):
-    sock = None
+    # key every material on the object (multi-face 3D graphics have several)
     for m in ob.data.materials:
+        base = m.get("ms_alpha", 1.0)
         for n in m.node_tree.nodes:
             if n.type == "MIX_SHADER":
-                sock = n.inputs["Fac"]
-    sock.default_value = v
-    sock.keyframe_insert("default_value", frame=f)
+                n.inputs["Fac"].default_value = v * base
+                n.inputs["Fac"].keyframe_insert("default_value", frame=f)
 
 
 def render_window(ob, f_in, f_out=None):
@@ -350,6 +350,144 @@ for i, s in enumerate(spec["sentences"]):
             ob.scale = (ob.scale[0] / 0.92, ob.scale[1] / 0.92, 1)
             ob.keyframe_insert("scale", frame=fr(a) + 3)
 
+# ------------------------------------------------------------------ 3D money graphics (Dec 2026)
+# Flat-shaded 3D look in the orthographic camera: every solid is drawn as a
+# front face + a lighter top face + a darker side face (depth goes up-right),
+# so bars, cash bricks and stacks read as 3D objects, not flat boxes.
+sys.path.insert(0, str(ROOT / "pipeline"))
+import moneymath  # noqa: E402
+
+DX, DY = 0.34, 0.24  # depth offset of a solid (up and to the right)
+
+
+def shade(hexname, k):
+    c = col(hexname) if isinstance(hexname, str) else hexname
+    return tuple(min(1.0, max(0.0, v * k)) for v in c[:3]) + (1.0,)
+
+
+def solid(w, h, color, x=0.0, y=0.0, z=0.0, depth=1.0, alpha=1.0, band=None):
+    """A 3D-looking box with its bottom-left front corner at (x, y).
+    Origin sits on the bottom edge so scale.y grows it upward."""
+    dx, dy = DX * depth, DY * depth
+    me = bpy.data.meshes.new("solid")
+    bm = bmesh.new()
+    V = lambda a, b: bm.verts.new((a, b, 0))
+    f = bm.faces.new([V(0, 0), V(w, 0), V(w, h), V(0, h)])            # front
+    t = bm.faces.new([V(0, h), V(w, h), V(w + dx, h + dy), V(dx, h + dy)])  # top
+    sd = bm.faces.new([V(w, 0), V(w + dx, dy), V(w + dx, h + dy), V(w, h)])  # side
+    f.material_index, t.material_index, sd.material_index = 0, 1, 2
+    faces = 3
+    if band:  # paper strap across a cash brick
+        bh = h * 0.22
+        b = bm.faces.new([V(w * 0.38, 0), V(w * 0.62, 0), V(w * 0.62, h), V(w * 0.38, h)])
+        b.material_index = 3
+        faces = 4
+    bm.to_mesh(me)
+    bm.free()
+    ob = link(bpy.data.objects.new("solid", me))
+    ob.location = (x, y, z)
+    for i, k in enumerate((1.0, 1.45, 0.62)[:3]):
+        m, _ = material(shade(color, k), "sf")
+        m["ms_alpha"] = alpha
+        me.materials.append(m)
+    if band:
+        m, _ = material(col(band), "band")
+        m["ms_alpha"] = alpha
+        me.materials.append(m)
+    for m in me.materials:
+        for n in m.node_tree.nodes:
+            if n.type == "MIX_SHADER":
+                n.inputs["Fac"].default_value = alpha
+    return ob
+
+
+def poly(points, color, z=0.0, alpha=1.0):
+    me = bpy.data.meshes.new("poly")
+    bm = bmesh.new()
+    bm.faces.new([bm.verts.new((a, b, 0)) for a, b in points])
+    bm.to_mesh(me)
+    bm.free()
+    ob = link(bpy.data.objects.new("poly", me))
+    ob.location.z = z
+    m, _ = material(col(color) if isinstance(color, str) else color)
+    m["ms_alpha"] = alpha
+    me.materials.append(m)
+    return ob
+
+
+def disc(r, color, x=0.0, y=0.0, z=0.2):
+    me = bpy.data.meshes.new("disc")
+    bm = bmesh.new()
+    bmesh.ops.create_circle(bm, cap_ends=True, radius=r, segments=32)
+    bm.to_mesh(me)
+    bm.free()
+    ob = link(bpy.data.objects.new("disc", me))
+    ob.location = (x, y, z)
+    m, _ = material(col(color))
+    me.materials.append(m)
+    return ob
+
+
+def seg(p, q, thick, color, z=0.1, alpha=1.0):
+    (x0, y0), (x1, y1) = p, q
+    L = math.hypot(x1 - x0, y1 - y0)
+    ob = rect(L + thick * 0.6, thick, color, x=(x0 + x1) / 2, y=(y0 + y1) / 2, z=z)
+    ob.rotation_euler[2] = math.atan2(y1 - y0, x1 - x0)
+    if alpha != 1.0:
+        ob.data.materials[0]["ms_alpha"] = alpha
+    return ob
+
+
+def show_at(ob, t_in, t_out, alpha=None):
+    """Hard cut in (no pop) — used for progressively drawn lines."""
+    render_window(ob, fr(t_in), fr(t_out) if t_out is not None else None)
+    alpha_key(ob, max(1, fr(t_in) - 1), 0.0)
+    alpha_key(ob, fr(t_in), 1.0)
+    if t_out is not None:
+        alpha_key(ob, fr(t_out) - 4, 1.0)
+        alpha_key(ob, fr(t_out), 0.0)
+
+
+def dashed(x0, x1, y, color, t_in, t_out, z=0.05):
+    x = x0
+    while x < x1:
+        d = rect(min(0.22, x1 - x), 0.05, color, x=x, y=y, z=z, anchor="left")
+        visible(d, t_in, t_out, pop=False)
+        x += 0.36
+
+
+def stack(x, base, n_bricks, color, t_in, t_out, bw=1.9, bh=0.5, alpha=1.0, step=0.05, band="gold"):
+    """Cash stack: n_bricks (may be fractional) 3D bricks piling up from base."""
+    full = int(n_bricks)
+    part = n_bricks - full
+    tops = []
+    for i in range(full + (1 if part > 0.02 else 0)):
+        h = bh if i < full else bh * part
+        y = base + i * bh
+        b = solid(bw, h * 0.92, color, x=x, y=y, z=0.02 + i * 0.001, depth=1.6, alpha=alpha,
+                  band=band if h > bh * 0.5 else None)
+        ta = t_in + i * step
+        if t_in <= 0.1:
+            render_window(b, 1, fr(t_out) if t_out else None)
+            alpha_key(b, 1, 1.0)
+            if t_out:
+                alpha_key(b, fr(t_out) - 5, 1.0)
+                alpha_key(b, fr(t_out), 0.0)
+        else:
+            visible(b, ta, t_out, pop=False)
+            # drop in from above
+            b.location.y = y + 0.9
+            b.keyframe_insert("location", index=1, frame=max(1, fr(ta) - 1))
+            b.location.y = y
+            b.keyframe_insert("location", index=1, frame=fr(ta) + 5)
+        tops.append(y + h)
+    return base + n_bricks * bh
+
+
+def sent_t(idx, frac=0.0):
+    st = S[idx]
+    return st["start"] + frac * (st["end"] - st["start"])
+
 # ------------------------------------------------------------------ scenes
 scenes = spec["scenes"]
 
@@ -443,6 +581,128 @@ for k, sc in enumerate(scenes):
         visible(a, t0, None)
         visible(b, t0 + 0.12, None)
         visible(sub, t0 + 0.3, None)
+    elif typ == "drop":
+        # hook: 2022 ghost stack vs 2025 red stack, big % drop, all on screen at frame 1
+        lab = text(sc["label"], 0.42, "white", y=6.25, max_w=8.4)
+        pct = text(sc["pct_text"], 2.1, "red", x=0.7, y=4.25, max_w=6.0)
+        arr = poly([(-3.9, 5.1), (-2.7, 5.1), (-2.7, 4.3), (-2.05, 4.3), (-3.3, 2.9), (-4.55, 4.3), (-3.9, 4.3)], "red", z=0.1)
+        base = -4.25
+        unit = sc["brick_value"]
+        hl = stack(-3.6, base, sc["from"] / unit, "dim", t0, t1, bw=2.6, bh=0.5, alpha=0.35, band=None)
+        hr = stack(0.9, base, sc["to"] / unit, "green", t0, t1, bw=2.6, bh=0.5, band="gold")
+        a = text(sc["from_text"], 0.5, "dim", x=-2.15, y=hl + 0.75, max_w=3.6)
+        b = text(sc["to_text"], 0.62, "white", x=2.35, y=hr + 0.75, max_w=3.8)
+        for ob in (lab, pct, arr, a, b):
+            render_window(ob, 1, fr(t1) if t1 else None)
+            alpha_key(ob, 1, 1.0)
+            if t1:
+                alpha_key(ob, fr(t1) - 5, 1.0)
+                alpha_key(ob, fr(t1), 0.0)
+        # arrow bob
+        for i, f in enumerate(range(1, fr(t1 or 3), 12)):
+            arr.location.y = -0.12 if i % 2 else 0.0
+            arr.keyframe_insert("location", index=1, frame=f)
+    elif typ == "bar_chart":
+        ttl = text(sc["title"], 0.4, "white", y=6.3, max_w=8.4)
+        visible(ttl, t0, t1, pop=False)
+        rows = sc["rows"]
+        n = len(rows)
+        left, right, base, top = -4.25, 3.55, -3.85, 4.1
+        slot = (right - left) / n
+        bw = slot * 0.62
+        maxv = max(r["value"] for r in rows)
+        axis = rect(right - left + 0.5, 0.06, "dim", x=left - 0.1, y=base - 0.03, z=0.05, anchor="left")
+        visible(axis, t0, t1, pop=False)
+        for j, r in enumerate(rows):
+            ta = sent_t(r["reveal_at"], r.get("reveal_frac", 0.0)) - 0.05
+            x = left + j * slot + (slot - bw) / 2
+            h = (top - base) * r["value"] / maxv
+            if "ghost" in r:  # earlier-year bar behind, outlined
+                gh = (top - base) * r["ghost"] / maxv
+                g = solid(bw, gh, "dim", x=x, y=base, z=0.01, depth=0.9, alpha=0.28)
+                visible(g, sent_t(r.get("ghost_at", r["reveal_at"]), r.get("ghost_frac", 0.0)), t1, pop=False)
+            bar = solid(bw, h, r["color"], x=x, y=base, z=0.03, depth=0.9)
+            visible(bar, ta, t1, pop=False)
+            grow_y(bar, ta, 0.65)
+            lab = text(r["label"], 0.36, "white", x=x + bw / 2, y=base - 0.42, max_w=slot * 0.98)
+            visible(lab, ta, t1, pop=False)
+            val = text(r["value_text"], 0.38, r["color"], x=x + bw / 2 + 0.12, y=base + h + 0.55, max_w=slot * 1.05)
+            visible(val, ta + 0.5, t1)
+            if "badge" in r:
+                tb = sent_t(r.get("badge_at", r["reveal_at"]), r.get("badge_frac", 0.3))
+                bt = text(r["badge"], 0.34, "bg", x=x + bw / 2, y=base + max(h, r.get("ghost", 0) / maxv * (top - base)) + 1.25, z=0.3, max_w=2.4)
+                bpy.context.view_layer.update()
+                bx = rect(bt.dimensions.x + 0.3, 0.55, r.get("badge_color", "gold"), x=bt.location.x, y=bt.location.y, z=0.25)
+                visible(bx, tb, t1)
+                visible(bt, tb, t1)
+        if sc.get("note"):
+            nt = text(sc["note"], 0.3, "dim", y=5.6, max_w=8.4)
+            visible(nt, t0 + 0.3, t1, pop=False)
+    elif typ == "stacks":
+        ttl = text(sc["title"], 0.42, "white", y=6.3, max_w=8.4)
+        visible(ttl, t0, t1, pop=False)
+        base = -4.2
+        unit = sc["brick_value"]
+        for j, side in enumerate((sc["left"], sc["right"])):
+            x = -3.9 if j == 0 else 0.9
+            ta = t0 + 0.25 + j * sc.get("right_delay", 1.6)
+            nb = side["value"] / unit
+            topy = stack(x, base, nb, side["color"], ta, t1, bw=2.5, bh=sc.get("brick_h", 0.62),
+                         step=min(0.06, 1.2 / max(1, nb)), band="white" if side["color"] == "gold" else "gold")
+            v = text(side["value_text"], 0.95, side["color"], x=x + 1.35, y=topy + 0.85, max_w=3.9)
+            l = text(side["label"], 0.42, "white", x=x + 1.35, y=topy + 1.75 if False else base - 0.45, max_w=3.9)
+            visible(v, ta + min(1.2, nb * 0.06) + 0.1, t1)
+            visible(l, ta, t1, pop=False)
+        if sc.get("note"):
+            nt = text(sc["note"], 0.3, "dim", y=5.6, max_w=8.4)
+            visible(nt, t0 + 0.4, t1, pop=False)
+    elif typ == "growth":
+        ttl = text(sc["title"], 0.4, "white", y=6.3, max_w=8.4)
+        visible(ttl, t0, t1, pop=False)
+        sub = text(sc.get("subtitle", ""), 0.3, "gold", y=5.7, max_w=8.4)
+        visible(sub, t0 + 0.2, t1, pop=False)
+        L, R, B, T = -3.9, 2.0, -3.7, 4.6
+        ymax = sc["ymax"]
+        yrs = sc["years"]
+        axis = rect(R - L + 0.2, 0.06, "dim", x=L, y=B, z=0.05, anchor="left")
+        yax = rect(0.06, T - B, "dim", x=L, y=B, z=0.05, anchor="bottom")
+        yax.location.x = L
+        for ob in (axis, yax):
+            visible(ob, t0, t1, pop=False)
+        for xv, xt in sc["x_labels"]:
+            ob = text(xt, 0.34, "white", x=L + (R - L) * xv / yrs, y=B - 0.42)
+            visible(ob, t0, t1, pop=False)
+        d0 = sent_t(sc["draw_at"], 0.0) + 0.2
+        dur = sc["draw_dur"]
+        if "ref" in sc:
+            ry = B + (T - B) * sc["ref"]["value"] / ymax
+            dashed(L, R, ry, sc["ref"].get("color", "red"), sent_t(sc["ref"]["at"], sc["ref"].get("frac", 0.0)), t1)
+            rt = text(sc["ref"]["label"], 0.3, sc["ref"].get("color", "red"), x=L + 0.15, y=ry + 0.3, align="LEFT", max_w=5.6)
+            visible(rt, sent_t(sc["ref"]["at"], sc["ref"].get("frac", 0.0)), t1, pop=False)
+        N = 48
+        for ci, line in enumerate(sc["lines"]):
+            vals = [moneymath.fv_monthly(sc["monthly"] * 12, line["rate"], yrs * i / N) if i else 0.0 for i in range(N + 1)]
+            pts = [(L + (R - L) * i / N, B + (T - B) * min(v, ymax * 1.08) / ymax) for i, v in enumerate(vals)]
+            for i in range(N):
+                ti = d0 + dur * i / N
+                s_ = seg(pts[i], pts[i + 1], 0.09 if line.get("main") else 0.065, line["color"], z=0.12 + ci * 0.01)
+                show_at(s_, ti, t1)
+                if line.get("main"):  # glowing area under the main curve
+                    x_a, x_b = pts[i][0], pts[i + 1][0]
+                    sl = poly([(x_a, B), (x_b + 0.01, B), (x_b + 0.01, pts[i + 1][1]), (x_a, pts[i][1])], line["color"], z=0.02, alpha=0.16)
+                    show_at(sl, ti, t1)
+            et = text(line["end_text"], 0.38, line["color"], x=R + 0.18, y=pts[-1][1], align="LEFT", max_w=2.4)
+            visible(et, d0 + dur + 0.05 + ci * 0.15, t1)
+            if line.get("main"):
+                dot = disc(0.17, "white", z=0.3)
+                visible(dot, d0, t1, pop=False)
+                for i, (px, py) in enumerate(pts):
+                    dot.location = (px, py, 0.3)
+                    dot.keyframe_insert("location", frame=fr(d0 + dur * i / N))
+        if sc.get("callout"):
+            c_ = sc["callout"]
+            ct = text(c_["text"], 0.5, c_.get("color", "green"), y=c_.get("y", 2.0), x=c_.get("x", -1.2), max_w=5.8)
+            visible(ct, sent_t(c_["at"], c_.get("frac", 0.4)), t1)
     tag(sc.get("tag"), t0, t1)
 
 # fix the x-centred bars of compare (anchor bottom is x-centred already)

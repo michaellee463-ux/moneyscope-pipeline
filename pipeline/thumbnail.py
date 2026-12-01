@@ -30,6 +30,50 @@ def fit(draw, text, max_w, start):
     return ImageFont.truetype(FONT, s)
 
 
+def shade(hexc, k):
+    h = hexc.lstrip("#")
+    return tuple(max(0, min(255, int(int(h[i:i + 2], 16) * k))) for i in (0, 2, 4))
+
+
+def draw_bars(im, d, t):
+    W, H = im.size
+    rows = t["bars"]
+    left, right, base, top = 520, 1190, 610, 230
+    slot = (right - left) / len(rows)
+    bw, dx, dy = slot * 0.62, 20, 14
+    maxv = max(r[1] for r in rows)
+    later = []
+    for i, (lab, v, vt, c) in enumerate(rows):
+        c = c or "gold"
+        x = left + i * slot + (slot - bw) / 2
+        h = (base - top) * v / maxv
+        y = base - h
+        d.polygon([(x, y), (x + bw, y), (x + bw + dx, y - dy), (x + dx, y - dy)], fill=shade(C[c], 1.35))
+        d.polygon([(x + bw, base), (x + bw + dx, base - dy), (x + bw + dx, y - dy), (x + bw, y)], fill=shade(C[c], 0.6))
+        d.rectangle([x, y, x + bw, base], fill=C[c])
+        lf = fit(d, lab, slot, 34)
+        lw = d.textlength(lab, font=lf)
+        d.text((x + bw / 2 - lw / 2, base + 12), lab, font=lf, fill=C["white"])
+        if vt:
+            later.append((x, y, bw, vt, c))
+    for x, y, bw, vt, c in later:
+        if True:
+            vf = ImageFont.truetype(FONT, 56)
+            vw = d.textlength(vt, font=vf)
+            d.text((min(W - 30 - vw, max(x - 30, x + bw / 2 - vw / 2)), y - 86), vt, font=vf, fill=C[c], stroke_width=5, stroke_fill=C["navy"])
+    hf = ImageFont.truetype(FONT, 92)
+    words = t["headline"].split()
+    lines = [" ".join(words[:2]), " ".join(words[2:])] if len(words) > 2 else [t["headline"]]
+    for j, ln in enumerate(lines):
+        f = fit(d, ln, 440, 110)
+        d.text((60, 170 + j * 125), ln, font=f, fill=C["white"] if j == 0 else C["gold"], stroke_width=6, stroke_fill=C["navy"])
+    ff = ImageFont.truetype(FONT, 30)
+    d.text((60, 672), t.get("footer", ""), font=ff, fill=C["dim"])
+    bf = ImageFont.truetype(FONT, 30)
+    bw_ = d.textlength("MONEYSCOPE", font=bf)
+    d.text((W - 60 - bw_, 672), "MONEYSCOPE", font=bf, fill=C["gold"])
+
+
 def main(ep):
     ep = Path(ep)
     t = json.loads((ep / "spec.json").read_text())["thumbnail"]
@@ -48,6 +92,11 @@ def main(ep):
     d.rectangle([60, 40, 60 + kw + 40, 40 + 74], fill=C["gold"])
     d.text((80, 50), t["kicker"], font=kf, fill=C["navy"])
 
+    if "bars" in t:  # 3D bar-chart thumbnail (rows: [label, value, value_text, color])
+        draw_bars(im, d, t)
+        im.save(ep / "thumbnail.jpg", quality=92)
+        print("thumbnail.jpg written (bars)")
+        return
     # two bars with big numbers
     base_y = 660
     maxb = max(t["left"]["bar"], t["right"]["bar"])
