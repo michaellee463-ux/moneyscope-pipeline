@@ -584,8 +584,8 @@ for k, sc in enumerate(scenes):
     elif typ == "drop":
         # hook: 2022 ghost stack vs 2025 red stack, big % drop, all on screen at frame 1
         lab = text(sc["label"], 0.42, "white", y=6.25, max_w=8.4)
-        pct = text(sc["pct_text"], 2.1, "red", x=0.7, y=4.25, max_w=6.0)
-        arr = poly([(-3.9, 5.1), (-2.7, 5.1), (-2.7, 4.3), (-2.05, 4.3), (-3.3, 2.9), (-4.55, 4.3), (-3.9, 4.3)], "red", z=0.1)
+        pct = text(sc["pct_text"], 2.1, "red", x=1.0, y=4.25, max_w=5.6)
+        arr = poly([(-3.5, 5.1), (-2.5, 5.1), (-2.5, 4.35), (-1.95, 4.35), (-3.0, 3.1), (-4.05, 4.35), (-3.5, 4.35)], "red", z=0.1)
         base = -4.25
         unit = sc["brick_value"]
         hl = stack(-3.6, base, sc["from"] / unit, "dim", t0, t1, bw=2.6, bh=0.5, alpha=0.35, band=None)
@@ -627,7 +627,7 @@ for k, sc in enumerate(scenes):
             lab = text(r["label"], 0.36, "white", x=x + bw / 2, y=base - 0.42, max_w=slot * 0.98)
             visible(lab, ta, t1, pop=False)
             val = text(r["value_text"], 0.38, r["color"], x=x + bw / 2 + 0.12, y=base + h + 0.55, max_w=slot * 1.05)
-            visible(val, ta + 0.5, t1)
+            visible(val, ta + 0.68, t1)
             if "badge" in r:
                 tb = sent_t(r.get("badge_at", r["reveal_at"]), r.get("badge_frac", 0.3))
                 bt = text(r["badge"], 0.34, "bg", x=x + bw / 2, y=base + max(h, r.get("ghost", 0) / maxv * (top - base)) + 1.25, z=0.3, max_w=2.4)
@@ -648,7 +648,7 @@ for k, sc in enumerate(scenes):
             ta = t0 + 0.25 + j * sc.get("right_delay", 1.6)
             nb = side["value"] / unit
             topy = stack(x, base, nb, side["color"], ta, t1, bw=2.5, bh=sc.get("brick_h", 0.62),
-                         step=min(0.06, 1.2 / max(1, nb)), band="white" if side["color"] == "gold" else "gold")
+                         step=min(0.06, 1.2 / max(1, nb)), band="#FFE58A" if side["color"] == "gold" else "gold")
             v = text(side["value_text"], 0.95, side["color"], x=x + 1.35, y=topy + 0.85, max_w=3.9)
             l = text(side["label"], 0.42, "white", x=x + 1.35, y=topy + 1.75 if False else base - 0.45, max_w=3.9)
             visible(v, ta + min(1.2, nb * 0.06) + 0.1, t1)
