@@ -1,0 +1,181 @@
+{
+ "chapters": [
+  {
+   "start_sentence": 0,
+   "title": "62 vs 70: a 77% bigger check"
+  },
+  {
+   "start_sentence": 3,
+   "title": "New 2027 numbers: 3.6% COLA"
+  },
+  {
+   "start_sentence": 6,
+   "title": "The rules: 62, 67 and 70"
+  },
+  {
+   "start_sentence": 9,
+   "title": "Three checks from a $2,000 example"
+  },
+  {
+   "start_sentence": 12,
+   "title": "Running totals and break-even ages"
+  },
+  {
+   "start_sentence": 17,
+   "title": "Average life expectancy at 62"
+  },
+  {
+   "start_sentence": 21,
+   "title": "What if the checks are invested?"
+  },
+  {
+   "start_sentence": 25,
+   "title": "Working while collecting: the earnings test"
+  },
+  {
+   "start_sentence": 28,
+   "title": "The trade-off"
+  }
+ ],
+ "sentences": [
+  {
+   "say": "Seventy-seven percent bigger: in our example, that's a Social Security check claimed at seventy instead of sixty-two, worth one thousand eighty dollars more every month.",
+   "caption": "77% BIGGER at 70 vs 62 · +$1,080/mo (example)",
+   "kind": "hook"
+  },
+  {
+   "say": "When does waiting eight years for that bigger check actually pay off?",
+   "caption": "When does waiting 8 years actually pay off?",
+   "kind": "question"
+  },
+  {
+   "say": "The early claimer collects for eight years first, so here's the break-even math, plus what changes if the checks are invested.",
+   "caption": "62 collects for 8 years first: the break-even math"
+  },
+  {
+   "say": "First, what's new: Social Security's cost-of-living adjustment for twenty twenty-seven is three point six percent, starting in January.",
+   "caption": "NEW for 2027: 3.6% cost-of-living adjustment"
+  },
+  {
+   "say": "That lifts the average retired worker's check from two thousand ninety-five dollars a month to two thousand one hundred seventy.",
+   "caption": "Average retired worker: $2,095 → $2,170 a month"
+  },
+  {
+   "say": "The most a worker retiring at full retirement age can get in twenty twenty-seven is four thousand one hundred eighty-eight dollars a month.",
+   "caption": "2027 max at full retirement age: $4,188 a month"
+  },
+  {
+   "say": "Now the rules: for anyone born in nineteen sixty or later, full retirement age is sixty-seven, and claiming then pays one hundred percent of the benefit.",
+   "caption": "Born 1960 or later: full retirement age 67 = 100%"
+  },
+  {
+   "say": "Claim at sixty-two, the earliest age, and the check is cut to seventy percent of that full amount.",
+   "caption": "Claim at 62, the earliest age: 70% of the full amount"
+  },
+  {
+   "say": "Each year of waiting past sixty-seven adds eight percent, up to one hundred twenty-four percent at seventy, where it tops out.",
+   "caption": "After 67: +8% a year, up to 124% at 70"
+  },
+  {
+   "say": "Here's an example, not anyone's real benefit: a full amount of two thousand dollars a month at sixty-seven.",
+   "caption": "EXAMPLE: full amount of $2,000 a month at 67"
+  },
+  {
+   "say": "Claimed at sixty-two, that's one thousand four hundred dollars a month, and claimed at seventy, it's two thousand four hundred eighty.",
+   "caption": "At 62: $1,400 a month · At 70: $2,480 a month",
+   "kind": "reveal"
+  },
+  {
+   "say": "These are today's dollars, since cost-of-living adjustments raise every claiming age by the same percentage.",
+   "caption": "Today's dollars: every age gets the same % raise"
+  },
+  {
+   "say": "But claiming early buys a head start: by seventy, the sixty-two claimer has already collected one hundred thirty-four thousand four hundred dollars.",
+   "caption": "Head start: by 70, the 62 claimer has $134,400"
+  },
+  {
+   "say": "The sixty-seven claimer has collected seventy-two thousand dollars, and the seventy claimer is just getting a first check.",
+   "caption": "By 70: the 67 claimer has $72,000 · the 70 claimer $0"
+  },
+  {
+   "say": "Then the bigger checks narrow the gap, and sixty-seven catches sixty-two at seventy-eight years and eight months: that's the break-even age.",
+   "caption": "Break-even: 67 catches 62 at 78 years, 8 months",
+   "kind": "reveal"
+  },
+  {
+   "say": "Seventy versus sixty-two breaks even at eighty years and five months, and seventy versus sixty-seven at eighty-two years and six months.",
+   "caption": "70 vs 62: 80 yr 5 mo · 70 vs 67: 82 yr 6 mo",
+   "kind": "reveal"
+  },
+  {
+   "say": "By ninety, claiming at sixty-two has paid four hundred seventy thousand four hundred dollars, and claiming at seventy has paid five hundred ninety-five thousand two hundred.",
+   "caption": "By 90: claiming at 62 paid $470,400 · at 70: $595,200"
+  },
+  {
+   "say": "So it all comes down to how long the checks keep coming, and Social Security's twenty twenty-three period life table gives the averages.",
+   "caption": "Averages: Social Security's 2023 period life table"
+  },
+  {
+   "say": "On average, a man who reaches sixty-two can expect to live to about eighty-two point three, and a woman to about eighty-five point one.",
+   "caption": "On average, from 62: men ~82.3 · women ~85.1",
+   "kind": "reveal"
+  },
+  {
+   "say": "Both averages land past eighty years and five months, the point where seventy overtakes sixty-two.",
+   "caption": "Both averages are past 80 years, 5 months"
+  },
+  {
+   "say": "But averages are not forecasts: plenty of people fall short, and plenty outlast them.",
+   "caption": "Averages are not forecasts"
+  },
+  {
+   "say": "What happens if every check, early or late, is invested instead of spent?",
+   "caption": "What if every check is invested, not spent?",
+   "kind": "question"
+  },
+  {
+   "say": "At an example three percent a year above inflation, not guaranteed, seventy doesn't catch sixty-two until eighty-four years and six months.",
+   "caption": "EXAMPLE 3% above inflation, not guaranteed: 84 yr 6 mo"
+  },
+  {
+   "say": "At an example five percent, also not guaranteed, it takes until ninety years and four months, past both averages.",
+   "caption": "EXAMPLE 5%, not guaranteed: 90 yr 4 mo",
+   "kind": "reveal"
+  },
+  {
+   "say": "But that only holds if every check is truly invested and never spent.",
+   "caption": "Only if every check is invested, never spent"
+  },
+  {
+   "say": "One more rule: for anyone collecting while still working, and under full retirement age all year, the twenty twenty-seven earnings limit is twenty-five thousand five hundred sixty dollars.",
+   "caption": "2027 earnings limit under full retirement age: $25,560"
+  },
+  {
+   "say": "Above that, Social Security withholds one dollar of benefits for every two dollars earned.",
+   "caption": "Above the limit: $1 withheld for every $2 earned"
+  },
+  {
+   "say": "That money isn't lost: at full retirement age, the benefit is recalculated to credit the withheld months.",
+   "caption": "At full retirement age, the benefit is recalculated"
+  },
+  {
+   "say": "So in this example, waiting until seventy beats sixty-two only for someone who lives past eighty years and five months.",
+   "caption": "Example: 70 beats 62 only after 80 years, 5 months"
+  },
+  {
+   "say": "It's a trade-off: smaller checks for more years, or bigger checks for fewer, and health, other savings and the need for income all weigh on it.",
+   "caption": "Smaller checks, more years vs bigger checks, fewer"
+  },
+  {
+   "say": "Which age are you leaning toward, sixty-two, sixty-seven or seventy, and what's driving that choice?",
+   "caption": "Which age are you leaning toward: 62, 67 or 70?",
+   "kind": "question"
+  },
+  {
+   "say": "Follow MoneyScope for more money math you can see.",
+   "caption": "Follow MONEYSCOPE: money math you can see"
+  }
+ ],
+ "youtube_title": "Social Security at 62 vs 67 vs 70: When a 77% Bigger Check Pays Off",
+ "pinned_comment": "Which claiming age are you leaning toward (62, 67 or 70), and what's driving that choice?"
+}

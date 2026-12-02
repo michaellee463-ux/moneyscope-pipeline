@@ -1,0 +1,993 @@
+{
+ "slug": "2026-12-02-social-security-62-vs-70",
+ "format": "long",
+ "series": "One-off",
+ "topic": "Social Security at 62 vs 67 vs 70: 2027 COLA numbers, claiming rules, break-even ages, life expectancy, invested-checks twist, earnings test",
+ "post_at_et": "2026-12-02T16:00:00-05:00",
+ "chapters": [
+  {
+   "start_sentence": 0,
+   "title": "62 vs 70: a 77% bigger check"
+  },
+  {
+   "start_sentence": 3,
+   "title": "New 2027 numbers: 3.6% COLA"
+  },
+  {
+   "start_sentence": 6,
+   "title": "The rules: 62, 67 and 70"
+  },
+  {
+   "start_sentence": 9,
+   "title": "Three checks from a $2,000 example"
+  },
+  {
+   "start_sentence": 12,
+   "title": "Running totals and break-even ages"
+  },
+  {
+   "start_sentence": 17,
+   "title": "Average life expectancy at 62"
+  },
+  {
+   "start_sentence": 21,
+   "title": "What if the checks are invested?"
+  },
+  {
+   "start_sentence": 25,
+   "title": "Working while collecting: the earnings test"
+  },
+  {
+   "start_sentence": 28,
+   "title": "The trade-off"
+  }
+ ],
+ "sentences": [
+  {
+   "say": "Seventy-seven percent bigger: in our example, that's a Social Security check claimed at seventy instead of sixty-two, worth one thousand eighty dollars more every month.",
+   "caption": "77% BIGGER at 70 vs 62 · +$1,080/mo (example)",
+   "kind": "hook"
+  },
+  {
+   "say": "When does waiting eight years for that bigger check actually pay off?",
+   "caption": "When does waiting 8 years actually pay off?",
+   "kind": "question"
+  },
+  {
+   "say": "The early claimer collects for eight years first, so here's the break-even math, plus what changes if the checks are invested.",
+   "caption": "62 collects for 8 years first: the break-even math"
+  },
+  {
+   "say": "First, what's new: Social Security's cost-of-living adjustment for twenty twenty-seven is three point six percent, starting in January.",
+   "caption": "NEW for 2027: 3.6% cost-of-living adjustment"
+  },
+  {
+   "say": "That lifts the average retired worker's check from two thousand ninety-five dollars a month to two thousand one hundred seventy.",
+   "caption": "Average retired worker: $2,095 → $2,170 a month"
+  },
+  {
+   "say": "The most a worker retiring at full retirement age can get in twenty twenty-seven is four thousand one hundred eighty-eight dollars a month.",
+   "caption": "2027 max at full retirement age: $4,188 a month"
+  },
+  {
+   "say": "Now the rules: for anyone born in nineteen sixty or later, full retirement age is sixty-seven, and claiming then pays one hundred percent of the benefit.",
+   "caption": "Born 1960 or later: full retirement age 67 = 100%"
+  },
+  {
+   "say": "Claim at sixty-two, the earliest age, and the check is cut to seventy percent of that full amount.",
+   "caption": "Claim at 62, the earliest age: 70% of the full amount"
+  },
+  {
+   "say": "Each year of waiting past sixty-seven adds eight percent, up to one hundred twenty-four percent at seventy, where it tops out.",
+   "caption": "After 67: +8% a year, up to 124% at 70"
+  },
+  {
+   "say": "Here's an example, not anyone's real benefit: a full amount of two thousand dollars a month at sixty-seven.",
+   "caption": "EXAMPLE: full amount of $2,000 a month at 67"
+  },
+  {
+   "say": "Claimed at sixty-two, that's one thousand four hundred dollars a month, and claimed at seventy, it's two thousand four hundred eighty.",
+   "caption": "At 62: $1,400 a month · At 70: $2,480 a month",
+   "kind": "reveal"
+  },
+  {
+   "say": "These are today's dollars, since cost-of-living adjustments raise every claiming age by the same percentage.",
+   "caption": "Today's dollars: every age gets the same % raise"
+  },
+  {
+   "say": "But claiming early buys a head start: by seventy, the sixty-two claimer has already collected one hundred thirty-four thousand four hundred dollars.",
+   "caption": "Head start: by 70, the 62 claimer has $134,400"
+  },
+  {
+   "say": "The sixty-seven claimer has collected seventy-two thousand dollars, and the seventy claimer is just getting a first check.",
+   "caption": "By 70: the 67 claimer has $72,000 · the 70 claimer $0"
+  },
+  {
+   "say": "Then the bigger checks narrow the gap, and sixty-seven catches sixty-two at seventy-eight years and eight months: that's the break-even age.",
+   "caption": "Break-even: 67 catches 62 at 78 years, 8 months",
+   "kind": "reveal"
+  },
+  {
+   "say": "Seventy versus sixty-two breaks even at eighty years and five months, and seventy versus sixty-seven at eighty-two years and six months.",
+   "caption": "70 vs 62: 80 yr 5 mo · 70 vs 67: 82 yr 6 mo",
+   "kind": "reveal"
+  },
+  {
+   "say": "By ninety, claiming at sixty-two has paid four hundred seventy thousand four hundred dollars, and claiming at seventy has paid five hundred ninety-five thousand two hundred.",
+   "caption": "By 90: claiming at 62 paid $470,400 · at 70: $595,200"
+  },
+  {
+   "say": "So it all comes down to how long the checks keep coming, and Social Security's twenty twenty-three period life table gives the averages.",
+   "caption": "Averages: Social Security's 2023 period life table"
+  },
+  {
+   "say": "On average, a man who reaches sixty-two can expect to live to about eighty-two point three, and a woman to about eighty-five point one.",
+   "caption": "On average, from 62: men ~82.3 · women ~85.1",
+   "kind": "reveal"
+  },
+  {
+   "say": "Both averages land past eighty years and five months, the point where seventy overtakes sixty-two.",
+   "caption": "Both averages are past 80 years, 5 months"
+  },
+  {
+   "say": "But averages are not forecasts: plenty of people fall short, and plenty outlast them.",
+   "caption": "Averages are not forecasts"
+  },
+  {
+   "say": "What happens if every check, early or late, is invested instead of spent?",
+   "caption": "What if every check is invested, not spent?",
+   "kind": "question"
+  },
+  {
+   "say": "At an example three percent a year above inflation, not guaranteed, seventy doesn't catch sixty-two until eighty-four years and six months.",
+   "caption": "EXAMPLE 3% above inflation, not guaranteed: 84 yr 6 mo"
+  },
+  {
+   "say": "At an example five percent, also not guaranteed, it takes until ninety years and four months, past both averages.",
+   "caption": "EXAMPLE 5%, not guaranteed: 90 yr 4 mo",
+   "kind": "reveal"
+  },
+  {
+   "say": "But that only holds if every check is truly invested and never spent.",
+   "caption": "Only if every check is invested, never spent"
+  },
+  {
+   "say": "One more rule: for anyone collecting while still working, and under full retirement age all year, the twenty twenty-seven earnings limit is twenty-five thousand five hundred sixty dollars.",
+   "caption": "2027 earnings limit under full retirement age: $25,560"
+  },
+  {
+   "say": "Above that, Social Security withholds one dollar of benefits for every two dollars earned.",
+   "caption": "Above the limit: $1 withheld for every $2 earned"
+  },
+  {
+   "say": "That money isn't lost: at full retirement age, the benefit is recalculated to credit the withheld months.",
+   "caption": "At full retirement age, the benefit is recalculated"
+  },
+  {
+   "say": "So in this example, waiting until seventy beats sixty-two only for someone who lives past eighty years and five months.",
+   "caption": "Example: 70 beats 62 only after 80 years, 5 months"
+  },
+  {
+   "say": "It's a trade-off: smaller checks for more years, or bigger checks for fewer, and health, other savings and the need for income all weigh on it.",
+   "caption": "Smaller checks, more years vs bigger checks, fewer"
+  },
+  {
+   "say": "Which age are you leaning toward, sixty-two, sixty-seven or seventy, and what's driving that choice?",
+   "caption": "Which age are you leaning toward: 62, 67 or 70?",
+   "kind": "question"
+  },
+  {
+   "say": "Follow MoneyScope for more money math you can see.",
+   "caption": "Follow MONEYSCOPE: money math you can see"
+  }
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "type": "big_number",
+   "label": "EXAMPLE: CLAIM AT 70 INSTEAD OF 62",
+   "count_to": 77,
+   "decimals": 0,
+   "suffix": "% BIGGER",
+   "prefix": "",
+   "color": "green",
+   "sub": "+$1,080 every month",
+   "tag": "EXAMPLE: $2,000 full benefit at 67, born 1960+, today's dollars · SSA rules"
+  },
+  {
+   "at": 1,
+   "type": "title",
+   "badge": "SOCIAL SECURITY · 62 vs 67 vs 70",
+   "lines": [
+    "WHEN DOES",
+    "WAITING",
+    "PAY OFF?"
+   ],
+   "color": "gold"
+  },
+  {
+   "at": 3,
+   "type": "big_number",
+   "label": "2027 COST-OF-LIVING ADJUSTMENT",
+   "count_to": 3.6,
+   "decimals": 1,
+   "suffix": "%",
+   "prefix": "",
+   "color": "gold",
+   "sub": "starts January 2027",
+   "tag": "Social Security Administration · Oct 14, 2026"
+  },
+  {
+   "at": 4,
+   "type": "compare",
+   "left": {
+    "value": "$2,095",
+    "label": "BEFORE",
+    "color": "dim"
+   },
+   "right": {
+    "value": "$2,170",
+    "label": "JAN 2027",
+    "color": "green"
+   },
+   "tag": "Average retired worker, monthly · SSA 2027 COLA fact sheet"
+  },
+  {
+   "at": 5,
+   "type": "big_number",
+   "label": "2027 MAX AT FULL RETIREMENT AGE",
+   "count_to": 4188,
+   "decimals": 0,
+   "prefix": "$",
+   "suffix": "",
+   "color": "gold",
+   "sub": "a month",
+   "tag": "SSA 2027 COLA fact sheet"
+  },
+  {
+   "at": 6,
+   "type": "ladder",
+   "title": "YOUR CHECK BY CLAIMING AGE · BORN 1960 OR LATER",
+   "rows": [
+    {
+     "label": "AT 62 (EARLIEST)",
+     "detail": "cut to 70% of the full amount",
+     "value": 70,
+     "value_text": "70%",
+     "color": "red",
+     "reveal_at": 7
+    },
+    {
+     "label": "AT 67 (FULL AGE)",
+     "detail": "100% of the full amount",
+     "value": 100,
+     "value_text": "100%",
+     "color": "gold",
+     "reveal_at": 6
+    },
+    {
+     "label": "AT 70 (MAX)",
+     "detail": "+8% a year after 67, stops at 70",
+     "value": 124,
+     "value_text": "124%",
+     "color": "green",
+     "reveal_at": 8
+    }
+   ],
+   "tag": "SSA Benefits Planner & Office of the Chief Actuary"
+  },
+  {
+   "at": 9,
+   "type": "statement",
+   "lines": [
+    "EXAMPLE:",
+    "$2,000 A MONTH",
+    "AT 67"
+   ],
+   "color": "gold"
+  },
+  {
+   "at": 10,
+   "type": "bar_chart",
+   "title": "MONTHLY CHECK · EXAMPLE $2,000 FULL AMOUNT",
+   "note": "today's dollars",
+   "rows": [
+    {
+     "label": "AT 62",
+     "value": 1400,
+     "value_text": "$1,400",
+     "color": "red",
+     "reveal_at": 10,
+     "reveal_frac": 0.0
+    },
+    {
+     "label": "AT 67",
+     "value": 2000,
+     "value_text": "$2,000",
+     "color": "gold",
+     "reveal_at": 10,
+     "reveal_frac": 0.3
+    },
+    {
+     "label": "AT 70",
+     "value": 2480,
+     "value_text": "$2,480",
+     "color": "green",
+     "reveal_at": 10,
+     "reveal_frac": 0.55,
+     "badge": "+77% vs 62",
+     "badge_color": "green",
+     "badge_at": 10,
+     "badge_frac": 0.85
+    }
+   ],
+   "tag": "EXAMPLE: $2,000 full benefit at 67, born 1960+, today's dollars · SSA rules"
+  },
+  {
+   "at": 12,
+   "type": "growth",
+   "title": "TOTAL CHECKS COLLECTED, BY AGE",
+   "subtitle": "EXAMPLE $2,000 FULL AMOUNT · TODAY'S DOLLARS",
+   "x0": 62,
+   "years": 28,
+   "ymax": 620000,
+   "x_labels": [
+    [
+     0,
+     "62"
+    ],
+    [
+     5,
+     "67"
+    ],
+    [
+     8,
+     "70"
+    ],
+    [
+     13,
+     "75"
+    ],
+    [
+     18,
+     "80"
+    ],
+    [
+     23,
+     "85"
+    ],
+    [
+     28,
+     "90"
+    ]
+   ],
+   "draw_at": 12,
+   "draw_dur": 26.0,
+   "lines": [
+    {
+     "ss": [
+      1400,
+      62
+     ],
+     "color": "red",
+     "end_text": "62: $470K"
+    },
+    {
+     "ss": [
+      2000,
+      67
+     ],
+     "color": "gold",
+     "end_text": "67: $552K"
+    },
+    {
+     "ss": [
+      2480,
+      70
+     ],
+     "color": "green",
+     "main": true,
+     "end_text": "70: $595K"
+    }
+   ],
+   "callouts": [
+    {
+     "text": "BY 70: $134,400 vs $72,000 vs $0",
+     "at": 13,
+     "frac": 0.0,
+     "color": "white",
+     "x": -2.4,
+     "y": 2.3
+    }
+   ],
+   "vmarks": [
+    {
+     "x": 16.67,
+     "label": "78y 8m",
+     "at": 14,
+     "frac": 0.6,
+     "color": "gold"
+    },
+    {
+     "x": 18.42,
+     "label": "80y 5m",
+     "at": 15,
+     "frac": 0.2,
+     "color": "green"
+    },
+    {
+     "x": 20.5,
+     "label": "82y 6m",
+     "at": 15,
+     "frac": 0.7,
+     "color": "white"
+    }
+   ],
+   "tag": "Example math: running totals, no COLA (it raises every age equally) · SSA claiming rules"
+  },
+  {
+   "at": 17,
+   "type": "ladder",
+   "title": "AVERAGE AGE REACHED, FROM AGE 62",
+   "rows": [
+    {
+     "label": "MEN",
+     "detail": "62 + 20.29 years",
+     "value": 82.3,
+     "value_text": "~82.3",
+     "color": "gold",
+     "reveal_at": 18
+    },
+    {
+     "label": "WOMEN",
+     "detail": "62 + 23.08 years",
+     "value": 85.1,
+     "value_text": "~85.1",
+     "color": "gold",
+     "reveal_at": 18
+    },
+    {
+     "label": "70 OVERTAKES 62",
+     "detail": "example break-even age",
+     "value": 80.42,
+     "value_text": "80y 5m",
+     "color": "green",
+     "reveal_at": 19
+    }
+   ],
+   "tag": "SSA 2023 period life table (2026 Trustees Report) · averages, not forecasts"
+  },
+  {
+   "at": 20,
+   "type": "statement",
+   "lines": [
+    "AVERAGES",
+    "ARE NOT",
+    "FORECASTS"
+   ],
+   "color": "gold"
+  },
+  {
+   "at": 21,
+   "type": "title",
+   "badge": "THE INVESTING TWIST",
+   "lines": [
+    "WHAT IF",
+    "EVERY CHECK",
+    "IS INVESTED?"
+   ],
+   "color": "green"
+  },
+  {
+   "at": 22,
+   "type": "ladder",
+   "title": "WHEN 70 CATCHES 62 · EXAMPLE RETURNS",
+   "rows": [
+    {
+     "label": "CHECKS SPENT",
+     "detail": "no growth",
+     "value": 80.42,
+     "value_text": "80y 5m",
+     "color": "white",
+     "reveal_at": 22
+    },
+    {
+     "label": "INVESTED AT 3%",
+     "detail": "example, above inflation, not guaranteed",
+     "value": 84.5,
+     "value_text": "84y 6m",
+     "color": "gold",
+     "reveal_at": 22
+    },
+    {
+     "label": "INVESTED AT 5%",
+     "detail": "example, above inflation, not guaranteed",
+     "value": 90.33,
+     "value_text": "90y 4m",
+     "color": "green",
+     "reveal_at": 23
+    }
+   ],
+   "tag": "Example math: every check invested monthly at the same example rate · before taxes · not guaranteed"
+  },
+  {
+   "at": 24,
+   "type": "statement",
+   "lines": [
+    "ONLY IF",
+    "EVERY CHECK",
+    "IS INVESTED"
+   ],
+   "color": "gold"
+  },
+  {
+   "at": 25,
+   "type": "big_number",
+   "label": "2027 EARNINGS LIMIT · UNDER FULL RETIREMENT AGE",
+   "count_to": 25560,
+   "decimals": 0,
+   "prefix": "$",
+   "suffix": "",
+   "color": "gold",
+   "sub": "above it: $1 withheld per $2 earned",
+   "tag": "SSA 2027 COLA fact sheet · SSA Benefits Planner"
+  },
+  {
+   "at": 27,
+   "type": "statement",
+   "lines": [
+    "NOT LOST:",
+    "RECALCULATED AT",
+    "FULL RETIREMENT AGE"
+   ],
+   "color": "green"
+  },
+  {
+   "at": 28,
+   "type": "compare",
+   "left": {
+    "value": "$1,400",
+    "label": "AT 62 · MORE YEARS",
+    "color": "red"
+   },
+   "right": {
+    "value": "$2,480",
+    "label": "AT 70 · FEWER YEARS",
+    "color": "green"
+   },
+   "tag": "Example: break-even 80 years 5 months · today's dollars"
+  },
+  {
+   "at": 30,
+   "type": "statement",
+   "lines": [
+    "WHICH AGE",
+    "ARE YOU",
+    "LEANING TOWARD?"
+   ],
+   "color": "gold"
+  },
+  {
+   "at": 31,
+   "type": "end_card",
+   "lines": [
+    "FOLLOW",
+    "MONEYSCOPE"
+   ],
+   "sub": "money math you can see"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Social Security cost-of-living adjustment for 2027",
+   "value": "3.6% (starting January 2027)",
+   "source": "Social Security Administration press release \"Social Security Announces 3.6 Percent Benefit Increase for 2027\", Oct 14, 2026",
+   "url": "https://www.ssa.gov/news/en/press/releases/2026-10-14.html"
+  },
+  {
+   "claim": "Average monthly benefit, all retired workers, before and after the 2027 COLA",
+   "value": "$2,095 before, $2,170 after (January 2027)",
+   "source": "Social Security Administration, \"2027 Social Security Changes\" COLA fact sheet, Oct 14, 2026",
+   "url": "https://www.ssa.gov/news/en/cola/factsheets/2027.html"
+  },
+  {
+   "claim": "Maximum benefit for a worker retiring at full retirement age, 2027",
+   "value": "$4,188 a month",
+   "source": "Social Security Administration, \"2027 Social Security Changes\" COLA fact sheet, Oct 14, 2026",
+   "url": "https://www.ssa.gov/news/en/cola/factsheets/2027.html"
+  },
+  {
+   "claim": "Earnings test annual exempt amount, under full retirement age, 2027",
+   "value": "$25,560 a year",
+   "source": "Social Security Administration, \"2027 Social Security Changes\" COLA fact sheet, Oct 14, 2026",
+   "url": "https://www.ssa.gov/news/en/cola/factsheets/2027.html"
+  },
+  {
+   "claim": "Earnings test withholding rule",
+   "value": "$1 withheld for every $2 earned above the limit; benefit recalculated at full retirement age",
+   "source": "SSA Benefits Planner, \"Receiving Benefits While Working\"",
+   "url": "https://www.ssa.gov/benefits/retirement/planner/whileworking.html"
+  },
+  {
+   "claim": "Full retirement age, born 1960 or later",
+   "value": "67 (100% of the full benefit)",
+   "source": "SSA Benefits Planner, \"Retirement Benefits By Year Of Birth: born in 1960 or later\"",
+   "url": "https://www.ssa.gov/benefits/retirement/planner/1960.html"
+  },
+  {
+   "claim": "Benefit when claimed at 62, born 1960 or later (earliest age)",
+   "value": "70% of the full amount",
+   "source": "SSA Benefits Planner, \"Retirement Benefits By Year Of Birth: born in 1960 or later\"",
+   "url": "https://www.ssa.gov/benefits/retirement/planner/1960.html"
+  },
+  {
+   "claim": "Benefit at 70, born 1960 or later; delayed retirement credit",
+   "value": "124% of the full amount; 8% per year",
+   "source": "SSA Office of the Chief Actuary, \"Effect of Early or Delayed Retirement on Retirement Benefits\"",
+   "url": "https://www.ssa.gov/oact/ProgData/ar_drc.html"
+  },
+  {
+   "claim": "Earliest claiming age is 62; delayed credits stop at 70",
+   "value": "62; 70",
+   "source": "SSA Press Office, \"Delayed Retirement Credits\" fact sheet",
+   "url": "https://www.ssa.gov/pressoffice/DlyRetCrdtFactSheet.html"
+  },
+  {
+   "claim": "Period life expectancy at exact age 62 (remaining years)",
+   "value": "male 20.29, female 23.08 (2023 period life table)",
+   "source": "SSA Office of the Chief Actuary, Actuarial Life Table (2023 period life table used in the 2026 Trustees Report)",
+   "url": "https://www.ssa.gov/oact/STATS/table4c6.html"
+  }
+ ],
+ "checks": [
+  {
+   "expr": "ss_monthly(2000, 70)",
+   "expect": 1400,
+   "why": "example $2,000 full benefit claimed at 62"
+  },
+  {
+   "expr": "ss_monthly(2000, 124)",
+   "expect": 2480,
+   "why": "claimed at 70"
+  },
+  {
+   "expr": "ss_monthly(2000, 124) - ss_monthly(2000, 70)",
+   "expect": 1080,
+   "why": "monthly gap 70 vs 62"
+  },
+  {
+   "expr": "round((ss_monthly(2000, 124) / ss_monthly(2000, 70) - 1) * 100)",
+   "expect": 77,
+   "why": "% bigger check at 70 vs 62"
+  },
+  {
+   "expr": "70 - 62",
+   "expect": 8,
+   "why": "years of waiting 62 -> 70"
+  },
+  {
+   "expr": "ss_total(1400, 62, 70)",
+   "expect": 134400,
+   "why": "62 claimer collected by 70"
+  },
+  {
+   "expr": "ss_total(2000, 67, 70)",
+   "expect": 72000,
+   "why": "67 claimer collected by 70"
+  },
+  {
+   "expr": "ss_total(2480, 70, 70)",
+   "expect": 0,
+   "why": "70 claimer collected by 70"
+  },
+  {
+   "expr": "int(ss_breakeven(1400, 62, 2000, 67))",
+   "expect": 78,
+   "why": "break-even 67 vs 62, years"
+  },
+  {
+   "expr": "round((ss_breakeven(1400, 62, 2000, 67) % 1) * 12)",
+   "expect": 8,
+   "why": "break-even 67 vs 62, months"
+  },
+  {
+   "expr": "int(ss_breakeven(1400, 62, 2480, 70))",
+   "expect": 80,
+   "why": "break-even 70 vs 62, years"
+  },
+  {
+   "expr": "round((ss_breakeven(1400, 62, 2480, 70) % 1) * 12)",
+   "expect": 5,
+   "why": "months"
+  },
+  {
+   "expr": "int(ss_breakeven(2000, 67, 2480, 70))",
+   "expect": 82,
+   "why": "break-even 70 vs 67, years"
+  },
+  {
+   "expr": "round((ss_breakeven(2000, 67, 2480, 70) % 1) * 12)",
+   "expect": 6,
+   "why": "months"
+  },
+  {
+   "expr": "ss_total(1400, 62, 90)",
+   "expect": 470400,
+   "why": "62 claimer by 90"
+  },
+  {
+   "expr": "ss_total(2000, 67, 90)",
+   "expect": 552000,
+   "why": "67 claimer by 90"
+  },
+  {
+   "expr": "ss_total(2480, 70, 90)",
+   "expect": 595200,
+   "why": "70 claimer by 90"
+  },
+  {
+   "expr": "round(ss_total(1400, 62, 90) / 1000)",
+   "expect": 470,
+   "why": "$470K label"
+  },
+  {
+   "expr": "round(ss_total(2000, 67, 90) / 1000)",
+   "expect": 552,
+   "why": "$552K label"
+  },
+  {
+   "expr": "round(ss_total(2480, 70, 90) / 1000)",
+   "expect": 595,
+   "why": "$595K label"
+  },
+  {
+   "expr": "round(62 + 20.29, 1)",
+   "expect": 82.3,
+   "why": "male average age reached from 62"
+  },
+  {
+   "expr": "round(62 + 23.08, 1)",
+   "expect": 85.1,
+   "why": "female average age reached from 62"
+  },
+  {
+   "expr": "int(ss_breakeven_invested(1400, 62, 2480, 70, 3))",
+   "expect": 84,
+   "why": "invested at example 3%: years"
+  },
+  {
+   "expr": "round((ss_breakeven_invested(1400, 62, 2480, 70, 3) % 1) * 12)",
+   "expect": 6,
+   "why": "months"
+  },
+  {
+   "expr": "int(ss_breakeven_invested(1400, 62, 2480, 70, 5))",
+   "expect": 90,
+   "why": "invested at example 5%: years"
+  },
+  {
+   "expr": "round((ss_breakeven_invested(1400, 62, 2480, 70, 5) % 1) * 12)",
+   "expect": 4,
+   "why": "months"
+  },
+  {
+   "expr": "round(ss_breakeven(1400, 62, 2000, 67), 2)",
+   "expect": 78.67,
+   "why": "bar value"
+  },
+  {
+   "expr": "round(ss_breakeven(1400, 62, 2480, 70), 2)",
+   "expect": 80.42,
+   "why": "bar value"
+  },
+  {
+   "expr": "round(ss_breakeven(2000, 67, 2480, 70), 2)",
+   "expect": 82.5,
+   "why": "bar value"
+  },
+  {
+   "expr": "round(ss_breakeven_invested(1400, 62, 2480, 70, 3), 2)",
+   "expect": 84.5,
+   "why": "bar value"
+  },
+  {
+   "expr": "round(ss_breakeven_invested(1400, 62, 2480, 70, 5), 2)",
+   "expect": 90.33,
+   "why": "bar value"
+  },
+  {
+   "expr": "2170 - 2095",
+   "expect": 75,
+   "why": "average increase $75/mo (matches SSA press release)"
+  }
+ ],
+ "allowed_numbers": [
+  {
+   "n": 62,
+   "why": "claiming age"
+  },
+  {
+   "n": 67,
+   "why": "full retirement age"
+  },
+  {
+   "n": 70,
+   "why": "claiming age"
+  },
+  {
+   "n": 1960,
+   "why": "birth year"
+  },
+  {
+   "n": 2000,
+   "why": "example full benefit"
+  },
+  {
+   "n": 2027,
+   "why": "benefit year"
+  },
+  {
+   "n": 2026,
+   "why": "release year"
+  },
+  {
+   "n": 2023,
+   "why": "life table year"
+  },
+  {
+   "n": 3,
+   "why": "example return %"
+  },
+  {
+   "n": 5,
+   "why": "example return %"
+  },
+  {
+   "n": 100,
+   "why": "percent of full benefit at 67"
+  },
+  {
+   "n": 75,
+   "why": "x-axis age / avg increase"
+  },
+  {
+   "n": 80,
+   "why": "x-axis age"
+  },
+  {
+   "n": 85,
+   "why": "x-axis age"
+  },
+  {
+   "n": 90,
+   "why": "x-axis age"
+  },
+  {
+   "n": 12,
+   "why": "months"
+  },
+  {
+   "n": 1,
+   "why": "dollar per two dollars rule"
+  },
+  {
+   "n": 2,
+   "why": "two dollars rule"
+  },
+  {
+   "n": 14,
+   "why": "press release date Oct 14"
+  },
+  {
+   "n": 4,
+   "why": "x-axis"
+  },
+  {
+   "n": 22,
+   "why": "vidIQ credit reset date Dec 22"
+  },
+  {
+   "n": 10,
+   "why": "press release URL month 2026-10-14"
+  },
+  {
+   "n": 0,
+   "why": "chapter timestamp"
+  },
+  {
+   "n": 1,
+   "why": "chapter timestamp"
+  },
+  {
+   "n": 2,
+   "why": "chapter timestamp"
+  },
+  {
+   "n": 3,
+   "why": "chapter timestamp"
+  },
+  {
+   "n": 4,
+   "why": "chapter timestamp"
+  },
+  {
+   "n": 7,
+   "why": "chapter timestamp"
+  },
+  {
+   "n": 11,
+   "why": "chapter timestamp"
+  },
+  {
+   "n": 21,
+   "why": "chapter timestamp"
+  },
+  {
+   "n": 27,
+   "why": "chapter timestamp"
+  },
+  {
+   "n": 28,
+   "why": "chapter timestamp"
+  },
+  {
+   "n": 39,
+   "why": "chapter timestamp"
+  },
+  {
+   "n": 45,
+   "why": "chapter timestamp"
+  }
+ ],
+ "thumbnail": {
+  "kicker": "SOCIAL SECURITY · 62 vs 67 vs 70",
+  "bars": [
+   [
+    "62",
+    1400,
+    "$1,400",
+    "red"
+   ],
+   [
+    "67",
+    2000,
+    "",
+    ""
+   ],
+   [
+    "70",
+    2480,
+    "$2,480",
+    "green"
+   ]
+  ],
+  "headline": "WHEN DOES WAITING PAY?",
+  "footer": "Example: $2,000 full benefit · SSA rules"
+ },
+ "metadata": {
+  "youtube_title": "Social Security at 62 vs 67 vs 70: When a 77% Bigger Check Pays Off",
+  "pinned_comment": "Which claiming age are you leaning toward (62, 67 or 70), and what's driving that choice?",
+  "using_vidiq": "Using vidIQ: credits are 0 until Dec 22, 2026 (no paid lookups) and Metricool has no MoneyScope analytics rows yet. Web trend search: SSA's 2027 COLA (3.6%, Oct 14, 2026) is still widely covered and 'when to claim Social Security / 62 vs 70' is an evergreen high-search retirement-timing question, so the Wednesday long-form is a step-by-step break-even explainer with 'Social Security at 62 vs 67 vs 70' in the title.",
+  "youtube_tags": [
+   "social security at 62 vs 67 vs 70",
+   "when to claim social security",
+   "social security break even age",
+   "social security 2027",
+   "social security cola 2027",
+   "full retirement age",
+   "delayed retirement credits",
+   "retirement planning",
+   "personal finance",
+   "money math"
+  ],
+  "hashtags": [
+   "#SocialSecurity",
+   "#Retirement",
+   "#PersonalFinance",
+   "#RetirementPlanning",
+   "#MoneyMath"
+  ],
+  "description": "Claim Social Security at 62, 67 or 70? Here's the break-even math with the new 2027 numbers, an example you can follow, and what changes if the checks are invested.\n\nChapters:\n0:00 62 vs 70: a 77% bigger check\n0:21 New 2027 numbers: 3.6% COLA\n0:45 The rules: 62, 67 and 70\n1:07 Three checks from a $2,000 example\n1:28 Running totals and break-even ages\n2:11 Average life expectancy at 62\n2:39 What if the checks are invested?\n3:04 Working while collecting: the earnings test\n3:27 The trade-off\n\nNew for 2027 (Social Security Administration):\n• Cost-of-living adjustment: 3.6%, starting January 2027\n• Average retired worker: $2,095 → $2,170 a month\n• Maximum at full retirement age: $4,188 a month\n• Earnings limit before full retirement age: $25,560 a year; above it, $1 is withheld for every $2 earned (the benefit is recalculated at full retirement age to credit those months)\n\nThe rules (born 1960 or later): full retirement age is 67 (100% of your full amount). The earliest claim, at 62, pays 70%. Each year you wait past 67 adds 8%, up to 124% at 70, where the increase stops.\n\nThe money math (EXAMPLE: a $2,000 full amount at 67, today's dollars; not anyone's real benefit):\n• Monthly check: 62 → $1,400 · 67 → $2,000 · 70 → $2,480 (+$1,080 a month, 77% bigger than at 62)\n• Collected by 70: $134,400 (claimed at 62) · $72,000 (67) · $0 (70)\n• Break-even ages: 67 catches 62 at 78 years 8 months · 70 catches 62 at 80 years 5 months · 70 catches 67 at 82 years 6 months\n• Collected by 90: $470,400 (62) · $552,000 (67) · $595,200 (70)\n• Average life expectancy at 62 (SSA 2023 period life table): men about 82.3, women about 85.1. Averages, not forecasts.\n• If every check is invested at an example return above inflation (not guaranteed), 70 catches 62 at 84 years 6 months (3%) or 90 years 4 months (5%).\n\nHow the math works: running totals of monthly checks from each claiming age. Cost-of-living adjustments raise every claiming age by the same percentage, so the example uses today's dollars and they don't move the break-even age. The invested version adds each check at the end of the month and grows it monthly at the example rate. Taxes, Medicare premiums, spousal and survivor benefits are left out. It's a trade-off: health, other savings and the need for income all matter.\n\nWhich age are you leaning toward, 62, 67 or 70, and what's driving that choice? 👇\n\n#SocialSecurity #Retirement #PersonalFinance #RetirementPlanning #MoneyMath\n\nSources:\nSocial Security Administration, \"Social Security Announces 3.6 Percent Benefit Increase for 2027,\" Oct 14, 2026. https://www.ssa.gov/news/en/press/releases/2026-10-14.html\nSSA, 2027 COLA fact sheet (average benefits, maximum at full retirement age, earnings test). https://www.ssa.gov/news/en/cola/factsheets/2027.html\nSSA Benefits Planner, born 1960 or later (full retirement age 67; 70% at 62). https://www.ssa.gov/benefits/retirement/planner/1960.html\nSSA Office of the Chief Actuary, early or delayed retirement (124% at 70; 8% a year). https://www.ssa.gov/oact/ProgData/ar_drc.html\nSSA, Delayed Retirement Credits fact sheet (earliest age 62; increase stops at 70). https://www.ssa.gov/pressoffice/DlyRetCrdtFactSheet.html\nSSA Benefits Planner, Receiving Benefits While Working ($1 for every $2). https://www.ssa.gov/benefits/retirement/planner/whileworking.html\nSSA Office of the Chief Actuary, Actuarial Life Table (2023 period life table, 2026 Trustees Report). https://www.ssa.gov/oact/STATS/table4c6.html\nExample math: MoneyScope calculation.\n\nNot financial advice.",
+  "tiktok_caption": "Social Security at 62 vs 70 📊 In our example ($2,000 full amount at 67), waiting until 70 means a check 77% bigger: $2,480 a month vs $1,400.\n\nBreak-even: 80 years 5 months. Average life expectancy at 62 (SSA 2023 life table): men about 82.3, women about 85.1. Averages, not forecasts.\n\nWhich age are you leaning toward, 62, 67 or 70? 👇\n\n▶ More money math on YouTube: search \"MoneyScope\" 💸\n\n#moneytok #personalfinance #socialsecurity #retirement #moneyscope\n\nSource: Social Security Administration (2027 COLA fact sheet, Oct 2026; claiming rules; 2023 period life table).\n\nNot financial advice."
+ }
+}

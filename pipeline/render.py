@@ -24,6 +24,11 @@ FONT = ROOT / "assets" / "fonts" / "ArchivoBlack-Regular.ttf"
 FPS = 30
 W, H = 1080, 1920
 HALF_W, HALF_H = 4.5, 8.0  # scene units (ortho scale 16)
+# Wednesday long-form (spec "format": "long"): 1920x1080. Scenes keep their
+# 9x16-unit portrait design; every x position / width is stretched by XS so the
+# graphics fill the wide frame, while text sizes and y positions stay the same.
+XS = 1.0
+FULL_HW = HALF_W
 
 PALETTE = {
     "bg": "#0A1630", "bg2": "#10214A", "grid": "#16295A",
@@ -51,6 +56,11 @@ argv = argv[argv.index("--") + 1:] if "--" in argv else argv[1:]
 EP = Path(argv[0]).resolve()
 PREVIEW = "--preview" in argv
 spec = json.loads((EP / "spec.json").read_text())
+LONG = spec.get("format") == "long"
+if LONG:
+    W, H = 1920, 1080
+    XS = 2.2
+    FULL_HW = HALF_H * W / H  # 14.22 units of real half-width
 tim = json.loads((EP / "build" / "timings.json").read_text())
 qc = json.loads((EP / "build" / "audio_qc.json").read_text())
 DURATION = qc["duration"]
@@ -109,7 +119,7 @@ world.color = (0, 0, 0)
 
 cam_data = bpy.data.cameras.new("cam")
 cam_data.type = "ORTHO"
-cam_data.ortho_scale = 2 * HALF_H
+cam_data.ortho_scale = 2 * HALF_H if not LONG else 2 * FULL_HW
 cam = bpy.data.objects.new("cam", cam_data)
 cam.location = (0, 0, 10)
 scn.collection.objects.link(cam)
@@ -145,7 +155,11 @@ def link(obj):
     return obj
 
 
-def text(body, size, color, x=0.0, y=0.0, z=0.0, align="CENTER", max_w=None, valign="CENTER"):
+def text(body, size, color, x=0.0, y=0.0, z=0.0, align="CENTER", max_w=None, valign="CENTER", raw=False):
+    if not raw:
+        x *= XS
+        max_w = max_w * XS if max_w else max_w
+        size *= 1.15 if LONG else 1.0  # 1080-px-tall frame: text a bit larger
     cu = bpy.data.curves.new("t", "FONT")
     cu.body = body
     cu.font = font
@@ -165,7 +179,10 @@ def text(body, size, color, x=0.0, y=0.0, z=0.0, align="CENTER", max_w=None, val
     return ob
 
 
-def rect(w, h, color, x=0.0, y=0.0, z=-0.01, anchor="center"):
+def rect(w, h, color, x=0.0, y=0.0, z=-0.01, anchor="center", raw=False):
+    if not raw:
+        x *= XS
+        w *= XS
     me = bpy.data.meshes.new("r")
     bm = bmesh.new()
     x0 = 0.0 if anchor == "left" else -0.5
@@ -269,19 +286,22 @@ def on_frame(scene, *_):
 
 
 # ------------------------------------------------------------------ persistent layer
-bg = rect(2 * HALF_W + 0.2, 2 * HALF_H + 0.2, "bg", z=-2)
-glow = rect(14, 7, "bg2", y=1.0, z=-1.9)
-glow.rotation_euler[2] = 0.35
-for i in range(-9, 10):
-    g = rect(0.025, 40, "grid", x=i * 1.0, z=-1.8)
-    g.keyframe_insert("location", frame=1)
-    g.location.y = 1.0
-    g.keyframe_insert("location", frame=NFRAMES)
+bg = rect(2 * FULL_HW + 0.2, 2 * HALF_H + 0.2, "bg", z=-2, raw=True)
+glow = rect(14 if not LONG else 30, 7, "bg2", y=1.0, z=-1.9, raw=True)
+glow.rotation_euler[2] = 0.35 if not LONG else 0.2
+GX = int(math.ceil(FULL_HW)) + 1
+for i in range(-GX, GX + 1):
+    g = rect(0.025, 40, "grid", x=i * 1.0, z=-1.8, raw=True)
+    if not LONG:  # long-form keeps a still grid so still frames can be reused
+        g.keyframe_insert("location", frame=1)
+        g.location.y = 1.0
+        g.keyframe_insert("location", frame=NFRAMES)
 for i in range(-12, 13):
-    g = rect(20, 0.025, "grid", y=i * 1.0, z=-1.8)
-    g.keyframe_insert("location", frame=1)
-    g.location.y = i * 1.0 + 1.0
-    g.keyframe_insert("location", frame=NFRAMES)
+    g = rect(2 * FULL_HW + 2, 0.025, "grid", y=i * 1.0, z=-1.8, raw=True)
+    if not LONG:
+        g.keyframe_insert("location", frame=1)
+        g.location.y = i * 1.0 + 1.0
+        g.keyframe_insert("location", frame=NFRAMES)
 for fc_ob in bpy.data.objects:
     if fc_ob.animation_data and fc_ob.animation_data.action:
         try:
@@ -293,15 +313,16 @@ for fc_ob in bpy.data.objects:
 
 brand = text("MONEYSCOPE", 0.42, "gold", y=7.15, z=0.1)
 dot = rect(0.16, 0.16, "green", x=-1.95, y=7.17, z=0.1)
-prog_bg = rect(2 * HALF_W, 0.07, "grid", x=-HALF_W, y=7.72, z=0.1, anchor="left")
-prog = rect(2 * HALF_W, 0.07, "green", x=-HALF_W, y=7.72, z=0.11, anchor="left")
-prog.scale.x = 0.0001
-prog.keyframe_insert("scale", index=0, frame=1)
-prog.scale.x = 2 * HALF_W
-prog.keyframe_insert("scale", index=0, frame=NFRAMES)
-for fc in prog.animation_data.action.fcurves if hasattr(prog.animation_data.action, "fcurves") else []:
-    for kp in fc.keyframe_points:
-        kp.interpolation = "LINEAR"
+if not LONG:  # Shorts progress bar (long-form has YouTube's own scrubber)
+    prog_bg = rect(2 * HALF_W, 0.07, "grid", x=-HALF_W, y=7.72, z=0.1, anchor="left")
+    prog = rect(2 * HALF_W, 0.07, "green", x=-HALF_W, y=7.72, z=0.11, anchor="left")
+    prog.scale.x = 0.0001
+    prog.keyframe_insert("scale", index=0, frame=1)
+    prog.scale.x = 2 * HALF_W
+    prog.keyframe_insert("scale", index=0, frame=NFRAMES)
+    for fc in prog.animation_data.action.fcurves if hasattr(prog.animation_data.action, "fcurves") else []:
+        for kp in fc.keyframe_points:
+            kp.interpolation = "LINEAR"
 
 # ------------------------------------------------------------------ captions
 CAP_Y = -5.55
@@ -332,11 +353,11 @@ def caption_chunks(caption, t0, t1, max_chars=24):
 
 for i, s in enumerate(spec["sentences"]):
     st = S[i]
-    for body, a, z in caption_chunks(s["caption"], st["start"], st["end"]):
+    for body, a, z in caption_chunks(s["caption"], st["start"], st["end"], max_chars=24 if not LONG else 56):
         tob = text(body, 0.56, "white", y=CAP_Y, z=0.3, max_w=8.2)
         bpy.context.view_layer.update()
         pw, ph = tob.dimensions.x + 0.55, tob.dimensions.y + 0.42
-        pill = rect(pw, ph, "pill", y=CAP_Y, z=0.25)
+        pill = rect(pw, ph, "pill", y=CAP_Y, z=0.25, raw=True)
         for ob in (tob, pill):
             render_window(ob, fr(a), fr(z))
             alpha_key(ob, 1, 0.0)
@@ -369,6 +390,8 @@ def solid(w, h, color, x=0.0, y=0.0, z=0.0, depth=1.0, alpha=1.0, band=None):
     """A 3D-looking box with its bottom-left front corner at (x, y).
     Origin sits on the bottom edge so scale.y grows it upward."""
     dx, dy = DX * depth, DY * depth
+    x *= XS
+    w *= XS
     me = bpy.data.meshes.new("solid")
     bm = bmesh.new()
     V = lambda a, b: bm.verts.new((a, b, 0))
@@ -404,7 +427,7 @@ def solid(w, h, color, x=0.0, y=0.0, z=0.0, depth=1.0, alpha=1.0, band=None):
 def poly(points, color, z=0.0, alpha=1.0):
     me = bpy.data.meshes.new("poly")
     bm = bmesh.new()
-    bm.faces.new([bm.verts.new((a, b, 0)) for a, b in points])
+    bm.faces.new([bm.verts.new((a * XS, b, 0)) for a, b in points])
     bm.to_mesh(me)
     bm.free()
     ob = link(bpy.data.objects.new("poly", me))
@@ -422,7 +445,7 @@ def disc(r, color, x=0.0, y=0.0, z=0.2):
     bm.to_mesh(me)
     bm.free()
     ob = link(bpy.data.objects.new("disc", me))
-    ob.location = (x, y, z)
+    ob.location = (x * XS, y, z)
     m, _ = material(col(color))
     me.materials.append(m)
     return ob
@@ -430,8 +453,9 @@ def disc(r, color, x=0.0, y=0.0, z=0.2):
 
 def seg(p, q, thick, color, z=0.1, alpha=1.0):
     (x0, y0), (x1, y1) = p, q
+    x0, x1 = x0 * XS, x1 * XS
     L = math.hypot(x1 - x0, y1 - y0)
-    ob = rect(L + thick * 0.6, thick, color, x=(x0 + x1) / 2, y=(y0 + y1) / 2, z=z)
+    ob = rect(L + thick * 0.6, thick, color, x=(x0 + x1) / 2, y=(y0 + y1) / 2, z=z, raw=True)
     ob.rotation_euler[2] = math.atan2(y1 - y0, x1 - x0)
     if alpha != 1.0:
         ob.data.materials[0]["ms_alpha"] = alpha
@@ -500,7 +524,7 @@ def scene_window(k):
 
 def tag(body, t0, t1):
     if body:
-        ob = text(body, 0.25, "dim", y=-7.25, z=0.2, max_w=8.4)
+        ob = text(body, 0.25 if not LONG else 0.3, "dim", y=-7.25, z=0.2, max_w=8.4)
         visible(ob, t0, t1, pop=False)
 
 
@@ -528,7 +552,7 @@ for k, sc in enumerate(scenes):
         if typ == "title":
             badge_t = text(sc["badge"], 0.42, "bg", y=y0 + 1.75, z=0.2, max_w=7.5)
             bpy.context.view_layer.update()
-            badge = rect(badge_t.dimensions.x + 0.6, 0.85, c, y=y0 + 1.75, z=0.1)
+            badge = rect(badge_t.dimensions.x + 0.6, 0.85, c, y=y0 + 1.75, z=0.1, raw=True)
             visible(badge, t0, t1)
             visible(badge_t, t0, t1)
         for j, ln in enumerate(lines):
@@ -566,7 +590,7 @@ for k, sc in enumerate(scenes):
             ta = t0 + j * 0.9
             h = 5.2 * v / maxv
             bar = rect(2.6, h, side["color"], x=x, y=-3.9, anchor="bottom")
-            bar.location.x = x
+            bar.location.x = x * XS
             valt = text(side["value"], 1.0, side["color"], x=x, y=-3.9 + h + 0.75, max_w=4.0)
             lab = text(side["label"], 0.42, "white", x=x, y=-4.45, max_w=4.0)
             visible(bar, ta, t1, pop=False)
@@ -632,7 +656,7 @@ for k, sc in enumerate(scenes):
                 tb = sent_t(r.get("badge_at", r["reveal_at"]), r.get("badge_frac", 0.3))
                 bt = text(r["badge"], 0.34, "bg", x=x + bw / 2, y=base + max(h, r.get("ghost", 0) / maxv * (top - base)) + 1.15, z=0.3, max_w=2.2)
                 bpy.context.view_layer.update()
-                bx = rect(bt.dimensions.x + 0.3, 0.5, r.get("badge_color", "gold"), x=bt.location.x, y=bt.location.y, z=0.25)
+                bx = rect(bt.dimensions.x + 0.3, 0.5, r.get("badge_color", "gold"), x=bt.location.x, y=bt.location.y, z=0.25, raw=True)
                 visible(bx, tb, t1)
                 visible(bt, tb, t1)
         if sc.get("note"):
@@ -666,7 +690,7 @@ for k, sc in enumerate(scenes):
         yrs = sc["years"]
         axis = rect(R - L + 0.2, 0.06, "dim", x=L, y=B, z=0.05, anchor="left")
         yax = rect(0.06, T - B, "dim", x=L, y=B, z=0.05, anchor="bottom")
-        yax.location.x = L
+        yax.location.x = L * XS
         for ob in (axis, yax):
             visible(ob, t0, t1, pop=False)
         for xv, xt in sc["x_labels"]:
@@ -681,7 +705,10 @@ for k, sc in enumerate(scenes):
             visible(rt, sent_t(sc["ref"]["at"], sc["ref"].get("frac", 0.0)), t1, pop=False)
         N = 48
         for ci, line in enumerate(sc["lines"]):
-            vals = [moneymath.fv_monthly(sc["monthly"] * 12, line["rate"], yrs * i / N) if i else 0.0 for i in range(N + 1)]
+            if "ss" in line:  # Social Security running total: [monthly, claim_age], x axis = age from x0
+                vals = [moneymath.ss_total(line["ss"][0], line["ss"][1], sc["x0"] + yrs * i / N) for i in range(N + 1)]
+            else:
+                vals = [moneymath.fv_monthly(sc["monthly"] * 12, line["rate"], yrs * i / N) if i else 0.0 for i in range(N + 1)]
             pts = [(L + (R - L) * i / N, B + (T - B) * min(v, ymax * 1.08) / ymax) for i, v in enumerate(vals)]
             for i in range(N):
                 ti = d0 + dur * i / N
@@ -697,8 +724,25 @@ for k, sc in enumerate(scenes):
                 dot = disc(0.17, "white", z=0.3)
                 visible(dot, d0, t1, pop=False)
                 for i, (px, py) in enumerate(pts):
-                    dot.location = (px, py, 0.3)
+                    dot.location = (px * XS, py, 0.3)
                     dot.keyframe_insert("location", frame=fr(d0 + dur * i / N))
+        for vm in sc.get("vmarks", []):
+            vx = L + (R - L) * vm["x"] / yrs
+            ta = sent_t(vm["at"], vm.get("frac", 0.0))
+            yy = B
+            while yy < T:
+                d_ = rect(0.05, min(0.22, T - yy), vm.get("color", "gold"), x=vx, y=yy, z=0.06, anchor="bottom")
+                d_.location.x = vx * XS
+                visible(d_, ta, t1, pop=False)
+                yy += 0.36
+            vt = text(vm["label"], 0.32, vm.get("color", "gold"), x=vx + 0.06, y=T - 0.25 - 0.5 * sc["vmarks"].index(vm), z=0.3, align="LEFT", max_w=1.6)
+            bpy.context.view_layer.update()
+            vp = rect(vt.dimensions.x + 0.2, vt.dimensions.y + 0.18, "pill", x=vt.location.x + vt.dimensions.x / 2, y=vt.location.y, z=0.25, raw=True)
+            visible(vt, ta, t1)
+            visible(vp, ta, t1)
+        for c_ in sc.get("callouts", []):
+            ct = text(c_["text"], 0.42, c_.get("color", "white"), y=c_.get("y", 2.0), x=c_.get("x", -1.2), max_w=5.8)
+            visible(ct, sent_t(c_["at"], c_.get("frac", 0.4)), t1)
         if sc.get("callout"):
             c_ = sc["callout"]
             ct = text(c_["text"], 0.5, c_.get("color", "green"), y=c_.get("y", 2.0), x=c_.get("x", -1.2), max_w=5.8)
@@ -713,11 +757,60 @@ bpy.app.handlers.frame_change_pre.append(on_frame)
 # ------------------------------------------------------------------ render
 out_dir = EP / "build" / ("preview" if PREVIEW else "frames")
 out_dir.mkdir(parents=True, exist_ok=True)
+def all_fcurves():
+    owners = list(bpy.data.objects) + [m.node_tree for m in bpy.data.materials if m.node_tree]
+    for o in owners:
+        ad = o.animation_data
+        if ad and ad.action:
+            for fc in ad.action.fcurves:
+                yield fc
+
+
+def changed_frames():
+    """Frames whose picture can differ from the frame before (from keyframes and counters)."""
+    ch = set([1])
+    for fc in all_fcurves():
+        kps = sorted((kp.co[0], kp.co[1], kp.interpolation) for kp in fc.keyframe_points)
+        step = fc.data_path == "hide_render"
+        for (k0, v0, i0), (k1, v1, _) in zip(kps, kps[1:]):
+            if abs(v0 - v1) > 1e-9:
+                if step or i0 == "CONSTANT":  # value jumps at k1 only
+                    ch.update(range(int(math.floor(k1)), int(math.ceil(k1)) + 2))
+                else:
+                    ch.update(range(int(math.floor(k0)), int(math.ceil(k1)) + 2))
+    for _ob, f0, f1, *_ in COUNTERS:
+        ch.update(range(f0, f1 + 2))
+    return sorted(f for f in ch if 1 <= f <= NFRAMES)
+
+
 if PREVIEW:
-    for f in list(range(1, NFRAMES + 1, FPS)) + [NFRAMES]:
+    only = os.environ.get("MS_ONLY")  # e.g. MS_ONLY=1,300,900 for a quick layout check
+    for f in ([int(x) for x in only.split(",")] if only else list(range(1, NFRAMES + 1, FPS)) + [NFRAMES]):
         scn.frame_set(f)
         on_frame(scn)
         scn.render.filepath = str(out_dir / f"{f:04d}.png")
+        bpy.ops.render.render(write_still=True)
+elif LONG:
+    # Long-form: render only frames that change; still frames are copied from
+    # the last rendered frame afterwards (run.sh -> build/frame_map.json).
+    uniq = changed_frames()
+    src, j = {}, 0
+    for f in range(1, NFRAMES + 1):
+        while j + 1 < len(uniq) and uniq[j + 1] <= f:
+            j += 1
+        if uniq[j] != f:
+            src[f] = uniq[j]
+    (EP / "build" / "frame_map.json").write_text(json.dumps({"nframes": NFRAMES, "copy": src}))
+    print(f"long-form: {len(uniq)} unique of {NFRAMES} frames")
+    for f in uniq:
+        path = out_dir / f"{f:04d}.png"
+        try:  # claim the frame (several renderer processes share the folder)
+            os.close(os.open(str(path), os.O_CREAT | os.O_EXCL | os.O_WRONLY))
+        except FileExistsError:
+            continue
+        scn.frame_set(f)
+        on_frame(scn)
+        scn.render.filepath = str(path)
         bpy.ops.render.render(write_still=True)
 else:
     scn.render.filepath = str(out_dir) + "/"

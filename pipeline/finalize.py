@@ -45,12 +45,14 @@ def main(ep):
     d = re.search(r"Duration: (\d+):(\d+):([\d.]+)", info)
     dur = int(d.group(1)) * 3600 + int(d.group(2)) * 60 + float(d.group(3))
     size_mb = out.stat().st_size / 1e6
+    long_form = json.loads((ep / "spec.json").read_text()).get("format") == "long"
+    size = ("1920", "1080") if long_form else ("1080", "1920")
     checks = {
         "h264": v and v.group(1) == "h264",
-        "1080x1920": v and (v.group(2), v.group(3)) == ("1080", "1920"),
+        "x".join(size): v and (v.group(2), v.group(3)) == size,
         "30fps": v and abs(float(v.group(4)) - 30) < 0.01,
         "aac": a and a.group(1) == "aac",
-        "duration_61_90": 61 <= dur <= 90,
+        ("duration_180_360" if long_form else "duration_61_90"): (180 <= dur <= 360) if long_form else (61 <= dur <= 90),
         "under_100mb": size_mb < 100,
     }
     res = {"ok": all(checks.values()), "checks": {k: bool(x) for k, x in checks.items()},

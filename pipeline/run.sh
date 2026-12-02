@@ -31,6 +31,19 @@ done
 wait || true
 cat "$EP"/build/render.*.log >> "$EP/build/render.log"
 grep -q "RENDER DONE" "$EP/build/render.log" || { tail -30 "$EP/build/render.log"; echo "render failed"; exit 1; }
+if [ -f "$EP/build/frame_map.json" ]; then  # long-form: fill still frames from their source frame
+  "$PY" - "$EP" <<'PYEOF'
+import json, shutil, sys
+from pathlib import Path
+b = Path(sys.argv[1]) / "build"
+m = json.loads((b / "frame_map.json").read_text())
+for f, s in m["copy"].items():
+    dst = b / "frames" / f"{int(f):04d}.png"
+    if not dst.exists() or dst.stat().st_size == 0:
+        shutil.copyfile(b / "frames" / f"{int(s):04d}.png", dst)
+print("filled", len(m["copy"]), "still frames")
+PYEOF
+fi
 echo "== 5/6 encode + video QC"; "$PY" "$HERE/finalize.py" "$EP"
 echo "== 6/6 thumbnail";        "$PY" "$HERE/thumbnail.py" "$EP"
 echo "BUILD OK: $EP/video.mp4  $EP/thumbnail.jpg"

@@ -147,6 +147,7 @@ def main(ep):
     ep = Path(ep)
     b = ep / "build"
     tim = json.loads((b / "timings.json").read_text())
+    spec = json.loads((ep / "spec.json").read_text())
     duration = tim["duration"] + TAIL_S
 
     # 1) narration: resample, one compressor + one limiter on the whole track
@@ -229,7 +230,10 @@ def main(ep):
     qc["checks"]["clicks_at_pauses"] = {"ok": not clicks, "at_s": clicks}
 
     dur = len(final) / SR
-    qc["checks"]["duration_61_90"] = {"ok": 61.0 <= dur <= 90.0, "value": round(dur, 2)}
+    if spec.get("format") == "long":  # Wednesday long-form: 3-6 minutes
+        qc["checks"]["duration_180_360"] = {"ok": 180.0 <= dur <= 360.0, "value": round(dur, 2)}
+    else:
+        qc["checks"]["duration_61_90"] = {"ok": 61.0 <= dur <= 90.0, "value": round(dur, 2)}
     qc["ok"] = all(c["ok"] for c in qc["checks"].values())
     qc["duration"] = dur
     (b / "audio_qc.json").write_text(json.dumps(qc, indent=1, default=lambda o: o.item()))

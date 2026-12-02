@@ -60,6 +60,7 @@ def main(ep):
         allowed.update(nums(f.get("source", "")))
     env = {k: getattr(moneymath, k) for k in dir(moneymath) if not k.startswith("_")}
     env["round"] = round
+    env["int"] = int
     for c in spec.get("checks", []):
         got = eval(c["expr"], {"__builtins__": {}}, env)  # expressions are ours, in the repo
         if abs(float(got) - float(c["expect"])) > 1e-9:

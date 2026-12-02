@@ -81,6 +81,47 @@ def fv_monthly(annual_contribution, annual_rate_pct, years):
     return bal
 
 
+# ---- Social Security claiming math (Dec 2026). Ages in years; all amounts in
+# today's dollars (COLA raises every claiming age by the same %, so it does not
+# move the break-even age). Never a recommendation.
+def ss_monthly(fra_benefit, pct_of_pia):
+    """Monthly check at a claiming age, from SSA's % of the full-retirement-age amount."""
+    return float(fra_benefit) * float(pct_of_pia) / 100
+
+
+def ss_total(monthly, claim_age, to_age):
+    """Total checks collected from claim_age up to (not including) to_age."""
+    months = max(0, round((to_age - claim_age) * 12))
+    return float(monthly) * months
+
+
+def ss_breakeven(m_early, age_early, m_late, age_late):
+    """Age (in years, to the month) when the later claim's running total first
+    catches the earlier claim's running total."""
+    m = round(age_late * 12)
+    while ss_total(m_late, age_late, m / 12) < ss_total(m_early, age_early, m / 12):
+        m += 1
+        if m > 130 * 12:
+            raise ValueError("never")
+    return m / 12
+
+
+def ss_invested(monthly, claim_age, to_age, annual_rate_pct):
+    """Balance if every check from claim_age is invested at the end of each
+    month at an EXAMPLE annual_rate/12, until to_age."""
+    return balance_after(monthly, annual_rate_pct, max(0, round((to_age - claim_age) * 12)))
+
+
+def ss_breakeven_invested(m_early, age_early, m_late, age_late, annual_rate_pct):
+    """Like ss_breakeven, but both streams are invested at the same example rate."""
+    m = round(age_late * 12)
+    while ss_invested(m_late, age_late, m / 12, annual_rate_pct) < ss_invested(m_early, age_early, m / 12, annual_rate_pct):
+        m += 1
+        if m > 130 * 12:
+            return None
+    return m / 12
+
+
 if __name__ == "__main__":
     import json
     out = {p: payoff(1000, 22.36, p) for p in (1000, 100, 50, 35)}
