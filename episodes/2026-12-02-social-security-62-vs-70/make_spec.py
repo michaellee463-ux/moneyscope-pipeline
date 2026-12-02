@@ -92,15 +92,15 @@ scenes = [
   "lines":[{"ss":[1400,62],"color":"red","end_text":"62: $470K"},
            {"ss":[2000,67],"color":"gold","end_text":"67: $552K"},
            {"ss":[2480,70],"color":"green","main":True,"end_text":"70: $595K"}],
-  "callouts":[{"text":"BY 70: $134,400 vs $72,000 vs $0","at":13,"frac":0.0,"color":"white","x":-2.4,"y":2.3},
+  "callouts":[{"text":"BY 70: $134,400 · $72,000 · $0","at":13,"frac":0.0,"color":"white","x":-2.15,"y":2.3},
               ],
   "vmarks":[{"x":16.67,"label":"78y 8m","at":14,"frac":0.6,"color":"gold"},
             {"x":18.42,"label":"80y 5m","at":15,"frac":0.2,"color":"green"},
             {"x":20.5,"label":"82y 6m","at":15,"frac":0.7,"color":"white"}],
   "tag":"Example math: running totals, no COLA (it raises every age equally) · SSA claiming rules"},
  {"at":17,"type":"ladder","title":"AVERAGE AGE REACHED, FROM AGE 62","rows":[
-   {"label":"MEN","detail":"62 + 20.29 years","value":82.3,"value_text":"~82.3","color":"gold","reveal_at":18},
-   {"label":"WOMEN","detail":"62 + 23.08 years","value":85.1,"value_text":"~85.1","color":"gold","reveal_at":18},
+   {"label":"MEN","detail":"62 + 20.29 years","value":82.3,"value_text":"~82.3","color":"gold","reveal_at":17,"reveal_frac":0.5},
+   {"label":"WOMEN","detail":"62 + 23.08 years","value":85.1,"value_text":"~85.1","color":"gold","reveal_at":17,"reveal_frac":0.6},
    {"label":"70 OVERTAKES 62","detail":"example break-even age","value":80.42,"value_text":"80y 5m","color":"green","reveal_at":19}],
   "tag":"SSA 2023 period life table (2026 Trustees Report) · averages, not forecasts"},
  {"at":20,"type":"statement","lines":["AVERAGES","ARE NOT","FORECASTS"],"color":"gold"},
@@ -112,7 +112,7 @@ scenes = [
   "tag":"Example math: every check invested monthly at the same example rate · before taxes · not guaranteed"},
  {"at":24,"type":"statement","lines":["ONLY IF","EVERY CHECK","IS INVESTED"],"color":"gold"},
  {"at":25,"type":"big_number","label":"2027 EARNINGS LIMIT · UNDER FULL RETIREMENT AGE","count_to":25560,"decimals":0,"prefix":"$","suffix":"","color":"gold",
-  "sub":"above it: $1 withheld per $2 earned","tag":"SSA 2027 COLA fact sheet · SSA Benefits Planner"},
+  "sub":"a year · above it: $1 withheld per $2 earned","tag":"SSA 2027 COLA fact sheet · SSA Benefits Planner"},
  {"at":27,"type":"statement","lines":["NOT LOST:","RECALCULATED AT","FULL RETIREMENT AGE"],"color":"green"},
  {"at":28,"type":"compare","left":{"value":"$1,400","label":"AT 62 · MORE YEARS","color":"red"},"right":{"value":"$2,480","label":"AT 70 · FEWER YEARS","color":"green"},
   "tag":"Example: break-even 80 years 5 months · today's dollars"},
@@ -153,10 +153,10 @@ The money math (EXAMPLE: a $2,000 full amount at 67, today's dollars; not anyone
 • Collected by 70: $134,400 (claimed at 62) · $72,000 (67) · $0 (70)
 • Break-even ages: 67 catches 62 at 78 years 8 months · 70 catches 62 at 80 years 5 months · 70 catches 67 at 82 years 6 months
 • Collected by 90: $470,400 (62) · $552,000 (67) · $595,200 (70)
-• Average life expectancy at 62 (SSA 2023 period life table): men about 82.3, women about 85.1. Averages, not forecasts.
+• Average age reached by people who make it to 62 (SSA 2023 period life table): men about 82.3, women about 85.1. Averages, not forecasts.
 • If every check is invested at an example return above inflation (not guaranteed), 70 catches 62 at 84 years 6 months (3%) or 90 years 4 months (5%).
 
-How the math works: running totals of monthly checks from each claiming age. Cost-of-living adjustments raise every claiming age by the same percentage, so the example uses today's dollars and they don't move the break-even age. The invested version adds each check at the end of the month and grows it monthly at the example rate. Taxes, Medicare premiums, spousal and survivor benefits are left out. It's a trade-off: health, other savings and the need for income all matter.
+How the math works: running totals of monthly checks from each claiming age. Cost-of-living adjustments raise every claiming age by the same percentage, so the example uses today's dollars and they don't move the break-even age. The invested version adds each check at the end of the month and grows the balance each month at one-twelfth of the example yearly rate. Taxes, Medicare premiums, spousal and survivor benefits are left out. It's a trade-off: health, other savings and the need for income all matter.
 
 Which age are you leaning toward, 62, 67 or 70, and what's driving that choice? 👇
 
@@ -175,7 +175,7 @@ Example math: MoneyScope calculation.
 Not financial advice."""
 tt = """Social Security at 62 vs 70 📊 In our example ($2,000 full amount at 67), waiting until 70 means a check 77% bigger: $2,480 a month vs $1,400.
 
-Break-even: 80 years 5 months. Average life expectancy at 62 (SSA 2023 life table): men about 82.3, women about 85.1. Averages, not forecasts.
+Break-even: 80 years 5 months. People who reach 62 live, on average, to about 82.3 (men) and 85.1 (women) (SSA 2023 period life table). Averages, not forecasts.
 
 Which age are you leaning toward, 62, 67 or 70? 👇
 

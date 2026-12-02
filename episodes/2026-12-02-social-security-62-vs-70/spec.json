@@ -153,7 +153,7 @@
   },
   {
    "say": "One more rule: for anyone collecting while still working, and under full retirement age all year, the twenty twenty-seven earnings limit is twenty-five thousand five hundred sixty dollars.",
-   "caption": "2027 earnings limit under full retirement age: $25,560"
+   "caption": "2027 earnings limit under full retirement age: $25,560 a year"
   },
   {
    "say": "Above that, Social Security withholds one dollar of benefits for every two dollars earned.",
@@ -392,11 +392,11 @@
    ],
    "callouts": [
     {
-     "text": "BY 70: $134,400 vs $72,000 vs $0",
+     "text": "BY 70: $134,400 · $72,000 · $0",
      "at": 13,
      "frac": 0.0,
      "color": "white",
-     "x": -2.4,
+     "x": -2.15,
      "y": 2.3
     }
    ],
@@ -436,7 +436,8 @@
      "value": 82.3,
      "value_text": "~82.3",
      "color": "gold",
-     "reveal_at": 18
+     "reveal_at": 17,
+     "reveal_frac": 0.5
     },
     {
      "label": "WOMEN",
@@ -444,7 +445,8 @@
      "value": 85.1,
      "value_text": "~85.1",
      "color": "gold",
-     "reveal_at": 18
+     "reveal_at": 17,
+     "reveal_frac": 0.6
     },
     {
      "label": "70 OVERTAKES 62",
@@ -529,7 +531,7 @@
    "prefix": "$",
    "suffix": "",
    "color": "gold",
-   "sub": "above it: $1 withheld per $2 earned",
+   "sub": "a year · above it: $1 withheld per $2 earned",
    "tag": "SSA 2027 COLA fact sheet · SSA Benefits Planner"
   },
   {
@@ -987,7 +989,7 @@
    "#RetirementPlanning",
    "#MoneyMath"
   ],
-  "description": "Claim Social Security at 62, 67 or 70? Here's the break-even math with the new 2027 numbers, an example you can follow, and what changes if the checks are invested.\n\nChapters:\n0:00 62 vs 70: a 77% bigger check\n0:21 New 2027 numbers: 3.6% COLA\n0:45 The rules: 62, 67 and 70\n1:07 Three checks from a $2,000 example\n1:28 Running totals and break-even ages\n2:11 Average life expectancy at 62\n2:39 What if the checks are invested?\n3:04 Working while collecting: the earnings test\n3:27 The trade-off\n\nNew for 2027 (Social Security Administration):\n• Cost-of-living adjustment: 3.6%, starting January 2027\n• Average retired worker: $2,095 → $2,170 a month\n• Maximum at full retirement age: $4,188 a month\n• Earnings limit before full retirement age: $25,560 a year; above it, $1 is withheld for every $2 earned (the benefit is recalculated at full retirement age to credit those months)\n\nThe rules (born 1960 or later): full retirement age is 67 (100% of your full amount). The earliest claim, at 62, pays 70%. Each year you wait past 67 adds 8%, up to 124% at 70, where the increase stops.\n\nThe money math (EXAMPLE: a $2,000 full amount at 67, today's dollars; not anyone's real benefit):\n• Monthly check: 62 → $1,400 · 67 → $2,000 · 70 → $2,480 (+$1,080 a month, 77% bigger than at 62)\n• Collected by 70: $134,400 (claimed at 62) · $72,000 (67) · $0 (70)\n• Break-even ages: 67 catches 62 at 78 years 8 months · 70 catches 62 at 80 years 5 months · 70 catches 67 at 82 years 6 months\n• Collected by 90: $470,400 (62) · $552,000 (67) · $595,200 (70)\n• Average life expectancy at 62 (SSA 2023 period life table): men about 82.3, women about 85.1. Averages, not forecasts.\n• If every check is invested at an example return above inflation (not guaranteed), 70 catches 62 at 84 years 6 months (3%) or 90 years 4 months (5%).\n\nHow the math works: running totals of monthly checks from each claiming age. Cost-of-living adjustments raise every claiming age by the same percentage, so the example uses today's dollars and they don't move the break-even age. The invested version adds each check at the end of the month and grows it monthly at the example rate. Taxes, Medicare premiums, spousal and survivor benefits are left out. It's a trade-off: health, other savings and the need for income all matter.\n\nWhich age are you leaning toward, 62, 67 or 70, and what's driving that choice? 👇\n\n#SocialSecurity #Retirement #PersonalFinance #RetirementPlanning #MoneyMath\n\nSources:\nSocial Security Administration, \"Social Security Announces 3.6 Percent Benefit Increase for 2027,\" Oct 14, 2026. https://www.ssa.gov/news/en/press/releases/2026-10-14.html\nSSA, 2027 COLA fact sheet (average benefits, maximum at full retirement age, earnings test). https://www.ssa.gov/news/en/cola/factsheets/2027.html\nSSA Benefits Planner, born 1960 or later (full retirement age 67; 70% at 62). https://www.ssa.gov/benefits/retirement/planner/1960.html\nSSA Office of the Chief Actuary, early or delayed retirement (124% at 70; 8% a year). https://www.ssa.gov/oact/ProgData/ar_drc.html\nSSA, Delayed Retirement Credits fact sheet (earliest age 62; increase stops at 70). https://www.ssa.gov/pressoffice/DlyRetCrdtFactSheet.html\nSSA Benefits Planner, Receiving Benefits While Working ($1 for every $2). https://www.ssa.gov/benefits/retirement/planner/whileworking.html\nSSA Office of the Chief Actuary, Actuarial Life Table (2023 period life table, 2026 Trustees Report). https://www.ssa.gov/oact/STATS/table4c6.html\nExample math: MoneyScope calculation.\n\nNot financial advice.",
-  "tiktok_caption": "Social Security at 62 vs 70 📊 In our example ($2,000 full amount at 67), waiting until 70 means a check 77% bigger: $2,480 a month vs $1,400.\n\nBreak-even: 80 years 5 months. Average life expectancy at 62 (SSA 2023 life table): men about 82.3, women about 85.1. Averages, not forecasts.\n\nWhich age are you leaning toward, 62, 67 or 70? 👇\n\n▶ More money math on YouTube: search \"MoneyScope\" 💸\n\n#moneytok #personalfinance #socialsecurity #retirement #moneyscope\n\nSource: Social Security Administration (2027 COLA fact sheet, Oct 2026; claiming rules; 2023 period life table).\n\nNot financial advice."
+  "description": "Claim Social Security at 62, 67 or 70? Here's the break-even math with the new 2027 numbers, an example you can follow, and what changes if the checks are invested.\n\nChapters:\n0:00 62 vs 70: a 77% bigger check\n0:21 New 2027 numbers: 3.6% COLA\n0:45 The rules: 62, 67 and 70\n1:07 Three checks from a $2,000 example\n1:28 Running totals and break-even ages\n2:11 Average life expectancy at 62\n2:39 What if the checks are invested?\n3:04 Working while collecting: the earnings test\n3:27 The trade-off\n\nNew for 2027 (Social Security Administration):\n• Cost-of-living adjustment: 3.6%, starting January 2027\n• Average retired worker: $2,095 → $2,170 a month\n• Maximum at full retirement age: $4,188 a month\n• Earnings limit before full retirement age: $25,560 a year; above it, $1 is withheld for every $2 earned (the benefit is recalculated at full retirement age to credit those months)\n\nThe rules (born 1960 or later): full retirement age is 67 (100% of your full amount). The earliest claim, at 62, pays 70%. Each year you wait past 67 adds 8%, up to 124% at 70, where the increase stops.\n\nThe money math (EXAMPLE: a $2,000 full amount at 67, today's dollars; not anyone's real benefit):\n• Monthly check: 62 → $1,400 · 67 → $2,000 · 70 → $2,480 (+$1,080 a month, 77% bigger than at 62)\n• Collected by 70: $134,400 (claimed at 62) · $72,000 (67) · $0 (70)\n• Break-even ages: 67 catches 62 at 78 years 8 months · 70 catches 62 at 80 years 5 months · 70 catches 67 at 82 years 6 months\n• Collected by 90: $470,400 (62) · $552,000 (67) · $595,200 (70)\n• Average age reached by people who make it to 62 (SSA 2023 period life table): men about 82.3, women about 85.1. Averages, not forecasts.\n• If every check is invested at an example return above inflation (not guaranteed), 70 catches 62 at 84 years 6 months (3%) or 90 years 4 months (5%).\n\nHow the math works: running totals of monthly checks from each claiming age. Cost-of-living adjustments raise every claiming age by the same percentage, so the example uses today's dollars and they don't move the break-even age. The invested version adds each check at the end of the month and grows the balance each month at one-twelfth of the example yearly rate. Taxes, Medicare premiums, spousal and survivor benefits are left out. It's a trade-off: health, other savings and the need for income all matter.\n\nWhich age are you leaning toward, 62, 67 or 70, and what's driving that choice? 👇\n\n#SocialSecurity #Retirement #PersonalFinance #RetirementPlanning #MoneyMath\n\nSources:\nSocial Security Administration, \"Social Security Announces 3.6 Percent Benefit Increase for 2027,\" Oct 14, 2026. https://www.ssa.gov/news/en/press/releases/2026-10-14.html\nSSA, 2027 COLA fact sheet (average benefits, maximum at full retirement age, earnings test). https://www.ssa.gov/news/en/cola/factsheets/2027.html\nSSA Benefits Planner, born 1960 or later (full retirement age 67; 70% at 62). https://www.ssa.gov/benefits/retirement/planner/1960.html\nSSA Office of the Chief Actuary, early or delayed retirement (124% at 70; 8% a year). https://www.ssa.gov/oact/ProgData/ar_drc.html\nSSA, Delayed Retirement Credits fact sheet (earliest age 62; increase stops at 70). https://www.ssa.gov/pressoffice/DlyRetCrdtFactSheet.html\nSSA Benefits Planner, Receiving Benefits While Working ($1 for every $2). https://www.ssa.gov/benefits/retirement/planner/whileworking.html\nSSA Office of the Chief Actuary, Actuarial Life Table (2023 period life table, 2026 Trustees Report). https://www.ssa.gov/oact/STATS/table4c6.html\nExample math: MoneyScope calculation.\n\nNot financial advice.",
+  "tiktok_caption": "Social Security at 62 vs 70 📊 In our example ($2,000 full amount at 67), waiting until 70 means a check 77% bigger: $2,480 a month vs $1,400.\n\nBreak-even: 80 years 5 months. People who reach 62 live, on average, to about 82.3 (men) and 85.1 (women) (SSA 2023 period life table). Averages, not forecasts.\n\nWhich age are you leaning toward, 62, 67 or 70? 👇\n\n▶ More money math on YouTube: search \"MoneyScope\" 💸\n\n#moneytok #personalfinance #socialsecurity #retirement #moneyscope\n\nSource: Social Security Administration (2027 COLA fact sheet, Oct 2026; claiming rules; 2023 period life table).\n\nNot financial advice."
  }
 }

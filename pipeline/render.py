@@ -312,7 +312,8 @@ for fc_ob in bpy.data.objects:
             pass
 
 brand = text("MONEYSCOPE", 0.42, "gold", y=7.15, z=0.1)
-dot = rect(0.16, 0.16, "green", x=-1.95, y=7.17, z=0.1)
+BK = 1.15 if LONG else 1.0
+dot = rect(0.16 * BK, 0.16 * BK, "green", x=-1.95 * BK, y=7.17, z=0.1, raw=True)
 if not LONG:  # Shorts progress bar (long-form has YouTube's own scrubber)
     prog_bg = rect(2 * HALF_W, 0.07, "grid", x=-HALF_W, y=7.72, z=0.1, anchor="left")
     prog = rect(2 * HALF_W, 0.07, "green", x=-HALF_W, y=7.72, z=0.11, anchor="left")
@@ -536,7 +537,7 @@ for k, sc in enumerate(scenes):
         lab = text(sc["label"], 0.46, "white", y=3.3, max_w=8.2)
         final = f"{sc.get('prefix','')}{fmt_num(sc['count_to'], sc['decimals'])}{sc.get('suffix','')}"
         num = text(final, 2.3, c, y=1.2, max_w=8.4)
-        if t0 > 0.1:  # the frame-1 hook shows its true number immediately
+        if t0 > 0.1 and not LONG:  # frame-1 hook shows its true number; long-form never shows partial official figures
             counter(num, t0 + 0.1, 1.1, sc["count_to"], sc["decimals"], sc.get("prefix", ""), sc.get("suffix", ""))
         bar = rect(5.5, 0.09, c, y=-0.2)
         sub = text(sc.get("sub", ""), 0.5, "dim", y=-0.95, max_w=8.2)
@@ -567,7 +568,7 @@ for k, sc in enumerate(scenes):
             gap = sc.get("row_gap", 2.2)
             compact = gap < 2.0  # many rows: bar right under the label, detail under the bar
             y = (4.6 if compact else 4.0) - j * gap
-            ta = S[r["reveal_at"]]["start"] - 0.05
+            ta = sent_t(r["reveal_at"], r.get("reveal_frac", 0.0)) - 0.05
             lab = text(r["label"], 0.5 if compact else 0.55, r["color"], x=-4.1, y=y, align="LEFT", max_w=4.5)
             det = text(r["detail"], 0.3 if compact else 0.34, "dim", x=-4.1,
                        y=y - (1.0 if compact else 0.62), align="LEFT", max_w=8.2)
