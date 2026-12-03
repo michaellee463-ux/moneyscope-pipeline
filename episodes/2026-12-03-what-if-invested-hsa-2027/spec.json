@@ -1,0 +1,449 @@
+{
+ "slug": "2026-12-03-what-if-invested-hsa-2027",
+ "series": "What If You Invested…",
+ "topic": "What if you maxed and invested the 2027 HSA limit for 30 years (family $915K example at 7%; self-only 5/7/9% ladder), triple tax break, after-65 rule",
+ "post_at_et": "2026-12-03T16:00:00-05:00",
+ "sentences": [
+  {
+   "say": "Nine hundred fifteen thousand dollars: that's a family health savings account, maxed out and invested for thirty years at an example seven percent a year, not guaranteed.",
+   "caption": "$915K: a family HSA, maxed out and invested 30 years at EXAMPLE 7%, NOT guaranteed",
+   "kind": "hook"
+  },
+  {
+   "say": "What makes it a secret retirement account?",
+   "caption": "What makes it a SECRET retirement account?",
+   "kind": "question"
+  },
+  {
+   "say": "Start with a triple tax break: money goes in tax-deductible, grows tax-free, and can come out tax-free for qualified medical expenses.",
+   "caption": "Triple tax break: tax-deductible in, tax-free growth, tax-free out for medical"
+  },
+  {
+   "say": "Unspent money rolls over, but you need a high-deductible health plan to contribute.",
+   "caption": "Unspent money rolls over but you need a high-deductible health plan to contribute"
+  },
+  {
+   "say": "The new twenty twenty-seven I R S limit is four thousand five hundred dollars, or nine thousand for a family.",
+   "caption": "New 2027 IRS limit: $4,500 self-only, or $9,000 for a family"
+  },
+  {
+   "say": "Picture the self-only max for thirty years, invested, not spent, with the limit held flat.",
+   "caption": "Self-only max ($375/mo) for 30 years: invested, not spent, limit flat"
+  },
+  {
+   "say": "At an example five percent a year, that's about three hundred twelve thousand dollars.",
+   "caption": "Example at 5% a year: about $312K"
+  },
+  {
+   "say": "At an example seven percent, it's about four hundred fifty-seven thousand.",
+   "caption": "Example at 7%: about $457K"
+  },
+  {
+   "say": "At nine percent, about six hundred eighty-seven thousand: all examples, not guaranteed.",
+   "caption": "Example 9%: about $687K. These are all examples, NOT guaranteed",
+   "kind": "reveal"
+  },
+  {
+   "say": "Before sixty-five, non-medical withdrawals face income tax plus a twenty percent additional tax.",
+   "caption": "Before 65, non-medical withdrawals: income tax + a 20% additional tax"
+  },
+  {
+   "say": "After sixty-five, it's just income tax, and medical withdrawals can still be tax-free.",
+   "caption": "After 65: no extra 20%, it's just income tax. Medical can still be tax-free",
+   "kind": "reveal"
+  },
+  {
+   "say": "Where is your HSA money now, in cash or invested?",
+   "caption": "Where is YOUR HSA money now: cash or invested?",
+   "kind": "question"
+  },
+  {
+   "say": "Follow MoneyScope for more money math you can see.",
+   "caption": "Follow MONEYSCOPE for more money math"
+  }
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "type": "big_number",
+   "count_to": 915,
+   "prefix": "$",
+   "suffix": "K",
+   "decimals": 0,
+   "label": "EXAMPLE: 7% A YEAR · NOT GUARANTEED",
+   "sub": "max and invest a family HSA for 30 years",
+   "color": "green",
+   "tag": "2027 family limit held flat: IRS Rev. Proc. 2026-24 · EXAMPLE 7% compounded monthly, NOT GUARANTEED"
+  },
+  {
+   "at": 1,
+   "type": "statement",
+   "lines": [
+    "WHAT MAKES IT",
+    "A SECRET",
+    "RETIREMENT",
+    "ACCOUNT?"
+   ],
+   "color": "gold"
+  },
+  {
+   "at": 2,
+   "type": "title",
+   "badge": "TRIPLE TAX BREAK",
+   "lines": [
+    "IN: DEDUCTIBLE",
+    "GROWTH: TAX-FREE",
+    "MEDICAL: TAX-FREE"
+   ],
+   "color": "green",
+   "tag": "IRS Pub. 969 · federal tax rules · tax-free out only for qualified medical expenses"
+  },
+  {
+   "at": 3,
+   "type": "title",
+   "badge": "UNSPENT MONEY ROLLS OVER",
+   "lines": [
+    "TO CONTRIBUTE:",
+    "HIGH-DEDUCTIBLE",
+    "HEALTH PLAN"
+   ],
+   "color": "gold",
+   "tag": "2027 minimum deductible: $1,750 self-only / $3,500 family · IRS Rev. Proc. 2026-24"
+  },
+  {
+   "at": 4,
+   "type": "ladder",
+   "title": "2027 HSA LIMITS · AGE 55+ ADD $1,000",
+   "rows": [
+    {
+     "reveal_at": 4,
+     "label": "SELF-ONLY",
+     "detail": "UP FROM $4,400 IN 2026",
+     "value": 4500,
+     "value_text": "$4,500",
+     "color": "gold"
+    },
+    {
+     "reveal_at": 4,
+     "reveal_frac": 0.6,
+     "label": "FAMILY",
+     "detail": "UP FROM $8,750 IN 2026",
+     "value": 9000,
+     "value_text": "$9,000",
+     "color": "green"
+    }
+   ],
+   "tag": "2027 limits: IRS Rev. Proc. 2026-24 · 2026 limits and age 55+ catch-up: IRS Pub. 969"
+  },
+  {
+   "at": 5,
+   "type": "title",
+   "badge": "WHAT IF YOU INVESTED…",
+   "lines": [
+    "$375 A MONTH",
+    "FOR 30 YEARS?"
+   ],
+   "color": "gold",
+   "tag": "$375/mo = 2027 self-only limit ($4,500/yr) · IRS Rev. Proc. 2026-24 · not every HSA offers investing"
+  },
+  {
+   "at": 6,
+   "type": "ladder",
+   "title": "EXAMPLE: $375/MO SELF-ONLY, 30 YEARS",
+   "rows": [
+    {
+     "reveal_at": 6,
+     "label": "5% A YEAR",
+     "detail": "$135,000 IN → $312,097",
+     "value": 312097,
+     "value_text": "$312K",
+     "color": "gold"
+    },
+    {
+     "reveal_at": 7,
+     "label": "7% A YEAR",
+     "detail": "$135,000 IN → $457,489",
+     "value": 457489,
+     "value_text": "$457K",
+     "color": "green"
+    },
+    {
+     "reveal_at": 8,
+     "label": "9% A YEAR",
+     "detail": "$135,000 IN → $686,529",
+     "value": 686529,
+     "value_text": "$687K",
+     "color": "green"
+    }
+   ],
+   "tag": "EXAMPLE rates, NOT GUARANTEED · compounded monthly · limit held flat · no fees, taxes, inflation · our math"
+  },
+  {
+   "at": 9,
+   "type": "big_number",
+   "count_to": 20,
+   "prefix": "+",
+   "suffix": "%",
+   "decimals": 0,
+   "label": "BEFORE 65: NON-MEDICAL WITHDRAWALS",
+   "sub": "income tax + a 20% additional tax",
+   "color": "red",
+   "tag": "IRS Pub. 969 · HSA withdrawals not used for qualified medical expenses, before age 65",
+   "static": true
+  },
+  {
+   "at": 10,
+   "type": "title",
+   "badge": "THE RETIREMENT PART",
+   "lines": [
+    "AFTER 65:",
+    "NO EXTRA 20%",
+    "JUST INCOME TAX"
+   ],
+   "color": "green",
+   "tag": "IRS Pub. 969 · non-medical withdrawals after 65 · qualified medical can still be tax-free"
+  },
+  {
+   "at": 11,
+   "type": "statement",
+   "lines": [
+    "WHERE IS YOUR",
+    "HSA MONEY NOW:",
+    "IN CASH",
+    "OR INVESTED?"
+   ],
+   "color": "white"
+  },
+  {
+   "at": 12,
+   "type": "end_card",
+   "lines": [
+    "FOLLOW",
+    "MONEYSCOPE"
+   ],
+   "sub": "Where is YOUR HSA money: cash or invested?",
+   "tag": "Not financial advice."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "2027 HSA limit, self-only HDHP coverage",
+   "value": "$4,500",
+   "source": "IRS Rev. Proc. 2026-24 (2027 HSA inflation-adjusted amounts)",
+   "url": "https://www.irs.gov/pub/irs-drop/rp-26-24.pdf"
+  },
+  {
+   "claim": "2027 HSA limit, family HDHP coverage",
+   "value": "$9,000",
+   "source": "IRS Rev. Proc. 2026-24 (2027 HSA inflation-adjusted amounts)",
+   "url": "https://www.irs.gov/pub/irs-drop/rp-26-24.pdf"
+  },
+  {
+   "claim": "2027 HDHP minimum deductible self-only / family",
+   "value": "$1,750 / $3,500",
+   "source": "IRS Rev. Proc. 2026-24 (2027 HSA inflation-adjusted amounts)",
+   "url": "https://www.irs.gov/pub/irs-drop/rp-26-24.pdf"
+  },
+  {
+   "claim": "2026 HSA limits self-only / family",
+   "value": "$4,400 / $8,750",
+   "source": "IRS Publication 969 (2025), Health Savings Accounts",
+   "url": "https://www.irs.gov/publications/p969"
+  },
+  {
+   "claim": "Additional contribution if age 55 or older",
+   "value": "$1,000",
+   "source": "IRS Publication 969 (2025), Health Savings Accounts",
+   "url": "https://www.irs.gov/publications/p969"
+  },
+  {
+   "claim": "Additional tax on non-medical distributions (none after age 65)",
+   "value": "20%",
+   "source": "IRS Publication 969 (2025), Health Savings Accounts",
+   "url": "https://www.irs.gov/publications/p969"
+  }
+ ],
+ "math": {
+  "script": "pipeline/moneymath.py",
+  "function": "fv_monthly",
+  "annual": 4500,
+  "rates": [
+   5,
+   7,
+   9
+  ],
+  "years": 30
+ },
+ "thumbnail": {
+  "kicker": "MAX THE 2027 FAMILY HSA FOR 30 YEARS",
+  "left": {
+   "value": "$270,000",
+   "label": "YOU PUT IN",
+   "color": "gold",
+   "bar": 270000
+  },
+  "right": {
+   "value": "$915K",
+   "label": "EXAMPLE AT 7%",
+   "color": "green",
+   "bar": 914978
+  },
+  "footer": "EXAMPLE: 7% a year · NOT GUARANTEED"
+ },
+ "metadata": {
+  "using_vidiq": "Using vidIQ: credits are out until the free plan resets in late December, so no paid lookups ran, and Metricool has no MoneyScope analytics rows yet. Web trend searches show the IRS 2027 HSA limits widely covered during open-enrollment / year-end season; HSAs are an uncovered core lane, so today is the HSA version of our strongest \"What If You Invested…\" format, payoff on the first frame, \"2027 HSA\" in the title.",
+  "youtube_title": "What If You Maxed the 2027 Family HSA Limit? 30-Year Example: $915K",
+  "youtube_tags": [
+   "hsa",
+   "health savings account",
+   "hsa limits 2027",
+   "2027 hsa contribution limit",
+   "hsa investing",
+   "hsa triple tax advantage",
+   "hsa retirement",
+   "compound interest",
+   "retirement savings",
+   "investing for beginners",
+   "what if you invested",
+   "personal finance",
+   "money math",
+   "shorts"
+  ],
+  "hashtags": [
+   "#HSA",
+   "#Investing",
+   "#Retirement",
+   "#PersonalFinance",
+   "#MoneyMath",
+   "#Shorts"
+  ],
+  "description": "What if you maxed out an HSA and invested it instead of spending it? The IRS set the 2027 health savings account limits at $4,500 for self-only coverage and $9,000 for family coverage (up from $4,400 and $8,750 in 2026). Here is the money math, using example growth rates (not guaranteed):\n\n• Family max, $9,000 a year for 30 years at an example 7%: about $915K ($914,978) from $270,000 put in\n• Self-only max: $375 a month, $135,000 put in over 30 years\n• Example 5% a year: about $312K ($312,097)\n• Example 7% a year: about $457K ($457,489)\n• Example 9% a year: about $687K ($686,529)\n\nWhy people call it a secret retirement account (the nickname is not an IRS term; the rules below are from IRS Pub. 969):\n• Triple tax break: contributions are deductible, earnings grow tax-free, and withdrawals for qualified medical expenses are tax-free\n• Unspent money stays in the account and rolls over year to year\n• Before 65, withdrawals not used for qualified medical expenses owe income tax plus a 20% additional tax; after 65 there is no additional tax, just income tax\n• Age 55 or older: the limit is $1,000 higher\n• You need high-deductible health plan (HDHP) coverage to contribute, and you can no longer contribute once you are enrolled in Medicare; the 2027 HDHP minimum deductible is $1,750 self-only / $3,500 family\n• The limit covers everything that goes in for the year, including employer contributions\n\nHow the math works: the yearly limit is split into 12 equal monthly contributions made at the end of each month, and the example annual rate is divided by 12 and compounded monthly, which grows slightly faster than the same rate compounded once a year. The limit is held flat for all 30 years (real limits usually rise). Fees, taxes and inflation are left out, and it assumes you stay eligible to contribute for all 30 years and the money is invested, not spent (not every HSA offers investment options, and investments can lose value). The 5%, 7% and 9% rates are examples only: real returns vary, can be negative in some years, and no rate is guaranteed. Federal tax rules only; some states tax HSAs differently.\n\n#HSA #Investing #Retirement #PersonalFinance #MoneyMath #Shorts\n\nSources:\nIRS Rev. Proc. 2026-24, 2027 HSA inflation-adjusted amounts: HSA limit $4,500 self-only / $9,000 family; HDHP minimum deductible $1,750 / $3,500. https://www.irs.gov/pub/irs-drop/rp-26-24.pdf\nIRS Publication 969 (2025), Health Savings Accounts and Other Tax-Favored Health Plans: tax benefits, 2026 limits $4,400 / $8,750, $1,000 additional contribution at 55+, 20% additional tax on non-medical distributions with no additional tax after 65. https://www.irs.gov/publications/p969\n\nNot financial advice.",
+  "tiktok_caption": "$915K: a family HSA maxed out and invested for 30 years at an EXAMPLE 7% a year. Not guaranteed.\n\nThe IRS set 2027 HSA limits at $4,500 self-only and $9,000 family (Rev. Proc. 2026-24). Triple tax break: deductible in, tax-free growth, tax-free out for qualified medical expenses. After 65, non-medical withdrawals owe just income tax, no 20% extra tax (IRS Pub. 969). You need a high-deductible health plan to contribute.\n\nWhere is YOUR HSA money now: cash or invested?\n\n▶ More money math on YouTube: search \"MoneyScope\" 💸\n\n#moneytok #personalfinance #moneyscope #hsa #investing #retirement\n\nSource: IRS Rev. Proc. 2026-24 (2027 limits); IRS Publication 969. Our math: monthly contributions, compounded monthly, limit held flat; no fees, taxes or inflation. Example rates, not guaranteed; investments can lose value. Not every HSA offers investment options. Federal tax rules only; some states tax HSAs differently.\n\nNot financial advice.",
+  "pinned_comment": "Where is YOUR HSA money sitting right now: in cash, or invested?"
+ },
+ "checks": [
+  {
+   "expr": "round(fv_monthly(9000, 7, 30))",
+   "expect": 914978,
+   "why": "family max 30y example 7%"
+  },
+  {
+   "expr": "round(fv_monthly(9000, 7, 30) / 1e3)",
+   "expect": 915,
+   "why": "family 7% in thousands"
+  },
+  {
+   "expr": "9000 * 30",
+   "expect": 270000,
+   "why": "family contributions 30y"
+  },
+  {
+   "expr": "4500 / 12",
+   "expect": 375,
+   "why": "self-only monthly"
+  },
+  {
+   "expr": "4500 * 30",
+   "expect": 135000,
+   "why": "self-only contributions 30y"
+  },
+  {
+   "expr": "round(fv_monthly(4500, 5, 30))",
+   "expect": 312097,
+   "why": "self-only 5%"
+  },
+  {
+   "expr": "round(fv_monthly(4500, 5, 30) / 1e3)",
+   "expect": 312,
+   "why": "self-only 5% in K"
+  },
+  {
+   "expr": "round(fv_monthly(4500, 7, 30))",
+   "expect": 457489,
+   "why": "self-only 7%"
+  },
+  {
+   "expr": "round(fv_monthly(4500, 7, 30) / 1e3)",
+   "expect": 457,
+   "why": "self-only 7% in K"
+  },
+  {
+   "expr": "round(fv_monthly(4500, 9, 30))",
+   "expect": 686529,
+   "why": "self-only 9%"
+  },
+  {
+   "expr": "round(fv_monthly(4500, 9, 30) / 1e3)",
+   "expect": 687,
+   "why": "self-only 9% in K"
+  },
+  {
+   "expr": "4500 - 4400",
+   "expect": 100,
+   "why": "self-only increase"
+  },
+  {
+   "expr": "9000 - 8750",
+   "expect": 250,
+   "why": "family increase"
+  }
+ ],
+ "allowed_numbers": [
+  {
+   "n": 30,
+   "why": "example horizon years"
+  },
+  {
+   "n": 5,
+   "why": "example rate %"
+  },
+  {
+   "n": 7,
+   "why": "example rate %"
+  },
+  {
+   "n": 9,
+   "why": "example rate %"
+  },
+  {
+   "n": 12,
+   "why": "months per year"
+  },
+  {
+   "n": 2027,
+   "why": "limit year"
+  },
+  {
+   "n": 2026,
+   "why": "prior year / Rev. Proc. number"
+  },
+  {
+   "n": 24,
+   "why": "Rev. Proc. 2026-24"
+  },
+  {
+   "n": 969,
+   "why": "IRS Publication 969"
+  },
+  {
+   "n": 2025,
+   "why": "Pub 969 edition year"
+  },
+  {
+   "n": 55,
+   "why": "catch-up age"
+  },
+  {
+   "n": 65,
+   "why": "age after which no additional tax"
+  },
+  {
+   "n": 1000.0,
+   "why": "thousands (K)"
+  },
+  {
+   "n": 26,
+   "why": "IRS URL rp-26-24"
+  }
+ ]
+}

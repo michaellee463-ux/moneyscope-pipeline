@@ -537,7 +537,7 @@ for k, sc in enumerate(scenes):
         lab = text(sc["label"], 0.46, "white", y=3.3, max_w=8.2)
         final = f"{sc.get('prefix','')}{fmt_num(sc['count_to'], sc['decimals'])}{sc.get('suffix','')}"
         num = text(final, 2.3, c, y=1.2, max_w=8.4)
-        if t0 > 0.1 and not LONG:  # frame-1 hook shows its true number; long-form never shows partial official figures
+        if t0 > 0.1 and not LONG and not sc.get("static"):  # spec "static": true shows official rates without a count-up; frame-1 hook shows its true number; long-form never shows partial official figures
             counter(num, t0 + 0.1, 1.1, sc["count_to"], sc["decimals"], sc.get("prefix", ""), sc.get("suffix", ""))
         bar = rect(5.5, 0.09, c, y=-0.2)
         sub = text(sc.get("sub", ""), 0.5, "dim", y=-0.95, max_w=8.2)
