@@ -1,0 +1,247 @@
+{
+ "sentences": [
+  {
+   "say": "Eight hundred seventy-eight thousand dollars: that's what waiting ten years to start a Roth IRA can cost, at an example seven percent a year, not guaranteed.",
+   "caption": "$878K: the cost of waiting 10 years to start a Roth IRA at EXAMPLE 7%, NOT guaranteed",
+   "kind": "hook"
+  },
+  {
+   "say": "Why is catching up later a lie?",
+   "caption": "Why is catching up later a LIE?",
+   "kind": "question"
+  },
+  {
+   "say": "Max out a Roth IRA from twenty-five to sixty-five, and in that example it grows to about one point six four million.",
+   "caption": "Max out a Roth IRA from 25 to 65: in that EXAMPLE it grows to about $1.64M"
+  },
+  {
+   "say": "Start at thirty-five, and it's about seven hundred sixty-two thousand.",
+   "caption": "Start at 35 instead: about $762K",
+   "kind": "reveal"
+  },
+  {
+   "say": "The late starter put in only seventy-five thousand dollars less: ten years at the twenty twenty-seven limit, seventy-five hundred dollars a year.",
+   "caption": "Late starter put in only $75,000 less: 10 years at the 2027 limit, $7,500 a year"
+  },
+  {
+   "say": "In this example, that grows into the whole eight hundred seventy-eight thousand.",
+   "caption": "In this example, that grows into the whole $878K",
+   "kind": "reveal"
+  },
+  {
+   "say": "To catch up from thirty-five, you'd need about thirteen hundred forty-five dollars a month.",
+   "caption": "To catch up from 35: about $1,345 a month"
+  },
+  {
+   "say": "That's more than double the limit, so it can't be done in an IRA alone.",
+   "caption": "More than double the limit, so it can't be done in an IRA alone",
+   "kind": "reveal"
+  },
+  {
+   "say": "And Roth IRAs have income limits, so not everyone can max one out.",
+   "caption": "Roth IRAs have income limits too: not everyone can max one out"
+  },
+  {
+   "say": "At an example five percent, waiting costs about four hundred thirty-four thousand.",
+   "caption": "Example at 5%: waiting costs about $434K"
+  },
+  {
+   "say": "At nine percent, about one point seven eight million: all examples, not guaranteed.",
+   "caption": "Example 9%: about $1.78M. These are all examples, NOT guaranteed",
+   "kind": "reveal"
+  },
+  {
+   "say": "How old were you when you started investing?",
+   "caption": "How old were YOU when you started investing?",
+   "kind": "question"
+  },
+  {
+   "say": "Follow MoneyScope for more money math you can see.",
+   "caption": "Follow MONEYSCOPE for more money math"
+  }
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "type": "big_number",
+   "count_to": 878,
+   "prefix": "$",
+   "suffix": "K",
+   "decimals": 0,
+   "label": "EXAMPLE: 7% A YEAR · NOT GUARANTEED",
+   "sub": "the real cost of starting a Roth IRA at 35, not 25",
+   "color": "red",
+   "tag": "2027 limit $7,500/yr to 65: IRS IR-2026-136 · EXAMPLE 7% compounded monthly, NOT GUARANTEED · our math",
+   "static": true
+  },
+  {
+   "at": 1,
+   "type": "statement",
+   "lines": [
+    "WHY IS",
+    "CATCHING UP",
+    "LATER",
+    "A LIE?"
+   ],
+   "color": "gold"
+  },
+  {
+   "at": 2,
+   "type": "ladder",
+   "title": "EXAMPLE 7%: ROTH IRA MAXED OUT TO AGE 65",
+   "rows": [
+    {
+     "reveal_at": 2,
+     "label": "START AT 25",
+     "detail": "$300,000 IN → $1,640,508",
+     "value": 1640508,
+     "value_text": "$1.64M",
+     "color": "green"
+    },
+    {
+     "reveal_at": 2,
+     "reveal_frac": 0.08,
+     "label": "START AT 35",
+     "detail": "$225,000 IN → $762,482",
+     "value": 762482,
+     "value_text": "$762K",
+     "color": "gold"
+    },
+    {
+     "reveal_at": 3,
+     "reveal_frac": 0.3,
+     "label": "COST OF WAITING",
+     "detail": "LESS AT 65 · START AT 35 INSTEAD OF 25",
+     "value": 878027,
+     "value_text": "$878K",
+     "color": "red"
+    }
+   ],
+   "tag": "$7,500/yr ($625/mo), 2027 limit held flat: IRS IR-2026-136 · EXAMPLE rate, NOT GUARANTEED · our math"
+  },
+  {
+   "at": 4,
+   "type": "big_number",
+   "count_to": 75000,
+   "prefix": "$",
+   "suffix": "",
+   "decimals": 0,
+   "label": "THE LATE STARTER PUT IN ONLY",
+   "sub": "less: 10 years × the $7,500 limit",
+   "color": "gold",
+   "tag": "$225,000 in from 35 vs $300,000 in from 25 · 2027 IRA limit held flat: IRS IR-2026-136 · our math"
+  },
+  {
+   "at": 5,
+   "type": "compare",
+   "left": {
+    "label": "LESS PUT IN",
+    "value": "$75,000",
+    "color": "gold"
+   },
+   "right": {
+    "label": "LESS AT 65",
+    "value": "$878,027",
+    "color": "red"
+   },
+   "tag": "10 years × $7,500 (2027 limit, IRS IR-2026-136), grown to 65 · EXAMPLE 7%, NOT GUARANTEED · our math"
+  },
+  {
+   "at": 6,
+   "type": "big_number",
+   "count_to": 1345,
+   "prefix": "$",
+   "suffix": "/MO",
+   "decimals": 0,
+   "label": "TO CATCH UP FROM 35 · EXAMPLE 7% A YEAR",
+   "sub": "about $16,137 a year · the IRA limit is $7,500",
+   "color": "red",
+   "tag": "To match $1,640,508 at 65 · EXAMPLE rate, NOT GUARANTEED · 2027 IRA limit: IRS IR-2026-136 · our math"
+  },
+  {
+   "at": 7,
+   "type": "compare",
+   "left": {
+    "label": "IRA LIMIT / YEAR",
+    "value": "$7,500",
+    "color": "gold"
+   },
+   "right": {
+    "label": "NEEDED / YEAR",
+    "value": "$16,137",
+    "color": "red"
+   },
+   "tag": "2027 IRA limit: IRS IR-2026-136 (age 50+: $1,100 more) · needed: EXAMPLE 7%, NOT GUARANTEED · our math"
+  },
+  {
+   "at": 8,
+   "type": "title",
+   "badge": "2027 ROTH IRA INCOME LIMITS",
+   "lines": [
+    "PHASE-OUT STARTS:",
+    "$158,000 SINGLE",
+    "$250,000 JOINT"
+   ],
+   "color": "gold",
+   "tag": "2027: $158,000–$173,000 single/head of household · $250,000–$260,000 married filing jointly · IRS IR-2026-136"
+  },
+  {
+   "at": 9,
+   "type": "ladder",
+   "title": "EXAMPLE: COST OF STARTING AT 35, NOT 25",
+   "rows": [
+    {
+     "reveal_at": 9,
+     "label": "5% A YEAR",
+     "detail": "START AT 25: $953,763 · AT 35: $520,162",
+     "value": 433601,
+     "value_text": "$434K",
+     "color": "red"
+    },
+    {
+     "reveal_at": 9,
+     "reveal_frac": 0.8,
+     "label": "7% A YEAR",
+     "detail": "START AT 25: $1,640,508 · AT 35: $762,482",
+     "value": 878027,
+     "value_text": "$878K",
+     "color": "red"
+    },
+    {
+     "reveal_at": 10,
+     "label": "9% A YEAR",
+     "detail": "START AT 25: $2,925,825 · AT 35: $1,144,215",
+     "value": 1781610,
+     "value_text": "$1.78M",
+     "color": "red"
+    }
+   ],
+   "tag": "2027 limit held flat: IRS IR-2026-136 · EXAMPLE rates, NOT GUARANTEED · no fees, taxes, inflation · our math"
+  },
+  {
+   "at": 11,
+   "type": "statement",
+   "lines": [
+    "HOW OLD",
+    "WERE YOU WHEN",
+    "YOU STARTED",
+    "INVESTING?"
+   ],
+   "color": "white"
+  },
+  {
+   "at": 12,
+   "type": "end_card",
+   "lines": [
+    "FOLLOW",
+    "MONEYSCOPE"
+   ],
+   "sub": "How old were YOU when you started investing?",
+   "tag": "Not financial advice."
+  }
+ ],
+ "youtube_title": "\"I'll Catch Up Later\" Is a Lie: Roth IRA at 25 vs 35 (Example: $878K)",
+ "thumbnail_kicker": "ROTH IRA: REAL COST OF WAITING 10 YEARS",
+ "thumbnail_footer": "$7,500/yr to 65 · EXAMPLE 7% · NOT GUARANTEED",
+ "pinned_comment": "How old were YOU when you started investing, and what finally got you started?"
+}
