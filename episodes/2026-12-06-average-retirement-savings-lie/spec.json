@@ -1,0 +1,575 @@
+{
+ "slug": "2026-12-06-average-retirement-savings-lie",
+ "series": "One-off",
+ "topic": "\"Average\" retirement savings is a lie: SCF 2025 mean $451.1K vs median $106.0K among families with retirement accounts; 45.1% have none; age means; where you rank; $300/mo example",
+ "post_at_et": "2026-12-06T16:00:00-05:00",
+ "sentences": [
+  {
+   "say": "Four hundred fifty-one thousand one hundred dollars: that's the average for families with a retirement account, and it's misleading.",
+   "caption": "$451,100: the AVERAGE for families with a retirement account. And it's misleading",
+   "kind": "hook"
+  },
+  {
+   "say": "The typical family with an account has one hundred six thousand: under a quarter of that.",
+   "caption": "The TYPICAL family with an account has $106,000: under a quarter of that",
+   "kind": "reveal"
+  },
+  {
+   "say": "Where do you rank among American families?",
+   "caption": "Where do YOU rank among American families?",
+   "kind": "question"
+  },
+  {
+   "say": "About forty-five percent have no retirement account at all: no four oh one k type plan or IRA.",
+   "caption": "About 45% of families have NO retirement account at all: no 401(k)-type plan or IRA",
+   "kind": "reveal"
+  },
+  {
+   "say": "That's the Federal Reserve's twenty twenty-five Survey of Consumer Finances, released October twenty twenty-six.",
+   "caption": "Source: the Federal Reserve's 2025 Survey of Consumer Finances, released Oct 2026"
+  },
+  {
+   "say": "Account holders under thirty-five average forty-eight thousand four hundred, rising to six hundred seventy thousand two hundred at fifty-five to sixty-four.",
+   "caption": "Account holders under 35 AVERAGE $48.4K, rising to $670.2K at ages 55–64"
+  },
+  {
+   "say": "Those are averages too, pulled up by the biggest accounts.",
+   "caption": "Those are AVERAGES too, pulled up by the biggest accounts"
+  },
+  {
+   "say": "Ranked by account balance, no account means the bottom forty-five percent; any account, the top fifty-five; one hundred six thousand or more beats more than seven in ten families.",
+   "caption": "Ranked by balance: no account, bottom 45%. Any account, top 55%. $106,000+ beats more than 7 in 10 families",
+   "kind": "reveal"
+  },
+  {
+   "say": "As an example, three hundred dollars a month reaches one hundred six thousand in about eighteen years at five percent, sixteen at seven, fourteen and a half at nine: not guaranteed.",
+   "caption": "EXAMPLE: $300 a month reaches $106,000 in about 18 years at 5%, 16 years at 7%, 14½ years at 9%. NOT guaranteed",
+   "kind": "reveal"
+  },
+  {
+   "say": "Which group are you in: no account, under one hundred six thousand, or over?",
+   "caption": "Which group are YOU in: no account, under $106K, or over?",
+   "kind": "question"
+  },
+  {
+   "say": "Follow MoneyScope for more money math you can see.",
+   "caption": "Follow MONEYSCOPE for more money math"
+  }
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "type": "big_number",
+   "count_to": 451100,
+   "prefix": "$",
+   "suffix": "",
+   "decimals": 0,
+   "label": "AVERAGE · FAMILIES WITH AN ACCOUNT · 2025",
+   "sub": "TYPICAL: $106,000",
+   "color": "red",
+   "tag": "Federal Reserve SCF 2025 (Oct 2026) · Table 3 · families with retirement accounts · 2025 dollars",
+   "static": true
+  },
+  {
+   "at": 1,
+   "type": "compare",
+   "left": {
+    "label": "AVERAGE (MEAN)",
+    "value": "$451,100",
+    "color": "red"
+   },
+   "right": {
+    "label": "TYPICAL (MEDIAN)",
+    "value": "$106,000",
+    "color": "gold"
+   },
+   "tag": "Families with retirement accounts · average is 4.26× the typical · Federal Reserve SCF 2025 (Oct 2026) · Table 3"
+  },
+  {
+   "at": 2,
+   "type": "statement",
+   "lines": [
+    "WHERE DO",
+    "YOU RANK?"
+   ],
+   "color": "gold"
+  },
+  {
+   "at": 3,
+   "type": "big_number",
+   "count_to": 45.1,
+   "prefix": "",
+   "suffix": "%",
+   "decimals": 1,
+   "label": "FAMILIES WITH NO RETIREMENT ACCOUNT · 2025",
+   "sub": "no 401(k)-type plan · no IRA",
+   "color": "red",
+   "tag": "100% − 54.9% of families with a retirement account = 45.1% · Federal Reserve SCF 2025 (Oct 2026) · Table 3 · our math"
+  },
+  {
+   "at": 4,
+   "type": "title",
+   "badge": "FEDERAL RESERVE · RELEASED OCT 2026",
+   "lines": [
+    "SURVEY OF",
+    "CONSUMER",
+    "FINANCES",
+    "2025 DATA"
+   ],
+   "color": "gold",
+   "tag": "Federal Reserve Board report, October 2026 · Survey of Consumer Finances (SCF) · federalreserve.gov"
+  },
+  {
+   "at": 5,
+   "type": "ladder",
+   "title": "AVERAGE BY AGE · THOSE WITH AN ACCOUNT",
+   "rows": [
+    {
+     "reveal_at": 5,
+     "reveal_frac": 0.12,
+     "label": "UNDER 35",
+     "detail": "AVERAGE, NOT TYPICAL",
+     "value": 48.4,
+     "value_text": "$48.4K",
+     "color": "gold"
+    },
+    {
+     "reveal_at": 5,
+     "reveal_frac": 0.44,
+     "label": "AGE 35–44",
+     "detail": "AVERAGE, NOT TYPICAL",
+     "value": 182.4,
+     "value_text": "$182.4K",
+     "color": "gold"
+    },
+    {
+     "reveal_at": 5,
+     "reveal_frac": 0.5,
+     "label": "AGE 45–54",
+     "detail": "AVERAGE, NOT TYPICAL",
+     "value": 415.8,
+     "value_text": "$415.8K",
+     "color": "gold"
+    },
+    {
+     "reveal_at": 5,
+     "reveal_frac": 0.55,
+     "label": "AGE 55–64",
+     "detail": "AVERAGE, NOT TYPICAL",
+     "value": 670.2,
+     "value_text": "$670.2K",
+     "color": "gold"
+    }
+   ],
+   "tag": "Mean, those with an IRA or 401(k)-type (defined contribution) plan · Federal Reserve SCF 2025 (Oct 2026) · Box 2, Table A"
+  },
+  {
+   "at": 7,
+   "type": "ladder",
+   "title": "WHERE DO YOU RANK? · BY ACCOUNT BALANCE",
+   "rows": [
+    {
+     "reveal_at": 7,
+     "reveal_frac": 0.14,
+     "label": "NO ACCOUNT",
+     "detail": "45.1% OF FAMILIES · NO 401(K)-TYPE PLAN OR IRA",
+     "value": 45.1,
+     "value_text": "BOTTOM ~45%",
+     "color": "red"
+    },
+    {
+     "reveal_at": 7,
+     "reveal_frac": 0.45,
+     "label": "ANY ACCOUNT",
+     "detail": "54.9% OF FAMILIES HAVE ONE",
+     "value": 54.9,
+     "value_text": "TOP ~55%",
+     "color": "gold"
+    },
+    {
+     "reveal_at": 7,
+     "reveal_frac": 0.67,
+     "label": "$106,000 OR MORE",
+     "detail": "HOUSEHOLD TOTAL · AHEAD OF MORE THAN 7 IN 10",
+     "value": 27.45,
+     "value_text": "TOP ~27%",
+     "color": "green"
+    }
+   ],
+   "tag": "Share of families by retirement-account balance · 401(k)-type plans + IRAs only, pensions not counted · Federal Reserve SCF 2025 (Oct 2026) · Table 3 · our math"
+  },
+  {
+   "at": 8,
+   "type": "ladder",
+   "title": "EXAMPLE · NOT GUARANTEED · $300 A MONTH",
+   "rows": [
+    {
+     "reveal_at": 8,
+     "reveal_frac": 0.12,
+     "label": "5% A YEAR",
+     "detail": "REACHES $106,000 IN 18 YR 2 MO",
+     "value": 218,
+     "value_text": "~18 YRS",
+     "color": "green"
+    },
+    {
+     "reveal_at": 8,
+     "reveal_frac": 0.64,
+     "label": "7% A YEAR",
+     "detail": "REACHES $106,000 IN 16 YR 1 MO",
+     "value": 193,
+     "value_text": "~16 YRS",
+     "color": "green"
+    },
+    {
+     "reveal_at": 8,
+     "reveal_frac": 0.75,
+     "label": "9% A YEAR",
+     "detail": "REACHES $106,000 IN 14 YR 6 MO",
+     "value": 174,
+     "value_text": "14½ YRS",
+     "color": "green"
+    }
+   ],
+   "tag": "EXAMPLE rates, NOT GUARANTEED · $300 at the end of each month, compounded monthly · no fees, taxes or inflation · our math"
+  },
+  {
+   "at": 9,
+   "type": "statement",
+   "lines": [
+    "WHICH GROUP?",
+    "NO ACCOUNT",
+    "UNDER $106K",
+    "OR OVER"
+   ],
+   "color": "white"
+  },
+  {
+   "at": 10,
+   "type": "end_card",
+   "lines": [
+    "FOLLOW",
+    "MONEYSCOPE"
+   ],
+   "sub": "Which group are YOU in?",
+   "tag": "Not financial advice."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Share of families holding retirement accounts, 2025 (Table 3)",
+   "value": "54.9 percent",
+   "source": "Federal Reserve Board report, October 2026, Changes in U.S. Family Finances from 2022 to 2025: Evidence from the Survey of Consumer Finances, Table 3",
+   "url": "https://www.federalreserve.gov/publications/files/scf26.pdf"
+  },
+  {
+   "claim": "Conditional median value of retirement accounts, 2025, thousands of 2025 dollars (Table 3)",
+   "value": "106.0",
+   "source": "Federal Reserve Board report, October 2026, Changes in U.S. Family Finances from 2022 to 2025: Evidence from the Survey of Consumer Finances, Table 3",
+   "url": "https://www.federalreserve.gov/publications/files/scf26.pdf"
+  },
+  {
+   "claim": "Conditional mean value of retirement accounts, 2025, thousands of 2025 dollars (Table 3)",
+   "value": "451.1",
+   "source": "Federal Reserve Board report, October 2026, Changes in U.S. Family Finances from 2022 to 2025: Evidence from the Survey of Consumer Finances, Table 3",
+   "url": "https://www.federalreserve.gov/publications/files/scf26.pdf"
+  },
+  {
+   "claim": "Mean retirement savings among those with an IRA or DC plan, age under 35, 2025 (Box 2, Table A)",
+   "value": "48.4",
+   "source": "Federal Reserve Board report, October 2026, Changes in U.S. Family Finances from 2022 to 2025: Evidence from the Survey of Consumer Finances, Box 2, Table A",
+   "url": "https://www.federalreserve.gov/publications/files/scf26.pdf"
+  },
+  {
+   "claim": "Same, age 35-44",
+   "value": "182.4",
+   "source": "Federal Reserve Board report, October 2026, Changes in U.S. Family Finances from 2022 to 2025: Evidence from the Survey of Consumer Finances, Box 2, Table A",
+   "url": "https://www.federalreserve.gov/publications/files/scf26.pdf"
+  },
+  {
+   "claim": "Same, age 45-54",
+   "value": "415.8",
+   "source": "Federal Reserve Board report, October 2026, Changes in U.S. Family Finances from 2022 to 2025: Evidence from the Survey of Consumer Finances, Box 2, Table A",
+   "url": "https://www.federalreserve.gov/publications/files/scf26.pdf"
+  },
+  {
+   "claim": "Same, age 55-64",
+   "value": "670.2",
+   "source": "Federal Reserve Board report, October 2026, Changes in U.S. Family Finances from 2022 to 2025: Evidence from the Survey of Consumer Finances, Box 2, Table A",
+   "url": "https://www.federalreserve.gov/publications/files/scf26.pdf"
+  },
+  {
+   "claim": "Press release date",
+   "value": "October 9, 2026",
+   "source": "Federal Reserve press release, October 9, 2026",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261009a.htm"
+  }
+ ],
+ "math": {
+  "script": "pipeline/moneymath.py",
+  "function": "months_to_target",
+  "monthly": 300,
+  "rates": [
+   5,
+   7,
+   9
+  ],
+  "target": 106000
+ },
+ "thumbnail": {
+  "kicker": "\"AVERAGE\" RETIREMENT SAVINGS IS A LIE",
+  "left": {
+   "value": "$451,100",
+   "label": "AVERAGE",
+   "color": "red",
+   "bar": 451100
+  },
+  "right": {
+   "value": "$106,000",
+   "label": "TYPICAL",
+   "color": "gold",
+   "bar": 106000
+  },
+  "footer": "FAMILIES WITH AN ACCOUNT · FED SCF 2025"
+ },
+ "checks": [
+  {
+   "expr": "round(451.1 * 1000)",
+   "expect": 451100,
+   "why": "mean in dollars"
+  },
+  {
+   "expr": "round(106.0 * 1000)",
+   "expect": 106000,
+   "why": "median in dollars"
+  },
+  {
+   "expr": "round(48.4 * 1000)",
+   "expect": 48400,
+   "why": "under 35 mean"
+  },
+  {
+   "expr": "round(670.2 * 1000)",
+   "expect": 670200,
+   "why": "55-64 mean"
+  },
+  {
+   "expr": "round(451.1 / 106.0, 2)",
+   "expect": 4.26,
+   "why": "mean / median"
+  },
+  {
+   "expr": "round(106.0 / 451.1 * 100, 1)",
+   "expect": 23.5,
+   "why": "median is under a quarter of mean"
+  },
+  {
+   "expr": "round(100 - 54.9, 1)",
+   "expect": 45.1,
+   "why": "no account"
+  },
+  {
+   "expr": "round(100 - 54.9)",
+   "expect": 45,
+   "why": "about 45%"
+  },
+  {
+   "expr": "round(54.9)",
+   "expect": 55,
+   "why": "about 55%"
+  },
+  {
+   "expr": "54.9 / 2",
+   "expect": 27.45,
+   "why": "share above median holder"
+  },
+  {
+   "expr": "round(54.9 / 2)",
+   "expect": 27,
+   "why": "about 27%"
+  },
+  {
+   "expr": "round(100 - 54.9 / 2, 2)",
+   "expect": 72.55,
+   "why": "more than 7 in 10"
+  },
+  {
+   "expr": "months_to_target(300, 5, 106000)",
+   "expect": 218,
+   "why": "months at 5%"
+  },
+  {
+   "expr": "months_to_target(300, 7, 106000)",
+   "expect": 193,
+   "why": "months at 7%"
+  },
+  {
+   "expr": "months_to_target(300, 9, 106000)",
+   "expect": 174,
+   "why": "months at 9%"
+  },
+  {
+   "expr": "218 // 12",
+   "expect": 18,
+   "why": "years at 5%"
+  },
+  {
+   "expr": "218 % 12",
+   "expect": 2,
+   "why": "months rem at 5%"
+  },
+  {
+   "expr": "193 // 12",
+   "expect": 16,
+   "why": "years at 7%"
+  },
+  {
+   "expr": "193 % 12",
+   "expect": 1,
+   "why": "months rem 7%"
+  },
+  {
+   "expr": "174 // 12",
+   "expect": 14,
+   "why": "years at 9%"
+  },
+  {
+   "expr": "174 % 12",
+   "expect": 6,
+   "why": "months rem 9% (14 and a half)"
+  },
+  {
+   "expr": "round(182.4 * 1000)",
+   "expect": 182400,
+   "why": "35-44 mean"
+  },
+  {
+   "expr": "round(415.8 * 1000)",
+   "expect": 415800,
+   "why": "45-54 mean"
+  }
+ ],
+ "allowed_numbers": [
+  {
+   "n": 401,
+   "why": "401(k) plan name"
+  },
+  {
+   "n": 300,
+   "why": "example monthly deposit"
+  },
+  {
+   "n": 5,
+   "why": "example rate %"
+  },
+  {
+   "n": 7,
+   "why": "example rate % / 7 in 10"
+  },
+  {
+   "n": 9,
+   "why": "example rate %"
+  },
+  {
+   "n": 10,
+   "why": "7 in 10"
+  },
+  {
+   "n": 100,
+   "why": "100%"
+  },
+  {
+   "n": 3,
+   "why": "Table 3"
+  },
+  {
+   "n": 2,
+   "why": "Box 2"
+  },
+  {
+   "n": 2025,
+   "why": "survey year"
+  },
+  {
+   "n": 2026,
+   "why": "release year"
+  },
+  {
+   "n": 35,
+   "why": "age band"
+  },
+  {
+   "n": 44,
+   "why": "age band"
+  },
+  {
+   "n": 45,
+   "why": "age band"
+  },
+  {
+   "n": 54,
+   "why": "age band"
+  },
+  {
+   "n": 55,
+   "why": "age band"
+  },
+  {
+   "n": 64,
+   "why": "age band"
+  },
+  {
+   "n": 12,
+   "why": "months per year"
+  },
+  {
+   "n": 1000,
+   "why": "thousands (K)"
+  },
+  {
+   "n": 4,
+   "why": "more than 4 times"
+  },
+  {
+   "n": 9,
+   "why": "October 9 release"
+  },
+  {
+   "n": 26,
+   "why": "in source URL scf26.pdf"
+  },
+  {
+   "n": 20261009,
+   "why": "in press-release URL"
+  }
+ ],
+ "metadata": {
+  "using_vidiq": "Using vidIQ: credits are out until the free plan resets later this month, so no paid lookups ran. Learnings from Metricool analytics instead: the YouTube breakout 'Average American Income Is a Lie' and TikTok's best 'I'll Catch Up Later Is a Lie' show 'X is a lie / where do you rank' myth framing wins on this channel. Web: the Fed's new Survey of Consumer Finances is fresh primary data. So: the same frame on retirement savings, average vs typical on frame 1.",
+  "youtube_title": "$451,100 Average Retirement Savings Is Misleading (Where Do You Rank?)",
+  "youtube_tags": [
+   "average retirement savings",
+   "retirement savings by age",
+   "401k balance",
+   "average 401k",
+   "median retirement savings",
+   "survey of consumer finances",
+   "federal reserve",
+   "where do you rank",
+   "retirement",
+   "personal finance",
+   "money math",
+   "shorts"
+  ],
+  "hashtags": [
+   "#RetirementSavings",
+   "#401k",
+   "#PersonalFinance",
+   "#Investing",
+   "#MoneyMath",
+   "#Shorts"
+  ],
+  "description": "The \"average\" retirement savings number is real, but it's misleading. Here is what the Federal Reserve's newest Survey of Consumer Finances (2025 data, released October 2026) actually shows:\n\n• Families WITH a retirement account (401(k)-type plans and IRAs): AVERAGE $451,100, but the TYPICAL (median) family has $106,000, under a quarter of the average (the average is 4.26× the median)\n• About 45% of families (45.1%) have no retirement account at all; 54.9% have one\n• Average by age (of the family's head) among families with an account: under 35 $48,400; 35–44 $182,400; 45–54 $415,800; 55–64 $670,200. These are averages too, pulled up by the biggest accounts (this Fed report gives only averages by age for retirement accounts)\n• Ranked by retirement-account balance: no account = bottom ~45%; any account = top ~55%; $106,000 or more = top ~27%, ahead of more than 7 in 10 families\n• EXAMPLE, not guaranteed: $300 a month reaches $106,000 in about 18 years at 5% (18 yr 2 mo), 16 years at 7% (16 yr 1 mo), 14½ years at 9% (14 yr 6 mo)\n\nHow the math works: 100% − 54.9% = 45.1% with no account. Half of the 54.9% with an account sit above the $106,000 median, so 54.9 ÷ 2 = 27.45% of all families have more than that; everyone else (about 72.55%) has less. The rank counts only retirement accounts (401(k)-type plans and IRAs), not pensions, home equity or other savings, and the Fed's unit is the family, so compare your household total. The $300 example assumes a deposit at the end of every month and monthly compounding, with no fees, taxes or inflation. The 5%, 7% and 9% rates are examples only: real returns vary, can be negative, and nothing is guaranteed. Investments can lose value. Figures are in 2025 dollars.\n\n#RetirementSavings #401k #PersonalFinance #Investing #MoneyMath #Shorts\n\nSources:\nFederal Reserve Board, \"Changes in U.S. Family Finances from 2022 to 2025: Evidence from the Survey of Consumer Finances,\" Federal Reserve Board report, October 2026: Table 3 (retirement accounts held by 54.9% of families; median $106.0K, mean $451.1K) and Box 2, Table A (means by age). https://www.federalreserve.gov/publications/files/scf26.pdf\nFederal Reserve press release, October 9, 2026: https://www.federalreserve.gov/newsevents/pressreleases/other20261009a.htm\nMoneyScope calculation (shares and the monthly-deposit example).\n\nNot financial advice.",
+  "tiktok_caption": "$451,100 is the \"average\" retirement savings for families with an account. The TYPICAL family with one has $106,000, under a quarter of that.\n\nAbout 45% of families have no retirement account at all. $106K or more in retirement accounts puts your household ahead of more than 7 in 10 families.\n\nWhere do YOU rank?\n\n▶ More money math on YouTube: search \"MoneyScope\" 💸\n\n#moneytok #personalfinance #moneyscope #retirement #401k #investing\n\nSource: Federal Reserve, Survey of Consumer Finances 2025 (released Oct 2026), Table 3 and Box 2. Rank by retirement-account balance only, our math. Example rates in the video are not guaranteed.\n\nNot financial advice.",
+  "pinned_comment": "Which group are you in: no retirement account, under $106K, or over $106K?"
+ }
+}
