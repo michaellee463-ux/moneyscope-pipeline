@@ -1,12 +1,30 @@
-"""1280x720 thumbnail from spec.json["thumbnail"].
+"""Thumbnail from spec.json["thumbnail"].
 
-spec["thumbnail"] = {
-  "kicker": "THE REAL COST OF BLACK FRIDAY",      # small gold badge
-  "left":  {"value": "$1,000", "label": "YOU BUY",  "color": "green", "bar": 1000},
-  "right": {"value": "$1,441", "label": "YOU PAY",  "color": "red",   "bar": 1441},
-  "footer": "22.36% APR · $35/month"
-}
-Usage: python thumbnail.py <episode_dir>  ->  <episode_dir>/thumbnail.jpg
+Shorts (the default) get a VERTICAL 1080x1920 (9:16) cover. That is the shape YouTube asks for on Shorts
+and the shape of a TikTok cover; a 16:9 picture on a Short gets cropped or ignored. Long-form
+(spec "format": "long") keeps the 1280x720 (16:9) thumbnail.
+On the vertical cover everything that matters stays between y 240 and 1680: some grids crop a cover to
+3:4, and feeds put the title and buttons over the bottom.
+
+Three layouts, chosen by what the spec gives:
+
+  poster: a big headline over a picture (3D episodes)
+    {"image": "build/thumb_plate.png",     # optional still, drawn by render3d.py --thumb from plates.THUMB
+     "kicker": "FEDERAL RESERVE DATA",     # small gold badge
+     "lines": [["HOW DO", "white"], ["MILLIONAIRES", "gold"], ["MAKE THEIR", "white"], ["MONEY?", "green", 230]],
+     "text_bottom": 930}                   # optional: the headline block ends above this y (where the picture's subject starts)
+    each line is [text, color, optional largest font size]
+
+  two numbers
+    {"kicker": "THE REAL COST OF BLACK FRIDAY",
+     "left":  {"value": "$1,000", "label": "YOU BUY",  "color": "green", "bar": 1000},
+     "right": {"value": "$1,441", "label": "YOU PAY",  "color": "red",   "bar": 1441},
+     "footer": "22.36% APR · $35/month"}
+
+  bar chart
+    {"kicker": "...", "headline": "ONLY 10%: BUSINESS", "bars": [[label, value, value_text, color], ...], "footer": "..."}
+
+Usage: python thumbnail.py <episode_dir> [--out file.jpg]  ->  <episode_dir>/thumbnail.jpg
 """
 import json
 import sys
@@ -18,6 +36,8 @@ ROOT = Path(__file__).resolve().parent.parent
 FONT = str(ROOT / "assets" / "fonts" / "ArchivoBlack-Regular.ttf")
 C = {"bg": "#0A1630", "bg2": "#10214A", "grid": "#16295A", "green": "#2BD67B",
      "gold": "#F5B700", "red": "#FF4D4D", "white": "#FFFFFF", "dim": "#9FB0D0", "navy": "#0A1630"}
+VW, VH = 1080, 1920          # Shorts cover
+SAFE_TOP, SAFE_BOTTOM = 240, 1680
 
 
 def fit(draw, text, max_w, start):
@@ -35,6 +55,150 @@ def shade(hexc, k):
     return tuple(max(0, min(255, int(int(h[i:i + 2], 16) * k))) for i in (0, 2, 4))
 
 
+# ------------------------------------------------------------------ vertical cover (Shorts)
+def v_text(d, text, y, font, fill, stroke=8, cx=VW / 2):
+    """Draw `text` centred on cx with its visible top at y. Returns the y of its visible bottom."""
+    x0, top, x1, bot = d.textbbox((0, 0), text, font=font)
+    d.text((cx - (x0 + x1) / 2, y - top), text, font=font, fill=fill, stroke_width=stroke, stroke_fill=C["navy"])
+    return y + (bot - top)
+
+
+def v_grid(im, d):
+    for x in range(0, VW, 72):
+        d.line([(x, 0), (x, VH)], fill=C["grid"], width=2)
+    for y in range(0, VH, 72):
+        d.line([(0, y), (VW, y)], fill=C["grid"], width=2)
+    d.polygon([(0, 1240), (VW, 760), (VW, VH), (0, VH)], fill=C["bg2"])
+
+
+def v_kicker(d, text, y=SAFE_TOP + 14):
+    kf = fit(d, text, 900, 46)
+    x0, top, x1, bot = d.textbbox((0, 0), text, font=kf)
+    w, h = x1 - x0, 76
+    left = (VW - w) / 2 - 24
+    d.rectangle([left, y, left + w + 48, y + h], fill=C["gold"])
+    d.text((left + 24 - x0, y + (h - (bot - top)) / 2 - top), text, font=kf, fill=C["navy"])
+    return y + h
+
+
+def v_brand(d, y=1648):
+    v_text(d, "MONEYSCOPE", y, ImageFont.truetype(FONT, 38), C["gold"], stroke=5)
+
+
+def v_poster(ep, im, d, t):
+    img = ep / t["image"] if t.get("image") else None
+    if img and img.exists():
+        bg = Image.open(img).convert("RGB")
+        k = max(VW / bg.width, VH / bg.height)  # cover the frame, centred
+        bg = bg.resize((round(bg.width * k), round(bg.height * k)), Image.LANCZOS)
+        im.paste(bg, ((VW - bg.width) // 2, (VH - bg.height) // 2))
+        # darken the top a little so the headline reads on any picture
+        ramp = Image.new("L", (1, VH))
+        ramp.putdata([int(120 * max(0.0, 1 - y / 1000)) for y in range(VH)])
+        im.paste(Image.new("RGB", (VW, VH), C["navy"]), mask=ramp.resize((VW, VH)))
+    else:
+        if t.get("image"):
+            print(f"note: {t['image']} not found, using the plain background (run render3d.py --thumb first)")
+        v_grid(im, d)
+    y = SAFE_TOP + 14
+    if t.get("kicker"):
+        y = v_kicker(d, t["kicker"], y) + 30
+    room = t.get("text_bottom", 930) - y
+    sizes = []
+    for ln in t["lines"]:
+        cap = ln[2] if len(ln) > 2 else 250
+        sizes.append(fit(d, ln[0], 960, cap).size)
+    gap = 0.2
+
+    def block(scale):
+        fonts = [ImageFont.truetype(FONT, max(12, int(s * scale))) for s in sizes]
+        hs = [d.textbbox((0, 0), ln[0], font=f)[3] - d.textbbox((0, 0), ln[0], font=f)[1] for ln, f in zip(t["lines"], fonts)]
+        gaps = [int(f.size * gap) for f in fonts[1:]]
+        return fonts, hs, gaps, sum(hs) + sum(gaps)
+
+    scale = 1.0
+    fonts, hs, gaps, total = block(scale)
+    while total > room and scale > 0.3:
+        scale -= 0.02
+        fonts, hs, gaps, total = block(scale)
+    y += max(0, (room - total) // 2)
+    for i, (ln, f) in enumerate(zip(t["lines"], fonts)):
+        y = v_text(d, ln[0], y, f, C[ln[1] if len(ln) > 1 else "white"], stroke=max(6, f.size // 16))
+        if i < len(gaps):
+            y += gaps[i]
+    if t.get("footer"):
+        v_text(d, t["footer"], 1560, fit(d, t["footer"], 960, 34), C["dim"], stroke=4)
+    v_brand(d)
+
+
+def v_two(im, d, t):
+    v_grid(im, d)
+    y = v_kicker(d, t["kicker"]) if t.get("kicker") else SAFE_TOP
+    maxb = max(t["left"]["bar"], t["right"]["bar"])
+    tops = (y + 56, 990)
+    for side, top in ((t["left"], tops[0]), (t["right"], tops[1])):
+        col = C[side["color"]]
+        bot = v_text(d, side["value"], top, fit(d, side["value"], 940, 230), col)
+        bot = v_text(d, side["label"], bot + 34, fit(d, side["label"], 900, 58), C["white"], stroke=5)
+        w = max(40, int(900 * side["bar"] / maxb))
+        d.rectangle([90, bot + 34, 90 + w, bot + 34 + 78], fill=col)
+        d.polygon([(90, bot + 34), (90 + w, bot + 34), (90 + w + 18, bot + 20), (108, bot + 20)], fill=shade(col, 1.3))
+    d.polygon([(490, 880), (590, 880), (540, 950)], fill=C["white"])  # arrow from the first number down to the second
+    if t.get("footer"):
+        v_text(d, t["footer"], 1540, fit(d, t["footer"], 960, 36), C["dim"], stroke=4)
+    v_brand(d)
+
+
+def v_bars(im, d, t):
+    v_grid(im, d)
+    y = (v_kicker(d, t["kicker"]) if t.get("kicker") else SAFE_TOP) + 44
+    words = t["headline"].split()
+    lines = [" ".join(words[:2]), " ".join(words[2:])] if len(words) > 2 else [t["headline"]]
+    for j, ln in enumerate(lines):
+        y = v_text(d, ln, y, fit(d, ln, 960, 150), C["white"] if j == 0 else C["gold"]) + 30
+    rows = t["bars"]
+    left, right, base, top = 100, 980, 1440, max(y + 150, 800)
+    slot = (right - left) / len(rows)
+    bw, dx, dy = slot * 0.64, 22, 16
+    maxv = max(r[1] for r in rows)
+    later = []
+    for i, (lab, v, vt, c) in enumerate(rows):
+        c = c or "gold"
+        x = left + i * slot + (slot - bw) / 2
+        h = (base - top) * v / maxv
+        yy = base - h
+        d.polygon([(x, yy), (x + bw, yy), (x + bw + dx, yy - dy), (x + dx, yy - dy)], fill=shade(C[c], 1.35))
+        d.polygon([(x + bw, base), (x + bw + dx, base - dy), (x + bw + dx, yy - dy), (x + bw, yy)], fill=shade(C[c], 0.6))
+        d.rectangle([x, yy, x + bw, base], fill=C[c])
+        v_text(d, lab, base + 20, fit(d, lab, slot - 10, 38), C["white"], stroke=4, cx=x + bw / 2)
+        if vt:
+            later.append((x, yy, bw, vt, c))
+    for x, yy, bw, vt, c in later:
+        vf = fit(d, vt, slot - 8, 76)  # no wider than its own slot, so it never runs into the next bar
+        hh = d.textbbox((0, 0), vt, font=vf)
+        v_text(d, vt, yy - dy - 22 - (hh[3] - hh[1]), vf, C[c], stroke=6, cx=x + bw / 2 + dx / 2)
+    if t.get("footer"):
+        v_text(d, t["footer"], 1540, fit(d, t["footer"], 960, 34), C["dim"], stroke=4)
+    v_brand(d)
+
+
+def vertical(ep, t, out):
+    im = Image.new("RGB", (VW, VH), C["bg"])
+    d = ImageDraw.Draw(im)
+    if "lines" in t:
+        v_poster(ep, im, d, t)
+        kind = "poster"
+    elif "bars" in t:
+        v_bars(im, d, t)
+        kind = "bars"
+    else:
+        v_two(im, d, t)
+        kind = "two numbers"
+    im.save(out, quality=92)
+    print(f"{out.name} written (vertical 1080x1920, {kind})")
+
+
+# ------------------------------------------------------------------ 16:9 thumbnail (long-form)
 def draw_bars(im, d, t):
     W, H = im.size
     rows = t["bars"]
@@ -57,11 +221,9 @@ def draw_bars(im, d, t):
         if vt:
             later.append((x, y, bw, vt, c))
     for x, y, bw, vt, c in later:
-        if True:
-            vf = ImageFont.truetype(FONT, 56)
-            vw = d.textlength(vt, font=vf)
-            d.text((min(W - 30 - vw, max(x - 30, x + bw / 2 - vw / 2)), y - 86), vt, font=vf, fill=C[c], stroke_width=5, stroke_fill=C["navy"])
-    hf = ImageFont.truetype(FONT, 92)
+        vf = ImageFont.truetype(FONT, 56)
+        vw = d.textlength(vt, font=vf)
+        d.text((min(W - 30 - vw, max(x - 30, x + bw / 2 - vw / 2)), y - 86), vt, font=vf, fill=C[c], stroke_width=5, stroke_fill=C["navy"])
     words = t["headline"].split()
     lines = [" ".join(words[:2]), " ".join(words[2:])] if len(words) > 2 else [t["headline"]]
     for j, ln in enumerate(lines):
@@ -74,9 +236,7 @@ def draw_bars(im, d, t):
     d.text((W - 60 - bw_, 672), "MONEYSCOPE", font=bf, fill=C["gold"])
 
 
-def main(ep):
-    ep = Path(ep)
-    t = json.loads((ep / "spec.json").read_text())["thumbnail"]
+def landscape(t, out):
     W, H = 1280, 720
     im = Image.new("RGB", (W, H), C["bg"])
     d = ImageDraw.Draw(im)
@@ -94,8 +254,8 @@ def main(ep):
 
     if "bars" in t:  # 3D bar-chart thumbnail (rows: [label, value, value_text, color])
         draw_bars(im, d, t)
-        im.save(ep / "thumbnail.jpg", quality=92)
-        print("thumbnail.jpg written (bars)")
+        im.save(out, quality=92)
+        print(f"{out.name} written (16:9, bars)")
         return
     # two bars with big numbers
     base_y = 660
@@ -119,9 +279,21 @@ def main(ep):
     bf = ImageFont.truetype(FONT, 30)
     bw = d.textlength("MONEYSCOPE", font=bf)
     d.text((W - 60 - bw, 672), "MONEYSCOPE", font=bf, fill=C["gold"])
-    im.save(ep / "thumbnail.jpg", quality=92)
-    print("thumbnail.jpg written")
+    im.save(out, quality=92)
+    print(f"{out.name} written (16:9)")
+
+
+def main(ep, out=None):
+    ep = Path(ep)
+    spec = json.loads((ep / "spec.json").read_text())
+    t = spec["thumbnail"]
+    out = Path(out) if out else ep / "thumbnail.jpg"
+    if spec.get("format") == "long":
+        landscape(t, out)
+    else:
+        vertical(ep, t, out)
 
 
 if __name__ == "__main__":
-    main(sys.argv[1])
+    a = sys.argv[1:]
+    main(a[0], a[a.index("--out") + 1] if "--out" in a else None)
