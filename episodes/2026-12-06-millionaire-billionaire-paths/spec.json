@@ -1,0 +1,2005 @@
+{
+ "slug": "2026-12-06-millionaire-billionaire-paths",
+ "series": "One-off (myth-busting)",
+ "status": "TEST BUILD - not posted, not scheduled. Waiting for Michael's approval (Dec 6, 2026).",
+ "topic": "What most millionaire households have in common (Fed SCF 2025 microdata: home + retirement accounts vs business vs inheritance), then billionaires (Forbes 2026, UBS Dec 2026). Michael's topic: which path made the most millionaires, then billionaires.",
+ "renderer": "3d",
+ "sentences": [
+  {
+   "say": "America has twenty-nine million millionaire households, about one in five.",
+   "caption": "America has 29 million millionaire households, about 1 in 5",
+   "kind": "hook"
+  },
+  {
+   "say": "What do most of them have in common?",
+   "caption": "What do most of them have in common?",
+   "kind": "question"
+  },
+  {
+   "say": "Federal Reserve data shows two in three don't own a business at all, and for only one in ten is a business their biggest asset.",
+   "caption": "Federal Reserve data shows 2 in 3 don't own a business at all, and for only 1 in 10 is a business their biggest asset",
+   "kind": "normal"
+  },
+  {
+   "say": "About half received an inheritance or a large gift, and about half say they never did.",
+   "caption": "About half received an inheritance or a large gift, and about half say they never did",
+   "kind": "normal"
+  },
+  {
+   "say": "What most of them share is ordinary: a home and a retirement account.",
+   "caption": "What most of them share is ordinary: a home and a retirement account",
+   "kind": "reveal"
+  },
+  {
+   "say": "Ninety-six percent own their home, eighty-seven percent have retirement accounts, and for nearly six in ten, one of those two is their biggest asset.",
+   "caption": "96% own their home, 87% have retirement accounts, and for nearly 6 in 10, one of those two is their biggest asset",
+   "kind": "normal"
+  },
+  {
+   "say": "Nearly one in three has at least a million dollars in retirement accounts alone.",
+   "caption": "Nearly 1 in 3 has at least $1 million in retirement accounts alone",
+   "kind": "normal"
+  },
+  {
+   "say": "The catch is age: the typical millionaire household is headed by someone sixty-three years old.",
+   "caption": "The catch is age: the typical millionaire household is headed by someone 63 years old",
+   "kind": "normal"
+  },
+  {
+   "say": "Climb higher and the picture flips: above twenty-five million dollars, almost nine in ten own a stake in a private business.",
+   "caption": "Climb higher and the picture flips: above $25 million, almost 9 in 10 own a stake in a private business",
+   "kind": "reveal"
+  },
+  {
+   "say": "At the very top, Forbes counts about thirty-four hundred billionaires worldwide.",
+   "caption": "At the very top, Forbes counts about 3,400 billionaires worldwide",
+   "kind": "normal"
+  },
+  {
+   "say": "Two in three are self-made entrepreneurs and investors, and the rest are heirs.",
+   "caption": "2 in 3 are self-made entrepreneurs and investors, and the rest are heirs",
+   "kind": "normal"
+  },
+  {
+   "say": "So the pattern is ownership: most millionaire households hold ordinary assets, and the biggest fortunes are tied to owning businesses.",
+   "caption": "So the pattern is ownership: most millionaire households hold ordinary assets, and the biggest fortunes are tied to owning businesses",
+   "kind": "reveal"
+  },
+  {
+   "say": "Which one are you building?",
+   "caption": "Which one are YOU building?",
+   "kind": "question"
+  },
+  {
+   "say": "Follow MoneyScope for more money math.",
+   "caption": "Follow MoneyScope for more money math",
+   "kind": "normal"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "plate": "field",
+   "at": {
+    "start": "0"
+   },
+   "drift": 0.04,
+   "tag": "Source: Federal Reserve, 2025 Survey of Consumer Finances · MoneyScope analysis of the public data\nMillionaire household = net worth of $1 million or more, home equity included",
+   "overlays": [
+    {
+     "t": "dim",
+     "alpha": 0.5,
+     "fx": "fade",
+     "at": {
+      "in": "1-0.15"
+     }
+    },
+    {
+     "t": "text",
+     "text": "[29 MILLION]",
+     "size": 170,
+     "color": "white",
+     "fx": "settle",
+     "y": 322,
+     "maxw": 960
+    },
+    {
+     "t": "text",
+     "text": "MILLIONAIRE HOUSEHOLDS\nIN AMERICA",
+     "size": 60,
+     "color": "white",
+     "fx": "settle",
+     "y": 498
+    },
+    {
+     "t": "chip",
+     "text": "ABOUT 1 IN 5 HOUSEHOLDS",
+     "size": 52,
+     "color": "navy",
+     "fx": "pop",
+     "y": 668,
+     "at": {
+      "in": "0:about-0.06",
+      "out": "1-0.12"
+     },
+     "fill": "green"
+    },
+    {
+     "t": "text",
+     "text": "WHAT DO MOST OF THEM\nHAVE IN COMMON?",
+     "size": 60,
+     "color": "white",
+     "fx": "pop",
+     "y": 712,
+     "at": {
+      "in": "1-0.05"
+     }
+    },
+    {
+     "t": "chip",
+     "text": "A BUSINESS?",
+     "size": 58,
+     "color": "navy",
+     "fx": "pop",
+     "y": 872,
+     "at": {
+      "in": "1+0.14"
+     },
+     "fill": "white"
+    },
+    {
+     "t": "chip",
+     "text": "AN INHERITANCE?",
+     "size": 58,
+     "color": "navy",
+     "fx": "pop",
+     "y": 1000,
+     "at": {
+      "in": "1:most+0.1"
+     },
+     "fill": "white"
+    },
+    {
+     "t": "chip",
+     "text": "SOMETHING ELSE?",
+     "size": 58,
+     "color": "navy",
+     "fx": "pop",
+     "y": 1128,
+     "at": {
+      "in": "1:of+0.1"
+     },
+     "fill": "white"
+    }
+   ]
+  },
+  {
+   "id": "bizthree",
+   "plate": "lots_three",
+   "at": {
+    "start": "2-0.10"
+   },
+   "tag": "Source: Federal Reserve, 2025 Survey of Consumer Finances · MoneyScope analysis of the public data\nBusiness = any privately held business interest owned today. Public stocks are not counted.",
+   "overlays": [
+    {
+     "t": "text",
+     "text": "DO THESE HOUSEHOLDS\nOWN A BUSINESS?",
+     "size": 64,
+     "color": "white",
+     "fx": "rise",
+     "y": 318,
+     "at": {
+      "in": "2-0.05"
+     }
+    },
+    {
+     "t": "text",
+     "text": "[2 IN 3] DON'T",
+     "size": 116,
+     "color": "white",
+     "fx": "pop",
+     "y": 512,
+     "at": {
+      "in": "2:two-0.08"
+     }
+    },
+    {
+     "t": "cross",
+     "anchor": "pad_b",
+     "size": 120,
+     "fx": "pop",
+     "at": {
+      "in": "2:don't-0.03"
+     }
+    },
+    {
+     "t": "cross",
+     "anchor": "pad_c",
+     "size": 120,
+     "fx": "pop",
+     "at": {
+      "in": "2:don't+0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "NO BUSINESS",
+     "size": 33,
+     "color": "white",
+     "fx": "rise",
+     "at": {
+      "in": "2:own"
+     },
+     "anchor": "front_b",
+     "dy": 50
+    },
+    {
+     "t": "text",
+     "text": "NO BUSINESS",
+     "size": 33,
+     "color": "white",
+     "fx": "rise",
+     "at": {
+      "in": "2:own+0.1"
+     },
+     "anchor": "front_c",
+     "dy": 50
+    },
+    {
+     "t": "text",
+     "text": "OWNS ONE",
+     "size": 33,
+     "color": "green",
+     "fx": "rise",
+     "at": {
+      "in": "2:business+0.2"
+     },
+     "anchor": "front_a",
+     "dy": 50
+    }
+   ]
+  },
+  {
+   "id": "bizten",
+   "plate": "lots_ten",
+   "at": {
+    "start": "2:and-0.06"
+   },
+   "tag": "Source: Federal Reserve, 2025 Survey of Consumer Finances · MoneyScope analysis of the public data\nBiggest asset among seven groups: home, retirement, business, investments, other real estate, cash, other",
+   "overlays": [
+    {
+     "t": "text",
+     "text": "BUSINESS IS THEIR\nBIGGEST ASSET FOR",
+     "size": 62,
+     "color": "white",
+     "fx": "rise",
+     "y": 318,
+     "at": {
+      "in": "2:and"
+     }
+    },
+    {
+     "t": "text",
+     "text": "ONLY [1 IN 10]",
+     "size": 116,
+     "color": "white",
+     "fx": "pop",
+     "y": 512,
+     "at": {
+      "in": "2:only-0.05"
+     }
+    }
+   ]
+  },
+  {
+   "id": "inherit",
+   "plate": "gifts",
+   "at": {
+    "start": "3-0.08"
+   },
+   "tag": "Source: Federal Reserve, 2025 Survey of Consumer Finances · MoneyScope analysis of the public data\nInheritances, trusts and other large gifts ever received, as reported by the household",
+   "overlays": [
+    {
+     "t": "text",
+     "text": "[ABOUT HALF]",
+     "size": 122,
+     "color": "white",
+     "fx": "pop",
+     "y": 306,
+     "at": {
+      "in": "3:about-0.08"
+     }
+    },
+    {
+     "t": "text",
+     "text": "RECEIVED AN INHERITANCE\nOR A LARGE GIFT",
+     "size": 58,
+     "color": "white",
+     "fx": "rise",
+     "y": 466,
+     "at": {
+      "in": "3:received-0.05"
+     }
+    },
+    {
+     "t": "text",
+     "text": "RECEIVED ONE",
+     "size": 34,
+     "color": "gold",
+     "fx": "rise",
+     "at": {
+      "in": "3:inheritance"
+     },
+     "anchor": "back_mid",
+     "dy": -34
+    },
+    {
+     "t": "text",
+     "text": "ABOUT HALF SAY THEY NEVER DID",
+     "size": 38,
+     "color": "white",
+     "fx": "rise",
+     "at": {
+      "in": "3:about#2-0.05"
+     },
+     "anchor": "front_mid",
+     "dy": 54
+    }
+   ]
+  },
+  {
+   "id": "duo",
+   "plate": "duo",
+   "at": {
+    "start": "4-0.08"
+   },
+   "tag": "Source: Federal Reserve, 2025 Survey of Consumer Finances · MoneyScope analysis of the public data\nA snapshot of what millionaire households own today, not a history of how they got there",
+   "overlays": [
+    {
+     "t": "text",
+     "text": "WHAT MOST OF THEM SHARE",
+     "size": 62,
+     "color": "white",
+     "fx": "rise",
+     "y": 300,
+     "at": {
+      "in": "4"
+     }
+    },
+    {
+     "t": "text",
+     "text": "[IS ORDINARY]",
+     "size": 104,
+     "color": "white",
+     "fx": "pop",
+     "y": 408,
+     "at": {
+      "in": "4:is-0.08"
+     }
+    },
+    {
+     "t": "text",
+     "text": "A HOME",
+     "size": 40,
+     "color": "white",
+     "fx": "rise",
+     "at": {
+      "in": "4:home"
+     },
+     "anchor": "under_a",
+     "dy": 58
+    },
+    {
+     "t": "text",
+     "text": "A RETIREMENT\nACCOUNT",
+     "size": 40,
+     "color": "white",
+     "fx": "rise",
+     "at": {
+      "in": "4:retirement"
+     },
+     "anchor": "under_b",
+     "dy": 80
+    },
+    {
+     "t": "chip",
+     "text": "84% HAVE BOTH",
+     "size": 50,
+     "color": "navy",
+     "fx": "pop",
+     "at": {
+      "in": "4:retirement+0.5"
+     },
+     "anchor": "mid_over",
+     "dy": -36,
+     "fill": "green"
+    }
+   ]
+  },
+  {
+   "id": "rings",
+   "plate": "rings",
+   "at": {
+    "start": "5-0.12"
+   },
+   "tag": "Source: Federal Reserve, 2025 Survey of Consumer Finances · MoneyScope analysis of the public data",
+   "rows": [
+    {
+     "label": "OWN THEIR HOME",
+     "value": 96.05
+    },
+    {
+     "label": "HAVE RETIREMENT ACCOUNTS",
+     "value": 87.14
+    }
+   ],
+   "overlays": [
+    {
+     "t": "text",
+     "text": "AMONG MILLIONAIRE\nHOUSEHOLDS",
+     "size": 62,
+     "color": "white",
+     "fx": "rise",
+     "y": 312,
+     "at": {
+      "in": "5-0.08"
+     }
+    },
+    {
+     "t": "count",
+     "count_to": 96,
+     "decimals": 0,
+     "suffix": "%",
+     "size": 124,
+     "color": "gold",
+     "fx": "pop",
+     "dur": 1.0,
+     "at": {
+      "in": "5+0.02"
+     },
+     "anchor": "top_a",
+     "dy": -118,
+     "ease": "io"
+    },
+    {
+     "t": "text",
+     "text": "OWN THEIR\nHOME",
+     "size": 40,
+     "color": "white",
+     "fx": "rise",
+     "at": {
+      "in": "5:own"
+     },
+     "anchor": "bottom_a",
+     "dy": 86
+    },
+    {
+     "t": "count",
+     "count_to": 87,
+     "decimals": 0,
+     "suffix": "%",
+     "size": 124,
+     "color": "green",
+     "fx": "pop",
+     "dur": 1.0,
+     "at": {
+      "in": "5:eighty-seven+0.02"
+     },
+     "anchor": "top_b",
+     "dy": -118,
+     "ease": "io"
+    },
+    {
+     "t": "text",
+     "text": "HAVE RETIREMENT\nACCOUNTS",
+     "size": 40,
+     "color": "white",
+     "fx": "rise",
+     "at": {
+      "in": "5:have"
+     },
+     "anchor": "bottom_b",
+     "dy": 86
+    }
+   ]
+  },
+  {
+   "id": "assets",
+   "plate": "hbars",
+   "at": {
+    "start": "5:and-0.12"
+   },
+   "tag": "Source: Federal Reserve, 2025 Survey of Consumer Finances · MoneyScope analysis of the public data",
+   "overlays": [
+    {
+     "t": "text",
+     "text": "THEIR BIGGEST ASSET",
+     "size": 70,
+     "color": "white",
+     "fx": "rise",
+     "y": 292,
+     "at": {
+      "in": "5:and-0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "SHARE OF MILLIONAIRE HOUSEHOLDS",
+     "size": 30,
+     "color": "dim",
+     "fx": "rise",
+     "y": 362,
+     "at": {
+      "in": "5:and-0.05"
+     },
+     "font": "bold",
+     "stroke": 0
+    },
+    {
+     "t": "text",
+     "text": "[NEARLY 6 IN 10]",
+     "size": 92,
+     "color": "white",
+     "fx": "pop",
+     "y": 456,
+     "at": {
+      "in": "5:nearly-0.06"
+     }
+    },
+    {
+     "t": "text",
+     "text": "RETIREMENT ACCOUNTS",
+     "size": 31,
+     "color": "white",
+     "fx": "fade",
+     "at": {
+      "in": "5:and-0.05"
+     },
+     "anchor": "start_a",
+     "dy": -27,
+     "align": "left"
+    },
+    {
+     "t": "count",
+     "count_to": 29,
+     "decimals": 0,
+     "suffix": "%",
+     "size": 46,
+     "color": "green",
+     "fx": "pop",
+     "dur": 0.5,
+     "at": {
+      "in": "5:and+0.20"
+     },
+     "anchor": "end_a",
+     "dx": 22,
+     "dy": 6,
+     "align": "left"
+    },
+    {
+     "t": "text",
+     "text": "HOME",
+     "size": 31,
+     "color": "white",
+     "fx": "fade",
+     "at": {
+      "in": "5:and+0.02"
+     },
+     "anchor": "start_b",
+     "dy": -27,
+     "align": "left"
+    },
+    {
+     "t": "count",
+     "count_to": 29,
+     "decimals": 0,
+     "suffix": "%",
+     "size": 46,
+     "color": "green",
+     "fx": "pop",
+     "dur": 0.5,
+     "at": {
+      "in": "5:and+0.27"
+     },
+     "anchor": "end_b",
+     "dx": 22,
+     "dy": 6,
+     "align": "left"
+    },
+    {
+     "t": "text",
+     "text": "STOCKS, FUNDS, BONDS",
+     "size": 31,
+     "color": "white",
+     "fx": "fade",
+     "at": {
+      "in": "5:and+0.09"
+     },
+     "anchor": "start_c",
+     "dy": -27,
+     "align": "left"
+    },
+    {
+     "t": "count",
+     "count_to": 18,
+     "decimals": 0,
+     "suffix": "%",
+     "size": 46,
+     "color": "white",
+     "fx": "pop",
+     "dur": 0.5,
+     "at": {
+      "in": "5:and+0.34"
+     },
+     "anchor": "end_c",
+     "dx": 22,
+     "dy": 6,
+     "align": "left"
+    },
+    {
+     "t": "text",
+     "text": "A BUSINESS",
+     "size": 31,
+     "color": "white",
+     "fx": "fade",
+     "at": {
+      "in": "5:and+0.16"
+     },
+     "anchor": "start_d",
+     "dy": -27,
+     "align": "left"
+    },
+    {
+     "t": "count",
+     "count_to": 10,
+     "decimals": 0,
+     "suffix": "%",
+     "size": 46,
+     "color": "gold",
+     "fx": "pop",
+     "dur": 0.5,
+     "at": {
+      "in": "5:and+0.41"
+     },
+     "anchor": "end_d",
+     "dx": 22,
+     "dy": 6,
+     "align": "left"
+    },
+    {
+     "t": "text",
+     "text": "OTHER REAL ESTATE",
+     "size": 31,
+     "color": "white",
+     "fx": "fade",
+     "at": {
+      "in": "5:and+0.23"
+     },
+     "anchor": "start_e",
+     "dy": -27,
+     "align": "left"
+    },
+    {
+     "t": "count",
+     "count_to": 10,
+     "decimals": 0,
+     "suffix": "%",
+     "size": 46,
+     "color": "white",
+     "fx": "pop",
+     "dur": 0.5,
+     "at": {
+      "in": "5:and+0.48"
+     },
+     "anchor": "end_e",
+     "dx": 22,
+     "dy": 6,
+     "align": "left"
+    },
+    {
+     "t": "text",
+     "text": "CASH AND OTHER",
+     "size": 31,
+     "color": "white",
+     "fx": "fade",
+     "at": {
+      "in": "5:and+0.30"
+     },
+     "anchor": "start_f",
+     "dy": -27,
+     "align": "left"
+    },
+    {
+     "t": "count",
+     "count_to": 4,
+     "decimals": 0,
+     "suffix": "%",
+     "size": 46,
+     "color": "white",
+     "fx": "pop",
+     "dur": 0.5,
+     "at": {
+      "in": "5:and+0.55"
+     },
+     "anchor": "end_f",
+     "dx": 22,
+     "dy": 6,
+     "align": "left"
+    }
+   ],
+   "rows": [
+    {
+     "label": "RETIREMENT ACCOUNTS",
+     "value": 29.17,
+     "color": "green",
+     "flash": true
+    },
+    {
+     "label": "HOME",
+     "value": 28.73,
+     "color": "green",
+     "flash": true
+    },
+    {
+     "label": "STOCKS, FUNDS, BONDS",
+     "value": 18.14,
+     "color": "steel",
+     "flash": false
+    },
+    {
+     "label": "A BUSINESS",
+     "value": 10.18,
+     "color": "gold",
+     "flash": false
+    },
+    {
+     "label": "OTHER REAL ESTATE",
+     "value": 9.58,
+     "color": "steel",
+     "flash": false
+    },
+    {
+     "label": "CASH AND OTHER",
+     "value": 4.21,
+     "color": "steel",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "eggs",
+   "plate": "eggs",
+   "at": {
+    "start": "6-0.06"
+   },
+   "tag": "Source: Federal Reserve, 2025 Survey of Consumer Finances · MoneyScope analysis of the public data",
+   "overlays": [
+    {
+     "t": "text",
+     "text": "[NEARLY 1 IN 3]",
+     "size": 112,
+     "color": "white",
+     "fx": "pop",
+     "y": 312,
+     "at": {
+      "in": "6-0.02"
+     }
+    },
+    {
+     "t": "text",
+     "text": "HAS [$1 MILLION+]",
+     "size": 74,
+     "color": "white",
+     "fx": "rise",
+     "y": 442,
+     "at": {
+      "in": "6:has-0.06"
+     }
+    },
+    {
+     "t": "text",
+     "text": "IN RETIREMENT ACCOUNTS ALONE",
+     "size": 46,
+     "color": "white",
+     "fx": "rise",
+     "y": 530,
+     "at": {
+      "in": "6:in#2-0.06"
+     }
+    },
+    {
+     "t": "chip",
+     "text": "$1M+",
+     "size": 48,
+     "color": "navy",
+     "fx": "pop",
+     "at": {
+      "in": "6:million"
+     },
+     "anchor": "over_big",
+     "dy": -30,
+     "fill": "gold"
+    }
+   ]
+  },
+  {
+   "id": "age",
+   "plate": "agebars",
+   "at": {
+    "start": "7-0.06"
+   },
+   "overlays": [
+    {
+     "t": "text",
+     "text": "[THE CATCH: AGE]",
+     "size": 96,
+     "color": "white",
+     "fx": "pop",
+     "y": 300,
+     "at": {
+      "in": "7-0.02"
+     }
+    },
+    {
+     "t": "text",
+     "text": "SHARE OF EACH AGE GROUP\nWORTH $1 MILLION+",
+     "size": 40,
+     "color": "white",
+     "fx": "rise",
+     "y": 430,
+     "at": {
+      "in": "7:the#2-0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "TYPICAL AGE",
+     "size": 40,
+     "color": "white",
+     "fx": "rise",
+     "y": 596,
+     "at": {
+      "in": "7:typical"
+     },
+     "x": 262
+    },
+    {
+     "t": "text",
+     "text": "[63]",
+     "size": 150,
+     "color": "white",
+     "fx": "pop",
+     "y": 700,
+     "at": {
+      "in": "7:sixty-three-0.06"
+     },
+     "x": 262
+    },
+    {
+     "t": "text",
+     "text": "UNDER\n35",
+     "size": 27,
+     "color": "white",
+     "fx": "fade",
+     "at": {
+      "in": "7+0.1"
+     },
+     "anchor": "base_a",
+     "dy": 46
+    },
+    {
+     "t": "text",
+     "text": "2%",
+     "size": 40,
+     "color": "white",
+     "fx": "pop",
+     "at": {
+      "in": "7+0.55"
+     },
+     "anchor": "top_a",
+     "dy": -34
+    },
+    {
+     "t": "text",
+     "text": "35-44",
+     "size": 27,
+     "color": "white",
+     "fx": "fade",
+     "at": {
+      "in": "7+0.1"
+     },
+     "anchor": "base_b",
+     "dy": 34
+    },
+    {
+     "t": "text",
+     "text": "13%",
+     "size": 40,
+     "color": "white",
+     "fx": "pop",
+     "at": {
+      "in": "7+0.68"
+     },
+     "anchor": "top_b",
+     "dy": -34
+    },
+    {
+     "t": "text",
+     "text": "45-54",
+     "size": 27,
+     "color": "white",
+     "fx": "fade",
+     "at": {
+      "in": "7+0.1"
+     },
+     "anchor": "base_c",
+     "dy": 34
+    },
+    {
+     "t": "text",
+     "text": "24%",
+     "size": 40,
+     "color": "white",
+     "fx": "pop",
+     "at": {
+      "in": "7+0.81"
+     },
+     "anchor": "top_c",
+     "dy": -34
+    },
+    {
+     "t": "text",
+     "text": "55-64",
+     "size": 27,
+     "color": "white",
+     "fx": "fade",
+     "at": {
+      "in": "7+0.1"
+     },
+     "anchor": "base_d",
+     "dy": 34
+    },
+    {
+     "t": "text",
+     "text": "32%",
+     "size": 40,
+     "color": "gold",
+     "fx": "pop",
+     "at": {
+      "in": "7+0.94"
+     },
+     "anchor": "top_d",
+     "dy": -34
+    },
+    {
+     "t": "text",
+     "text": "65-74",
+     "size": 27,
+     "color": "white",
+     "fx": "fade",
+     "at": {
+      "in": "7+0.1"
+     },
+     "anchor": "base_e",
+     "dy": 34
+    },
+    {
+     "t": "text",
+     "text": "31%",
+     "size": 40,
+     "color": "green",
+     "fx": "pop",
+     "at": {
+      "in": "7+1.07"
+     },
+     "anchor": "top_e",
+     "dy": -34
+    },
+    {
+     "t": "text",
+     "text": "75+",
+     "size": 27,
+     "color": "white",
+     "fx": "fade",
+     "at": {
+      "in": "7+0.1"
+     },
+     "anchor": "base_f",
+     "dy": 34
+    },
+    {
+     "t": "text",
+     "text": "34%",
+     "size": 40,
+     "color": "green",
+     "fx": "pop",
+     "at": {
+      "in": "7+1.20"
+     },
+     "anchor": "top_f",
+     "dy": -34
+    }
+   ],
+   "tag": "Source: Federal Reserve, 2025 Survey of Consumer Finances · MoneyScope analysis of the public data\nAge of the household's reference person; median age of millionaire households shown",
+   "rows": [
+    {
+     "label": "UNDER 35",
+     "value": 1.68,
+     "color": "steel"
+    },
+    {
+     "label": "35-44",
+     "value": 13.07,
+     "color": "steel"
+    },
+    {
+     "label": "45-54",
+     "value": 23.62,
+     "color": "steel"
+    },
+    {
+     "label": "55-64",
+     "value": 32.31,
+     "color": "gold"
+    },
+    {
+     "label": "65-74",
+     "value": 30.91,
+     "color": "green"
+    },
+    {
+     "label": "75+",
+     "value": 33.74,
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "id": "stairs",
+   "plate": "stairs",
+   "at": {
+    "start": "8-0.06"
+   },
+   "overlays": [
+    {
+     "t": "text",
+     "text": "WHO OWNS A BUSINESS STAKE?",
+     "size": 62,
+     "color": "white",
+     "fx": "rise",
+     "y": 296,
+     "at": {
+      "in": "8-0.02"
+     }
+    },
+    {
+     "t": "text",
+     "text": "BY HOUSEHOLD NET WORTH",
+     "size": 34,
+     "color": "dim",
+     "fx": "rise",
+     "y": 366,
+     "at": {
+      "in": "8+0.1"
+     },
+     "font": "bold",
+     "stroke": 0
+    },
+    {
+     "t": "text",
+     "text": "ABOVE $25 MILLION",
+     "size": 40,
+     "color": "white",
+     "fx": "rise",
+     "y": 520,
+     "at": {
+      "in": "8:above"
+     },
+     "x": 330
+    },
+    {
+     "t": "count",
+     "count_to": 88,
+     "decimals": 0,
+     "suffix": "%",
+     "size": 150,
+     "color": "green",
+     "fx": "pop",
+     "dur": 0.9,
+     "y": 632,
+     "at": {
+      "in": "8:almost-0.06"
+     },
+     "x": 330
+    },
+    {
+     "t": "text",
+     "text": "OWN A STAKE IN A\nPRIVATE BUSINESS",
+     "size": 36,
+     "color": "white",
+     "fx": "rise",
+     "y": 758,
+     "at": {
+      "in": "8:own-0.05"
+     },
+     "x": 330
+    },
+    {
+     "t": "text",
+     "text": "UNDER\n$1M",
+     "size": 27,
+     "color": "white",
+     "fx": "fade",
+     "at": {
+      "in": "8+0.1"
+     },
+     "anchor": "base_a",
+     "dy": 46
+    },
+    {
+     "t": "text",
+     "text": "10%",
+     "size": 40,
+     "color": "white",
+     "fx": "pop",
+     "at": {
+      "in": "8+0.45"
+     },
+     "anchor": "top_a",
+     "dy": -34
+    },
+    {
+     "t": "text",
+     "text": "$1-5M",
+     "size": 27,
+     "color": "white",
+     "fx": "fade",
+     "at": {
+      "in": "8+0.1"
+     },
+     "anchor": "base_b",
+     "dy": 34
+    },
+    {
+     "t": "text",
+     "text": "28%",
+     "size": 40,
+     "color": "white",
+     "fx": "pop",
+     "at": {
+      "in": "8+0.75"
+     },
+     "anchor": "top_b",
+     "dy": -34
+    },
+    {
+     "t": "text",
+     "text": "$5-10M",
+     "size": 27,
+     "color": "white",
+     "fx": "fade",
+     "at": {
+      "in": "8+0.1"
+     },
+     "anchor": "base_c",
+     "dy": 34
+    },
+    {
+     "t": "text",
+     "text": "43%",
+     "size": 40,
+     "color": "white",
+     "fx": "pop",
+     "at": {
+      "in": "8+1.05"
+     },
+     "anchor": "top_c",
+     "dy": -34
+    },
+    {
+     "t": "text",
+     "text": "$10-25M",
+     "size": 27,
+     "color": "white",
+     "fx": "fade",
+     "at": {
+      "in": "8+0.1"
+     },
+     "anchor": "base_d",
+     "dy": 34
+    },
+    {
+     "t": "text",
+     "text": "59%",
+     "size": 40,
+     "color": "gold",
+     "fx": "pop",
+     "at": {
+      "in": "8+1.35"
+     },
+     "anchor": "top_d",
+     "dy": -34
+    },
+    {
+     "t": "text",
+     "text": "$25M+",
+     "size": 27,
+     "color": "white",
+     "fx": "fade",
+     "at": {
+      "in": "8+0.1"
+     },
+     "anchor": "base_e",
+     "dy": 34
+    }
+   ],
+   "tag": "Source: Federal Reserve, 2025 Survey of Consumer Finances · MoneyScope analysis of the public data\nStake = any privately held business interest. The $25M+ group is a small sample.",
+   "rows": [
+    {
+     "label": "UNDER $1M",
+     "value": 10.45,
+     "color": "steel"
+    },
+    {
+     "label": "$1-5M",
+     "value": 28.07,
+     "color": "steel"
+    },
+    {
+     "label": "$5-10M",
+     "value": 42.97,
+     "color": "steel"
+    },
+    {
+     "label": "$10-25M",
+     "value": 59.16,
+     "color": "gold"
+    },
+    {
+     "label": "$25M+",
+     "value": 88.18,
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "id": "towers",
+   "plate": "towers",
+   "at": {
+    "start": "9-0.14"
+   },
+   "tag": "Source: Forbes World's Billionaires List 2026 · net worths as of March 1, 2026",
+   "overlays": [
+    {
+     "t": "text",
+     "text": "AT THE VERY TOP",
+     "size": 62,
+     "color": "white",
+     "fx": "rise",
+     "y": 292,
+     "at": {
+      "in": "9-0.05"
+     }
+    },
+    {
+     "t": "count",
+     "count_to": 3428,
+     "decimals": 0,
+     "suffix": "",
+     "size": 168,
+     "color": "gold",
+     "fx": "pop",
+     "dur": 1.25,
+     "y": 424,
+     "at": {
+      "in": "9:about-0.4"
+     }
+    },
+    {
+     "t": "text",
+     "text": "BILLIONAIRES WORLDWIDE",
+     "size": 58,
+     "color": "white",
+     "fx": "rise",
+     "y": 556,
+     "at": {
+      "in": "9:billionaires-0.3"
+     }
+    }
+   ]
+  },
+  {
+   "id": "donut",
+   "plate": "donut",
+   "at": {
+    "start": "10-0.06"
+   },
+   "tag": "Source: Forbes World's Billionaires List 2026 · net worths as of March 1, 2026",
+   "rows": [
+    {
+     "label": "SELF-MADE",
+     "value": 67
+    },
+    {
+     "label": "HEIRS",
+     "value": 33
+    }
+   ],
+   "overlays": [
+    {
+     "t": "text",
+     "text": "THE WORLD'S BILLIONAIRES",
+     "size": 56,
+     "color": "white",
+     "fx": "rise",
+     "y": 292,
+     "at": {
+      "in": "10-0.05"
+     }
+    },
+    {
+     "t": "text",
+     "text": "[2 IN 3] SELF-MADE",
+     "size": 94,
+     "color": "white",
+     "fx": "pop",
+     "y": 404,
+     "at": {
+      "in": "10+0.02"
+     },
+     "hi": "green"
+    },
+    {
+     "t": "text",
+     "text": "ENTREPRENEURS AND INVESTORS",
+     "size": 38,
+     "color": "white",
+     "fx": "rise",
+     "y": 494,
+     "at": {
+      "in": "10:entrepreneurs-0.05"
+     }
+    },
+    {
+     "t": "count",
+     "count_to": 67,
+     "decimals": 0,
+     "suffix": "%",
+     "size": 62,
+     "color": "navy",
+     "fx": "fade",
+     "dur": 1.0,
+     "at": {
+      "in": "10+0.02"
+     },
+     "anchor": "self_mid",
+     "stroke": 0,
+     "shadow": false,
+     "ease": "io"
+    },
+    {
+     "t": "text",
+     "text": "HEIRS",
+     "size": 44,
+     "color": "navy",
+     "fx": "pop",
+     "at": {
+      "in": "10:heirs-0.25"
+     },
+     "anchor": "heir_mid",
+     "stroke": 0,
+     "shadow": false
+    }
+   ]
+  },
+  {
+   "id": "pattern",
+   "plate": "pattern",
+   "at": {
+    "start": "11-0.06"
+   },
+   "tag": "Sources: Federal Reserve, 2025 Survey of Consumer Finances (MoneyScope analysis) · Forbes 2026",
+   "overlays": [
+    {
+     "t": "text",
+     "text": "THE PATTERN:",
+     "size": 62,
+     "color": "white",
+     "fx": "rise",
+     "y": 288,
+     "at": {
+      "in": "11"
+     }
+    },
+    {
+     "t": "text",
+     "text": "[OWNERSHIP]",
+     "size": 112,
+     "color": "white",
+     "fx": "pop",
+     "y": 392,
+     "at": {
+      "in": "11:ownership-0.06"
+     }
+    },
+    {
+     "t": "text",
+     "text": "MOST\nMILLIONAIRE\nHOUSEHOLDS",
+     "size": 40,
+     "color": "white",
+     "fx": "rise",
+     "at": {
+      "in": "11:most-0.05"
+     },
+     "anchor": "left_over",
+     "dy": -158
+    },
+    {
+     "t": "text",
+     "text": "HOLD ORDINARY ASSETS",
+     "size": 30,
+     "color": "dim",
+     "fx": "rise",
+     "at": {
+      "in": "11:hold"
+     },
+     "font": "bold",
+     "stroke": 3,
+     "anchor": "left_over",
+     "dy": -50
+    },
+    {
+     "t": "text",
+     "text": "BIGGEST\nFORTUNES",
+     "size": 42,
+     "color": "white",
+     "fx": "rise",
+     "at": {
+      "in": "11:biggest-0.05"
+     },
+     "anchor": "right_over",
+     "dy": -116
+    },
+    {
+     "t": "text",
+     "text": "TIED TO OWNING\nBUSINESSES",
+     "size": 30,
+     "color": "dim",
+     "fx": "rise",
+     "at": {
+      "in": "11:tied"
+     },
+     "font": "bold",
+     "stroke": 3,
+     "anchor": "right_over",
+     "dy": -30
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "plate_from": "pattern",
+   "at": {
+    "start": "12-0.14"
+   },
+   "drift": 0.03,
+   "tag": "Sources: Federal Reserve, 2025 Survey of Consumer Finances · Forbes World's Billionaires List 2026",
+   "overlays": [
+    {
+     "t": "dim",
+     "alpha": 0.72,
+     "fx": "fade"
+    },
+    {
+     "t": "text",
+     "text": "WHICH ONE ARE YOU",
+     "size": 78,
+     "color": "white",
+     "fx": "pop",
+     "y": 610,
+     "at": {
+      "in": "12-0.05"
+     }
+    },
+    {
+     "t": "text",
+     "text": "[BUILDING?]",
+     "size": 140,
+     "color": "white",
+     "fx": "pop",
+     "y": 742,
+     "at": {
+      "in": "12:building-0.08"
+     }
+    },
+    {
+     "t": "chip",
+     "text": "FOLLOW MONEYSCOPE",
+     "size": 58,
+     "color": "navy",
+     "fx": "pop",
+     "y": 950,
+     "at": {
+      "in": "13-0.05"
+     },
+     "fill": "gold"
+    },
+    {
+     "t": "text",
+     "text": "FOR MORE MONEY MATH",
+     "size": 34,
+     "color": "white",
+     "fx": "rise",
+     "y": 1040,
+     "at": {
+      "in": "13:for-0.05"
+     }
+    },
+    {
+     "t": "text",
+     "text": "Not financial advice.",
+     "size": 34,
+     "color": "dim",
+     "fx": "fade",
+     "y": 1262,
+     "font": "bold",
+     "stroke": 0
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "value": "29,064,321",
+   "claim": "Households with net worth of $1,000,000 or more, home equity included: 29,064,321 of 134,963,691 households (21.53%)",
+   "source": "Federal Reserve Board, 2025 Survey of Consumer Finances, public data files released October 9, 2026 (summary extract SCFP2025, file updated November 18, 2026, and the full public data set); MoneyScope weighted analysis, code in research/",
+   "url": "https://www.federalreserve.gov/econres/scfindex.htm"
+  },
+  {
+   "value": "21,097,115",
+   "claim": "Households with net worth of $1,000,000 or more NOT counting home equity: 21,097,115 (15.63%)",
+   "source": "Federal Reserve Board, 2025 Survey of Consumer Finances, public data files released October 9, 2026 (summary extract SCFP2025, file updated November 18, 2026, and the full public data set); MoneyScope weighted analysis, code in research/",
+   "url": "https://www.federalreserve.gov/econres/scfindex.htm"
+  },
+  {
+   "value": "66.44",
+   "claim": "Share of millionaire households with no privately held business interest: 66.44% (33.56% have one)",
+   "source": "Federal Reserve Board, 2025 Survey of Consumer Finances, public data files released October 9, 2026 (summary extract SCFP2025, file updated November 18, 2026, and the full public data set); MoneyScope weighted analysis, code in research/",
+   "url": "https://www.federalreserve.gov/econres/scfindex.htm"
+  },
+  {
+   "value": "10.18",
+   "claim": "A business is the largest of seven asset groups for 10.18% of millionaire households",
+   "source": "Federal Reserve Board, 2025 Survey of Consumer Finances, public data files released October 9, 2026 (summary extract SCFP2025, file updated November 18, 2026, and the full public data set); MoneyScope weighted analysis, code in research/",
+   "url": "https://www.federalreserve.gov/econres/scfindex.htm"
+  },
+  {
+   "value": "51.45",
+   "claim": "Question X5801, self-reported: have you (or your spouse/partner) ever received an inheritance, or been given substantial assets in a trust or in some other form? Millionaire households: 48.55% yes, 51.45% no",
+   "source": "Federal Reserve Board, 2025 Survey of Consumer Finances, public data files released October 9, 2026 (summary extract SCFP2025, file updated November 18, 2026, and the full public data set); MoneyScope weighted analysis, code in research/",
+   "url": "https://www.federalreserve.gov/econres/scfindex.htm"
+  },
+  {
+   "value": "20.02",
+   "claim": "Same question X5801, households with net worth under $1,000,000: 20.02% yes",
+   "source": "Federal Reserve Board, 2025 Survey of Consumer Finances, public data files released October 9, 2026 (summary extract SCFP2025, file updated November 18, 2026, and the full public data set); MoneyScope weighted analysis, code in research/",
+   "url": "https://www.federalreserve.gov/econres/scfindex.htm"
+  },
+  {
+   "value": "96.05",
+   "claim": "Millionaire households that own their primary home: 96.05%",
+   "source": "Federal Reserve Board, 2025 Survey of Consumer Finances, public data files released October 9, 2026 (summary extract SCFP2025, file updated November 18, 2026, and the full public data set); MoneyScope weighted analysis, code in research/",
+   "url": "https://www.federalreserve.gov/econres/scfindex.htm"
+  },
+  {
+   "value": "87.14",
+   "claim": "Millionaire households with retirement accounts (IRAs and 401(k)-type plans): 87.14%",
+   "source": "Federal Reserve Board, 2025 Survey of Consumer Finances, public data files released October 9, 2026 (summary extract SCFP2025, file updated November 18, 2026, and the full public data set); MoneyScope weighted analysis, code in research/",
+   "url": "https://www.federalreserve.gov/econres/scfindex.htm"
+  },
+  {
+   "value": "83.89",
+   "claim": "Millionaire households that both own their primary home and have retirement accounts: 83.89%",
+   "source": "Federal Reserve Board, 2025 Survey of Consumer Finances, public data files released October 9, 2026 (summary extract SCFP2025, file updated November 18, 2026, and the full public data set); MoneyScope weighted analysis, code in research/",
+   "url": "https://www.federalreserve.gov/econres/scfindex.htm"
+  },
+  {
+   "value": "29.17",
+   "claim": "Largest asset group of millionaire households: retirement accounts 29.17%, home 28.73%, stocks/funds/bonds outside retirement accounts 18.14%, business 10.18%, other real estate 9.58%, cash 3.16%, other 1.05%",
+   "source": "Federal Reserve Board, 2025 Survey of Consumer Finances, public data files released October 9, 2026 (summary extract SCFP2025, file updated November 18, 2026, and the full public data set); MoneyScope weighted analysis, code in research/",
+   "url": "https://www.federalreserve.gov/econres/scfindex.htm"
+  },
+  {
+   "value": "32.36",
+   "claim": "Millionaire households whose retirement accounts alone are $1,000,000 or more: 9,404,621 = 32.36%",
+   "source": "Federal Reserve Board, 2025 Survey of Consumer Finances, public data files released October 9, 2026 (summary extract SCFP2025, file updated November 18, 2026, and the full public data set); MoneyScope weighted analysis, code in research/",
+   "url": "https://www.federalreserve.gov/econres/scfindex.htm"
+  },
+  {
+   "value": "63",
+   "claim": "Median age of the reference person of millionaire households: 63",
+   "source": "Federal Reserve Board, 2025 Survey of Consumer Finances, public data files released October 9, 2026 (summary extract SCFP2025, file updated November 18, 2026, and the full public data set); MoneyScope weighted analysis, code in research/",
+   "url": "https://www.federalreserve.gov/econres/scfindex.htm"
+  },
+  {
+   "value": "1.68",
+   "claim": "Share of each age group (reference person) that is a millionaire household: under 35 1.68%, 35-44 13.07%, 45-54 23.62%, 55-64 32.31%, 65-74 30.91%, 75 and older 33.74%",
+   "source": "Federal Reserve Board, 2025 Survey of Consumer Finances, public data files released October 9, 2026 (summary extract SCFP2025, file updated November 18, 2026, and the full public data set); MoneyScope weighted analysis, code in research/",
+   "url": "https://www.federalreserve.gov/econres/scfindex.htm"
+  },
+  {
+   "value": "88.18",
+   "claim": "Share with a privately held business interest by net worth: under $1 million 10.45%, $1-5 million 28.07%, $5-10 million 42.97%, $10-25 million 59.16%, $25 million or more 88.18% (419 sample families in the top group)",
+   "source": "Federal Reserve Board, 2025 Survey of Consumer Finances, public data files released October 9, 2026 (summary extract SCFP2025, file updated November 18, 2026, and the full public data set); MoneyScope weighted analysis, code in research/",
+   "url": "https://www.federalreserve.gov/econres/scfindex.htm"
+  },
+  {
+   "value": "46.84",
+   "claim": "Share of households WITH a privately held business interest that are millionaire households: 46.84%; share of households without one: 16.92%",
+   "source": "Federal Reserve Board, 2025 Survey of Consumer Finances, public data files released October 9, 2026 (summary extract SCFP2025, file updated November 18, 2026, and the full public data set); MoneyScope weighted analysis, code in research/",
+   "url": "https://www.federalreserve.gov/econres/scfindex.htm"
+  },
+  {
+   "value": "3,428",
+   "claim": "A record 3,428 billionaires on the 2026 list, net worths as of March 1, 2026",
+   "source": "Forbes, World's Billionaires List: Facts And Figures, by Chase Peterson-Withorn, March 10, 2026",
+   "url": "https://www.forbes.com/sites/chasewithorn/2026/03/10/2026-worlds-billionaires-list-facts-and-figures/"
+  },
+  {
+   "value": "67",
+   "claim": "67% of the world's billionaires are self-made",
+   "source": "Forbes, World's Billionaires List: Facts And Figures, by Chase Peterson-Withorn, March 10, 2026",
+   "url": "https://www.forbes.com/sites/chasewithorn/2026/03/10/2026-worlds-billionaires-list-facts-and-figures/"
+  },
+  {
+   "value": "3,302",
+   "claim": "UBS counts 3,302 billionaires worldwide in its own 2026 report (different method and dates)",
+   "source": "UBS, Billionaire Ambitions Report 2026, media release December 3, 2026",
+   "url": "https://www.ubs.com/global/en/media/display-page-ndp/en-20261203-bar26.html"
+  }
+ ],
+ "checks": [
+  {
+   "expr": "round(29064321 / 1e6)",
+   "expect": 29,
+   "why": "millionaire households, in millions"
+  },
+  {
+   "expr": "round(100 * 29064321 / 134963691, 1)",
+   "expect": 21.5,
+   "why": "share of all households, %"
+  },
+  {
+   "expr": "round(134963691 / 29064321)",
+   "expect": 5,
+   "why": "about 1 in 5 (1 in 4.6)"
+  },
+  {
+   "expr": "round(21097115 / 1e6)",
+   "expect": 21,
+   "why": "millionaire households without home equity, in millions"
+  },
+  {
+   "expr": "round(100 * 21097115 / 134963691, 1)",
+   "expect": 15.6,
+   "why": "same, share of all households"
+  },
+  {
+   "expr": "round(66.44 / 100 * 3)",
+   "expect": 2,
+   "why": "2 in 3 own no business"
+  },
+  {
+   "expr": "round(66.44)",
+   "expect": 66,
+   "why": "no business, %"
+  },
+  {
+   "expr": "round(10.18 / 10)",
+   "expect": 1,
+   "why": "1 in 10: business is the biggest asset"
+  },
+  {
+   "expr": "round(10.18)",
+   "expect": 10,
+   "why": "business is the biggest asset, %"
+  },
+  {
+   "expr": "round(51.45)",
+   "expect": 51,
+   "why": "say they never received an inheritance or large gift, % (about half)"
+  },
+  {
+   "expr": "round(100 - 51.45, 2)",
+   "expect": 48.55,
+   "why": "say they did receive one, %"
+  },
+  {
+   "expr": "round(48.55)",
+   "expect": 49,
+   "why": "same, rounded (about half)"
+  },
+  {
+   "expr": "round(20.02)",
+   "expect": 20,
+   "why": "households under $1 million that received one, %"
+  },
+  {
+   "expr": "round(83.89)",
+   "expect": 84,
+   "why": "own their home AND have retirement accounts, %"
+  },
+  {
+   "expr": "round(46.84)",
+   "expect": 47,
+   "why": "households with a business stake that are millionaire households, %"
+  },
+  {
+   "expr": "round(16.92)",
+   "expect": 17,
+   "why": "households without a business stake that are millionaire households, %"
+  },
+  {
+   "expr": "round(96.05)",
+   "expect": 96,
+   "why": "own their home, %"
+  },
+  {
+   "expr": "round(87.14)",
+   "expect": 87,
+   "why": "have retirement accounts, %"
+  },
+  {
+   "expr": "round(29.17 + 28.73, 2)",
+   "expect": 57.9,
+   "why": "retirement accounts or home is the biggest asset, %"
+  },
+  {
+   "expr": "round((29.17 + 28.73) / 10)",
+   "expect": 6,
+   "why": "nearly 6 in 10"
+  },
+  {
+   "expr": "round(29.17 + 28.73)",
+   "expect": 58,
+   "why": "same, rounded %"
+  },
+  {
+   "expr": "round(29.17)",
+   "expect": 29,
+   "why": "bar label"
+  },
+  {
+   "expr": "round(28.73)",
+   "expect": 29,
+   "why": "bar label"
+  },
+  {
+   "expr": "round(18.14)",
+   "expect": 18,
+   "why": "bar label"
+  },
+  {
+   "expr": "round(9.58)",
+   "expect": 10,
+   "why": "bar label"
+  },
+  {
+   "expr": "round(3.16 + 1.05, 2)",
+   "expect": 4.21,
+   "why": "cash and other, plotted value"
+  },
+  {
+   "expr": "round(3.16 + 1.05)",
+   "expect": 4,
+   "why": "bar label"
+  },
+  {
+   "expr": "round(32.36)",
+   "expect": 32,
+   "why": "retirement accounts alone at $1 million or more, %"
+  },
+  {
+   "expr": "round(32.36 / 100 * 3)",
+   "expect": 1,
+   "why": "nearly 1 in 3"
+  },
+  {
+   "expr": "round(1.68)",
+   "expect": 2,
+   "why": "age bar label"
+  },
+  {
+   "expr": "round(13.07)",
+   "expect": 13,
+   "why": "age bar label"
+  },
+  {
+   "expr": "round(23.62)",
+   "expect": 24,
+   "why": "age bar label"
+  },
+  {
+   "expr": "round(32.31)",
+   "expect": 32,
+   "why": "age bar label"
+  },
+  {
+   "expr": "round(30.91)",
+   "expect": 31,
+   "why": "age bar label"
+  },
+  {
+   "expr": "round(33.74)",
+   "expect": 34,
+   "why": "age bar label"
+  },
+  {
+   "expr": "round(10.45)",
+   "expect": 10,
+   "why": "net worth bar label"
+  },
+  {
+   "expr": "round(28.07)",
+   "expect": 28,
+   "why": "net worth bar label"
+  },
+  {
+   "expr": "round(42.97)",
+   "expect": 43,
+   "why": "net worth bar label"
+  },
+  {
+   "expr": "round(59.16)",
+   "expect": 59,
+   "why": "net worth bar label"
+  },
+  {
+   "expr": "round(88.18)",
+   "expect": 88,
+   "why": "net worth bar label"
+  },
+  {
+   "expr": "round(88.18 / 10)",
+   "expect": 9,
+   "why": "almost 9 in 10"
+  },
+  {
+   "expr": "round(3428, -2)",
+   "expect": 3400,
+   "why": "about thirty-four hundred billionaires"
+  },
+  {
+   "expr": "100 - 67",
+   "expect": 33,
+   "why": "not self-made (heirs), plotted remainder"
+  }
+ ],
+ "allowed_numbers": [
+  {
+   "n": 3,
+   "why": "denominator in '2 in 3' and '1 in 3'; also December 3 (UBS release date)"
+  },
+  {
+   "n": 25,
+   "why": "net worth band: $25 million or more"
+  },
+  {
+   "n": 5,
+   "why": "net worth bands $1-5M and $5-10M"
+  },
+  {
+   "n": 35,
+   "why": "age band"
+  },
+  {
+   "n": 44,
+   "why": "age band"
+  },
+  {
+   "n": 45,
+   "why": "age band"
+  },
+  {
+   "n": 54,
+   "why": "age band"
+  },
+  {
+   "n": 55,
+   "why": "age band"
+  },
+  {
+   "n": 64,
+   "why": "age band"
+  },
+  {
+   "n": 65,
+   "why": "age band"
+  },
+  {
+   "n": 74,
+   "why": "age band"
+  },
+  {
+   "n": 75,
+   "why": "age band"
+  },
+  {
+   "n": 401,
+   "why": "401(k) plan name"
+  },
+  {
+   "n": 2022,
+   "why": "title of the Fed report: Changes in U.S. Family Finances from 2022 to 2025"
+  },
+  {
+   "n": 26,
+   "why": "file name in a source link (scf26.pdf, bar26.html)"
+  },
+  {
+   "n": 20261203,
+   "why": "date code inside the UBS source link"
+  }
+ ],
+ "thumbnail": {
+  "kicker": "BIGGEST ASSET OF MILLIONAIRE HOUSEHOLDS",
+  "headline": "ONLY 10%: BUSINESS",
+  "bars": [
+   [
+    "RETIREMENT",
+    29.17,
+    "29%",
+    "green"
+   ],
+   [
+    "HOME",
+    28.73,
+    "29%",
+    "green"
+   ],
+   [
+    "STOCKS+",
+    18.14,
+    "18%",
+    "dim"
+   ],
+   [
+    "BUSINESS",
+    10.18,
+    "10%",
+    "red"
+   ]
+  ],
+  "footer": "FED SURVEY OF CONSUMER FINANCES 2025"
+ },
+ "metadata": {
+  "using_vidiq": "Using vidIQ: the account has no credits left until the plan resets later this month, so no paid lookups ran. Used Metricool analytics instead: the channel's breakout Short is the myth-busting 'Average American Income Is a Lie', far ahead of every other video in the last month. Web trend searches: what millionaires have in common is an evergreen search and UBS published its yearly billionaire report this week. So: a myth-busting frame built on fresh Fed data, the headline number on the first frame, and a comment question at the end.",
+  "youtube_title": "What 29 Million Millionaire Households Have in Common (Not a Business)",
+  "youtube_tags": [
+   "what millionaires own",
+   "millionaire households",
+   "millionaire statistics",
+   "millionaire net worth",
+   "survey of consumer finances",
+   "federal reserve",
+   "retirement accounts",
+   "home equity",
+   "billionaires",
+   "self made billionaires",
+   "personal finance",
+   "money math",
+   "shorts"
+  ],
+  "hashtags": [
+   "#Millionaire",
+   "#PersonalFinance",
+   "#Investing",
+   "#Retirement",
+   "#MoneyMath",
+   "#Shorts"
+  ],
+  "description": "What do America's millionaire households have in common? I ran the numbers on the Federal Reserve's newest Survey of Consumer Finances (2025 data, released October 2026). Here is what they own:\n\n• 29 million households, about 1 in 5 (21.5%), have a net worth of $1 million or more, home equity included\n• 2 in 3 (66%) own no stake in a private business, and a business is the biggest asset for only 1 in 10 (10%)\n• About half (49%) say they received an inheritance, a trust or another large gift at some point, and about half (51%) say they never did. Among households under $1 million, 20% say they did\n• What most of them share is ordinary: 96% own their home, 87% have retirement accounts (401(k)-type plans and IRAs) and 84% have both. For nearly 6 in 10 (58%), one of those two is their biggest asset\n• Nearly 1 in 3 (32%) has $1 million or more in retirement accounts alone\n• The catch is age: the typical (median) millionaire household is headed by someone 63 years old. Only 2% of households headed by someone under 35 are millionaire households, compared with about a third of those 55 and older\n• Higher up, the picture flips. The share with a stake in a private business rises with net worth: 10% under $1 million, 28% at $1-5 million, 43% at $5-10 million, 59% at $10-25 million and 88% above $25 million\n• Billionaires: Forbes counted a record 3,428 worldwide (net worths as of March 1, 2026) and classes 67% as self-made; the rest inherited some or all of their fortune. UBS's separate December 2026 report counts 3,302 using its own method and dates\n\nHow to read this: the survey is a snapshot of what households own today. It is not a history of how each one built its wealth, and it cannot prove cause and effect. A household that sold its business years ago counts here as owning none. Owning a business stake still goes with wealth: 47% of households that have one are millionaire households, against 17% of those that don't. \"Millionaire household\" means net worth (assets minus debts) of $1 million or more in 2025 dollars, home equity included; without home equity it is about 21 million households (15.6%). \"Business\" means any privately held business interest, active or passive; publicly traded stocks count as investments. \"Biggest asset\" compares seven groups, with the home counted at its full market value: home, retirement accounts, business, stocks/funds/bonds outside retirement accounts, other real estate, cash, and everything else. The inheritance question asks whether the household ever received an inheritance or was given substantial assets in a trust or some other form; the answers are self-reported. Age is the age of the household's reference person. The group above $25 million is small in the survey (419 sample families), so its 88% is less precise. The shares are MoneyScope's weighted estimates from the Fed's public data file, which is slightly altered for privacy, so they can differ a little from Fed-published tables. The billionaire figures are worldwide estimates by Forbes. Nothing here is a promise: owning a home and a retirement account does not guarantee wealth, and investments can lose value.\n\n#Millionaire #PersonalFinance #Investing #Retirement #MoneyMath #Shorts\n\nSources:\nFederal Reserve Board, 2025 Survey of Consumer Finances, public data files released October 9, 2026, summary extract file updated November 18, 2026 (MoneyScope analysis): https://www.federalreserve.gov/econres/scfindex.htm\nFederal Reserve Board, \"Changes in U.S. Family Finances from 2022 to 2025: Evidence from the Survey of Consumer Finances,\" October 2026: https://www.federalreserve.gov/publications/files/scf26.pdf\nForbes, \"World's Billionaires List: Facts And Figures,\" March 10, 2026: https://www.forbes.com/sites/chasewithorn/2026/03/10/2026-worlds-billionaires-list-facts-and-figures/\nUBS, Billionaire Ambitions Report 2026, December 3, 2026: https://www.ubs.com/global/en/media/display-page-ndp/en-20261203-bar26.html\n\nNot financial advice.",
+  "tiktok_caption": "29 million US households are millionaire households, about 1 in 5. What do most of them have in common?\n\nFederal Reserve data: 2 in 3 don't own a business. About half say they received an inheritance or a large gift, and about half say they never did. What most share is ordinary: 96% own their home and 87% have retirement accounts. The typical one is headed by someone 63. Above $25 million, almost 9 in 10 own a stake in a private business.\n\nWhich one are YOU building?\n\n▶ More money math on YouTube: search \"MoneyScope\" 💸\n\n#moneytok #personalfinance #moneyscope #millionaire #investing #retirement\n\nSource: Federal Reserve, Survey of Consumer Finances 2025 (public data, MoneyScope analysis); Forbes World's Billionaires List 2026. A snapshot of what households own today, not a history of how they got there and not a promise of results.\n\nNot financial advice.",
+  "pinned_comment": "Which one are you building: a home and a retirement account, a business stake, or both?"
+ }
+}

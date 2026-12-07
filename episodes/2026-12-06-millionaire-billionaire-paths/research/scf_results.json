@@ -1,0 +1,326 @@
+{
+ "_about": "Output of research/scf_millionaires.js and research/scf_inheritance.js (plus two small follow-up queries noted below), run 2026-12-06 in a browser tab on federalreserve.gov against the Fed's 2025 SCF public data files released 2026-10-09. Shares are weighted (WGT). Dollar values are 2025 dollars.",
+ "_notes": [
+  "retirement_accounts_alone_1m_plus (9,404,621 = 32.36%) was computed on Dec 6 with the numerator 'retirement accounts >= $1M' over ALL households, not only millionaire households. A household can only differ if its debts exceed all its other assets, so any difference should be tiny, and it can only make the share slightly smaller. The script now restricts the numerator to millionaire households; it has not been re-run because the Fed data files cannot be downloaded in the cloud workspace.",
+  "Round 2 fact-check (Dec 6): no number recomputed from microdata in the cloud; code reviewed for logic. Round 1 reproduced the script's numbers from the raw data."
+ ],
+ "files": {
+  "summary_extract": "https://www.federalreserve.gov/econres/files/scfp2025excel.zip (SCFP2025.csv, 21,800 rows = 4,360 families x 5 implicates, 362 columns)",
+  "full_public_data": "https://www.federalreserve.gov/econres/files/scf2025s.zip (p25i6.dta, Stata 118, 5,326 variables, 21,800 rows)"
+ },
+ "validation_against_published_report": {
+  "_note": "The Fed's report (scf26.pdf) uses internal data; public-file estimates differ slightly by design.",
+  "households": 134963691,
+  "median_networth": {
+   "public_file": 216100,
+   "published": 215900
+  },
+  "mean_networth": {
+   "public_file": 1231997,
+   "published": "1.24 million"
+  },
+  "median_income": {
+   "public_file": 82162,
+   "published": 82200
+  },
+  "mean_income": {
+   "public_file": 144630,
+   "published": 145200
+  },
+  "own_home": {
+   "public_file": 0.6556,
+   "published": 0.656
+  },
+  "have_retirement_accounts": {
+   "public_file": 0.5488,
+   "published": 0.549
+  },
+  "have_business_equity": {
+   "public_file": 0.1543,
+   "published": 0.154
+  },
+  "have_direct_stocks": {
+   "public_file": 0.1901,
+   "published": 0.19
+  },
+  "networth_75_to_90_pct_group": {
+   "median_public": 1265740,
+   "median_published": 1267500,
+   "mean_public": 1397203,
+   "mean_published": 1397500
+  },
+  "networth_top_10_pct_group": {
+   "median_public": 4926500,
+   "median_published": 4935200,
+   "mean_public": 8875484,
+   "mean_published": 8975200
+  },
+  "networth_percentiles_public": {
+   "p50": 216100,
+   "p75": 813000,
+   "p80": 1084300,
+   "p90": 2538520,
+   "p95": 4937390,
+   "p99": 16269700
+  }
+ },
+ "millionaire_households": {
+  "definition": "household (SCF 'family') net worth >= $1,000,000, home equity included, 2025 dollars",
+  "households": 29064321,
+  "share_of_all_households": 0.2153,
+  "one_in": 4.6436,
+  "by_implicate_households": [
+   28055280,
+   29339959,
+   28814334,
+   29850371,
+   29261661
+  ],
+  "by_implicate_share": [
+   0.2079,
+   0.2174,
+   0.2135,
+   0.2212,
+   0.2168
+  ],
+  "without_home_equity": {
+   "households": 21097115,
+   "share_of_all_households": 0.1563
+  },
+  "retirement_accounts_alone_1m_plus": {
+   "households": 9404621,
+   "share_of_millionaires": 0.3236
+  },
+  "tiers_share_of_millionaires": {
+   "1m_to_2m": 0.4396,
+   "2m_to_5m": 0.331,
+   "5m_to_10m": 0.1364,
+   "10m_to_25m": 0.0734,
+   "25m_plus": 0.0196
+  },
+  "have": {
+   "home": 0.9605,
+   "retirement_accounts": 0.8714,
+   "home_and_retirement_both": 0.8389,
+   "business": 0.3356,
+   "no_business": 0.6644,
+   "direct_stocks": 0.4312,
+   "any_stock_equity": 0.9162,
+   "other_real_estate": 0.4716
+  },
+  "largest_asset_is": {
+   "retirement_accounts": 0.2917,
+   "home": 0.2873,
+   "investments_outside_retirement": 0.1814,
+   "business": 0.1018,
+   "other_real_estate": 0.0958,
+   "cash": 0.0316,
+   "other": 0.0105
+  },
+  "largest_asset_home_or_retirement": 0.579,
+  "largest_asset_robustness": {
+   "fed_16_categories": {
+    "home": 0.3099,
+    "retirement_accounts": 0.308,
+    "business": 0.1073
+   },
+   "coarse_4_categories": {
+    "financial_incl_retirement": 0.561,
+    "real_estate_incl_home": 0.3488,
+    "business": 0.0844
+   }
+  },
+  "home_plus_retirement_at_least_half_of_assets": 0.5572,
+  "business_at_least_half_of_assets": 0.0753,
+  "aggregate_share_of_assets": {
+   "investments_outside_retirement": 0.2486,
+   "business": 0.2018,
+   "retirement_accounts": 0.1889,
+   "home": 0.182,
+   "other_real_estate": 0.0938,
+   "cash": 0.0523,
+   "other": 0.0325
+  },
+  "work_status_of_reference_person": {
+   "works_for_someone_else": 0.3637,
+   "self_employed_or_partnership": 0.2252,
+   "retired_disabled_student_homemaker": 0.3917,
+   "other_not_working": 0.0194
+  },
+  "age_of_reference_person": {
+   "median": 63,
+   "p25": 52,
+   "p75": 73,
+   "under_35": 0.0153,
+   "under_40": 0.0676,
+   "under_45": 0.1204,
+   "under_50": 0.2,
+   "age_55_plus": 0.7024,
+   "age_60_plus": 0.5931,
+   "age_65_plus": 0.4443
+  },
+  "college_degree": 0.6879,
+  "median_networth": 2377100,
+  "median_income": 203351,
+  "income_under_100k": 0.1767,
+  "medians_among_holders": {
+   "home_value": 750000,
+   "home_equity": 550000,
+   "retirement_accounts": 675000,
+   "business": 500000
+  }
+ },
+ "tier_1m_to_5m": {
+  "households": 22394882,
+  "median_networth": 1787700,
+  "median_income": 178703,
+  "have": {
+   "home": 0.9618,
+   "retirement_accounts": 0.8627,
+   "business": 0.2807
+  },
+  "largest_asset_is": {
+   "home": 0.3603,
+   "retirement_accounts": 0.3051,
+   "investments_outside_retirement": 0.1205,
+   "other_real_estate": 0.1013,
+   "business": 0.0634,
+   "cash": 0.0375,
+   "other": 0.0119
+  },
+  "home_plus_retirement_at_least_half_of_assets": 0.6407,
+  "work_status_of_reference_person": {
+   "works_for_someone_else": 0.3894,
+   "self_employed_or_partnership": 0.1871,
+   "retired_disabled_student_homemaker": 0.4045
+  }
+ },
+ "tier_10m_plus": {
+  "households": 2703623,
+  "median_networth": 16268500,
+  "have": {
+   "home": 0.9632,
+   "retirement_accounts": 0.9236,
+   "business": 0.6528
+  },
+  "largest_asset_is": {
+   "investments_outside_retirement": 0.4751,
+   "business": 0.2853,
+   "retirement_accounts": 0.1221,
+   "other_real_estate": 0.0775,
+   "cash": 0.0148,
+   "other": 0.0146,
+   "home": 0.0106
+  }
+ },
+ "tier_25m_plus": {
+  "households": 570328,
+  "families_in_sample": 419,
+  "median_networth": 37868000,
+  "have": {
+   "home": 0.9927,
+   "retirement_accounts": 0.8752,
+   "business": 0.8818
+  },
+  "largest_asset_is": {
+   "business": 0.4998,
+   "investments_outside_retirement": 0.4319,
+   "other_real_estate": 0.037,
+   "retirement_accounts": 0.0178,
+   "cash": 0.0094,
+   "home": 0.0034,
+   "other": 0.0006
+  },
+  "business_at_least_half_of_assets": 0.4021,
+  "work_status_of_reference_person": {
+   "self_employed_or_partnership": 0.5952,
+   "retired_disabled_student_homemaker": 0.2922,
+   "works_for_someone_else": 0.1111
+  }
+ },
+ "business_ownership_by_networth": {
+  "under_1m": 0.1045,
+  "1m_to_5m": 0.2807,
+  "5m_to_10m": 0.4297,
+  "10m_to_25m": 0.5916,
+  "25m_plus": 0.8818,
+  "families_in_sample": {
+   "1m_to_5m": 705,
+   "5m_to_10m": 234,
+   "10m_to_25m": 231,
+   "25m_plus": 419
+  }
+ },
+ "share_of_each_group_that_is_a_millionaire_household": {
+  "by_age": {
+   "under_35": 0.0168,
+   "35_44": 0.1307,
+   "45_54": 0.2362,
+   "55_64": 0.3231,
+   "65_74": 0.3091,
+   "75_plus": 0.3374
+  },
+  "works_for_someone_else": 0.1426,
+  "self_employed_or_partnership": 0.4005,
+  "retired_etc": 0.3012,
+  "business_owners": 0.4684,
+  "non_business_owners": 0.1692
+ },
+ "non_millionaires": {
+  "households": 105899370,
+  "have": {
+   "home": 0.572,
+   "retirement_accounts": 0.4602,
+   "business": 0.1045
+  },
+  "median_networth": 113310,
+  "median_age": 48
+ },
+ "inheritance_X5801": {
+  "question": "Have you (or your spouse/partner) ever received an inheritance, or been given substantial assets in a trust or in some other form? (1 = yes, 5 = no)",
+  "unweighted_codes": {
+   "1": 5890,
+   "5": 15910
+  },
+  "all_households": {
+   "ever": 0.2616,
+   "never": 0.7384,
+   "median_amount_as_received_among_receivers": 87000
+  },
+  "non_millionaires": {
+   "ever": 0.2002,
+   "never": 0.7998,
+   "median_amount_as_received_among_receivers": 50000
+  },
+  "millionaires": {
+   "ever": 0.4855,
+   "never": 0.5145,
+   "median_amount_as_received_among_receivers": 200000,
+   "median_amount_over_current_networth_among_receivers": 0.078,
+   "received_1m_plus": 0.0728,
+   "received_at_least_half_of_current_networth": 0.0301
+  },
+  "tier_1m_to_5m": {
+   "ever": 0.4624,
+   "never": 0.5376
+  },
+  "tier_10m_plus": {
+   "ever": 0.5692,
+   "never": 0.4308,
+   "median_amount_as_received_among_receivers": 688000
+  },
+  "tier_25m_plus": {
+   "ever": 0.5751,
+   "never": 0.4249,
+   "median_amount_as_received_among_receivers": 940000
+  },
+  "by_implicate_never_millionaires": [
+   0.5162,
+   0.5127,
+   0.5144,
+   0.5203,
+   0.5089
+  ],
+  "note": "Amounts are nominal dollars at the time received (X5804 + X5809 + X5814 + X5818), not adjusted for inflation or later growth."
+ }
+}

@@ -15,6 +15,7 @@ A scheduled Claude task runs once a day, writes one episode spec, builds the vid
 | `pipeline/voice.py` | Kokoro am_puck narration, one call per sentence, comma pauses, levelling |
 | `pipeline/audio.py` | Generated music, compressor + limiter, −16 LUFS mix, audio QC |
 | `pipeline/render.py` | Headless Blender (Cycles) 1080×1920 graphics + burned-in captions |
+| `pipeline/scene3d.py`, `render3d.py`, `compose.py`, `wordtimes.py` | 3D pipeline (`"renderer": "3d"` in spec.json): real 3D scenes + crisp 2D text, see "3D episodes" below |
 | `pipeline/finalize.py` | H.264/AAC encode + video QC |
 | `pipeline/thumbnail.py` | 1280×720 thumbnail |
 | `config/publish.json` | The only accounts the task may post to (+ forbidden Explorer Man IDs) |
@@ -26,6 +27,15 @@ A scheduled Claude task runs once a day, writes one episode spec, builds the vid
 
 ## Episode spec (short version)
 `spec.json` has `sentences` (`say` = spoken words, numbers as words; `caption` = on-screen text; `kind` = hook/question/reveal), `scenes` (start at a sentence index), `facts` (value + source + URL), `checks` (math expressions re-run by `verify.py`), `allowed_numbers` (constants with a reason), `thumbnail`, and `metadata` (title, description, tags, TikTok caption). Copy the newest episode as a template.
+
+## 3D episodes (`"renderer": "3d"`)
+First used for `episodes/2026-12-06-millionaire-billionaire-paths` (copy it as a template). `pipeline/run.sh` picks this path by itself.
+- The episode folder holds `make_spec.py` (narration), `scenes.py` (on-screen text, facts, checks, post copy) and `plates.py` (one small Blender scene per shot, built with the kit in `pipeline/scene3d.py`). `python3 make_spec.py` writes `spec.json`.
+- Timing is tied to narration words: `"4:home"` = the word "home" in sentence 4, `"5$"` = end of sentence 5, plus or minus seconds (`pipeline/wordtimes.py`). Re-recording the voice does not break the sync, and `wordtimes.py` also proves that no sentence is cut off.
+- `render3d.py` renders only the frames in which something moves (a few hundred, 720x1280, Cycles, about 4.5 s each on 4 cores), one process per scene. `compose.py` holds the last 3D frame in between, adds a slow push-in, and draws text, count-up numbers, captions and source lines at 1080x1920.
+- Chart heights come from `scenes[].rows` in `spec.json`, so `verify.py` checks every plotted value. Charts use orthographic cameras, so bars and rings are exactly to scale.
+- After a re-record, only scenes whose wording changed need a new 3D render: delete `build/plates/<scene id>` and run `render3d.py <episode> --only <scene id>`.
+- Keep persistent render data off (the default): with it on, the denoiser blacked out chart bars. `render3d.py --preview` renders 3 small stills per scene for layout checks.
 
 ## Build locally
 ```bash

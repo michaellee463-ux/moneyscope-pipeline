@@ -87,6 +87,11 @@ def main(ep):
     for sc in spec["scenes"]:
         if "count_to" in sc and not ok(float(sc["count_to"])):
             errors.append(f"UNVERIFIED count_to {sc['count_to']}")
+        for o in sc.get("overlays", []):  # 3D episodes: count-up numbers drawn by compose.py
+            if "count_to" in o:
+                seen.append(float(o["count_to"]))
+                if not ok(float(o["count_to"])):
+                    errors.append(f"UNVERIFIED overlay count_to {o['count_to']} in scene {sc.get('id')}")
         for r in sc.get("rows", []):
             if not ok(round(r["value"], 2)) and not ok(r["value"]):
                 errors.append(f"UNVERIFIED bar value {r['value']}")

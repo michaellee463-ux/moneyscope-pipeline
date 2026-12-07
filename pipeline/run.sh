@@ -13,6 +13,26 @@ elif command -v blender >/dev/null; then BLENDER=blender;
 elif [ -x /Applications/Blender.app/Contents/MacOS/Blender ]; then BLENDER=/Applications/Blender.app/Contents/MacOS/Blender;
 else BLENDER=""; fi
 
+# 3D episodes ("renderer": "3d" in spec.json): real 3D plates (render3d.py) + 2D text and captions (compose.py).
+RENDERER="$("$PY" -c "import json,sys; print(json.load(open(sys.argv[1] + '/spec.json')).get('renderer', 'classic'))" "$EP")"
+if [ "$RENDERER" = "3d" ]; then
+  echo "== 1/7 verify numbers";  "$PY" "$HERE/verify.py" "$EP"
+  echo "== 2/7 narration";       "$PY" "$HERE/voice.py" "$EP"
+  echo "== 3/7 music + mix + audio QC"; "$PY" "$HERE/audio.py" "$EP"
+  echo "== 4/7 word timings + never-cut-off check"; "$PY" "$HERE/wordtimes.py" "$EP"
+  echo "== 5/7 3D plates (only the frames in which something moves)"
+  "$PY" "$HERE/render3d.py" "$EP" > "$EP/build/render3d.log" 2>&1 || { tail -30 "$EP/build/render3d.log"; echo "3D render failed"; exit 1; }
+  grep -E "^PLATE|^RENDER3D DONE" "$EP/build/render3d.log"
+  echo "== 6/7 compose frames (plates + text + captions)"
+  rm -rf "$EP/build/frames"
+  "$PY" "$HERE/compose.py" "$EP" --jobs "${COMPOSE_JOBS:-4}"
+  echo "== 7/7 encode + video QC + thumbnail"
+  "$PY" "$HERE/finalize.py" "$EP"
+  "$PY" "$HERE/thumbnail.py" "$EP"
+  echo "BUILD OK: $EP/video.mp4  $EP/thumbnail.jpg"
+  exit 0
+fi
+
 echo "== 1/6 verify numbers";  "$PY" "$HERE/verify.py" "$EP"
 echo "== 2/6 narration";       "$PY" "$HERE/voice.py" "$EP"
 echo "== 3/6 music + mix + audio QC"; "$PY" "$HERE/audio.py" "$EP"
