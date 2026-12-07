@@ -17,7 +17,7 @@ A scheduled Claude task runs once a day, writes one episode spec, builds the vid
 | `pipeline/render.py` | Headless Blender (Cycles) 1080×1920 graphics + burned-in captions |
 | `pipeline/scene3d.py`, `render3d.py`, `compose.py`, `wordtimes.py` | 3D pipeline (`"renderer": "3d"` in spec.json): real 3D scenes + crisp 2D text, see "3D episodes" below |
 | `pipeline/finalize.py` | H.264/AAC encode + video QC |
-| `pipeline/thumbnail.py` | 1280×720 thumbnail |
+| `pipeline/thumbnail.py` | Thumbnail: vertical 1080×1920 (9:16) cover for Shorts, 1280×720 for long-form |
 | `config/publish.json` | The only accounts the task may post to (+ forbidden Explorer Man IDs) |
 | `episodes/<date>-<slug>/` | `spec.json` (script, scenes, facts, checks, post text), `video.mp4`, `thumbnail.jpg` |
 | `posted.md` | Every posted video: date, topic, numbers, sources, post IDs. Never repeat a topic |
@@ -35,6 +35,7 @@ First used for `episodes/2026-12-06-millionaire-billionaire-paths` (copy it as a
 - `render3d.py` renders only the frames in which something moves (a few hundred, 720x1280, Cycles, about 4.5 s each on 4 cores), one process per scene. `compose.py` holds the last 3D frame in between, adds a slow push-in, and draws text, count-up numbers, captions and source lines at 1080x1920.
 - Chart heights come from `scenes[].rows` in `spec.json`, so `verify.py` checks every plotted value. Charts use orthographic cameras, so bars and rings are exactly to scale.
 - After a re-record, only scenes whose wording changed need a new 3D render: delete `build/plates/<scene id>` and run `render3d.py <episode> --only <scene id>`.
+- Thumbnail: give `plates.py` a `THUMB` scene (a still with the subject in the lower half). `render3d.py --thumb` draws it once at 1080x1920 into `build/thumb_plate.png`, and `thumbnail.py` puts the headline from `thumbnail.lines` on top (`run.sh` does both).
 - Keep persistent render data off (the default): with it on, the denoiser blacked out chart bars. `render3d.py --preview` renders 3 small stills per scene for layout checks.
 
 ## Build locally

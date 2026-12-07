@@ -3,7 +3,8 @@
 **TEST BUILD. Not posted, not scheduled.** Built Dec 6, 2026 for Michael's review (his topic: which path made the most
 millionaires, then billionaires). Post only after Michael approves in the project.
 
-- `video.mp4`: 74.2 s, 1080x1920, 30 fps, H.264 + AAC, all QC passed. `thumbnail.jpg`: 1280x720.
+- `video.mp4`: 74.2 s, 1080x1920, 30 fps, H.264 + AAC, all QC passed. `thumbnail.jpg`: vertical 1080x1920 cover,
+  headline "How do millionaires make their money?" (Michael's wording, Dec 6, 2026; he asked for a vertical cover).
 - Upload copy is in `spec.json` under `metadata`: `youtube_title`, `description`, `youtube_tags`, `tiktok_caption`,
   `pinned_comment`.
 - To post later: Metricool brand 8429668 (MoneyScope) only, YouTube + TikTok, 4:00 PM America/New_York, commit-pinned raw

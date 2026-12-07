@@ -37,7 +37,7 @@ SENTENCES = [
 spec = {
     "slug": HERE.name,
     "series": "One-off (myth-busting)",
-    "status": "TEST BUILD - not posted, not scheduled. Waiting for Michael's approval (Dec 6, 2026).",
+    "status": "Test build, PASSED by Michael on Dec 6, 2026 (10:20 PM ET), with a new vertical thumbnail he asked for. Posting details are in posted.md and runs/.",
     "topic": "What most millionaire households have in common (Fed SCF 2025 microdata: home + retirement accounts vs business vs inheritance), then billionaires (Forbes 2026, UBS Dec 2026). Michael's topic: which path made the most millionaires, then billionaires.",
     "renderer": "3d",
     "sentences": [{"say": s, "caption": c, "kind": k} for s, c, k in SENTENCES],

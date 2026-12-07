@@ -23,6 +23,9 @@ if [ "$RENDERER" = "3d" ]; then
   echo "== 5/7 3D plates (only the frames in which something moves)"
   "$PY" "$HERE/render3d.py" "$EP" > "$EP/build/render3d.log" 2>&1 || { tail -30 "$EP/build/render3d.log"; echo "3D render failed"; exit 1; }
   grep -E "^PLATE|^RENDER3D DONE" "$EP/build/render3d.log"
+  # one more still for the vertical thumbnail (plates.THUMB); thumbnail.py puts the headline on it
+  "$PY" "$HERE/render3d.py" "$EP" --thumb > "$EP/build/render3d_thumb.log" 2>&1 || { tail -30 "$EP/build/render3d_thumb.log"; echo "thumbnail still failed"; exit 1; }
+  grep -E "^THUMB" "$EP/build/render3d_thumb.log"
   echo "== 6/7 compose frames (plates + text + captions)"
   rm -rf "$EP/build/frames"
   "$PY" "$HERE/compose.py" "$EP" --jobs "${COMPOSE_JOBS:-4}"

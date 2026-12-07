@@ -1,7 +1,7 @@
 {
  "slug": "2026-12-06-millionaire-billionaire-paths",
  "series": "One-off (myth-busting)",
- "status": "TEST BUILD - not posted, not scheduled. Waiting for Michael's approval (Dec 6, 2026).",
+ "status": "Test build, PASSED by Michael on Dec 6, 2026 (10:20 PM ET), with a new vertical thumbnail he asked for. Posting details are in posted.md and runs/.",
  "topic": "What most millionaire households have in common (Fed SCF 2025 microdata: home + retirement accounts vs business vs inheritance), then billionaires (Forbes 2026, UBS Dec 2026). Michael's topic: which path made the most millionaires, then billionaires.",
  "renderer": "3d",
  "sentences": [
@@ -1942,35 +1942,30 @@
   }
  ],
  "thumbnail": {
-  "kicker": "BIGGEST ASSET OF MILLIONAIRE HOUSEHOLDS",
-  "headline": "ONLY 10%: BUSINESS",
-  "bars": [
+  "image": "build/thumb_plate.png",
+  "kicker": "FEDERAL RESERVE DATA",
+  "lines": [
    [
-    "RETIREMENT",
-    29.17,
-    "29%",
-    "green"
+    "HOW DO",
+    "white",
+    132
    ],
    [
-    "HOME",
-    28.73,
-    "29%",
-    "green"
+    "MILLIONAIRES",
+    "gold"
    ],
    [
-    "STOCKS+",
-    18.14,
-    "18%",
-    "dim"
+    "MAKE THEIR",
+    "white",
+    128
    ],
    [
-    "BUSINESS",
-    10.18,
-    "10%",
-    "red"
+    "MONEY?",
+    "green",
+    232
    ]
   ],
-  "footer": "FED SURVEY OF CONSUMER FINANCES 2025"
+  "text_bottom": 938
  },
  "metadata": {
   "using_vidiq": "Using vidIQ: the account has no credits left until the plan resets later this month, so no paid lookups ran. Used Metricool analytics instead: the channel's breakout Short is the myth-busting 'Average American Income Is a Lie', far ahead of every other video in the last month. Web trend searches: what millionaires have in common is an evergreen search and UBS published its yearly billionaire report this week. So: a myth-busting frame built on fresh Fed data, the headline number on the first frame, and a comment question at the end.",

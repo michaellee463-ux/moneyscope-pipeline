@@ -311,5 +311,26 @@ def pattern(K):
                                     "left_over": (-2.2, 0, 2.3), "right_over": (2.2, 0, 4.5)}}
 
 
+def thumb(K):
+    """Thumbnail still (no animation): the three places the money sits. A gold home, a golden nest egg
+    (retirement accounts) and a gold tower (a business), each on its own pedestal, framed low in a 9:16
+    picture so the headline has the upper half."""
+    s3.floor()
+    s3.studio(target=(0, 0, 1.4), s=1.2)
+    s3.pedestal((-2.15, 0.3, 0), 1.35, 0.22)
+    s3.pedestal((0.05, -0.9, 0), 1.05, 0.22)
+    s3.pedestal((2.15, 0.3, 0), 1.05, 0.22)
+    _gold_house((-2.15, 0.3, 0.22), 1.7)
+    ne = s3.root("nestegg", (0.05, -0.9, 0.22), 1.5)
+    s3.nest(parent=ne)
+    s3.egg((0, 0, 0.1), 0.4, parent=ne)
+    s3.tower((2.15, 0.3, 0.22), 1.3, 1.3, 3.4, body="gold", win="white")
+    tgt = (-0.15, 0, 3.9)
+    cam = s3.camera(s3.cam_pose(tgt, 15.0, 15), tgt, lens=40)
+    return {"cam": cam}
+
+
+THUMB = thumb  # render3d.py --thumb draws this once at 1080x1920 into build/thumb_plate.png
+
 PLATES = {"field": field, "lots_three": lots_three, "lots_ten": lots_ten, "gifts": gifts, "duo": duo, "rings": rings,
           "hbars": hbars, "eggs": eggs, "agebars": agebars, "stairs": stairs, "towers": towers, "donut": donut, "pattern": pattern}

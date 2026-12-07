@@ -1,6 +1,7 @@
 """Render the 3D plates of an episode with Cycles (Blender `bpy` module).
 
 Usage: python3 render3d.py <episode_dir> [--preview] [--only id,id] [--res 720] [--spp 12] [--part k/n]
+       python3 render3d.py <episode_dir> --thumb      (one 1080x1920 still for the thumbnail, from plates.THUMB)
 
 For every scene in spec.json that names a "plate", this builds the scene from the
 episode's plates.py and renders ONLY the frames in which something moves (plus the
@@ -51,6 +52,7 @@ class Ctx:
 
 def main():
     args = sys.argv[1:]
+    grand_t0 = time.time()
     ep = Path(args[0]).resolve()
     preview = "--preview" in args
     opt = lambda k, d: args[args.index(k) + 1] if k in args else d  # noqa: E731
@@ -63,6 +65,34 @@ def main():
     mod_spec = importlib.util.spec_from_file_location("plates", ep / "plates.py")
     plates = importlib.util.module_from_spec(mod_spec)
     mod_spec.loader.exec_module(plates)
+    if "--thumb" in args:
+        # One still for the thumbnail: plates.THUMB(K) -> build/thumb_plate.png (1080x1920 unless --res is given).
+        # thumbnail.py puts the headline on top of it. Drawn again only when plates.py or scene3d.py changed.
+        import hashlib
+        fn = getattr(plates, "THUMB", None)
+        out = ep / "build" / "thumb_plate.png"
+        if fn is None:
+            print("THUMB: plates.py has no THUMB scene, thumbnail.py will use its plain background", flush=True)
+            return
+        tw = int(opt("--res", 1080))
+        tspp = int(opt("--spp", 64))
+        sig = hashlib.sha256((ep / "plates.py").read_bytes() + (HERE / "scene3d.py").read_bytes()
+                             + f"{tw}/{tspp}".encode()).hexdigest()
+        stamp = ep / "build" / "thumb_plate.sig"
+        if out.exists() and out.stat().st_size > 1000 and stamp.exists() and stamp.read_text() == sig:
+            print("THUMB: build/thumb_plate.png is up to date", flush=True)
+            return
+        s3.reset(tw, tw * 16 // 9, tspp)
+        import bpy
+        K = Ctx()
+        K.sc, K.T, K.t0, K.t1, K.anim = {}, T, 0.0, total, s3.Anim()
+        fn(K)
+        K.anim.apply(total)  # everything in its final state
+        bpy.context.scene.render.filepath = str(out)
+        bpy.ops.render.render(write_still=True)
+        stamp.write_text(sig)
+        print(f"THUMB: build/thumb_plate.png drawn in {time.time() - grand_t0:.0f}s", flush=True)
+        return
     out_root = ep / "build" / ("plates_preview" if preview else "plates")
     if "--out" in args:  # debugging: write somewhere else, optionally only a frame range (--frames a-b)
         out_root = Path(opt("--out", ""))

@@ -299,12 +299,13 @@ def build(spec):
         {"n": 20261203, "why": "date code inside the UBS source link"},
     ]
 
+    # Vertical 9:16 cover for the Short. Headline chosen by Michael (Dec 6, 2026): "How do millionaires make their money?"
+    # The picture is the still that render3d.py --thumb draws from plates.THUMB (home, nest egg, business tower).
     spec["thumbnail"] = {
-        "kicker": "BIGGEST ASSET OF MILLIONAIRE HOUSEHOLDS",
-        "headline": "ONLY 10%: BUSINESS",
-        "bars": [["RETIREMENT", 29.17, "29%", "green"], ["HOME", 28.73, "29%", "green"], ["STOCKS+", 18.14, "18%", "dim"],
-                 ["BUSINESS", 10.18, "10%", "red"]],
-        "footer": "FED SURVEY OF CONSUMER FINANCES 2025",
+        "image": "build/thumb_plate.png",
+        "kicker": "FEDERAL RESERVE DATA",
+        "lines": [["HOW DO", "white", 132], ["MILLIONAIRES", "gold"], ["MAKE THEIR", "white", 128], ["MONEY?", "green", 232]],
+        "text_bottom": 938,
     }
 
     hashtags = ["#Millionaire", "#PersonalFinance", "#Investing", "#Retirement", "#MoneyMath", "#Shorts"]

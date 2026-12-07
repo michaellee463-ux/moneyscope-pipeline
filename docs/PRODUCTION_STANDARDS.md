@@ -39,7 +39,7 @@ If a rule here cannot be met, the run does **not** post; it writes a failure not
 - Dark navy background; accents green (good), gold (neutral/brand), red (cost/danger); Archivo Black font; burned-in captions.
 - Scene types available: `big_number`, `statement`, `title`, `ladder`, `compare`, `end_card`. Each scene starts at a sentence index (`at`); ladder rows reveal at sentence indices.
 - Every data scene has a `tag` with the source and year (e.g. "Q3 2026 · Federal Reserve G.19").
-- Thumbnail 1280×720 (`pipeline/thumbnail.py`): kicker + the two numbers that make the point.
+- Thumbnail (`pipeline/thumbnail.py`): a Short gets a **vertical 1080×1920 (9:16) cover**, never a horizontal one (Michael, Dec 6 2026; it is also what YouTube and Metricool ask for on Shorts and the shape of a TikTok cover). Long-form keeps 1280×720. Keep everything that matters between y 240 and 1680 (grids crop covers to 3:4, feeds cover the bottom). Layouts: a big headline (a question or the key number) over a 3D still, or kicker + the two numbers that make the point, or a bar chart. Check it by eye at phone-grid size before posting.
 
 ## 5. Post text
 - YouTube title ≤ 70 characters, curiosity + number. Shorts type, not made for kids, public, AI-content declaration on (synthetic voice).
