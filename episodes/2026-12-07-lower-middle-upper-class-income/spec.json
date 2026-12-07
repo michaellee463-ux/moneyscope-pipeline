@@ -1,0 +1,1508 @@
+{
+ "slug": "2026-12-07-lower-middle-upper-class-income",
+ "series": "One-off (where do you rank)",
+ "status": "Built 2026-12-07 for the Monday Short (Michael's queued topic). Posting details are in posted.md and runs/.",
+ "topic": "Where people fall in lower, middle and upper class based on US Census data, plus the other income levels the Census data shows (Michael's topic and note). Class lines: Pew Research Center's two-thirds-to-double rule on the Census Bureau's 2025 median; extra levels: official poverty line, top tenth, income fifths, top 5 percent.",
+ "renderer": "3d",
+ "sentences": [
+  {
+   "say": "Middle class in America now means about fifty-eight thousand to one hundred seventy-five thousand dollars a year, by one widely used yardstick.",
+   "caption": "Middle class in America now means about $58,000 to $175,000 a year, by one widely used yardstick",
+   "kind": "hook"
+  },
+  {
+   "say": "Which class does your household land in?",
+   "caption": "Which class does YOUR household land in?",
+   "kind": "question"
+  },
+  {
+   "say": "The Census Bureau draws no class lines, but reports the median household made eighty-seven thousand four hundred sixty dollars in twenty twenty-five.",
+   "caption": "The Census Bureau draws no class lines, but reports the median household made $87,460 in 2025",
+   "kind": "normal"
+  },
+  {
+   "say": "The yardstick is Pew Research Center's: middle income is two-thirds to double that median, below is lower income, above is upper.",
+   "caption": "The yardstick is Pew Research Center's: middle income is two-thirds to double that median, below is lower income, above is upper",
+   "kind": "normal"
+  },
+  {
+   "say": "By Pew's count, about half of American adults are middle income, three in ten lower, and about two in ten upper.",
+   "caption": "By Pew's count, about half of American adults are middle income, 3 in 10 lower, and about 2 in 10 upper",
+   "kind": "normal"
+  },
+  {
+   "say": "But household size moves the lines: a single person is middle income from about thirty-seven thousand dollars, while a family of four needs about seventy-three thousand.",
+   "caption": "But household size moves the lines: a single person is middle income from about $37,000, while a family of four needs about $73,000",
+   "kind": "reveal"
+  },
+  {
+   "say": "Census data shows more levels: about one in ten Americans falls below the official poverty line, and the top tenth of households makes over two hundred sixty-one thousand dollars.",
+   "caption": "Census data shows more levels: about 1 in 10 Americans falls below the official poverty line, and the top tenth of households makes over $261,000",
+   "kind": "normal"
+  },
+  {
+   "say": "Split households into five equal groups, and the top fifth collects fifty-two percent of all income, while the bottom fifth gets three percent.",
+   "caption": "Split households into five equal groups, and the top fifth collects 52% of all income, while the bottom fifth gets 3%",
+   "kind": "reveal"
+  },
+  {
+   "say": "Which class are you in?",
+   "caption": "Which class are YOU in?",
+   "kind": "question"
+  },
+  {
+   "say": "Comment lower, middle, or upper, and follow MoneyScope for more money math.",
+   "caption": "Comment LOWER, MIDDLE or UPPER, and follow MoneyScope for more money math",
+   "kind": "normal"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "plate": "podium",
+   "at": {
+    "start": "0"
+   },
+   "drift": 0.04,
+   "tag": "Rule: Pew Research Center · Median: U.S. Census Bureau, 2025 income\nAll household sizes together · the Census Bureau defines no classes",
+   "overlays": [
+    {
+     "t": "text",
+     "text": "WHAT INCOME IS",
+     "size": 56,
+     "color": "white",
+     "fx": "settle",
+     "y": 292
+    },
+    {
+     "t": "text",
+     "text": "[MIDDLE CLASS?]",
+     "size": 120,
+     "color": "white",
+     "fx": "settle",
+     "y": 386,
+     "maxw": 900
+    },
+    {
+     "t": "text",
+     "text": "[$58,307] TO [$174,920]",
+     "size": 88,
+     "color": "white",
+     "fx": "settle",
+     "y": 518,
+     "maxw": 900
+    },
+    {
+     "t": "text",
+     "text": "A YEAR · BY ONE WIDELY USED YARDSTICK",
+     "size": 36,
+     "color": "white",
+     "fx": "settle",
+     "y": 606,
+     "at": {
+      "out": "0:by-0.02"
+     }
+    },
+    {
+     "t": "text",
+     "text": "A YEAR · [BY ONE WIDELY USED YARDSTICK]",
+     "size": 36,
+     "color": "white",
+     "fx": "pop",
+     "y": 606,
+     "at": {
+      "in": "0:by-0.06",
+      "out": "1-0.12"
+     }
+    },
+    {
+     "t": "chip",
+     "text": "WHICH CLASS ARE YOU?",
+     "size": 52,
+     "color": "navy",
+     "fx": "pop",
+     "y": 616,
+     "at": {
+      "in": "1-0.04"
+     },
+     "fill": "white"
+    },
+    {
+     "t": "text",
+     "text": "LOWER",
+     "size": 40,
+     "color": "steel",
+     "fx": "settle",
+     "anchor": "over_a",
+     "dy": -36
+    },
+    {
+     "t": "text",
+     "text": "MIDDLE",
+     "size": 44,
+     "color": "gold",
+     "fx": "settle",
+     "anchor": "over_b",
+     "dy": -46
+    },
+    {
+     "t": "text",
+     "text": "UPPER",
+     "size": 40,
+     "color": "green",
+     "fx": "settle",
+     "anchor": "over_c",
+     "dy": -54
+    },
+    {
+     "t": "text",
+     "text": "UNDER\n$58,307",
+     "size": 34,
+     "color": "steel",
+     "fx": "pop",
+     "at": {
+      "in": "0:fifty-eight-0.08"
+     },
+     "anchor": "under_a",
+     "dy": 46
+    },
+    {
+     "t": "text",
+     "text": "$58,307 TO\n$174,920",
+     "size": 34,
+     "color": "gold",
+     "fx": "pop",
+     "at": {
+      "in": "0:to-0.08"
+     },
+     "anchor": "under_b",
+     "dy": 46
+    },
+    {
+     "t": "text",
+     "text": "OVER\n$174,920",
+     "size": 34,
+     "color": "green",
+     "fx": "pop",
+     "at": {
+      "in": "0:one-0.08"
+     },
+     "anchor": "under_c",
+     "dy": 46
+    }
+   ]
+  },
+  {
+   "id": "median",
+   "plate": "median_row",
+   "at": {
+    "start": "2-0.10"
+   },
+   "tag": "Source: U.S. Census Bureau, Income in the United States: 2025 (Sept. 15, 2026)\nMoney income before taxes · half of households made more, half made less",
+   "overlays": [
+    {
+     "t": "text",
+     "text": "THE CENSUS BUREAU",
+     "size": 58,
+     "color": "white",
+     "fx": "rise",
+     "y": 300,
+     "at": {
+      "in": "2-0.02"
+     }
+    },
+    {
+     "t": "text",
+     "text": "[DRAWS NO CLASS LINES]",
+     "size": 72,
+     "color": "white",
+     "fx": "pop",
+     "y": 388,
+     "at": {
+      "in": "2:draws-0.05"
+     }
+    },
+    {
+     "t": "text",
+     "text": "MEDIAN HOUSEHOLD INCOME, 2025",
+     "size": 44,
+     "color": "white",
+     "fx": "rise",
+     "y": 520,
+     "at": {
+      "in": "2:reports"
+     }
+    },
+    {
+     "t": "count",
+     "count_to": 87460,
+     "decimals": 0,
+     "suffix": "",
+     "size": 150,
+     "color": "gold",
+     "fx": "pop",
+     "dur": 1.0,
+     "y": 646,
+     "at": {
+      "in": "2:eighty-seven-0.12"
+     },
+     "prefix": "$"
+    },
+    {
+     "t": "text",
+     "text": "THE HOUSEHOLD IN THE EXACT MIDDLE",
+     "size": 32,
+     "color": "white",
+     "fx": "rise",
+     "at": {
+      "in": "2:median"
+     },
+     "anchor": "center_front",
+     "dy": 30
+    }
+   ]
+  },
+  {
+   "id": "rule",
+   "plate": "rulebars",
+   "at": {
+    "start": "3-0.08"
+   },
+   "overlays": [
+    {
+     "t": "text",
+     "text": "PEW RESEARCH CENTER'S RULE",
+     "size": 56,
+     "color": "white",
+     "fx": "rise",
+     "y": 298,
+     "at": {
+      "in": "3-0.02",
+      "out": "3:below-0.15"
+     }
+    },
+    {
+     "t": "text",
+     "text": "MIDDLE INCOME =",
+     "size": 46,
+     "color": "white",
+     "fx": "rise",
+     "y": 380,
+     "at": {
+      "in": "3:middle-0.05",
+      "out": "3:below-0.15"
+     }
+    },
+    {
+     "t": "text",
+     "text": "[TWO-THIRDS] TO [DOUBLE] THE MEDIAN",
+     "size": 54,
+     "color": "white",
+     "fx": "pop",
+     "y": 462,
+     "at": {
+      "in": "3:two-thirds-0.06",
+      "out": "3:below-0.15"
+     }
+    },
+    {
+     "t": "chip",
+     "text": "BELOW $58,307 = LOWER INCOME",
+     "size": 46,
+     "color": "navy",
+     "fx": "pop",
+     "y": 330,
+     "at": {
+      "in": "3:below-0.05"
+     },
+     "fill": "steel"
+    },
+    {
+     "t": "chip",
+     "text": "ABOVE $174,920 = UPPER INCOME",
+     "size": 46,
+     "color": "navy",
+     "fx": "pop",
+     "y": 450,
+     "at": {
+      "in": "3:above-0.05"
+     },
+     "fill": "green"
+    },
+    {
+     "t": "text",
+     "text": "TWO-THIRDS OF THE MEDIAN",
+     "size": 31,
+     "color": "white",
+     "fx": "fade",
+     "at": {
+      "in": "3:two-thirds-0.10"
+     },
+     "anchor": "start_a",
+     "dy": -27,
+     "align": "left"
+    },
+    {
+     "t": "count",
+     "count_to": 58307,
+     "decimals": 0,
+     "suffix": "",
+     "size": 50,
+     "color": "steel",
+     "fx": "pop",
+     "dur": 0.5,
+     "at": {
+      "in": "3:two-thirds+0.10"
+     },
+     "prefix": "$",
+     "anchor": "end_a",
+     "dx": 22,
+     "dy": 6,
+     "align": "left"
+    },
+    {
+     "t": "text",
+     "text": "THE MEDIAN",
+     "size": 31,
+     "color": "white",
+     "fx": "fade",
+     "at": {
+      "in": "3+0.05"
+     },
+     "anchor": "start_b",
+     "dy": -27,
+     "align": "left"
+    },
+    {
+     "t": "count",
+     "count_to": 87460,
+     "decimals": 0,
+     "suffix": "",
+     "size": 50,
+     "color": "gold",
+     "fx": "pop",
+     "dur": 0.5,
+     "at": {
+      "in": "3+0.25"
+     },
+     "prefix": "$",
+     "anchor": "end_b",
+     "dx": 22,
+     "dy": 6,
+     "align": "left"
+    },
+    {
+     "t": "text",
+     "text": "DOUBLE THE MEDIAN",
+     "size": 31,
+     "color": "white",
+     "fx": "fade",
+     "at": {
+      "in": "3:double-0.10"
+     },
+     "anchor": "start_c",
+     "dy": -27,
+     "align": "left"
+    },
+    {
+     "t": "count",
+     "count_to": 174920,
+     "decimals": 0,
+     "suffix": "",
+     "size": 50,
+     "color": "green",
+     "fx": "pop",
+     "dur": 0.5,
+     "at": {
+      "in": "3:double+0.10"
+     },
+     "prefix": "$",
+     "anchor": "end_c",
+     "dx": 22,
+     "dy": 6,
+     "align": "left"
+    }
+   ],
+   "tag": "Rule: Pew Research Center · applied to the Census Bureau's 2025 median by MoneyScope\nNot adjusted for household size or local costs · bar lengths to scale",
+   "rows": [
+    {
+     "label": "TWO-THIRDS OF THE MEDIAN",
+     "value": 58307,
+     "color": "steel"
+    },
+    {
+     "label": "THE MEDIAN",
+     "value": 87460,
+     "color": "gold"
+    },
+    {
+     "label": "DOUBLE THE MEDIAN",
+     "value": 174920,
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "id": "shares",
+   "plate": "donut3",
+   "at": {
+    "start": "4-0.08"
+   },
+   "tag": "Source: Pew Research Center (Mar. 25, 2026), analysis of Census Bureau survey data\nShare of U.S. adults in each income tier, 2024 · income adjusted for household size",
+   "rows": [
+    {
+     "label": "LOWER INCOME",
+     "value": 30
+    },
+    {
+     "label": "MIDDLE INCOME",
+     "value": 52
+    },
+    {
+     "label": "UPPER INCOME",
+     "value": 18
+    }
+   ],
+   "overlays": [
+    {
+     "t": "text",
+     "text": "WHERE U.S. ADULTS FALL",
+     "size": 60,
+     "color": "white",
+     "fx": "rise",
+     "y": 298,
+     "at": {
+      "in": "4-0.02"
+     }
+    },
+    {
+     "t": "text",
+     "text": "PEW RESEARCH CENTER'S COUNT · 2024 DATA",
+     "size": 32,
+     "color": "dim",
+     "fx": "rise",
+     "y": 370,
+     "at": {
+      "in": "4+0.05"
+     },
+     "font": "bold",
+     "stroke": 0
+    },
+    {
+     "t": "text",
+     "text": "[ABOUT HALF] ARE MIDDLE INCOME",
+     "size": 54,
+     "color": "white",
+     "fx": "pop",
+     "y": 468,
+     "at": {
+      "in": "4:half-0.08"
+     }
+    },
+    {
+     "t": "text",
+     "text": "3 IN 10 LOWER · ABOUT 2 IN 10 UPPER",
+     "size": 40,
+     "color": "white",
+     "fx": "rise",
+     "y": 546,
+     "at": {
+      "in": "4:three-0.05"
+     }
+    },
+    {
+     "t": "count",
+     "count_to": 52,
+     "decimals": 0,
+     "suffix": "%",
+     "size": 66,
+     "color": "navy",
+     "fx": "fade",
+     "dur": 0.7,
+     "at": {
+      "in": "4:half-0.08"
+     },
+     "anchor": "mid_m",
+     "dy": -16,
+     "stroke": 0,
+     "shadow": false,
+     "ease": "io"
+    },
+    {
+     "t": "text",
+     "text": "MIDDLE",
+     "size": 30,
+     "color": "navy",
+     "fx": "fade",
+     "at": {
+      "in": "4:half+0.15"
+     },
+     "anchor": "mid_m",
+     "dy": 34,
+     "stroke": 0,
+     "shadow": false
+    },
+    {
+     "t": "count",
+     "count_to": 30,
+     "decimals": 0,
+     "suffix": "%",
+     "size": 60,
+     "color": "white",
+     "fx": "fade",
+     "dur": 0.7,
+     "at": {
+      "in": "4:three-0.08"
+     },
+     "anchor": "mid_l",
+     "dy": -14,
+     "ease": "io"
+    },
+    {
+     "t": "text",
+     "text": "LOWER",
+     "size": 28,
+     "color": "white",
+     "fx": "fade",
+     "at": {
+      "in": "4:three+0.15"
+     },
+     "anchor": "mid_l",
+     "dy": 32
+    },
+    {
+     "t": "text",
+     "text": "18%",
+     "size": 56,
+     "color": "white",
+     "fx": "pop",
+     "at": {
+      "in": "4:two-0.08"
+     },
+     "anchor": "mid_u",
+     "dy": -14
+    },
+    {
+     "t": "text",
+     "text": "UPPER",
+     "size": 27,
+     "color": "white",
+     "fx": "fade",
+     "at": {
+      "in": "4:two-0.04"
+     },
+     "anchor": "mid_u",
+     "dy": 30
+    }
+   ]
+  },
+  {
+   "id": "sizes",
+   "plate": "sizes",
+   "at": {
+    "start": "5-0.08"
+   },
+   "tag": "Pew Research Center, 2024 data: middle income starts near $63,500 for a household of three\nOther sizes: MoneyScope math with Pew's square-root size adjustment",
+   "overlays": [
+    {
+     "t": "text",
+     "text": "[HOUSEHOLD SIZE]",
+     "size": 100,
+     "color": "white",
+     "fx": "pop",
+     "y": 304,
+     "at": {
+      "in": "5-0.02"
+     }
+    },
+    {
+     "t": "text",
+     "text": "MOVES THE LINES",
+     "size": 62,
+     "color": "white",
+     "fx": "rise",
+     "y": 414,
+     "at": {
+      "in": "5:moves-0.05"
+     }
+    },
+    {
+     "t": "text",
+     "text": "1 PERSON",
+     "size": 42,
+     "color": "white",
+     "fx": "rise",
+     "at": {
+      "in": "5:single-0.05"
+     },
+     "anchor": "over_a",
+     "dy": -168
+    },
+    {
+     "t": "text",
+     "text": "MIDDLE INCOME FROM ABOUT",
+     "size": 25,
+     "color": "dim",
+     "fx": "rise",
+     "at": {
+      "in": "5:middle-0.05"
+     },
+     "font": "bold",
+     "stroke": 3,
+     "anchor": "over_a",
+     "dy": -118
+    },
+    {
+     "t": "count",
+     "count_to": 37000,
+     "decimals": 0,
+     "suffix": "",
+     "size": 84,
+     "color": "gold",
+     "fx": "pop",
+     "dur": 0.7,
+     "at": {
+      "in": "5:thirty-seven-0.12"
+     },
+     "prefix": "$",
+     "anchor": "over_a",
+     "dy": -50
+    },
+    {
+     "t": "text",
+     "text": "FAMILY OF 4",
+     "size": 42,
+     "color": "white",
+     "fx": "rise",
+     "at": {
+      "in": "5:family-0.05"
+     },
+     "anchor": "over_b",
+     "dy": -168
+    },
+    {
+     "t": "text",
+     "text": "MIDDLE INCOME FROM ABOUT",
+     "size": 25,
+     "color": "dim",
+     "fx": "rise",
+     "at": {
+      "in": "5:needs-0.05"
+     },
+     "font": "bold",
+     "stroke": 3,
+     "anchor": "over_b",
+     "dy": -118
+    },
+    {
+     "t": "count",
+     "count_to": 73000,
+     "decimals": 0,
+     "suffix": "",
+     "size": 84,
+     "color": "green",
+     "fx": "pop",
+     "dur": 0.7,
+     "at": {
+      "in": "5:seventy-three-0.12"
+     },
+     "prefix": "$",
+     "anchor": "over_b",
+     "dy": -50
+    }
+   ]
+  },
+  {
+   "id": "poverty",
+   "plate": "poverty",
+   "at": {
+    "start": "6-0.08"
+   },
+   "tag": "Source: U.S. Census Bureau, Poverty in the United States: 2025 (Sept. 15, 2026)\nOfficial poverty measure, people of all ages",
+   "overlays": [
+    {
+     "t": "text",
+     "text": "MORE LEVELS IN CENSUS DATA",
+     "size": 54,
+     "color": "white",
+     "fx": "rise",
+     "y": 298,
+     "at": {
+      "in": "6-0.02"
+     }
+    },
+    {
+     "t": "text",
+     "text": "[ABOUT 1 IN 10]",
+     "size": 112,
+     "color": "white",
+     "fx": "pop",
+     "y": 408,
+     "at": {
+      "in": "6:about-0.06"
+     }
+    },
+    {
+     "t": "text",
+     "text": "AMERICANS LIVE BELOW THE\nOFFICIAL POVERTY LINE",
+     "size": 46,
+     "color": "white",
+     "fx": "rise",
+     "y": 540,
+     "at": {
+      "in": "6:americans-0.05"
+     }
+    },
+    {
+     "t": "chip",
+     "text": "10.2% · 34.5 MILLION PEOPLE",
+     "size": 44,
+     "color": "white",
+     "fx": "pop",
+     "y": 668,
+     "at": {
+      "in": "6:falls-0.05"
+     },
+     "fill": "red"
+    }
+   ]
+  },
+  {
+   "id": "top10",
+   "plate": "skyline",
+   "at": {
+    "start": "6:and-0.06"
+   },
+   "overlays": [
+    {
+     "t": "text",
+     "text": "THE TOP TENTH OF HOUSEHOLDS",
+     "size": 52,
+     "color": "white",
+     "fx": "rise",
+     "y": 298,
+     "at": {
+      "in": "6:and"
+     }
+    },
+    {
+     "t": "text",
+     "text": "MAKES OVER",
+     "size": 42,
+     "color": "white",
+     "fx": "rise",
+     "y": 366,
+     "at": {
+      "in": "6:makes-0.05"
+     }
+    },
+    {
+     "t": "count",
+     "count_to": 261300,
+     "decimals": 0,
+     "suffix": "",
+     "size": 118,
+     "color": "gold",
+     "fx": "pop",
+     "dur": 1.0,
+     "y": 500,
+     "at": {
+      "in": "6:two-0.12"
+     },
+     "prefix": "$",
+     "x": 352
+    },
+    {
+     "t": "text",
+     "text": "$20,010",
+     "size": 38,
+     "color": "white",
+     "fx": "pop",
+     "at": {
+      "in": "6:and+0.55"
+     },
+     "anchor": "top_a",
+     "dy": -32
+    },
+    {
+     "t": "text",
+     "text": "$87,460",
+     "size": 38,
+     "color": "white",
+     "fx": "pop",
+     "at": {
+      "in": "6:and+0.75"
+     },
+     "anchor": "top_b",
+     "dy": -32
+    },
+    {
+     "t": "text",
+     "text": "BOTTOM 10%\nMAKE LESS",
+     "size": 26,
+     "color": "white",
+     "fx": "fade",
+     "at": {
+      "in": "6:and+0.15"
+     },
+     "anchor": "base_a",
+     "dy": 48
+    },
+    {
+     "t": "text",
+     "text": "THE MEDIAN",
+     "size": 26,
+     "color": "white",
+     "fx": "fade",
+     "at": {
+      "in": "6:and+0.15"
+     },
+     "anchor": "base_b",
+     "dy": 36
+    },
+    {
+     "t": "text",
+     "text": "TOP 10%\nMAKE MORE",
+     "size": 26,
+     "color": "white",
+     "fx": "fade",
+     "at": {
+      "in": "6:and+0.15"
+     },
+     "anchor": "base_c",
+     "dy": 48
+    }
+   ],
+   "tag": "Source: U.S. Census Bureau, Income in the United States: 2025 (Sept. 15, 2026)\nHousehold income at the 10th percentile, the median and the 90th percentile · heights to scale",
+   "rows": [
+    {
+     "label": "BOTTOM 10% MAKE LESS",
+     "value": 20010
+    },
+    {
+     "label": "THE MEDIAN",
+     "value": 87460
+    },
+    {
+     "label": "TOP 10% MAKE MORE",
+     "value": 261300
+    }
+   ]
+  },
+  {
+   "id": "fifths",
+   "plate": "fifths",
+   "at": {
+    "start": "7-0.08"
+   },
+   "overlays": [
+    {
+     "t": "text",
+     "text": "FIVE EQUAL GROUPS OF HOUSEHOLDS",
+     "size": 52,
+     "color": "white",
+     "fx": "rise",
+     "y": 296,
+     "at": {
+      "in": "7-0.02"
+     }
+    },
+    {
+     "t": "text",
+     "text": "SHARE OF ALL HOUSEHOLD INCOME",
+     "size": 32,
+     "color": "dim",
+     "fx": "rise",
+     "y": 364,
+     "at": {
+      "in": "7+0.1"
+     },
+     "font": "bold",
+     "stroke": 0
+    },
+    {
+     "t": "text",
+     "text": "THE TOP FIFTH COLLECTS",
+     "size": 36,
+     "color": "white",
+     "fx": "rise",
+     "y": 520,
+     "at": {
+      "in": "7:top-0.05"
+     },
+     "x": 330
+    },
+    {
+     "t": "count",
+     "count_to": 52.4,
+     "decimals": 1,
+     "suffix": "%",
+     "size": 150,
+     "color": "green",
+     "fx": "pop",
+     "dur": 0.9,
+     "y": 632,
+     "at": {
+      "in": "7:fifty-two-0.08"
+     },
+     "x": 330
+    },
+    {
+     "t": "text",
+     "text": "OF ALL INCOME",
+     "size": 38,
+     "color": "white",
+     "fx": "rise",
+     "y": 752,
+     "at": {
+      "in": "7:of-0.05"
+     },
+     "x": 330
+    },
+    {
+     "t": "chip",
+     "text": "TOP 5% ALONE: 23.5%",
+     "size": 40,
+     "color": "navy",
+     "fx": "pop",
+     "y": 856,
+     "at": {
+      "in": "7:income+0.12"
+     },
+     "x": 318,
+     "fill": "gold"
+    },
+    {
+     "t": "text",
+     "text": "BOTTOM\nFIFTH",
+     "size": 26,
+     "color": "white",
+     "fx": "fade",
+     "at": {
+      "in": "7+0.1"
+     },
+     "anchor": "base_a",
+     "dy": 46
+    },
+    {
+     "t": "text",
+     "text": "3.0%",
+     "size": 44,
+     "color": "white",
+     "fx": "pop",
+     "at": {
+      "in": "7:bottom-0.08"
+     },
+     "anchor": "top_a",
+     "dy": -34
+    },
+    {
+     "t": "text",
+     "text": "SECOND",
+     "size": 26,
+     "color": "white",
+     "fx": "fade",
+     "at": {
+      "in": "7+0.1"
+     },
+     "anchor": "base_b",
+     "dy": 34
+    },
+    {
+     "t": "text",
+     "text": "8.2%",
+     "size": 36,
+     "color": "white",
+     "fx": "pop",
+     "at": {
+      "in": "7+0.66"
+     },
+     "anchor": "top_b",
+     "dy": -34
+    },
+    {
+     "t": "text",
+     "text": "MIDDLE",
+     "size": 26,
+     "color": "white",
+     "fx": "fade",
+     "at": {
+      "in": "7+0.1"
+     },
+     "anchor": "base_c",
+     "dy": 34
+    },
+    {
+     "t": "text",
+     "text": "13.9%",
+     "size": 36,
+     "color": "white",
+     "fx": "pop",
+     "at": {
+      "in": "7+0.82"
+     },
+     "anchor": "top_c",
+     "dy": -34
+    },
+    {
+     "t": "text",
+     "text": "FOURTH",
+     "size": 26,
+     "color": "white",
+     "fx": "fade",
+     "at": {
+      "in": "7+0.1"
+     },
+     "anchor": "base_d",
+     "dy": 34
+    },
+    {
+     "t": "text",
+     "text": "22.5%",
+     "size": 36,
+     "color": "white",
+     "fx": "pop",
+     "at": {
+      "in": "7+0.98"
+     },
+     "anchor": "top_d",
+     "dy": -34
+    },
+    {
+     "t": "text",
+     "text": "TOP\nFIFTH",
+     "size": 26,
+     "color": "white",
+     "fx": "fade",
+     "at": {
+      "in": "7+0.1"
+     },
+     "anchor": "base_e",
+     "dy": 46
+    }
+   ],
+   "tag": "Source: U.S. Census Bureau, Income in the United States: 2025 (Figure 3)\nShare of aggregate household income, before taxes · bar heights to scale",
+   "rows": [
+    {
+     "label": "BOTTOM FIFTH",
+     "value": 3.0,
+     "color": "steel"
+    },
+    {
+     "label": "SECOND",
+     "value": 8.2,
+     "color": "steel"
+    },
+    {
+     "label": "MIDDLE",
+     "value": 13.9,
+     "color": "gold"
+    },
+    {
+     "label": "FOURTH",
+     "value": 22.5,
+     "color": "steel"
+    },
+    {
+     "label": "TOP FIFTH",
+     "value": 52.4,
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "plate_from": "hook",
+   "at": {
+    "start": "8-0.14"
+   },
+   "drift": 0.03,
+   "tag": "Sources: U.S. Census Bureau (income and poverty, 2025) · Pew Research Center (income tiers, 2024)",
+   "overlays": [
+    {
+     "t": "dim",
+     "alpha": 0.74,
+     "fx": "fade"
+    },
+    {
+     "t": "text",
+     "text": "WHICH CLASS",
+     "size": 88,
+     "color": "white",
+     "fx": "pop",
+     "y": 540,
+     "at": {
+      "in": "8-0.05"
+     }
+    },
+    {
+     "t": "text",
+     "text": "[ARE YOU IN?]",
+     "size": 132,
+     "color": "white",
+     "fx": "pop",
+     "y": 672,
+     "at": {
+      "in": "8:are-0.08"
+     }
+    },
+    {
+     "t": "text",
+     "text": "COMMENT YOURS",
+     "size": 38,
+     "color": "white",
+     "fx": "rise",
+     "y": 800,
+     "at": {
+      "in": "9-0.02"
+     }
+    },
+    {
+     "t": "chip",
+     "text": "LOWER",
+     "size": 52,
+     "color": "navy",
+     "fx": "pop",
+     "y": 884,
+     "at": {
+      "in": "9:lower-0.05"
+     },
+     "x": 226,
+     "fill": "steel"
+    },
+    {
+     "t": "chip",
+     "text": "MIDDLE",
+     "size": 52,
+     "color": "navy",
+     "fx": "pop",
+     "y": 884,
+     "at": {
+      "in": "9:middle-0.05"
+     },
+     "x": 540,
+     "fill": "gold"
+    },
+    {
+     "t": "chip",
+     "text": "UPPER",
+     "size": 52,
+     "color": "navy",
+     "fx": "pop",
+     "y": 884,
+     "at": {
+      "in": "9:upper-0.05"
+     },
+     "x": 852,
+     "fill": "green"
+    },
+    {
+     "t": "chip",
+     "text": "FOLLOW MONEYSCOPE",
+     "size": 58,
+     "color": "navy",
+     "fx": "pop",
+     "y": 1040,
+     "at": {
+      "in": "9:follow-0.05"
+     },
+     "fill": "white"
+    },
+    {
+     "t": "text",
+     "text": "FOR MORE MONEY MATH",
+     "size": 34,
+     "color": "white",
+     "fx": "rise",
+     "y": 1128,
+     "at": {
+      "in": "9:for-0.05"
+     }
+    },
+    {
+     "t": "text",
+     "text": "Not financial advice.",
+     "size": 34,
+     "color": "dim",
+     "fx": "fade",
+     "y": 1262,
+     "font": "bold",
+     "stroke": 0
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "value": "87,460",
+   "claim": "Median household income was $87,460 in 2025, an increase of 2.6% from the 2024 estimate of $85,210; household income in 2025 was the highest on record dating back to 1967 (money income, before taxes)",
+   "source": "U.S. Census Bureau, Income in the United States: 2025, Current Population Reports P60-289, by Melissa Kollar and Zach Scherer, released September 15, 2026",
+   "url": "https://www.census.gov/library/publications/2026/demo/p60-289.html"
+  },
+  {
+   "value": "20,010",
+   "claim": "Household income at the 10th percentile in 2025: $20,010 (report text, Money Income Inequality)",
+   "source": "U.S. Census Bureau, Income in the United States: 2025, Current Population Reports P60-289, by Melissa Kollar and Zach Scherer, released September 15, 2026",
+   "url": "https://www2.census.gov/library/publications/2026/demo/p60-289.pdf"
+  },
+  {
+   "value": "261,300",
+   "claim": "Household income at the 90th percentile in 2025: $261,300; ratios 90th/10th 13.06, 50th/10th 4.37, 90th/50th 2.99",
+   "source": "U.S. Census Bureau, Income in the United States: 2025, Current Population Reports P60-289, by Melissa Kollar and Zach Scherer, released September 15, 2026",
+   "url": "https://www2.census.gov/library/publications/2026/demo/p60-289.pdf"
+  },
+  {
+   "value": "52.4",
+   "claim": "Shares of aggregate household income by quintile, 2025: lowest 3.0%, second 8.2%, third 13.9%, fourth 22.5%, highest 52.4%; the top 5 percent of households received 23.5%; Gini index 0.490 (Figure 3 and report text)",
+   "source": "U.S. Census Bureau, Income in the United States: 2025, Current Population Reports P60-289, by Melissa Kollar and Zach Scherer, released September 15, 2026",
+   "url": "https://www.census.gov/content/dam/Census/library/visualizations/2026/demo/p60-289/figure3.pdf"
+  },
+  {
+   "value": "10.2",
+   "claim": "Official poverty rate in 2025: 10.2 percent (down 0.5 percentage points); 34.5 million people in poverty; Supplemental Poverty Measure rate 13.1 percent",
+   "source": "U.S. Census Bureau, Poverty in the United States: 2025, Current Population Reports P60-290, released September 15, 2026",
+   "url": "https://www.census.gov/library/publications/2026/demo/p60-290.html"
+  },
+  {
+   "value": "52",
+   "claim": "Percent of adults in each income tier, 2024: lower income 30%, middle income 52%, upper income 18% (1970: 26%, 59%, 14%); Pew analysis of the Census Bureau's American Community Survey (IPUMS)",
+   "source": "Pew Research Center, The United States at 250: How the Country Has Changed in the Past 50 Years, March 25, 2026",
+   "url": "https://www.pewresearch.org/chart/st_26-03-02_america250_incomeclass_all/"
+  },
+  {
+   "value": "63,500",
+   "claim": "Middle-income households have two-thirds to double the national median income, lower-income less, upper-income more; household incomes are adjusted for household size; in 2024 the national middle-income range was about $63,500 to $190,500 annually for a household of three",
+   "source": "Pew Research Center, The United States at 250: How the Country Has Changed in the Past 50 Years, March 25, 2026 (methodology)",
+   "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2026/03/ST_2026.3.24_America250_Methodology.pdf"
+  },
+  {
+   "value": "0.5",
+   "claim": "Size adjustment: adjusted household income = household income / (household size)^N with N = 0.5 (the square root of household size), then scaled to a three-person household",
+   "source": "Pew Research Center, The State of the American Middle Class, May 31, 2024 (full report PDF: terminology on page 4, methodology 'Adjusting income for household size' on page 24)",
+   "url": "https://pewresearch.org/wp-content/uploads/sites/20/2024/05/RE_2024.05.31_American-Middle-Class_FINAL.pdf"
+  }
+ ],
+ "checks": [
+  {
+   "expr": "round(87460 * 2 / 3)",
+   "expect": 58307,
+   "why": "two-thirds of the 2025 median household income"
+  },
+  {
+   "expr": "87460 * 2",
+   "expect": 174920,
+   "why": "double the 2025 median household income"
+  },
+  {
+   "expr": "round(87460 * 2 / 3, -3)",
+   "expect": 58000,
+   "why": "about fifty-eight thousand"
+  },
+  {
+   "expr": "round(87460 * 2, -3)",
+   "expect": 175000,
+   "why": "about one hundred seventy-five thousand"
+  },
+  {
+   "expr": "round(87460 * 2 / 3 / 1000)",
+   "expect": 58,
+   "why": "$58K in the title"
+  },
+  {
+   "expr": "round(87460 * 2 / 1000)",
+   "expect": 175,
+   "why": "$175K in the title"
+  },
+  {
+   "expr": "round(100 * (87460 - 85210) / 85210, 1)",
+   "expect": 2.6,
+   "why": "rise in the median from 2024 to 2025, % (matches the Census Bureau's 2.6%)"
+  },
+  {
+   "expr": "30 + 52 + 18",
+   "expect": 100,
+   "why": "Pew's three income tiers add up to all adults"
+  },
+  {
+   "expr": "round(52 / 10)",
+   "expect": 5,
+   "why": "about half (5 in 10) of adults are middle income"
+  },
+  {
+   "expr": "round(30 / 10)",
+   "expect": 3,
+   "why": "3 in 10 adults are lower income"
+  },
+  {
+   "expr": "round(18 / 10)",
+   "expect": 2,
+   "why": "about 2 in 10 adults are upper income"
+  },
+  {
+   "expr": "round(63500 * (1 / 3) ** 0.5)",
+   "expect": 36662,
+   "why": "middle income starts here for one person (Pew's 3-person $63,500 scaled by the square root of size)"
+  },
+  {
+   "expr": "round(63500 * (1 / 3) ** 0.5, -3)",
+   "expect": 37000,
+   "why": "same, rounded: about $37,000"
+  },
+  {
+   "expr": "round(190500 * (1 / 3) ** 0.5, -3)",
+   "expect": 110000,
+   "why": "upper income starts here for one person, rounded"
+  },
+  {
+   "expr": "round(63500 * (2 / 3) ** 0.5, -3)",
+   "expect": 52000,
+   "why": "middle income starts here for two people, rounded"
+  },
+  {
+   "expr": "round(190500 * (2 / 3) ** 0.5, -3)",
+   "expect": 156000,
+   "why": "upper income starts here for two people, rounded"
+  },
+  {
+   "expr": "round(63500 * (4 / 3) ** 0.5)",
+   "expect": 73323,
+   "why": "middle income starts here for four people"
+  },
+  {
+   "expr": "round(63500 * (4 / 3) ** 0.5, -3)",
+   "expect": 73000,
+   "why": "same, rounded: about $73,000"
+  },
+  {
+   "expr": "round(190500 * (4 / 3) ** 0.5, -3)",
+   "expect": 220000,
+   "why": "upper income starts here for four people, rounded"
+  },
+  {
+   "expr": "round(63500 * (5 / 3) ** 0.5, -3)",
+   "expect": 82000,
+   "why": "middle income starts here for five people, rounded"
+  },
+  {
+   "expr": "round(190500 * (5 / 3) ** 0.5, -3)",
+   "expect": 246000,
+   "why": "upper income starts here for five people, rounded"
+  },
+  {
+   "expr": "round(261300, -3)",
+   "expect": 261000,
+   "why": "over two hundred sixty-one thousand (90th percentile $261,300)"
+  },
+  {
+   "expr": "round(261300 / 20010, 2)",
+   "expect": 13.06,
+   "why": "90th/10th percentile ratio (matches the Census Bureau's 13.06)"
+  },
+  {
+   "expr": "round(261300 / 20010)",
+   "expect": 13,
+   "why": "about 13 times"
+  },
+  {
+   "expr": "round(10.2 / 10)",
+   "expect": 1,
+   "why": "about 1 in 10 people below the official poverty line"
+  },
+  {
+   "expr": "round(52.4)",
+   "expect": 52,
+   "why": "top fifth's share of income, rounded"
+  },
+  {
+   "expr": "round(3.0)",
+   "expect": 3,
+   "why": "bottom fifth's share of income, rounded"
+  },
+  {
+   "expr": "round(3.0 + 8.2 + 13.9 + 22.5 + 52.4, 1)",
+   "expect": 100.0,
+   "why": "the five shares add up"
+  },
+  {
+   "expr": "round(3.0 + 8.2 + 13.9 + 22.5, 1)",
+   "expect": 47.6,
+   "why": "the other four fifths together, less than the top fifth's 52.4"
+  }
+ ],
+ "allowed_numbers": [
+  {
+   "n": 10,
+   "why": "denominator in '1 in 10', '3 in 10', '2 in 10'; also 'top 10%' and 'bottom 10%' (tenths)"
+  },
+  {
+   "n": 4,
+   "why": "household size: a family of four"
+  },
+  {
+   "n": 90,
+   "why": "90th percentile"
+  },
+  {
+   "n": 20,
+   "why": "a fifth is 20% of households"
+  }
+ ],
+ "thumbnail": {
+  "image": "build/thumb_plate.png",
+  "kicker": "NEW CENSUS DATA",
+  "lines": [
+   [
+    "LOWER,",
+    "white",
+    150
+   ],
+   [
+    "MIDDLE",
+    "gold"
+   ],
+   [
+    "OR UPPER",
+    "white",
+    150
+   ],
+   [
+    "CLASS?",
+    "green",
+    232
+   ]
+  ],
+  "text_bottom": 938
+ },
+ "metadata": {
+  "using_vidiq": "Using vidIQ: no credits left until the plan resets later this month, so no paid lookups ran. Used Metricool analytics for the MoneyScope brand instead (read-only): on YouTube the income-rank Short 'The \"Average\" American Income Is a Lie (Where Do You Rank?)' is far ahead of every other video in the last month in views and in average view time; on TikTok the myth-framed Roth IRA Short leads. Web search: 'what income is middle class' has fresh explainers from several finance sites this year, and the Census Bureau's September income report is the newest data. So: the searchable phrase 'What Income Is Middle Class?' plus '(Where Do You Rank?)' in the title, the dollar answer on the first frame, and a one-word comment prompt (lower, middle or upper). The exact figures are in research.md.",
+  "angle": "What income is middle class? Pew Research Center's two-thirds-to-double rule on the Census Bureau's new 2025 median ($87,460) gives about $58,000 to $175,000; then where adults fall (30/52/18), how household size moves the lines, and the other levels in Census data: the official poverty line, the top tenth, income fifths and the top 5%.",
+  "youtube_title": "What Income Is Middle Class? $58K–$175K (Where Do You Rank?)",
+  "youtube_tags": [
+   "what income is middle class",
+   "middle class income",
+   "upper class income",
+   "lower class income",
+   "income classes",
+   "median household income",
+   "household income percentile",
+   "where do you rank",
+   "census bureau",
+   "pew research",
+   "income inequality",
+   "personal finance",
+   "money math",
+   "shorts"
+  ],
+  "hashtags": [
+   "#MiddleClass",
+   "#Income",
+   "#PersonalFinance",
+   "#MoneyMath",
+   "#WhereDoYouRank",
+   "#Shorts"
+  ],
+  "description": "What income is lower, middle or upper class in America? The Census Bureau does not define classes, so this uses one widely used yardstick, Pew Research Center's rule (middle income = two-thirds to double the median household income), on the Census Bureau's newest numbers.\n\n• Median household income, 2025: $87,460 (Census Bureau, released September 15, 2026), up 2.6% from 2024 and the highest on record\n• Two-thirds of the median is $58,307. Double the median is $174,920\n• So, with all household sizes together: under about $58,000 is lower income, about $58,000 to $175,000 is middle income, and over about $175,000 is upper income\n• Where adults fall, by Pew's own count (2024 data, adjusted for household size): 30% lower income, 52% middle income, 18% upper income\n• Household size moves the lines. Pew's latest middle-income range for a household of three is about $63,500 to $190,500 (2024 data). With Pew's size adjustment, middle income starts near $37,000 for one person, $52,000 for two, $73,000 for four and $82,000 for five; upper income starts near $110,000, $156,000, $220,000 and $246,000\n• More levels in the Census data (2025): about 1 in 10 people (10.2%, or 34.5 million) lived below the official poverty line. A household at the 10th percentile made $20,010, so the bottom tenth made less. A household at the 90th percentile made $261,300, so the top tenth made more. The 90th-percentile income is about 13 times the 10th-percentile income\n• Five equal groups of households (fifths) and their share of all household income: bottom fifth 3.0%, second 8.2%, middle 13.9%, fourth 22.5%, top fifth 52.4%. The top 5% of households alone received 23.5%\n\nHow the math works: \"class\" is not an official statistic. The Census Bureau publishes income levels (the median, percentiles, fifths, the top 5% and the poverty line), not class labels. Pew's income tiers are one common way to draw the lines, and other researchers draw them differently. The $58,307 to $174,920 range is MoneyScope's math: Pew's rule applied to the Census Bureau's 2025 median for all households, with no adjustment for household size or local cost of living. Pew's own figures adjust for household size (income divided by the square root of the number of people) and come from a different Census Bureau survey and year, the 2024 American Community Survey, which is why its range for a household of three is higher. The one-, two-, four- and five-person figures are MoneyScope's math from Pew's three-person range. Income here is money income before taxes; it leaves out noncash benefits and says nothing about wealth, debt or savings. The Census Bureau also publishes dollar cutoffs for each fifth (Historical Income Table H-1); they are not shown here. The opening podium is an illustration; the bars, the ring and the towers are drawn to scale.\n\n#MiddleClass #Income #PersonalFinance #MoneyMath #WhereDoYouRank #Shorts\n\nSources:\nU.S. Census Bureau, \"Income in the United States: 2025\" (P60-289), September 15, 2026: median $87,460; 10th percentile $20,010; 90th percentile $261,300; income shares by fifth and for the top 5%: https://www.census.gov/library/publications/2026/demo/p60-289.html\nU.S. Census Bureau, \"Poverty in the United States: 2025\" (P60-290), September 15, 2026: official poverty rate 10.2%, 34.5 million people: https://www.census.gov/library/publications/2026/demo/p60-290.html\nPew Research Center, \"The United States at 250: How the Country Has Changed in the Past 50 Years,\" March 25, 2026: income tiers in 2024 (30%, 52%, 18%) and the middle-income range for a household of three: https://www.pewresearch.org/social-trends/2026/03/25/the-united-states-at-250-how-the-country-has-changed-in-the-past-50-years/\nPew Research Center, \"The State of the American Middle Class,\" May 31, 2024: definition of the income tiers; the household-size method is in the methodology of the full report linked there: https://www.pewresearch.org/race-and-ethnicity/2024/05/31/the-state-of-the-american-middle-class/\n\nNot financial advice.",
+  "tiktok_caption": "What income is middle class in America? By one widely used yardstick: about $58,000 to $175,000 a year.\n\nThat is Pew Research Center's rule (two-thirds to double the median) on the Census Bureau's new 2025 median household income of $87,460. Under about $58,000 is lower income, over about $175,000 is upper income. Household size moves the lines: middle income starts near $37,000 for one person and near $73,000 for a family of four (MoneyScope math from Pew's range for a household of three, which uses data for 2024). Census data also shows about 1 in 10 Americans below the official poverty line, a top tenth of households above $261,300, and a top fifth that collects 52% of all income.\n\nWhich class are YOU in: lower, middle or upper?\n\n▶ More money math on YouTube: search \"MoneyScope\" 💸\n\n#moneytok #personalfinance #moneyscope #middleclass #income #wheredoyourank\n\nSource: U.S. Census Bureau, Income in the United States: 2025 and Poverty in the United States: 2025 (Sept. 15, 2026); Pew Research Center income tiers (Mar. 25, 2026). The Census Bureau defines no classes; the class lines are Pew's rule applied by MoneyScope, not adjusted for household size or local costs.\n\nNot financial advice.",
+  "pinned_comment": "Which class does your household land in: lower, middle or upper? And how many people live on that income?"
+ }
+}
