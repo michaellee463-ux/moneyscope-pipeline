@@ -80,16 +80,39 @@ workspace proxy). Each figure below was read twice in this run (once for the scr
      income * [(3)^0.5]".
    - For context only (not in the video): in that report the three-person middle-income range was "about $61,000 to
      $183,000 annually" in 2023 dollars (Current Population Survey), with 30% / 51% / 19% of Americans in the three tiers in 2023.
+6. Added after the independent fact-check (it found this report; the build's research had missed it). Opened again by the
+   posting step on Dec 7, 2026, before the copy was changed. Pew Research Center, "Americans' Views of Economic Inequality,
+   Its Causes and Who Should Fix It", October 14, 2026. Used in the description and the TikTok caption only, not in the video.
+   Methodology: https://www.pewresearch.org/social-trends/2026/10/14/economic-attitudes-methodology/
+   - "'Middle-income' households are defined as those with an annual household income that is two-thirds to double the
+     national median, after incomes have been adjusted for household size."
+   - "In the 2025 ASEC, a middle income household with three people has an income between $66,700 and $200,000 (in 2024 dollars)."
+   - "The data for the analysis of national median household incomes is derived from the Annual Social and Economic
+     Supplements (ASEC) of the Current Population Survey (CPS), which are conducted in March of every year." The same page says
+     the ASEC is the source of the annual income and poverty estimates reported by the Census Bureau.
+   Report chapter "Trends in Income and Wealth Inequality" (text version):
+   https://www.pewresearch.org/social-trends/2026/10/14/trends-in-income-and-wealth-inequality-2026/markdown
+   - "In 2024, a family of three would be 'middle income' with an income between $66,700 and $200,000."
+   - This report gives no new 30 / 52 / 18 split, so Pew's March 2026 count is still its newest tier shares (fact-check finding).
+   - So Pew has two three-person ranges for 2024: about $63,500 to $190,500 (March 2026, American Community Survey) and
+     $66,700 to $200,000 (October 2026, Current Population Survey). The video's household-size scene quotes the March one and
+     says so on screen; the description now gives both.
 
 ## What is whose
 - Census Bureau (official): the median, the 10th and 90th percentiles, the income shares of each fifth and of the top 5%, the
   official poverty rate and count. The Census Bureau publishes no "lower / middle / upper class" definition.
 - Pew Research Center: the two-thirds-to-double rule, the 30 / 52 / 18 split of adults (2024), the three-person range
-  $63,500 to $190,500 (2024), the square-root size adjustment.
+  $63,500 to $190,500 (2024, March 2026 analysis of the American Community Survey), the newer three-person range $66,700 to
+  $200,000 (2024 income, October 2026 analysis of the Current Population Survey; description only), the square-root size adjustment.
 - MoneyScope's math (labelled as such on screen and in the description):
   - $58,307 and $174,920: Pew's rule applied to the Census Bureau's 2025 median for all households, not adjusted for household
-    size or local cost of living. Pew's own range differs because it adjusts for size and uses the 2024 American Community Survey.
-  - The one-, two-, four- and five-person lines: Pew's three-person range scaled with Pew's square-root method.
+    size or local cost of living. Pew's own ranges are higher because they are size-adjusted and scaled to a household of three,
+    not because of the survey or the year (corrected after the fact-check, see `check_report.md` Fix 2: an earlier year would
+    make a range lower, and in the same survey and year two-thirds of the Census Bureau's published 2024 median of $83,730 is
+    $55,820, while Pew's three-person line is $66,700).
+    They are for 2024, so they are not directly comparable with the all-sizes 2025 range.
+  - The one-, two-, four- and five-person lines: Pew's three-person range (March 2026) scaled with Pew's square-root method.
+    The $38,500 and $77,000 in the description are the same math on Pew's October 2026 range.
 
 ## Math (all in code)
 Every number in the narration, on screen, on the cover and in the upload copy is either a quoted source value (`facts` in
@@ -121,6 +144,12 @@ round(63500 * (4 / 3) ** 0.5, -3) = 73000.0   [ok]   same, rounded: about $73,00
 round(190500 * (4 / 3) ** 0.5, -3) = 220000.0   [ok]   upper income starts here for four people, rounded
 round(63500 * (5 / 3) ** 0.5, -3) = 82000.0   [ok]   middle income starts here for five people, rounded
 round(190500 * (5 / 3) ** 0.5, -3) = 246000.0   [ok]   upper income starts here for five people, rounded
+round(66700 * (1 / 3) ** 0.5) = 38509   [ok]   middle income would start here for one person on Pew's October 2026 range (3-person $66,700 scaled by the square root of size)
+round(66700 * (1 / 3) ** 0.5, -2) = 38500.0   [ok]   same, rounded to the nearest hundred: near $38,500 (description only)
+round(66700 * (4 / 3) ** 0.5) = 77019   [ok]   middle income would start here for four people on Pew's October 2026 range
+round(66700 * (4 / 3) ** 0.5, -2) = 77000.0   [ok]   same, rounded to the nearest hundred: near $77,000 (description only)
+round(100 * (66700 - 63500) / 63500) = 5   [ok]   Pew's October 2026 lower line is about 5% above its March 2026 line (TikTok caption)
+round(100 * (200000 - 190500) / 190500) = 5   [ok]   and the upper line is about 5% higher too
 round(261300, -3) = 261000   [ok]   over two hundred sixty-one thousand (90th percentile $261,300)
 round(261300 / 20010, 2) = 13.06   [ok]   90th/10th percentile ratio (matches the Census Bureau's 13.06)
 round(261300 / 20010) = 13   [ok]   about 13 times
@@ -142,6 +171,15 @@ Size lines, all from Pew's three-person range ($63,500 to $190,500, 2024 data) t
 ```
 
 Only the one-person and four-person lower lines are in the video; the two- and five-person lines and the upper lines are in the description.
+
+The same math on Pew's October 2026 three-person range ($66,700 to $200,000, 2024 income), added after the fact-check and used
+in the description and the TikTok caption only (written by code from the `checks` above):
+
+```
+1 person(s): middle income would start at 38,509  (rounded to the nearest hundred: 38,500)
+4 person(s): middle income would start at 77,019  (rounded to the nearest hundred: 77,000)
+October line vs March line: 66,700 / 63,500 = +5.0%; 200,000 / 190,500 = +5.0%  (the TikTok caption's "about 5% higher")
+```
 
 ## Could not be opened, so it was cut
 - The Census Bureau's dollar cutoffs for each fifth and the lower limit of the top 5% (Historical Income Table H-1, and Tables

@@ -61,3 +61,17 @@ Measured by code on the final `video.mp4` and `thumbnail.jpg` (`ffprobe`) and re
 ## Not done in this step (by design)
 - No independent fact-check yet, nothing posted or scheduled, the topic is still in the queue, `posted.md` is unchanged.
 
+## After the independent fact-check (posting step, 2026-12-07)
+- Verdict in `check_report.md`: FIX NEEDED, copy only. The video and the cover passed. Applied: Fix 1 and Fix 2 in the YouTube
+  description, and the report's optional TikTok caption wording. Edited in `scenes.py`, then `python3 make_spec.py` wrote
+  `spec.json`, and `copy.md` was written again from it by code.
+- Nothing was rendered or encoded again. `video.mp4` and `thumbnail.jpg` have the same sha256 as above (b1651b65... and a3b0b54c...).
+- `spec.json` compared with the build's version in code: only `facts` (one added, Pew's October 14, 2026 range), `checks` (six
+  added) and `metadata.description` / `metadata.tiktok_caption` differ. `sentences`, `scenes` and `thumbnail` are identical, so
+  nothing spoken or on screen changed.
+- Number gate again (`pipeline/verify.py`): verify ok: 224 numbers checked against 74 sourced/computed values.
+- YouTube description: 4,642 characters (limit 5,000), no "<" or ">". TikTok caption: 1,286 characters (limit 2,200). Both end
+  with the sources and "Not financial advice.". The three replacement texts in `check_report.md` are in the description word for word.
+- The Pew October 14, 2026 pages (methodology and report chapter) were opened again in the posting step: $66,700 to $200,000 for a
+  household of three, 2025 ASEC, 2024 dollars.
+

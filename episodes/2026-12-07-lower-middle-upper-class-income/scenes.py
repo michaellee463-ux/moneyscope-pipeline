@@ -21,6 +21,10 @@ PEW24 = "https://www.pewresearch.org/race-and-ethnicity/2024/05/31/the-state-of-
 PEW24_PDF = "https://pewresearch.org/wp-content/uploads/sites/20/2024/05/RE_2024.05.31_American-Middle-Class_FINAL.pdf"
 PEW24_SRC = ("Pew Research Center, The State of the American Middle Class, May 31, 2024 (full report PDF: terminology on page 4, "
              "methodology 'Adjusting income for household size' on page 24)")
+# Added after the independent fact-check (Dec 7, 2026): Pew's newer three-person range. Description and TikTok caption only, not in the video.
+PEW_OCT_METH = "https://www.pewresearch.org/social-trends/2026/10/14/economic-attitudes-methodology/"
+PEW_OCT_SRC = ("Pew Research Center, Americans' Views of Economic Inequality, Its Causes and Who Should Fix It, October 14, 2026 "
+               "(methodology; the same range is in the report chapter Trends in Income and Wealth Inequality)")
 
 TAG_INC = "Source: U.S. Census Bureau, Income in the United States: 2025 (Sept. 15, 2026)"
 LET = "abcdefghij"
@@ -212,6 +216,11 @@ def build(spec):
          "$63,500 to $190,500 annually for a household of three", "source": PEW_SRC + " (methodology)", "url": PEW_METH},
         {"value": "0.5", "claim": "Size adjustment: adjusted household income = household income / (household size)^N with N = 0.5 "
          "(the square root of household size), then scaled to a three-person household", "source": PEW24_SRC, "url": PEW24_PDF},
+        # description and TikTok caption only (found by the independent fact-check; opened again before posting)
+        {"value": "66,700", "claim": "Pew's newer range: 'In the 2025 ASEC, a middle income household with three people has an income "
+         "between $66,700 and $200,000 (in 2024 dollars)'; the report chapter says 'In 2024, a family of three would be \"middle income\" "
+         "with an income between $66,700 and $200,000'; data: Current Population Survey, Annual Social and Economic Supplement (ASEC), "
+         "the source of the Census Bureau's annual income and poverty estimates", "source": PEW_OCT_SRC, "url": PEW_OCT_METH},
     ]
     spec["checks"] = [
         {"expr": "round(87460 * 2 / 3)", "expect": 58307, "why": "two-thirds of the 2025 median household income"},
@@ -235,6 +244,12 @@ def build(spec):
         {"expr": "round(190500 * (4 / 3) ** 0.5, -3)", "expect": 220000, "why": "upper income starts here for four people, rounded"},
         {"expr": "round(63500 * (5 / 3) ** 0.5, -3)", "expect": 82000, "why": "middle income starts here for five people, rounded"},
         {"expr": "round(190500 * (5 / 3) ** 0.5, -3)", "expect": 246000, "why": "upper income starts here for five people, rounded"},
+        {"expr": "round(66700 * (1 / 3) ** 0.5)", "expect": 38509, "why": "middle income would start here for one person on Pew's October 2026 range (3-person $66,700 scaled by the square root of size)"},
+        {"expr": "round(66700 * (1 / 3) ** 0.5, -2)", "expect": 38500, "why": "same, rounded to the nearest hundred: near $38,500 (description only)"},
+        {"expr": "round(66700 * (4 / 3) ** 0.5)", "expect": 77019, "why": "middle income would start here for four people on Pew's October 2026 range"},
+        {"expr": "round(66700 * (4 / 3) ** 0.5, -2)", "expect": 77000, "why": "same, rounded to the nearest hundred: near $77,000 (description only)"},
+        {"expr": "round(100 * (66700 - 63500) / 63500)", "expect": 5, "why": "Pew's October 2026 lower line is about 5% above its March 2026 line (TikTok caption)"},
+        {"expr": "round(100 * (200000 - 190500) / 190500)", "expect": 5, "why": "and the upper line is about 5% higher too"},
         {"expr": "round(261300, -3)", "expect": 261000, "why": "over two hundred sixty-one thousand (90th percentile $261,300)"},
         {"expr": "round(261300 / 20010, 2)", "expect": 13.06, "why": "90th/10th percentile ratio (matches the Census Bureau's 13.06)"},
         {"expr": "round(261300 / 20010)", "expect": 13, "why": "about 13 times"},
@@ -269,9 +284,13 @@ def build(spec):
         "• So, with all household sizes together: under about $58,000 is lower income, about $58,000 to $175,000 is middle income, "
         "and over about $175,000 is upper income\n"
         "• Where adults fall, by Pew's own count (2024 data, adjusted for household size): 30% lower income, 52% middle income, 18% upper income\n"
-        "• Household size moves the lines. Pew's latest middle-income range for a household of three is about $63,500 to $190,500 (2024 data). "
+        "• Household size moves the lines. Pew's March 2026 analysis (2024 American Community Survey data) puts the middle-income range "
+        "for a household of three at about $63,500 to $190,500. "
         "With Pew's size adjustment, middle income starts near $37,000 for one person, $52,000 for two, $73,000 for four and $82,000 for five; "
-        "upper income starts near $110,000, $156,000, $220,000 and $246,000\n"
+        "upper income starts near $110,000, $156,000, $220,000 and $246,000. "
+        "A newer Pew report (October 14, 2026), using the Current Population Survey (the survey behind the Census Bureau's income report), "
+        "puts the 2024 range for three people higher, at $66,700 to $200,000; on that range the lines would start near $38,500 for one person "
+        "and $77,000 for four\n"
         "• More levels in the Census data (2025): about 1 in 10 people (10.2%, or 34.5 million) lived below the official poverty line. "
         "A household at the 10th percentile made $20,010, so the bottom tenth made less. A household at the 90th percentile made $261,300, "
         "so the top tenth made more. The 90th-percentile income is about 13 times the 10th-percentile income\n"
@@ -281,8 +300,8 @@ def build(spec):
         "fifths, the top 5% and the poverty line), not class labels. Pew's income tiers are one common way to draw the lines, and other "
         "researchers draw them differently. The $58,307 to $174,920 range is MoneyScope's math: Pew's rule applied to the Census Bureau's "
         "2025 median for all households, with no adjustment for household size or local cost of living. Pew's own figures adjust for "
-        "household size (income divided by the square root of the number of people) and come from a different Census Bureau survey and "
-        "year, the 2024 American Community Survey, which is why its range for a household of three is higher. The one-, two-, four- and "
+        "household size (income divided by the square root of the number of people, then scaled to a household of three) and are for 2024, "
+        "so they are not directly comparable with the all-sizes range above. The one-, two-, four- and "
         "five-person figures are MoneyScope's math from Pew's three-person range. Income here is money income before taxes; it leaves "
         "out noncash benefits and says nothing about wealth, debt or savings. The Census Bureau also publishes dollar cutoffs for each "
         "fifth (Historical Income Table H-1); they are not shown here. The opening podium is an illustration; the bars, the ring and "
@@ -295,15 +314,18 @@ def build(spec):
         "34.5 million people: " + POV + "\n"
         "Pew Research Center, \"The United States at 250: How the Country Has Changed in the Past 50 Years,\" March 25, 2026: income tiers "
         "in 2024 (30%, 52%, 18%) and the middle-income range for a household of three: " + PEW + "\n"
-        "Pew Research Center, \"The State of the American Middle Class,\" May 31, 2024: definition of the income tiers; the household-size method is in the methodology of the full report linked there: " + PEW24 + "\n\n"
+        "Pew Research Center, \"The State of the American Middle Class,\" May 31, 2024: definition of the income tiers; the household-size method is in the methodology of the full report linked there: " + PEW24 + "\n"
+        "Pew Research Center, \"Americans' Views of Economic Inequality, Its Causes and Who Should Fix It,\" October 14, 2026: "
+        "middle-income range of $66,700 to $200,000 for a household of three (2024 income); see its methodology: " + PEW_OCT_METH + "\n\n"
         "Not financial advice."
     )
     tiktok = (
         "What income is middle class in America? By one widely used yardstick: about $58,000 to $175,000 a year.\n\n"
         "That is Pew Research Center's rule (two-thirds to double the median) on the Census Bureau's new 2025 median household income "
         "of $87,460. Under about $58,000 is lower income, over about $175,000 is upper income. Household size moves the lines: middle income "
-        "starts near $37,000 for one person and near $73,000 for a family of four (MoneyScope math from Pew's range for a household of "
-        "three, which uses data for 2024). Census data also shows about 1 in 10 Americans "
+        "starts near $37,000 for one person and near $73,000 for a family of four (MoneyScope math from Pew's March 2026 range for a household of "
+        "three, 2024 data; Pew's October 2026 report, from a different survey, puts these lines about 5% higher). "
+        "Census data also shows about 1 in 10 Americans "
         "below the official poverty line, a top tenth of households above $261,300, and a top fifth that collects 52% of all income.\n\n"
         "Which class are YOU in: lower, middle or upper?\n\n"
         "▶ More money math on YouTube: search \"MoneyScope\" \U0001F4B8\n\n"
