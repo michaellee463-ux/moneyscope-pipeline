@@ -1,14 +1,14 @@
 # What 29 Million Millionaire Households Have in Common (Not a Business)
 
-**TEST BUILD. Not posted, not scheduled.** Built Dec 6, 2026 for Michael's review (his topic: which path made the most
-millionaires, then billionaires). Post only after Michael approves in the project.
+**Built as a test on Dec 6, 2026 (Michael's topic: which path made the most millionaires, then billionaires). Michael passed
+it that evening, and it is scheduled for Tuesday Dec 8, 2026 at 4:00 PM ET on YouTube and TikTok** (Metricool posts 457147658
+and 457147822, see `runs/2026-12-08-POSTED.md` and `posted.md`).
 
 - `video.mp4`: 74.2 s, 1080x1920, 30 fps, H.264 + AAC, all QC passed. `thumbnail.jpg`: vertical 1080x1920 cover,
   headline "How do millionaires make their money?" (Michael's wording, Dec 6, 2026; he asked for a vertical cover).
 - Upload copy is in `spec.json` under `metadata`: `youtube_title`, `description`, `youtube_tags`, `tiktok_caption`,
   `pinned_comment`.
-- To post later: Metricool brand 8429668 (MoneyScope) only, YouTube + TikTok, 4:00 PM America/New_York, commit-pinned raw
-  URLs for `video.mp4` and `thumbnail.jpg`, then add the row to `posted.md`.
+- Posted from the commit-pinned raw URLs of `video.mp4` and `thumbnail.jpg` at commit 1f201c5, Metricool brand 8429668 only.
 
 ## What it says (all numbers in `spec.json` facts and checks)
 - 29 million US households (about 1 in 5) have a net worth of $1 million or more (Fed, 2025 Survey of Consumer Finances).
