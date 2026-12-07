@@ -1,7 +1,7 @@
 # Every number on screen, and where it comes from (test, Dec 7, 2026)
 
 All on-screen strings live in `spec.json` → `scenes`; `pipeline/verify.py` checks every number in them against the sourced
-facts and computed checks (305 numbers checked, 95 sourced/computed values; the count includes the upload copy). Full source list with URLs: `research.md`.
+facts and computed checks (304 numbers checked, 95 sourced/computed values; the count includes the upload copy). Full source list with URLs: `research.md`.
 Counters that build on screen show intermediate values while they run; only their final value is a data point.
 
 | scene (time) | number on screen | what it is | source |
