@@ -1,14 +1,18 @@
 # What Income Is Middle Class? $58K–$175K (Where Do You Rank?)
 
 **Built on Monday Dec 7, 2026 from the first Shorts line in Michael's topic queue: "Where people fall in lower, middle and
-upper class based on US Census data | Include any additional class/income levels the Census data shows". This folder is the
-build step only: the independent fact-check and the posting are separate steps, and nothing here has been posted or scheduled.**
+upper class based on US Census data | Include any additional class/income levels the Census data shows". The independent
+fact-check asked for two fixes in the YouTube description (`check_report.md`); both were made, the video and the cover did not
+change. Scheduled for Monday Dec 7, 2026 at 4:00 PM ET on YouTube and TikTok** (Metricool posts 457654521 and 457654972, see
+`runs/2026-12-07-POSTED.md` and `posted.md`).
 
 - `video.mp4`: 72.8 s, 1080x1920, 30 fps, H.264 + AAC, all QC passed (see `qc.md`). `thumbnail.jpg`: vertical 1080x1920 cover,
   headline "Lower, middle or upper class?" with the kicker "New Census data".
 - Upload copy: `copy.md` (the same text as `spec.json` under `metadata`: `youtube_title`, `description`, `youtube_tags`,
   `hashtags`, `tiktok_caption`, `pinned_comment`).
 - Research, sources with the exact quoted words, and the math output: `research.md`. Script as recorded, with phonemes: `script.md`.
+- Independent fact-check: `check_report.md` (video and cover pass; two description fixes, applied in `scenes.py`).
+- Posted from the commit-pinned raw URLs of `video.mp4` and `thumbnail.jpg` at commit 7dca45c, Metricool brand 8429668 only.
 
 ## What it says (all numbers in `spec.json` facts and checks)
 - The Census Bureau draws no class lines. It reports that the median household made $87,460 in 2025 (Income in the United
@@ -17,7 +21,10 @@ build step only: the independent fact-check and the posting are separate steps, 
   to $174,920 (said as "about $58,000 to $175,000"), for all household sizes together.
 - By Pew's own count (2024 data, adjusted for household size): 30% of adults are lower income, 52% middle income, 18% upper income.
 - Household size moves the lines: middle income starts near $37,000 for one person and near $73,000 for a family of four
-  (MoneyScope's math from Pew's three-person range of $63,500 to $190,500, with Pew's square-root size adjustment).
+  (MoneyScope's math from Pew's three-person range of $63,500 to $190,500, with Pew's square-root size adjustment). That range
+  is from Pew's March 2026 analysis (2024 American Community Survey) and the video says so on screen. Pew's October 14, 2026
+  report gives $66,700 to $200,000 (Current Population Survey, 2024 income); the description gives both, with $38,500 and
+  $77,000 as the matching one- and four-person lines.
 - More levels in Census data: about 1 in 10 people (10.2%, 34.5 million) below the official poverty line; the top tenth of
   households makes over $261,300 (the bottom tenth under $20,010); the top fifth of households collects 52.4% of all household
   income and the bottom fifth 3.0%; the top 5% alone 23.5%.
