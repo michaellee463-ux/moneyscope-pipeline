@@ -35,9 +35,9 @@ If a rule here cannot be met, the run does **not** post; it writes a failure not
 - `audio.py` QC must pass: no question > 1 dB louder than its neighbours, no clicks at pauses, no clipping, peak ≤ −1 dBFS.
 
 ## 4. Visuals
-- 1080×1920, 30 fps, H.264 + AAC, rendered headless in Blender (`pipeline/render.py`, Cycles, flat emission shading).
+- 1080×1920, 30 fps, H.264 + AAC, rendered headless in Blender. **Shorts use the 3D look** (`"renderer": "3d"`: real Cycles 3D scenes from the episode's `plates.py`, with text, count-up numbers and captions composed on top; Michael passed the first one on Dec 6, 2026). Long-form, and a Short whose 3D build runs out of time, use the classic renderer (`pipeline/render.py`, flat emission shading).
 - Dark navy background; accents green (good), gold (neutral/brand), red (cost/danger); Archivo Black font; burned-in captions.
-- Scene types available: `big_number`, `statement`, `title`, `ladder`, `compare`, `end_card`. Each scene starts at a sentence index (`at`); ladder rows reveal at sentence indices.
+- Classic renderer scene types: `big_number`, `statement`, `title`, `ladder`, `compare`, `end_card`. Each scene starts at a sentence index (`at`); ladder rows reveal at sentence indices.
 - Every data scene has a `tag` with the source and year (e.g. "Q3 2026 · Federal Reserve G.19").
 - Thumbnail (`pipeline/thumbnail.py`): a Short gets a **vertical 1080×1920 (9:16) cover**, never a horizontal one (Michael, Dec 6 2026; it is also what YouTube and Metricool ask for on Shorts and the shape of a TikTok cover). Long-form keeps 1280×720. Keep everything that matters between y 240 and 1680 (grids crop covers to 3:4, feeds cover the bottom). Layouts: a big headline (a question or the key number) over a 3D still, or kicker + the two numbers that make the point, or a bar chart. Check it by eye at phone-grid size before posting.
 

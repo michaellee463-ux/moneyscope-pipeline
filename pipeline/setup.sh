@@ -17,6 +17,11 @@ if ! command -v blender >/dev/null && [ ! -x /Applications/Blender.app/Contents/
   command -v blender >/dev/null || $PIP bpy || echo "WARNING: no Blender and no bpy wheel"
 fi
 
+# 3D episodes ("renderer": "3d") render inside python3 and need Blender as a Python module (the bpy wheel),
+# also when a blender program is installed. The 3D pipeline was built and tested on bpy 5.3.0.
+$PY -c "import bpy" 2>/dev/null || $PIP bpy==5.3.0 || $PIP bpy \
+  || echo "WARNING: bpy wheel not installed: 3D episodes cannot render (classic episodes still can)"
+
 # Kokoro model files: ONLY from the kokoro-onnx GitHub release (never Hugging Face)
 mkdir -p "$ROOT/models"
 REL=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
