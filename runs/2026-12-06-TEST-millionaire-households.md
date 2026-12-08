@@ -1,6 +1,6 @@
 # 2026-12-06 TEST (not posted): What 29 Million Millionaire Households Have in Common (Not a Business)
 
-- **Status: PASSED by Michael on 2026-12-06 (10:20 PM ET) and scheduled for 2026-12-08 16:00 ET; see runs/2026-12-08-POSTED.md.** It was built as a test for his review and stayed unposted until he passed it. The topic was never in the topic queue.
+- **Status: PASSED by Michael on 2026-12-06 (10:20 PM ET) and posted on 2026-12-07 at 17:00 ET (first scheduled for 2026-12-08 16:00 ET, moved at his request); see runs/2026-12-07-POSTED-millionaire-households.md.** It was built as a test for his review and stayed unposted until he passed it. The topic was never in the topic queue.
 - Episode: episodes/2026-12-06-millionaire-billionaire-paths (74.2 s, 1080x1920, all QC passed), branch `claude/project-thread-t61ijr`.
 - Topic (Michael): which path made the most millionaires to date, then billionaires.
 - Data: Fed 2025 Survey of Consumer Finances public data files (own weighted analysis, code and results in the episode's `research/`), Forbes World's Billionaires 2026 facts (3,428; 67% self-made), UBS Billionaire Ambitions 2026 (3,302).

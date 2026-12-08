@@ -1,8 +1,9 @@
 # What 29 Million Millionaire Households Have in Common (Not a Business)
 
 **Built as a test on Dec 6, 2026 (Michael's topic: which path made the most millionaires, then billionaires). Michael passed
-it that evening, and it is scheduled for Tuesday Dec 8, 2026 at 4:00 PM ET on YouTube and TikTok** (Metricool posts 457147658
-and 457147822, see `runs/2026-12-08-POSTED.md` and `posted.md`).
+it that evening, and it was posted on Monday Dec 7, 2026 at 5:00 PM ET on YouTube and TikTok**
+(https://www.youtube.com/shorts/oQcMRtt3l5Q and https://www.tiktok.com/@moneyscope.sr4/video/7716686541661162766;
+Metricool posts 458468517 and 458468533, see `runs/2026-12-07-POSTED-millionaire-households.md` and `posted.md`).
 
 - `video.mp4`: 74.2 s, 1080x1920, 30 fps, H.264 + AAC, all QC passed. `thumbnail.jpg`: vertical 1080x1920 cover,
   headline "How do millionaires make their money?" (Michael's wording, Dec 6, 2026; he asked for a vertical cover).
