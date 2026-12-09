@@ -126,3 +126,30 @@ if __name__ == "__main__":
     import json
     out = {p: payoff(1000, 22.36, p) for p in (1000, 100, 50, 35)}
     print(json.dumps(out, indent=1))
+
+
+# ---- Backdoor Roth IRA math (Dec 2026): IRS Form 8606, Part I lines 5-14 and Part II lines 16-18
+# (the "pro-rata rule", Internal Revenue Code section 408(d)(2)). Never a recommendation.
+def pro_rata(basis, year_end_value, converted, other_distributions=0.0):
+    """Taxable and nontaxable parts of a traditional-to-Roth conversion, the way Form 8606 figures them.
+
+    basis               after-tax (nondeductible) dollars in ALL of a person's traditional, SEP and SIMPLE IRAs (line 5)
+    year_end_value      value of ALL those IRAs on December 31 of the conversion year, after the conversion (line 6)
+    converted           net amount converted to Roth IRAs during the year (line 8)
+    other_distributions other distributions from those IRAs during the year (line 7)
+
+    line 9 = 6 + 7 + 8; line 10 = line 5 / line 9 (not above 1); line 11 = line 8 x line 10 (nontaxable part of the
+    conversion); line 18 = line 8 - line 11 (taxable part); line 14 = basis left for later years.
+    """
+    b, v, c, d = float(basis), float(year_end_value), float(converted), float(other_distributions)
+    line9 = v + d + c
+    ratio = 1.0 if line9 <= 0 else min(1.0, b / line9)
+    nontax_conv = c * ratio
+    nontax_dist = d * ratio
+    return {"pot": line9, "ratio": ratio, "nontaxable": nontax_conv, "taxable": c - nontax_conv,
+            "taxable_pct": (0.0 if c == 0 else (c - nontax_conv) / c * 100), "basis_left": b - nontax_conv - nontax_dist}
+
+
+def tax_at(amount, rate_pct):
+    """Tax on `amount` at one flat EXAMPLE rate (a label on screen says it is an example)."""
+    return float(amount) * float(rate_pct) / 100

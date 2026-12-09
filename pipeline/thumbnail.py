@@ -6,6 +6,8 @@ and the shape of a TikTok cover; a 16:9 picture on a Short gets cropped or ignor
 On the vertical cover everything that matters stays between y 240 and 1680: some grids crop a cover to
 3:4, and feeds put the title and buttons over the bottom.
 
+A long-form spec with "lines" gets the landscape poster (3D still + left-aligned headline, see landscape_poster).
+
 Three layouts, chosen by what the spec gives:
 
   poster: a big headline over a picture (3D episodes)
@@ -236,6 +238,70 @@ def draw_bars(im, d, t):
     d.text((W - 60 - bw_, 672), "MONEYSCOPE", font=bf, fill=C["gold"])
 
 
+def landscape_poster(ep, t, out):
+    """Long-form poster (1280x720): a 3D still from render3d.py --thumb with a big left-aligned headline.
+    {"image": "build/thumb_plate.png", "kicker": "...", "lines": [[text, color, optional largest size], ...],
+     "text_w": 800 (width of the headline block), "footer": "..."}"""
+    W, H = 1280, 720
+    im = Image.new("RGB", (W, H), C["bg"])
+    d = ImageDraw.Draw(im)
+    img = ep / t["image"] if t.get("image") else None
+    if img and img.exists():
+        bg = Image.open(img).convert("RGB")
+        k = max(W / bg.width, H / bg.height)
+        bg = bg.resize((round(bg.width * k), round(bg.height * k)), Image.LANCZOS)
+        im.paste(bg, ((W - bg.width) // 2, (H - bg.height) // 2))
+        # darken the headline side so the words read on any picture
+        tw = t.get("text_w", 800)
+        ramp = Image.new("L", (W, 1))
+        ramp.putdata([int(170 * max(0.0, min(1.0, (tw + 140 - x) / 240))) for x in range(W)])
+        im.paste(Image.new("RGB", (W, H), C["navy"]), mask=ramp.resize((W, H)))
+    else:
+        if t.get("image"):
+            print(f"note: {t['image']} not found, using the plain background (run render3d.py --thumb first)")
+        for x in range(0, W, 64):
+            d.line([(x, 0), (x, H)], fill=C["grid"], width=2)
+        for y in range(0, H, 64):
+            d.line([(0, y), (W, y)], fill=C["grid"], width=2)
+    x0, y = 54, 42
+    tw = t.get("text_w", 800)
+    if t.get("kicker"):
+        kf = fit(d, t["kicker"], tw - 48, 40)
+        a, top, b, bot = d.textbbox((0, 0), t["kicker"], font=kf)
+        d.rectangle([x0, y, x0 + (b - a) + 44, y + 64], fill=C["gold"])
+        d.text((x0 + 22 - a, y + (64 - (bot - top)) / 2 - top), t["kicker"], font=kf, fill=C["navy"])
+        y += 64 + 26
+    room = (H - 84) - y
+    sizes = [fit(d, ln[0], tw, ln[2] if len(ln) > 2 else 190).size for ln in t["lines"]]
+
+    def block(scale):
+        fonts = [ImageFont.truetype(FONT, max(12, int(sz * scale))) for sz in sizes]
+        hs = [d.textbbox((0, 0), ln[0], font=f)[3] - d.textbbox((0, 0), ln[0], font=f)[1] for ln, f in zip(t["lines"], fonts)]
+        gaps = [int(f.size * 0.2) for f in fonts[1:]]
+        return fonts, hs, gaps, sum(hs) + sum(gaps)
+
+    scale = 1.0
+    fonts, hs, gaps, total = block(scale)
+    while total > room and scale > 0.3:
+        scale -= 0.02
+        fonts, hs, gaps, total = block(scale)
+    y += max(0, (room - total) // 2)
+    for i, (ln, f) in enumerate(zip(t["lines"], fonts)):
+        a, top, b, bot = d.textbbox((0, 0), ln[0], font=f)
+        d.text((x0 - a, y - top), ln[0], font=f, fill=C[ln[1] if len(ln) > 1 else "white"],
+               stroke_width=max(5, f.size // 16), stroke_fill=C["navy"])
+        y += bot - top
+        if i < len(gaps):
+            y += gaps[i]
+    ff = ImageFont.truetype(FONT, 28)
+    if t.get("footer"):
+        d.text((x0, H - 60), t["footer"], font=fit(d, t["footer"], tw, 28), fill=C["dim"], stroke_width=3, stroke_fill=C["navy"])
+    bw = d.textlength("MONEYSCOPE", font=ff)
+    d.text((W - 50 - bw, H - 60), "MONEYSCOPE", font=ff, fill=C["gold"], stroke_width=3, stroke_fill=C["navy"])
+    im.save(out, quality=93)
+    print(f"{out.name} written (16:9, poster)")
+
+
 def landscape(t, out):
     W, H = 1280, 720
     im = Image.new("RGB", (W, H), C["bg"])
@@ -289,7 +355,10 @@ def main(ep, out=None):
     t = spec["thumbnail"]
     out = Path(out) if out else ep / "thumbnail.jpg"
     if spec.get("format") == "long":
-        landscape(t, out)
+        if "lines" in t:
+            landscape_poster(ep, t, out)
+        else:
+            landscape(t, out)
     else:
         vertical(ep, t, out)
 

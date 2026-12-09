@@ -1,7 +1,10 @@
 """Render the 3D plates of an episode with Cycles (Blender `bpy` module).
 
 Usage: python3 render3d.py <episode_dir> [--preview] [--only id,id] [--res 720] [--spp 12] [--part k/n]
-       python3 render3d.py <episode_dir> --thumb      (one 1080x1920 still for the thumbnail, from plates.THUMB)
+       python3 render3d.py <episode_dir> --thumb      (one 1080x1920 still for the thumbnail, from plates.THUMB;
+                                                       1280x720 for a long-form episode)
+
+A long-form episode ("format": "long" in spec.json) gets landscape plates: 1280x720 instead of 720x1280.
 
 For every scene in spec.json that names a "plate", this builds the scene from the
 episode's plates.py and renders ONLY the frames in which something moves (plus the
@@ -62,6 +65,10 @@ def main():
     part = opt("--part", "1/1")
     pk, pn = (int(x) for x in part.split("/"))
     spec, T, wins, total = load_episode(ep)
+    long_form = spec.get("format") == "long"  # Wednesday long-form: landscape plates (res = the short side)
+
+    def size(r):
+        return (r * 16 // 9, r) if long_form else (r, r * 16 // 9)
     mod_spec = importlib.util.spec_from_file_location("plates", ep / "plates.py")
     plates = importlib.util.module_from_spec(mod_spec)
     mod_spec.loader.exec_module(plates)
@@ -74,7 +81,7 @@ def main():
         if fn is None:
             print("THUMB: plates.py has no THUMB scene, thumbnail.py will use its plain background", flush=True)
             return
-        tw = int(opt("--res", 1080))
+        tw = int(opt("--res", 720 if long_form else 1080))
         tspp = int(opt("--spp", 64))
         sig = hashlib.sha256((ep / "plates.py").read_bytes() + (HERE / "scene3d.py").read_bytes()
                              + f"{tw}/{tspp}".encode()).hexdigest()
@@ -82,7 +89,7 @@ def main():
         if out.exists() and out.stat().st_size > 1000 and stamp.exists() and stamp.read_text() == sig:
             print("THUMB: build/thumb_plate.png is up to date", flush=True)
             return
-        s3.reset(tw, tw * 16 // 9, tspp)
+        s3.reset(*size(tw), tspp)
         import bpy
         K = Ctx()
         K.sc, K.T, K.t0, K.t1, K.anim = {}, T, 0.0, total, s3.Anim()
@@ -124,7 +131,7 @@ def main():
     for i, sc in todo:
         t0, t1 = wins[i]
         f0, f1 = frame_of(t0), frame_of(t1) - 1
-        s3.reset(res, res * 16 // 9, spp)
+        s3.reset(*size(res), spp)
         import bpy
         bpy.context.scene.render.use_persistent_data = persistent
         bpy.context.scene.cycles.use_denoising = denoise
@@ -146,7 +153,7 @@ def main():
         # anchors are measured with everything in its final state (camera at rest)
         K.anim.apply(t1)
         anchors = {k: s3.project(cam, v) for k, v in got.get("anchors", {}).items()}
-        meta = {"id": sc["id"], "f0": f0, "f1": f1, "frames": frames, "anchors": anchors, "w": res, "h": res * 16 // 9, "spp": spp}
+        meta = {"id": sc["id"], "f0": f0, "f1": f1, "frames": frames, "anchors": anchors, "w": size(res)[0], "h": size(res)[1], "spp": spp}
         (d / "meta.json").write_text(json.dumps(meta))
         scn = bpy.context.scene
         t_sc = time.time()

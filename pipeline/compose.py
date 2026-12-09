@@ -2,7 +2,9 @@
 
 Usage: python3 compose.py <episode_dir> [--plates build/plates] [--frames 1,200,...] [--out build/frames] [--jobs 4]
 
-Every frame is 1080x1920. For each scene the plate is held on its last drawn 3D frame
+Every frame is 1080x1920 (a Short) or, when spec.json says "format": "long", 1920x1080 (the Wednesday
+long-form: captions and source line at the bottom, brand + chapter name at the top, progress bar on the top
+edge). For each scene the plate is held on its last drawn 3D frame
 between movements and given a slow push-in, then the scene's overlays from spec.json are
 drawn on top (text, count-up numbers, chips, crosses), then the word-timed captions,
 the brand header, the progress bar and the source line. Output: build/frames/NNNN.png,
@@ -13,6 +15,12 @@ Overlay fields (spec.json scenes[].overlays[]):
   x, y (pixels, centre) or anchor (+dx, dy)  size, color, hi, font (black|bold|semi), maxw, align
   at: {"in": timeref, "out": timeref}        fx: pop | fade | rise | settle | none
   count: count_to, decimals, prefix, suffix, dur, ease ("io" = in step with a 3D sweep)
+Shapes (drawn at 2x and scaled down, so edges stay smooth; they fade out with at.out like text):
+  rect: w, h, fill, fill_alpha, radius, outline, outline_w, grow ("x" = from the left, "y" = from the bottom), dur
+  line: pts [[x, y] | {"anchor": name, "dx": 0, "dy": 0}, ...], color, width, arrow (true), dur  (drawn progressively)
+  ring: r, width, color, track (colour of the full circle behind), frac (0..1 of the circle), dur
+Scene fields: "plate" (own 3D plate) or "plate_from" (hold another scene's last frame), "tag" (source line),
+  "bg": {"blur": 7, "dim": 0.6} (soften + darken the held plate behind a 2D card), "drift" (slow push-in).
 """
 import difflib
 import json
@@ -37,9 +45,24 @@ FONTS = {"black": ROOT / "assets" / "fonts" / "ArchivoBlack-Regular.ttf",
          "bold": ROOT / "assets" / "fonts" / "Inter-Bold.otf",
          "semi": ROOT / "assets" / "fonts" / "Inter-SemiBold.otf"}
 C = {"bg": (10, 22, 48), "navy": (10, 22, 48), "pill": (5, 11, 26), "green": (43, 214, 123), "gold": (245, 183, 0),
-     "red": (255, 77, 77), "white": (255, 255, 255), "dim": (159, 176, 208), "steel": (140, 164, 226), "ink": (8, 16, 36)}
+     "red": (255, 77, 77), "white": (255, 255, 255), "dim": (159, 176, 208), "steel": (140, 164, 226), "ink": (8, 16, 36),
+     "blue": (86, 146, 255), "paper": (244, 246, 250)}
 CAP_Y, TAG_Y = 1400, 1492
+LONG = False
+LAY = {"cap_size": 58, "cap_maxw": 900, "cap_chars": 24, "cap_comma": 11, "tag_size": 27, "tag_maxw": 1010, "tag_gap": 36,
+       "text_maxw": 980, "chip_maxw": 940}
 G = {}
+
+
+def set_format(long_form):
+    """Shorts stay 1080x1920 with the layout above. A long-form episode is 1920x1080 with its own layout."""
+    global W, H, CAP_Y, TAG_Y, LONG
+    LONG = bool(long_form)
+    if LONG:
+        W, H = 1920, 1080
+        CAP_Y, TAG_Y = 950, 1040
+        LAY.update(cap_size=46, cap_maxw=1560, cap_chars=44, cap_comma=22, tag_size=24, tag_maxw=1800, tag_gap=30,
+                   text_maxw=1760, chip_maxw=1700)
 
 
 # ------------------------------------------------------------------ easing
@@ -158,6 +181,75 @@ def cross_tile(size=110):
     return im
 
 
+@lru_cache(maxsize=512)
+def rect_tile(w, h, fill, fill_alpha, radius, outline, outline_w, kq, grow):
+    """Rounded panel or bar. kq = 0..60: how much of it is drawn (grow "x" from the left, "y" from the bottom)."""
+    S, m = 2, 6
+    im = Image.new("RGBA", ((w + 2 * m) * S, (h + 2 * m) * S), (0, 0, 0, 0))
+    k = kq / 60
+    ww, hh = (w * k, h) if grow == "x" else (w, h * k) if grow == "y" else (w, h)
+    if ww >= 1 and hh >= 1:
+        y0 = m + (h - hh) if grow == "y" else m
+        ImageDraw.Draw(im).rounded_rectangle(
+            [m * S, y0 * S, (m + ww) * S, (y0 + hh) * S], radius=min(radius, ww / 2, hh / 2) * S,
+            fill=C[fill] + (int(fill_alpha),) if fill else None, outline=C[outline] + (255,) if outline else None,
+            width=int(outline_w * S))
+    return im.resize((w + 2 * m, h + 2 * m), Image.LANCZOS)
+
+
+@lru_cache(maxsize=512)
+def line_tile(pts, color, width, kq, arrow):
+    """Polyline drawn up to kq/60 of its length (round ends, optional arrow head). Returns (tile, left, top)."""
+    S = 2
+    m = int(width * 4 + 8)
+    x0, y0 = min(p[0] for p in pts) - m, min(p[1] for p in pts) - m
+    x1, y1 = max(p[0] for p in pts) + m, max(p[1] for p in pts) + m
+    im = Image.new("RGBA", (int((x1 - x0) * S), int((y1 - y0) * S)), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    seg = [math.dist(pts[i], pts[i + 1]) for i in range(len(pts) - 1)]
+    left = sum(seg) * kq / 60
+    path = [pts[0]]
+    for i, ln in enumerate(seg):
+        if left <= 0 or ln <= 0:
+            break
+        q = min(1.0, left / ln)
+        path.append((pts[i][0] + (pts[i + 1][0] - pts[i][0]) * q, pts[i][1] + (pts[i + 1][1] - pts[i][1]) * q))
+        left -= ln
+    col = C[color] + (255,)
+    if len(path) > 1:
+        pp = [((x - x0) * S, (y - y0) * S) for x, y in path]
+        end = pp[-1]
+        if arrow:  # stop the stroke at the base of the head so the tip stays sharp
+            ax, ay = pp[-1][0] - pp[-2][0], pp[-1][1] - pp[-2][1]
+            n = math.hypot(ax, ay) or 1.0
+            ax, ay = ax / n, ay / n
+            hl, hw = width * 3.4 * S, width * 1.9 * S
+            base = (end[0] - ax * hl, end[1] - ay * hl)
+            if math.dist(pp[-2], end) > hl:
+                pp[-1] = base
+            d.polygon([end, (base[0] - ay * hw, base[1] + ax * hw), (base[0] + ay * hw, base[1] - ax * hw)], fill=col)
+        d.line(pp, fill=col, width=int(width * S), joint="curve")
+        r = width * S / 2
+        for cx, cy in ([pp[0]] if arrow else [pp[0], pp[-1]]):
+            d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=col)
+    return im.resize((int(x1 - x0), int(y1 - y0)), Image.LANCZOS), int(x0), int(y0)
+
+
+@lru_cache(maxsize=256)
+def ring_tile(r, width, color, track, kq, frac):
+    """Circle outline swept clockwise from 12 o'clock: kq/60 of `frac` of the circle is drawn."""
+    S = 2
+    size = int(2 * r + width + 12)
+    im = Image.new("RGBA", (size * S, size * S), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    box = [(6 + width / 2) * S, (6 + width / 2) * S, (size - 6 - width / 2) * S, (size - 6 - width / 2) * S]
+    if track:
+        d.arc(box, 0, 360, fill=C[track] + (255,), width=int(width * S))
+    if kq > 0:
+        d.arc(box, -90, -90 + 360 * frac * kq / 60, fill=C[color] + (255,), width=int(width * S))
+    return im.resize((size, size), Image.LANCZOS)
+
+
 def paste(canvas, tile, cx, cy, scale=1.0, alpha=1.0, align="center"):
     if alpha <= 0.004 or scale <= 0.01:
         return
@@ -175,6 +267,7 @@ def load(ep, plates_dir):
     ep = Path(ep).resolve()
     b = ep / "build"
     spec = json.loads((ep / "spec.json").read_text())
+    set_format(spec.get("format") == "long")
     tim = json.loads((b / "timings.json").read_text())
     words = json.loads((b / "words.json").read_text())["words"]
     total = tim["duration"] + TAIL_S
@@ -197,8 +290,10 @@ def load(ep, plates_dir):
             o["_out"] = T(at["out"]) if "out" in at else None
             ovs.append(o)
         scenes.append({"id": sc["id"], "t0": t0, "t1": t1, "f0": int(math.floor(t0 * FPS + 1e-6)) + 1, "src": src, "meta": meta,
-                       "overlays": ovs, "tag": sc.get("tag", ""), "drift": sc.get("drift", 0.05), "hold": sc.get("plate_from") is not None})
-    G.update(ep=ep, spec=spec, tim=tim, words=words, total=total, scenes=scenes, plates=Path(plates_dir),
+                       "overlays": ovs, "tag": sc.get("tag", ""), "drift": sc.get("drift", 0.05), "hold": sc.get("plate_from") is not None, "bg": sc.get("bg")})
+    chapters = [(tim["sentences"][c["start_sentence"]]["start"] if c["start_sentence"] else 0.0, c.get("short") or c["title"])
+                for c in spec.get("chapters", [])]
+    G.update(ep=ep, spec=spec, tim=tim, words=words, total=total, scenes=scenes, plates=Path(plates_dir), chapters=chapters,
              nframes=int(-(-total * FPS // 1)), captions=build_captions(spec, tim, words))
 
 
@@ -235,7 +330,8 @@ def build_captions(spec, tim, words):
             last = times[k][1]
         groups, cur = [], []
         for k, c in enumerate(cap):
-            if cur and (len(" ".join(cap[j] for j in cur + [k])) > 24 or (cap[cur[-1]][-1] in ",:;" and len(" ".join(cap[j] for j in cur)) >= 11)):
+            if cur and (len(" ".join(cap[j] for j in cur + [k])) > LAY["cap_chars"]
+                        or (cap[cur[-1]][-1] in ",:;" and len(" ".join(cap[j] for j in cur)) >= LAY["cap_comma"])):
                 groups.append(cur)
                 cur = []
             cur.append(k)
@@ -255,12 +351,13 @@ def build_captions(spec, tim, words):
 @lru_cache(maxsize=1)
 def scrims():
     top = Image.new("L", (1, H), 0)
+    hi, lo, ka, kb = (300, 800, 0.60, 0.82) if LONG else (700, 1230, 0.66, 0.78)
     for y in range(H):
         a = 0.0
-        if y < 700:
-            a = 0.66 * (1 - y / 700) ** 1.35
-        elif y > 1230:
-            a = 0.78 * ((y - 1230) / (H - 1230)) ** 1.1
+        if y < hi:
+            a = ka * (1 - y / hi) ** 1.35
+        elif y > lo:
+            a = kb * ((y - lo) / (H - lo)) ** 1.1
         top.putpixel((0, y), int(255 * a))
     im = Image.new("RGBA", (W, H), C["bg"] + (0,))
     im.putalpha(top.resize((W, H)))
@@ -270,6 +367,13 @@ def scrims():
 @lru_cache(maxsize=6)
 def plate_raw(path):
     return Image.open(path).convert("RGB")
+
+
+@lru_cache(maxsize=6)
+def plate_soft(path, blur, dim):
+    """A held plate behind a 2D card: blurred and darkened so the card's text is what the eye reads."""
+    im = plate_raw(path).filter(ImageFilter.GaussianBlur(blur))
+    return Image.blend(im, Image.new("RGB", im.size, C["bg"]), dim)
 
 
 def plate_for(sc, f):
@@ -296,6 +400,8 @@ def plate_for(sc, f):
             return None
         pick = max([x for x in have if x <= pick] or have[:1])
         p = p.parent / f"f{pick:05d}.png"
+    if sc.get("bg"):
+        return plate_soft(str(p), sc["bg"].get("blur", 6), sc["bg"].get("dim", 0.55))
     return plate_raw(str(p))
 
 
@@ -344,6 +450,30 @@ def draw_overlay(canvas, sc, o, t, z):
         x, y = o.get("x", W / 2), o.get("y", H / 2)
     y += dy
     align = o.get("align", "center")
+    if kind in ("rect", "line", "ring"):
+        kq = int(round(60 * ease_out(clamp((t - t_in) / max(0.01, o.get("dur", 0.5))))))
+        if kind == "rect":
+            grow = o.get("grow", "")
+            tile = rect_tile(int(o["w"]), int(o["h"]), o.get("fill", "pill"), int(255 * o.get("fill_alpha", 0.86)),
+                             o.get("radius", 26), o.get("outline", ""), o.get("outline_w", 3), kq if grow else 60, grow)
+            paste(canvas, tile, x, y, scale if fx == "pop" else 1.0, alpha)
+        elif kind == "ring":
+            paste(canvas, ring_tile(o.get("r", 60), o.get("width", 12), o.get("color", "gold"), o.get("track", ""), kq,
+                                    o.get("frac", 1.0)), x, y, 1.0, alpha)
+        else:
+            pts = []
+            for q in o["pts"]:
+                if isinstance(q, dict):
+                    ax, ay = anchor_px(sc, q["anchor"], z)
+                    pts.append((int(round(ax + q.get("dx", 0))), int(round(ay + q.get("dy", 0) + dy))))
+                else:
+                    pts.append((int(q[0]), int(q[1] + dy)))
+            tile, lx, ly = line_tile(tuple(pts), o.get("color", "white"), o.get("width", 6), kq, bool(o.get("arrow")))
+            if alpha < 0.996:
+                tile = tile.copy()
+                tile.putalpha(tile.split()[3].point(lambda v: int(v * alpha)))
+            canvas.alpha_composite(tile, (max(0, lx), max(0, ly)), (max(0, -lx), max(0, -ly)))
+        return
     if kind == "cross":
         paste(canvas, cross_tile(o.get("size", 110)), x, y, scale, alpha)
         return
@@ -355,11 +485,11 @@ def draw_overlay(canvas, sc, o, t, z):
         text = o["text"]
     if kind == "chip":
         tile = chip_tile(text, o.get("font", "black"), o.get("size", 56), o.get("color", "navy"), o.get("fill", "gold"),
-                         o.get("maxw", 940), alpha=o.get("fill_alpha", 255))
+                         o.get("maxw", LAY["chip_maxw"]), alpha=o.get("fill_alpha", 255))
         paste(canvas, tile, x, y, scale, alpha)
         return
     tile = text_tile(text, o.get("font", "black"), o.get("size", 80), o.get("color", "white"), o.get("hi", "gold"),
-                     o.get("maxw", 980), o.get("stroke"), o.get("shadow", True), align)
+                     o.get("maxw", LAY["text_maxw"]), o.get("stroke"), o.get("shadow", True), align)
     paste(canvas, tile, x, y, scale, alpha, align)
 
 
@@ -381,8 +511,8 @@ def scene_frame(sc, t, f):
     if sc["tag"]:
         lines = sc["tag"].split("\n")
         for li, ln in enumerate(lines):
-            tile = text_tile(ln, "semi", 27, "dim", "white", 1010, 0, False)
-            paste(im, tile, W / 2, TAG_Y + li * 36, 1.0, 0.94)
+            tile = text_tile(ln, "semi", LAY["tag_size"], "dim", "white", LAY["tag_maxw"], 0, False)
+            paste(im, tile, W / 2, TAG_Y + li * LAY["tag_gap"], 1.0, 0.94)
     return im
 
 
@@ -392,10 +522,10 @@ def draw_caption(canvas, t):
             break
     else:
         return
-    size = 58
+    size = LAY["cap_size"]
     f = font("black", size)
     text = " ".join(w for w, _, _ in ch["words"])
-    while f.getlength(text) > 900 and size > 30:
+    while f.getlength(text) > LAY["cap_maxw"] and size > 30:
         size -= 2
         f = font("black", size)
     tw = f.getlength(text)
@@ -420,7 +550,34 @@ def brand_tile():
     return text_tile("MONEYSCOPE", "black", 36, "gold", "gold", 600, 4, True)
 
 
+@lru_cache(maxsize=16)
+def chapter_tile(title):
+    return text_tile(title.upper(), "bold", 25, "white", "gold", 900, 3, True, "right")
+
+
+def draw_chrome_long(canvas, t):
+    """Long-form: progress bar on the top edge with a notch at every chapter, brand left, chapter name right."""
+    d = ImageDraw.Draw(canvas)
+    d.rectangle([0, 0, W, 7], fill=(34, 48, 88, 255))
+    d.rectangle([0, 0, max(4, W * clamp(t / G["total"])), 7], fill=C["gold"] + (255,))
+    name = ""
+    for t0, title in G["chapters"]:
+        if t0 > 0:
+            x = int(W * t0 / G["total"])
+            d.rectangle([x - 1, 0, x + 1, 7], fill=C["ink"] + (255,))
+        if t0 <= t + 1e-6:
+            name = title
+    bt = brand_tile()
+    paste(canvas, bt, 36 + bt.width / 2, 54, 1.0, 0.96)
+    if name:
+        ct = chapter_tile(name)
+        canvas.alpha_composite(ct, (W - 30 - ct.width, 54 - ct.height // 2))
+
+
 def draw_chrome(canvas, t):
+    if LONG:
+        draw_chrome_long(canvas, t)
+        return
     paste(canvas, brand_tile(), W / 2, 150, 1.0, 0.96)
     d = ImageDraw.Draw(canvas)
     x0, x1, y = 120, W - 120, 196

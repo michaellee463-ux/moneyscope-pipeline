@@ -15,9 +15,9 @@ A scheduled Claude task runs once a day, writes one episode spec, builds the vid
 | `pipeline/voice.py` | Kokoro am_puck narration, one call per sentence, comma pauses, levelling |
 | `pipeline/audio.py` | Generated music, compressor + limiter, −16 LUFS mix, audio QC |
 | `pipeline/render.py` | Headless Blender (Cycles) 1080×1920 graphics + burned-in captions |
-| `pipeline/scene3d.py`, `render3d.py`, `compose.py`, `wordtimes.py` | 3D pipeline (`"renderer": "3d"` in spec.json): real 3D scenes + crisp 2D text, see "3D episodes" below |
+| `pipeline/scene3d.py`, `render3d.py`, `compose.py`, `wordtimes.py` | 3D pipeline (`"renderer": "3d"` in spec.json): real 3D scenes + crisp 2D text, see "3D episodes" below. With `"format": "long"` the same path makes the 1920×1080 long-form (1280×720 plates, landscape layout, chapter name + progress bar, shape overlays) |
 | `pipeline/finalize.py` | H.264/AAC encode + video QC |
-| `pipeline/thumbnail.py` | Thumbnail: vertical 1080×1920 (9:16) cover for Shorts, 1280×720 for long-form |
+| `pipeline/thumbnail.py` | Thumbnail: vertical 1080×1920 (9:16) cover for Shorts, 1280×720 for long-form (bars, two numbers, or a poster over a 3D still) |
 | `config/publish.json` | The only accounts the task may post to (+ forbidden Explorer Man IDs) |
 | `episodes/<date>-<slug>/` | `spec.json` (script, scenes, facts, checks, post text), `video.mp4`, `thumbnail.jpg` |
 | `posted.md` | Every posted video: date, topic, numbers, sources, post IDs. Never repeat a topic |

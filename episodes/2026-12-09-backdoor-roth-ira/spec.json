@@ -1,0 +1,4371 @@
+{
+ "slug": "2026-12-09-backdoor-roth-ira",
+ "format": "long",
+ "renderer": "3d",
+ "series": "One-off (long-form explainer)",
+ "status": "Built 2026-12-09 for the Wednesday long-form (Michael's queued topic); finished that evening, so it posts Thu 2026-12-10 16:00 ET. Posting details are in posted.md and runs/.",
+ "topic": "How to accurately and legally do a backdoor Roth IRA for high earners over the income threshold, and who needs to do it (Michael's topic). Angle: the December 31 number (Form 8606 line 6, the pro-rata rule) that decides whether the move is tax-free.",
+ "post_at_et": "2026-12-10T16:00:00-05:00",
+ "chapters": [
+  {
+   "title": "The December 31 number",
+   "start_sentence": 0,
+   "short": "The December 31 number"
+  },
+  {
+   "title": "Who needs a backdoor Roth (2026 and 2027 income limits)",
+   "start_sentence": 2,
+   "short": "Who needs a backdoor Roth"
+  },
+  {
+   "title": "Why it's legal",
+   "start_sentence": 7,
+   "short": "Why it's legal"
+  },
+  {
+   "title": "The 3 steps",
+   "start_sentence": 12,
+   "short": "The 3 steps"
+  },
+  {
+   "title": "The trap: the pro-rata rule",
+   "start_sentence": 17,
+   "short": "The trap: the pro-rata rule"
+  },
+  {
+   "title": "How people keep it clean",
+   "start_sentence": 26,
+   "short": "Keeping it clean"
+  },
+  {
+   "title": "3 more rules: no undo and the 5-year clocks",
+   "start_sentence": 27,
+   "short": "3 more rules"
+  },
+  {
+   "title": "Recap, and when to call a tax pro",
+   "start_sentence": 30,
+   "short": "Recap"
+  }
+ ],
+ "sentences": [
+  {
+   "say": "One number, locked in on December thirty-first, decides whether a backdoor Roth IRA is tax-free, or, in our example, ninety percent taxable.",
+   "caption": "One number, locked in on December 31, decides whether a backdoor Roth IRA is tax-free, or, in our example, 90% taxable",
+   "kind": "hook"
+  },
+  {
+   "say": "How does the backdoor Roth actually work, who needs it, and what keeps it tax-free?",
+   "caption": "How does the backdoor Roth actually work, who needs it, and what keeps it tax-free?",
+   "kind": "question",
+   "pause_after": 0.45
+  },
+  {
+   "say": "A Roth IRA is the account where money grows tax-free, and qualified withdrawals in retirement come out tax-free too.",
+   "caption": "A Roth IRA is the account where money grows tax-free, and qualified withdrawals in retirement come out tax-free too",
+   "kind": "normal"
+  },
+  {
+   "say": "But the front door closes for high earners: for twenty twenty-six, a single filer starts losing the right to contribute at one hundred fifty-three thousand dollars of income, and loses it completely at one hundred sixty-eight thousand.",
+   "caption": "But the front door closes for high earners: for 2026, a single filer starts losing the right to contribute at $153,000 of income, and loses it completely at $168,000",
+   "kind": "normal"
+  },
+  {
+   "say": "For married couples filing jointly, that range is two hundred forty-two thousand to two hundred fifty-two thousand dollars.",
+   "caption": "For married couples filing jointly, that range is $242,000 to $252,000",
+   "kind": "normal"
+  },
+  {
+   "say": "And for twenty twenty-seven, the I R S just moved those cutoffs up, to one hundred seventy-three thousand and two hundred sixty thousand.",
+   "caption": "And for 2027, the IRS just moved those cutoffs up, to $173,000 and $260,000",
+   "kind": "normal"
+  },
+  {
+   "say": "Below the start of those ranges, nobody needs a backdoor: you can contribute directly. And a Roth four oh one k at work, if your plan offers one, has no income limit.",
+   "caption": "Below the start of those ranges, nobody needs a backdoor: you can contribute directly. And a Roth 401(k) at work, if your plan offers one, has no income limit",
+   "kind": "normal",
+   "pause_after": 0.45
+  },
+  {
+   "say": "The backdoor is for people above those lines, and it exists because two rules sit side by side.",
+   "caption": "The backdoor is for people above those lines, and it exists because two rules sit side by side",
+   "kind": "normal"
+  },
+  {
+   "say": "Rule one: anyone with earned income can put money into a traditional IRA, at any income level. High earners with a retirement plan at work just can't deduct it.",
+   "caption": "Rule one: anyone with earned income can put money into a traditional IRA, at any income level. High earners with a retirement plan at work just can't deduct it",
+   "kind": "normal"
+  },
+  {
+   "say": "Rule two: since twenty ten, there's no income limit on converting a traditional IRA into a Roth IRA.",
+   "caption": "Rule two: since 2010, there's no income limit on converting a traditional IRA into a Roth IRA",
+   "kind": "normal"
+  },
+  {
+   "say": "And Congress put it in writing: the conference report on the twenty seventeen tax law says a person over the income limit can contribute to a traditional IRA, and convert it to a Roth.",
+   "caption": "And Congress put it in writing: the conference report on the 2017 tax law says a person over the income limit can contribute to a traditional IRA, and convert it to a Roth",
+   "kind": "reveal"
+  },
+  {
+   "say": "In twenty eighteen, an I R S official said it plainly on a tax webcast: it's allowed under the law.",
+   "caption": "In 2018, an IRS official said it plainly on a tax webcast: it's allowed under the law",
+   "kind": "normal",
+   "pause_after": 0.45
+  },
+  {
+   "say": "Here's the move, in three steps. Step one: contribute to a traditional IRA, and take no deduction.",
+   "caption": "Here's the move, in three steps. Step one: contribute to a traditional IRA, and take no deduction",
+   "kind": "normal"
+  },
+  {
+   "say": "The limit is seven thousand five hundred dollars for twenty twenty-six, and the same for twenty twenty-seven, or eight thousand six hundred if you're fifty or older.",
+   "caption": "The limit is $7,500 for 2026, and the same for 2027, or $8,600 if you're 50 or older",
+   "kind": "normal"
+  },
+  {
+   "say": "Step two: convert that money to a Roth IRA. Any growth between the two steps is taxable when you convert.",
+   "caption": "Step two: convert that money to a Roth IRA. Any growth between the two steps is taxable when you convert",
+   "kind": "normal"
+  },
+  {
+   "say": "Step three: report it on Form eighty-six oh six with your tax return. That form shows the I R S those dollars were already taxed, and skipping it can mean a fifty-dollar penalty.",
+   "caption": "Step three: report it on Form 8606 with your tax return. That form shows the IRS those dollars were already taxed, and skipping it can mean a $50 penalty",
+   "kind": "normal"
+  },
+  {
+   "say": "If that's the only traditional IRA money you have, the math is simple: seven thousand five hundred in, seven thousand five hundred converted, zero taxable.",
+   "caption": "If that's the only traditional IRA money you have, the math is simple: $7,500 in, $7,500 converted, $0 taxable",
+   "kind": "normal",
+   "pause_after": 0.4
+  },
+  {
+   "say": "But if it isn't, here's the trap, and it's the main way this goes wrong: the pro rate a rule.",
+   "caption": "But if it isn't, here's the trap, and it's the main way this goes wrong: the pro-rata rule",
+   "kind": "reveal"
+  },
+  {
+   "say": "The tax code treats all of your traditional IRAs as one pot, including sep and simple IRAs, and every dollar you convert is a blend of the whole pot.",
+   "caption": "The tax code treats all of your traditional IRAs as one pot, including SEP and SIMPLE IRAs, and every dollar you convert is a blend of the whole pot",
+   "kind": "normal"
+  },
+  {
+   "say": "Example: you have sixty-seven thousand five hundred dollars in an old rollover IRA, all pre-tax, and you add seven thousand five hundred after-tax.",
+   "caption": "Example: you have $67,500 in an old rollover IRA, all pre-tax, and you add $7,500 after-tax",
+   "kind": "normal"
+  },
+  {
+   "say": "The pot is now seventy-five thousand dollars, and only ten percent of it has ever been taxed.",
+   "caption": "The pot is now $75,000, and only 10% of it has ever been taxed",
+   "kind": "normal"
+  },
+  {
+   "say": "So when you convert seven thousand five hundred, only seven hundred fifty dollars is tax-free. The other six thousand seven hundred fifty is taxable income.",
+   "caption": "So when you convert $7,500, only $750 is tax-free. The other $6,750 is taxable income",
+   "kind": "reveal"
+  },
+  {
+   "say": "At an example twenty-four percent federal rate, that's one thousand six hundred twenty dollars of tax, on a move you expected to be free.",
+   "caption": "At an example 24% federal rate, that's $1,620 of tax, on a move you expected to be free",
+   "kind": "normal"
+  },
+  {
+   "say": "Even a small leftover IRA matters: with just seven thousand five hundred dollars of pre-tax money, half the conversion is taxable.",
+   "caption": "Even a small leftover IRA matters: with just $7,500 of pre-tax money, half the conversion is taxable",
+   "kind": "normal"
+  },
+  {
+   "say": "And the pot is measured on December thirty-first of the year you convert, not on the day you convert. So an old four oh one k rolled into an IRA later that year still counts.",
+   "caption": "And the pot is measured on December 31 of the year you convert, not on the day you convert. So an old 401(k) rolled into an IRA later that year still counts",
+   "kind": "normal"
+  },
+  {
+   "say": "What's not in the pot: money still inside a four oh one k, and your spouse's IRAs.",
+   "caption": "What's not in the pot: money still inside a 401(k), and your spouse's IRAs",
+   "kind": "normal",
+   "pause_after": 0.45
+  },
+  {
+   "say": "That's why some people first roll their pre-tax IRA money into a workplace plan, if the plan accepts it. Only pre-tax dollars can make that move, so the pot can be all after-tax money by December thirty-first.",
+   "caption": "That's why some people first roll their pre-tax IRA money into a workplace plan, if the plan accepts it. Only pre-tax dollars can make that move, so the pot can be all after-tax money by December 31",
+   "kind": "normal"
+  },
+  {
+   "say": "Three more rules to know. One: a conversion can't be undone. That option ended in twenty eighteen.",
+   "caption": "Three more rules to know. One: a conversion can't be undone. That option ended in 2018",
+   "kind": "normal"
+  },
+  {
+   "say": "Two: each conversion starts its own five-year clock. Take out converted money that was taxable, before five years and before age fifty-nine and a half, and a ten percent penalty can apply.",
+   "caption": "Two: each conversion starts its own 5-year clock. Take out converted money that was taxable, before 5 years and before age 59½, and a 10% penalty can apply",
+   "kind": "normal"
+  },
+  {
+   "say": "Three: the earnings generally come out tax-free only after five years and age fifty-nine and a half.",
+   "caption": "Three: the earnings generally come out tax-free only after 5 years and age 59½",
+   "kind": "normal",
+   "pause_after": 0.45
+  },
+  {
+   "say": "So the clean version is: check for pre-tax IRA money first, contribute after-tax, convert, and file Form eighty-six oh six every year you do it.",
+   "caption": "So the clean version is: check for pre-tax IRA money first, contribute after-tax, convert, and file Form 8606 every year you do it",
+   "kind": "normal"
+  },
+  {
+   "say": "If you have a rollover IRA, a sep, or a simple, or you're not sure what counts, that's the time to talk to a tax professional, before you convert, not after.",
+   "caption": "If you have a rollover IRA, a SEP, or a SIMPLE, or you're not sure what counts, that's the time to talk to a tax professional, before you convert, not after",
+   "kind": "normal"
+  },
+  {
+   "say": "Which door is yours: the front door, the back door, or still deciding?",
+   "caption": "Which door is yours: the front door, the back door, or still deciding?",
+   "kind": "question"
+  },
+  {
+   "say": "Comment front, back, or deciding, send this to anyone who just rolled a four oh one k into an IRA, and follow MoneyScope for more money math.",
+   "caption": "Comment FRONT, BACK or DECIDING, send this to anyone who just rolled a 401(k) into an IRA, and follow MoneyScope for more money math",
+   "kind": "normal"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "plate": "doors",
+   "at": {
+    "start": "0"
+   },
+   "overlays": [
+    {
+     "t": "text",
+     "text": "BACKDOOR ROTH IRA",
+     "size": 88,
+     "color": "white",
+     "fx": "settle",
+     "y": 138
+    },
+    {
+     "t": "text",
+     "text": "TAX-FREE, OR [90% TAXABLE]?",
+     "size": 54,
+     "color": "white",
+     "fx": "settle",
+     "y": 236,
+     "hi": "red",
+     "at": {
+      "out": "1-0.15"
+     }
+    },
+    {
+     "t": "chip",
+     "text": "EXAMPLE",
+     "size": 24,
+     "color": "navy",
+     "fx": "settle",
+     "x": 1566,
+     "y": 236,
+     "at": {
+      "out": "1-0.15"
+     },
+     "fill": "gold"
+    },
+    {
+     "t": "chip",
+     "text": "FRONT DOOR",
+     "size": 28,
+     "color": "navy",
+     "fx": "settle",
+     "anchor": "front_mid",
+     "dy": -176,
+     "fill": "steel"
+    },
+    {
+     "t": "chip",
+     "text": "BACK DOOR",
+     "size": 28,
+     "color": "navy",
+     "fx": "pop",
+     "anchor": "back_top",
+     "dy": -6,
+     "at": {
+      "in": "0:backdoor"
+     },
+     "fill": "green"
+    },
+    {
+     "t": "rect",
+     "x": 1000,
+     "y": 486,
+     "w": 300,
+     "h": 236,
+     "fill": "paper",
+     "fill_alpha": 1.0,
+     "outline": "",
+     "fx": "settle",
+     "radius": 22,
+     "at": {
+      "out": "1-0.15"
+     }
+    },
+    {
+     "t": "rect",
+     "x": 1000,
+     "y": 400,
+     "w": 300,
+     "h": 64,
+     "fill": "red",
+     "fill_alpha": 1.0,
+     "outline": "",
+     "fx": "settle",
+     "radius": 22,
+     "at": {
+      "out": "1-0.15"
+     }
+    },
+    {
+     "t": "text",
+     "text": "DECEMBER",
+     "size": 34,
+     "color": "white",
+     "fx": "settle",
+     "x": 1000,
+     "y": 400,
+     "font": "black",
+     "stroke": 0,
+     "shadow": false,
+     "at": {
+      "out": "1-0.15"
+     }
+    },
+    {
+     "t": "text",
+     "text": "31",
+     "size": 150,
+     "color": "navy",
+     "fx": "settle",
+     "x": 1000,
+     "y": 516,
+     "font": "black",
+     "stroke": 0,
+     "shadow": false,
+     "at": {
+      "out": "1-0.15"
+     }
+    },
+    {
+     "t": "text",
+     "text": "[TAX-FREE]",
+     "size": 66,
+     "color": "white",
+     "fx": "pop",
+     "x": 1000,
+     "y": 668,
+     "hi": "green",
+     "at": {
+      "in": "0:tax-free",
+      "out": "1-0.15"
+     }
+    },
+    {
+     "t": "count",
+     "count_to": 90,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": "% TAXABLE",
+     "size": 70,
+     "color": "red",
+     "fx": "pop",
+     "dur": 0.7,
+     "x": 1000,
+     "y": 762,
+     "maxw": 470,
+     "at": {
+      "in": "0:ninety",
+      "out": "1-0.15"
+     }
+    },
+    {
+     "t": "chip",
+     "text": "IN OUR EXAMPLE",
+     "size": 26,
+     "color": "navy",
+     "fx": "pop",
+     "x": 1000,
+     "y": 840,
+     "at": {
+      "in": "0:ninety+0.15",
+      "out": "1-0.15"
+     },
+     "fill": "gold"
+    },
+    {
+     "t": "chip",
+     "text": "HOW IT WORKS",
+     "size": 40,
+     "color": "navy",
+     "fx": "pop",
+     "x": 1000,
+     "y": 450,
+     "maxw": 470,
+     "at": {
+      "in": "1:how"
+     },
+     "fill": "gold"
+    },
+    {
+     "t": "chip",
+     "text": "WHO NEEDS IT",
+     "size": 40,
+     "color": "navy",
+     "fx": "pop",
+     "x": 1000,
+     "y": 560,
+     "maxw": 470,
+     "at": {
+      "in": "1:who"
+     },
+     "fill": "gold"
+    },
+    {
+     "t": "chip",
+     "text": "WHAT KEEPS IT TAX-FREE",
+     "size": 40,
+     "color": "navy",
+     "fx": "pop",
+     "x": 1000,
+     "y": 670,
+     "maxw": 470,
+     "at": {
+      "in": "1:what"
+     },
+     "fill": "gold"
+    }
+   ],
+   "tag": "Example math: MoneyScope, with the IRS Form 8606 method. Rules: IRS and the Internal Revenue Code."
+  },
+  {
+   "id": "roth",
+   "plate_from": "hook",
+   "at": {
+    "start": "2-0.08"
+   },
+   "overlays": [
+    {
+     "t": "text",
+     "text": "WHAT A [ROTH IRA] IS",
+     "size": 84,
+     "color": "white",
+     "fx": "settle",
+     "y": 138,
+     "hi": "green"
+    },
+    {
+     "t": "chip",
+     "text": "FRONT DOOR:\nCONTRIBUTE DIRECTLY",
+     "size": 26,
+     "color": "navy",
+     "fx": "none",
+     "anchor": "front_mid",
+     "dy": -176,
+     "maxw": 420,
+     "fill": "steel"
+    },
+    {
+     "t": "chip",
+     "text": "BACK DOOR",
+     "size": 28,
+     "color": "navy",
+     "fx": "none",
+     "anchor": "back_top",
+     "dy": -6,
+     "fill": "green"
+    },
+    {
+     "t": "line",
+     "pts": [
+      [
+       800,
+       610
+      ],
+      [
+       880,
+       592
+      ],
+      [
+       960,
+       556
+      ],
+      [
+       1040,
+       502
+      ],
+      [
+       1120,
+       432
+      ],
+      [
+       1200,
+       352
+      ]
+     ],
+     "color": "green",
+     "width": 11,
+     "arrow": true,
+     "dur": 1.4,
+     "fx": "none",
+     "at": {
+      "in": "2:grows-0.2"
+     }
+    },
+    {
+     "t": "chip",
+     "text": "GROWS TAX-FREE",
+     "size": 38,
+     "color": "navy",
+     "fx": "pop",
+     "x": 1000,
+     "y": 690,
+     "maxw": 470,
+     "at": {
+      "in": "2:grows"
+     },
+     "fill": "green"
+    },
+    {
+     "t": "chip",
+     "text": "QUALIFIED WITHDRAWALS\nIN RETIREMENT: TAX-FREE",
+     "size": 30,
+     "color": "navy",
+     "fx": "pop",
+     "x": 1000,
+     "y": 800,
+     "maxw": 470,
+     "at": {
+      "in": "2:qualified"
+     },
+     "fill": "green"
+    }
+   ],
+   "tag": "Source: Internal Revenue Code section 408A; IRS Publication 590-B (2025)"
+  },
+  {
+   "id": "who",
+   "plate": "incomebars",
+   "at": {
+    "start": "3-0.08"
+   },
+   "rows": [
+    {
+     "label": "single_start_2026",
+     "value": 153000
+    },
+    {
+     "label": "single_end_2026",
+     "value": 168000
+    },
+    {
+     "label": "joint_start_2026",
+     "value": 242000
+    },
+    {
+     "label": "joint_end_2026",
+     "value": 252000
+    },
+    {
+     "label": "single_start_2027",
+     "value": 158000
+    },
+    {
+     "label": "single_end_2027",
+     "value": 173000
+    },
+    {
+     "label": "joint_start_2027",
+     "value": 250000
+    },
+    {
+     "label": "joint_end_2027",
+     "value": 260000
+    }
+   ],
+   "overlays": [
+    {
+     "t": "text",
+     "text": "WHO CAN USE THE [FRONT DOOR]?",
+     "size": 62,
+     "color": "white",
+     "fx": "settle",
+     "x": 90,
+     "y": 132,
+     "align": "left",
+     "hi": "green"
+    },
+    {
+     "t": "text",
+     "text": "ROTH IRA INCOME LIMITS · [2026]",
+     "size": 38,
+     "color": "white",
+     "fx": "fade",
+     "x": 90,
+     "y": 206,
+     "align": "left",
+     "at": {
+      "out": "5:moved-0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "ROTH IRA INCOME LIMITS · [2027]",
+     "size": 38,
+     "color": "white",
+     "fx": "pop",
+     "x": 90,
+     "y": 206,
+     "align": "left",
+     "hi": "green",
+     "at": {
+      "in": "5:moved"
+     }
+    },
+    {
+     "t": "chip",
+     "text": "NEW FROM THE IRS",
+     "size": 26,
+     "color": "navy",
+     "fx": "pop",
+     "x": 1016,
+     "y": 196,
+     "at": {
+      "in": "5:moved+0.2"
+     },
+     "fill": "green"
+    },
+    {
+     "t": "text",
+     "text": "income = modified adjusted gross income",
+     "size": 24,
+     "color": "dim",
+     "fx": "fade",
+     "x": 1836,
+     "y": 132,
+     "align": "right",
+     "font": "semi"
+    },
+    {
+     "t": "rect",
+     "x": 1244,
+     "y": 264,
+     "w": 26,
+     "h": 26,
+     "fill": "green",
+     "fill_alpha": 1.0,
+     "outline": "",
+     "fx": "fade",
+     "radius": 5
+    },
+    {
+     "t": "text",
+     "text": "FULL CONTRIBUTION",
+     "size": 25,
+     "color": "white",
+     "fx": "fade",
+     "x": 1268,
+     "y": 264,
+     "font": "bold",
+     "stroke": 0,
+     "shadow": false,
+     "align": "left"
+    },
+    {
+     "t": "rect",
+     "x": 1570,
+     "y": 264,
+     "w": 26,
+     "h": 26,
+     "fill": "gold",
+     "fill_alpha": 1.0,
+     "outline": "",
+     "fx": "fade",
+     "radius": 5
+    },
+    {
+     "t": "text",
+     "text": "REDUCED",
+     "size": 25,
+     "color": "white",
+     "fx": "fade",
+     "x": 1594,
+     "y": 264,
+     "font": "bold",
+     "stroke": 0,
+     "shadow": false,
+     "align": "left"
+    },
+    {
+     "t": "rect",
+     "x": 1746,
+     "y": 264,
+     "w": 26,
+     "h": 26,
+     "fill": "red",
+     "fill_alpha": 1.0,
+     "outline": "",
+     "fx": "fade",
+     "radius": 5
+    },
+    {
+     "t": "text",
+     "text": "NONE",
+     "size": 25,
+     "color": "white",
+     "fx": "fade",
+     "x": 1770,
+     "y": 264,
+     "font": "bold",
+     "stroke": 0,
+     "shadow": false,
+     "align": "left"
+    },
+    {
+     "t": "text",
+     "text": "THE FRONT DOOR [CLOSES]\nFOR HIGH EARNERS",
+     "size": 84,
+     "color": "white",
+     "fx": "pop",
+     "x": 960,
+     "y": 560,
+     "hi": "red",
+     "at": {
+      "in": "3+0.2",
+      "out": "3:single-0.3"
+     }
+    },
+    {
+     "t": "text",
+     "text": "SINGLE FILER",
+     "size": 30,
+     "color": "navy",
+     "fx": "fade",
+     "font": "black",
+     "stroke": 0,
+     "shadow": false,
+     "anchor": "single_left",
+     "dx": 30,
+     "dy": 44,
+     "align": "left",
+     "at": {
+      "in": "3:single+0.5"
+     }
+    },
+    {
+     "t": "text",
+     "text": "MARRIED FILING JOINTLY",
+     "size": 30,
+     "color": "navy",
+     "fx": "fade",
+     "font": "black",
+     "stroke": 0,
+     "shadow": false,
+     "anchor": "joint_left",
+     "dx": 30,
+     "dy": 44,
+     "align": "left",
+     "at": {
+      "in": "4:married+0.5"
+     }
+    },
+    {
+     "t": "count",
+     "count_to": 153000,
+     "decimals": 0,
+     "prefix": "$",
+     "suffix": "",
+     "size": 46,
+     "color": "white",
+     "fx": "rise",
+     "dur": 0.7,
+     "anchor": "single_a26_front",
+     "dx": -8,
+     "dy": 46,
+     "align": "right",
+     "at": {
+      "in": "3:one-0.1",
+      "out": "5:moved-0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "PHASE-OUT STARTS",
+     "size": 24,
+     "color": "dim",
+     "fx": "fade",
+     "anchor": "single_a26_front",
+     "dx": -8,
+     "dy": 92,
+     "align": "right",
+     "font": "bold",
+     "at": {
+      "in": "3:one+0.2",
+      "out": "5:moved-0.1"
+     }
+    },
+    {
+     "t": "count",
+     "count_to": 168000,
+     "decimals": 0,
+     "prefix": "$",
+     "suffix": "",
+     "size": 46,
+     "color": "red",
+     "fx": "rise",
+     "dur": 0.7,
+     "anchor": "single_b26_front",
+     "dx": 8,
+     "dy": 46,
+     "align": "left",
+     "at": {
+      "in": "3:one#2-0.1",
+      "out": "5:moved-0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "NO DIRECT CONTRIBUTION",
+     "size": 24,
+     "color": "red",
+     "fx": "fade",
+     "anchor": "single_b26_front",
+     "dx": 8,
+     "dy": 92,
+     "align": "left",
+     "font": "bold",
+     "at": {
+      "in": "3:one#2+0.2",
+      "out": "5:moved-0.1"
+     }
+    },
+    {
+     "t": "count",
+     "count_to": 242000,
+     "decimals": 0,
+     "prefix": "$",
+     "suffix": "",
+     "size": 46,
+     "color": "white",
+     "fx": "rise",
+     "dur": 0.7,
+     "anchor": "joint_a26_front",
+     "dx": -8,
+     "dy": 46,
+     "align": "right",
+     "at": {
+      "in": "4:two-0.1",
+      "out": "5:moved-0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "PHASE-OUT STARTS",
+     "size": 24,
+     "color": "dim",
+     "fx": "fade",
+     "anchor": "joint_a26_front",
+     "dx": -8,
+     "dy": 92,
+     "align": "right",
+     "font": "bold",
+     "at": {
+      "in": "4:two+0.2",
+      "out": "5:moved-0.1"
+     }
+    },
+    {
+     "t": "count",
+     "count_to": 252000,
+     "decimals": 0,
+     "prefix": "$",
+     "suffix": "",
+     "size": 46,
+     "color": "red",
+     "fx": "rise",
+     "dur": 0.7,
+     "anchor": "joint_b26_front",
+     "dx": 8,
+     "dy": 46,
+     "align": "left",
+     "at": {
+      "in": "4:two#2-0.1",
+      "out": "5:moved-0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "NO DIRECT CONTRIBUTION",
+     "size": 24,
+     "color": "red",
+     "fx": "fade",
+     "anchor": "joint_b26_front",
+     "dx": 8,
+     "dy": 92,
+     "align": "left",
+     "font": "bold",
+     "at": {
+      "in": "4:two#2+0.2",
+      "out": "5:moved-0.1"
+     }
+    },
+    {
+     "t": "count",
+     "count_to": 158000,
+     "decimals": 0,
+     "prefix": "$",
+     "suffix": "",
+     "size": 46,
+     "color": "white",
+     "fx": "rise",
+     "dur": 0.7,
+     "count_from": 153000,
+     "anchor": "single_a27_front",
+     "dx": -8,
+     "dy": 46,
+     "align": "right",
+     "at": {
+      "in": "5:moved"
+     }
+    },
+    {
+     "t": "text",
+     "text": "PHASE-OUT STARTS",
+     "size": 24,
+     "color": "dim",
+     "fx": "fade",
+     "anchor": "single_a27_front",
+     "dx": -8,
+     "dy": 92,
+     "align": "right",
+     "font": "bold",
+     "at": {
+      "in": "5:moved"
+     }
+    },
+    {
+     "t": "count",
+     "count_to": 173000,
+     "decimals": 0,
+     "prefix": "$",
+     "suffix": "",
+     "size": 46,
+     "color": "red",
+     "fx": "rise",
+     "dur": 0.7,
+     "count_from": 168000,
+     "anchor": "single_b27_front",
+     "dx": 8,
+     "dy": 46,
+     "align": "left",
+     "at": {
+      "in": "5:moved"
+     }
+    },
+    {
+     "t": "text",
+     "text": "NO DIRECT CONTRIBUTION",
+     "size": 24,
+     "color": "red",
+     "fx": "fade",
+     "anchor": "single_b27_front",
+     "dx": 8,
+     "dy": 92,
+     "align": "left",
+     "font": "bold",
+     "at": {
+      "in": "5:moved"
+     }
+    },
+    {
+     "t": "count",
+     "count_to": 250000,
+     "decimals": 0,
+     "prefix": "$",
+     "suffix": "",
+     "size": 46,
+     "color": "white",
+     "fx": "rise",
+     "dur": 0.7,
+     "count_from": 242000,
+     "anchor": "joint_a27_front",
+     "dx": -8,
+     "dy": 46,
+     "align": "right",
+     "at": {
+      "in": "5:moved"
+     }
+    },
+    {
+     "t": "text",
+     "text": "PHASE-OUT STARTS",
+     "size": 24,
+     "color": "dim",
+     "fx": "fade",
+     "anchor": "joint_a27_front",
+     "dx": -8,
+     "dy": 92,
+     "align": "right",
+     "font": "bold",
+     "at": {
+      "in": "5:moved"
+     }
+    },
+    {
+     "t": "count",
+     "count_to": 260000,
+     "decimals": 0,
+     "prefix": "$",
+     "suffix": "",
+     "size": 46,
+     "color": "red",
+     "fx": "rise",
+     "dur": 0.7,
+     "count_from": 252000,
+     "anchor": "joint_b27_front",
+     "dx": 8,
+     "dy": 46,
+     "align": "left",
+     "at": {
+      "in": "5:moved"
+     }
+    },
+    {
+     "t": "text",
+     "text": "NO DIRECT CONTRIBUTION",
+     "size": 24,
+     "color": "red",
+     "fx": "fade",
+     "anchor": "joint_b27_front",
+     "dx": 8,
+     "dy": 92,
+     "align": "left",
+     "font": "bold",
+     "at": {
+      "in": "5:moved"
+     }
+    },
+    {
+     "t": "text",
+     "text": "BELOW THE RANGE: [CONTRIBUTE DIRECTLY]. NO BACKDOOR NEEDED.",
+     "size": 38,
+     "color": "white",
+     "fx": "rise",
+     "y": 856,
+     "hi": "green",
+     "at": {
+      "in": "6:below",
+      "out": "6:and-0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "A ROTH 401(k) AT WORK HAS [NO INCOME LIMIT] (IF YOUR PLAN OFFERS ONE)",
+     "size": 36,
+     "color": "white",
+     "fx": "rise",
+     "y": 856,
+     "hi": "green",
+     "at": {
+      "in": "6:and"
+     }
+    }
+   ],
+   "tag": "Source: IRS news releases IR-2025-111 (2026 limits, Nov. 13, 2025) and IR-2026-136 (2027 limits, Nov. 12, 2026); IRS Roth comparison chart"
+  },
+  {
+   "id": "legal",
+   "plate": "doors_legal",
+   "at": {
+    "start": "7-0.08"
+   },
+   "overlays": [
+    {
+     "t": "text",
+     "text": "WHY THE BACKDOOR IS [LEGAL]",
+     "size": 66,
+     "color": "white",
+     "fx": "settle",
+     "x": 90,
+     "y": 138,
+     "align": "left",
+     "hi": "green"
+    },
+    {
+     "t": "chip",
+     "text": "BACK DOOR",
+     "size": 28,
+     "color": "navy",
+     "fx": "settle",
+     "anchor": "back_top",
+     "dy": -6,
+     "fill": "green"
+    },
+    {
+     "t": "text",
+     "text": "THE BACKDOOR IS FOR PEOPLE\n[ABOVE] THE INCOME LIMITS",
+     "size": 52,
+     "color": "white",
+     "fx": "rise",
+     "x": 520,
+     "y": 500,
+     "hi": "gold",
+     "maxw": 860,
+     "at": {
+      "in": "7:for-0.1",
+      "out": "8-0.12"
+     }
+    },
+    {
+     "t": "text",
+     "text": "TWO RULES, SIDE BY SIDE",
+     "size": 34,
+     "color": "dim",
+     "fx": "fade",
+     "x": 90,
+     "y": 212,
+     "align": "left",
+     "at": {
+      "in": "7:two",
+      "out": "10-0.12"
+     }
+    },
+    {
+     "t": "rect",
+     "x": 520,
+     "y": 400,
+     "w": 880,
+     "h": 236,
+     "fill": "pill",
+     "fill_alpha": 0.88,
+     "outline": "blue",
+     "fx": "fade",
+     "at": {
+      "in": "8-0.05",
+      "out": "10-0.12"
+     }
+    },
+    {
+     "t": "chip",
+     "text": "RULE 1",
+     "size": 28,
+     "color": "white",
+     "fx": "pop",
+     "x": 190,
+     "y": 326,
+     "at": {
+      "in": "8",
+      "out": "10-0.12"
+     },
+     "fill": "blue"
+    },
+    {
+     "t": "text",
+     "text": "ANYONE WITH EARNED INCOME CAN CONTRIBUTE\nTO A [TRADITIONAL IRA], AT ANY INCOME",
+     "size": 34,
+     "color": "white",
+     "fx": "rise",
+     "x": 520,
+     "y": 406,
+     "hi": "blue",
+     "maxw": 820,
+     "at": {
+      "in": "8:anyone",
+      "out": "10-0.12"
+     }
+    },
+    {
+     "t": "text",
+     "text": "High earners with a retirement plan at work just can't deduct it",
+     "size": 25,
+     "color": "dim",
+     "fx": "fade",
+     "x": 520,
+     "y": 484,
+     "font": "semi",
+     "at": {
+      "in": "8:high",
+      "out": "10-0.12"
+     }
+    },
+    {
+     "t": "rect",
+     "x": 520,
+     "y": 664,
+     "w": 880,
+     "h": 216,
+     "fill": "pill",
+     "fill_alpha": 0.88,
+     "outline": "green",
+     "fx": "fade",
+     "at": {
+      "in": "9-0.05",
+      "out": "10-0.12"
+     }
+    },
+    {
+     "t": "chip",
+     "text": "RULE 2",
+     "size": 28,
+     "color": "navy",
+     "fx": "pop",
+     "x": 190,
+     "y": 596,
+     "at": {
+      "in": "9",
+      "out": "10-0.12"
+     },
+     "fill": "green"
+    },
+    {
+     "t": "text",
+     "text": "SINCE [2010]: NO INCOME LIMIT ON\n[CONVERTING] IT TO A ROTH IRA",
+     "size": 36,
+     "color": "white",
+     "fx": "rise",
+     "x": 520,
+     "y": 682,
+     "hi": "green",
+     "maxw": 820,
+     "at": {
+      "in": "9:since",
+      "out": "10-0.12"
+     }
+    },
+    {
+     "t": "rect",
+     "x": 520,
+     "y": 500,
+     "w": 880,
+     "h": 470,
+     "fill": "pill",
+     "fill_alpha": 0.88,
+     "outline": "gold",
+     "fx": "fade",
+     "at": {
+      "in": "10:congress-0.1",
+      "out": "11-0.12"
+     }
+    },
+    {
+     "t": "chip",
+     "text": "CONGRESS · 2017 CONFERENCE REPORT",
+     "size": 28,
+     "color": "navy",
+     "fx": "pop",
+     "x": 520,
+     "y": 318,
+     "at": {
+      "in": "10:congress",
+      "out": "11-0.12"
+     },
+     "fill": "gold"
+    },
+    {
+     "t": "text",
+     "text": "“…the individual can make\na contribution to a traditional IRA\nand convert the traditional IRA\nto a Roth IRA.”",
+     "size": 44,
+     "color": "white",
+     "fx": "fade",
+     "x": 520,
+     "y": 480,
+     "font": "bold",
+     "maxw": 810,
+     "at": {
+      "in": "10:conference",
+      "out": "11-0.12"
+     }
+    },
+    {
+     "t": "text",
+     "text": "House Report 115-466 (Dec. 15, 2017)\nConference report on the Tax Cuts and Jobs Act",
+     "size": 24,
+     "color": "dim",
+     "fx": "fade",
+     "x": 520,
+     "y": 668,
+     "font": "semi",
+     "maxw": 820,
+     "at": {
+      "in": "10:congress+0.4",
+      "out": "11-0.12"
+     }
+    },
+    {
+     "t": "rect",
+     "x": 520,
+     "y": 490,
+     "w": 880,
+     "h": 430,
+     "fill": "pill",
+     "fill_alpha": 0.88,
+     "outline": "green",
+     "fx": "fade",
+     "at": {
+      "in": "11-0.05"
+     }
+    },
+    {
+     "t": "chip",
+     "text": "AN IRS OFFICIAL · 2018 TAX WEBCAST",
+     "size": 28,
+     "color": "navy",
+     "fx": "pop",
+     "x": 520,
+     "y": 328,
+     "at": {
+      "in": "11"
+     },
+     "fill": "green"
+    },
+    {
+     "t": "text",
+     "text": "“IT'S [ALLOWED]\n[UNDER THE LAW].”",
+     "size": 64,
+     "color": "white",
+     "fx": "pop",
+     "x": 520,
+     "y": 476,
+     "hi": "green",
+     "maxw": 800,
+     "at": {
+      "in": "11:said"
+     }
+    },
+    {
+     "t": "text",
+     "text": "An IRS tax law specialist, on a webcast of July 10, 2018,\nas reported by Tax Notes",
+     "size": 24,
+     "color": "dim",
+     "fx": "fade",
+     "x": 520,
+     "y": 606,
+     "font": "semi",
+     "maxw": 820,
+     "at": {
+      "in": "11+0.3"
+     }
+    },
+    {
+     "t": "text",
+     "text": "INFORMAL REMARKS, NOT FORMAL IRS GUIDANCE",
+     "size": 24,
+     "color": "gold",
+     "fx": "fade",
+     "x": 520,
+     "y": 668,
+     "font": "bold",
+     "maxw": 820,
+     "at": {
+      "in": "11+0.5"
+     }
+    }
+   ],
+   "tag": "Sources: Internal Revenue Code section 408A; IRS Publication 590-A (2025); House Report 115-466 (Dec. 15, 2017)"
+  },
+  {
+   "id": "steps",
+   "plate": "accounts",
+   "at": {
+    "start": "12-0.08"
+   },
+   "overlays": [
+    {
+     "t": "text",
+     "text": "THE BACKDOOR, IN [3 STEPS]",
+     "size": 60,
+     "color": "white",
+     "fx": "settle",
+     "x": 90,
+     "y": 128,
+     "align": "left"
+    },
+    {
+     "t": "chip",
+     "text": "TRADITIONAL IRA",
+     "size": 28,
+     "color": "white",
+     "fx": "settle",
+     "anchor": "under_trad",
+     "dy": 30,
+     "fill": "blue"
+    },
+    {
+     "t": "chip",
+     "text": "ROTH IRA",
+     "size": 28,
+     "color": "navy",
+     "fx": "settle",
+     "anchor": "under_roth",
+     "dx": -84,
+     "dy": 30,
+     "fill": "green"
+    },
+    {
+     "t": "chip",
+     "text": "AFTER-TAX MONEY",
+     "size": 26,
+     "color": "navy",
+     "fx": "settle",
+     "anchor": "under_bank",
+     "dx": 92,
+     "dy": 30,
+     "fill": "gold"
+    },
+    {
+     "t": "chip",
+     "text": "STEP 1",
+     "size": 30,
+     "color": "navy",
+     "fx": "pop",
+     "x": 695,
+     "y": 520,
+     "at": {
+      "in": "12:step"
+     },
+     "fill": "gold"
+    },
+    {
+     "t": "line",
+     "pts": [
+      [
+       606,
+       585
+      ],
+      [
+       786,
+       585
+      ]
+     ],
+     "color": "white",
+     "width": 7,
+     "arrow": true,
+     "dur": 0.5,
+     "fx": "none",
+     "at": {
+      "in": "12:step+0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "CONTRIBUTE",
+     "size": 28,
+     "color": "white",
+     "fx": "fade",
+     "x": 695,
+     "y": 632,
+     "maxw": 200,
+     "at": {
+      "in": "12:contribute"
+     }
+    },
+    {
+     "t": "text",
+     "text": "NO DEDUCTION",
+     "size": 23,
+     "color": "gold",
+     "fx": "fade",
+     "x": 695,
+     "y": 670,
+     "maxw": 200,
+     "at": {
+      "in": "12:no"
+     }
+    },
+    {
+     "t": "text",
+     "text": "IRA LIMIT · 2026 AND 2027",
+     "size": 26,
+     "color": "dim",
+     "fx": "fade",
+     "x": 960,
+     "y": 196,
+     "font": "bold",
+     "at": {
+      "in": "13:limit",
+      "out": "14-0.12"
+     }
+    },
+    {
+     "t": "count",
+     "count_to": 7500,
+     "decimals": 0,
+     "prefix": "$",
+     "suffix": "",
+     "size": 84,
+     "color": "gold",
+     "fx": "pop",
+     "dur": 0.9,
+     "x": 960,
+     "y": 256,
+     "at": {
+      "in": "13:seven-0.1",
+      "out": "14-0.12"
+     }
+    },
+    {
+     "t": "text",
+     "text": "[$8,600] IF YOU'RE 50 OR OLDER",
+     "size": 40,
+     "color": "white",
+     "fx": "rise",
+     "x": 1440,
+     "y": 256,
+     "maxw": 640,
+     "at": {
+      "in": "13:eight-0.1",
+      "out": "14-0.12"
+     }
+    },
+    {
+     "t": "chip",
+     "text": "STEP 2",
+     "size": 30,
+     "color": "navy",
+     "fx": "pop",
+     "x": 1250,
+     "y": 520,
+     "at": {
+      "in": "14:step"
+     },
+     "fill": "gold"
+    },
+    {
+     "t": "line",
+     "pts": [
+      [
+       1136,
+       585
+      ],
+      [
+       1362,
+       585
+      ]
+     ],
+     "color": "white",
+     "width": 7,
+     "arrow": true,
+     "dur": 0.5,
+     "fx": "none",
+     "at": {
+      "in": "14:step+0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "CONVERT",
+     "size": 28,
+     "color": "white",
+     "fx": "fade",
+     "x": 1250,
+     "y": 632,
+     "maxw": 220,
+     "at": {
+      "in": "14:convert"
+     }
+    },
+    {
+     "t": "text",
+     "text": "ANY GROWTH BETWEEN THE TWO STEPS\nIS [TAXABLE] WHEN YOU CONVERT",
+     "size": 34,
+     "color": "white",
+     "fx": "rise",
+     "x": 1400,
+     "y": 232,
+     "hi": "red",
+     "maxw": 820,
+     "at": {
+      "in": "14:any"
+     }
+    }
+   ],
+   "tag": "Source: IRS news releases IR-2025-111 and IR-2026-136 (IRA limits); IRS, Retirement plans FAQs regarding IRAs"
+  },
+  {
+   "id": "form",
+   "plate_from": "steps",
+   "at": {
+    "start": "15-0.08"
+   },
+   "bg": {
+    "blur": 7,
+    "dim": 0.62
+   },
+   "overlays": [
+    {
+     "t": "chip",
+     "text": "STEP 3",
+     "size": 34,
+     "color": "navy",
+     "fx": "settle",
+     "x": 468,
+     "y": 150,
+     "fill": "gold"
+    },
+    {
+     "t": "text",
+     "text": "REPORT IT ON [FORM 8606]",
+     "size": 66,
+     "color": "white",
+     "fx": "settle",
+     "x": 590,
+     "y": 150,
+     "align": "left"
+    },
+    {
+     "t": "rect",
+     "x": 960,
+     "y": 500,
+     "w": 1180,
+     "h": 440,
+     "fill": "paper",
+     "fill_alpha": 0.97,
+     "outline": "",
+     "fx": "fade",
+     "radius": 16,
+     "at": {
+      "in": "15+0.1"
+     }
+    },
+    {
+     "t": "rect",
+     "x": 960,
+     "y": 322,
+     "w": 1180,
+     "h": 84,
+     "fill": "navy",
+     "fill_alpha": 1.0,
+     "outline": "",
+     "fx": "fade",
+     "radius": 16,
+     "at": {
+      "in": "15+0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "FORM 8606 · NONDEDUCTIBLE IRAs",
+     "size": 34,
+     "color": "white",
+     "fx": "fade",
+     "x": 410,
+     "y": 322,
+     "font": "black",
+     "stroke": 0,
+     "shadow": false,
+     "align": "left",
+     "at": {
+      "in": "15+0.15"
+     }
+    },
+    {
+     "t": "text",
+     "text": "FILED WITH YOUR TAX RETURN",
+     "size": 24,
+     "color": "gold",
+     "fx": "fade",
+     "x": 1510,
+     "y": 322,
+     "font": "bold",
+     "stroke": 0,
+     "shadow": false,
+     "align": "right",
+     "at": {
+      "in": "15:with"
+     }
+    },
+    {
+     "t": "rect",
+     "x": 476,
+     "y": 414,
+     "w": 136,
+     "h": 54,
+     "fill": "navy",
+     "fill_alpha": 1.0,
+     "outline": "",
+     "fx": "fade",
+     "radius": 10,
+     "at": {
+      "in": "15:report"
+     }
+    },
+    {
+     "t": "text",
+     "text": "LINE 1",
+     "size": 26,
+     "color": "white",
+     "fx": "fade",
+     "x": 476,
+     "y": 414,
+     "font": "black",
+     "stroke": 0,
+     "shadow": false,
+     "at": {
+      "in": "15:report"
+     }
+    },
+    {
+     "t": "text",
+     "text": "Your nondeductible (after-tax) contribution",
+     "size": 30,
+     "color": "navy",
+     "fx": "fade",
+     "x": 570,
+     "y": 414,
+     "font": "semi",
+     "stroke": 0,
+     "shadow": false,
+     "align": "left",
+     "maxw": 930,
+     "at": {
+      "in": "15:report"
+     }
+    },
+    {
+     "t": "rect",
+     "x": 960,
+     "y": 456,
+     "w": 1100,
+     "h": 3,
+     "fill": "dim",
+     "fill_alpha": 0.5,
+     "outline": "",
+     "fx": "fade",
+     "radius": 1,
+     "at": {
+      "in": "15:report"
+     }
+    },
+    {
+     "t": "rect",
+     "x": 476,
+     "y": 498,
+     "w": 136,
+     "h": 54,
+     "fill": "navy",
+     "fill_alpha": 1.0,
+     "outline": "",
+     "fx": "fade",
+     "radius": 10,
+     "at": {
+      "in": "15:report+0.5"
+     }
+    },
+    {
+     "t": "text",
+     "text": "LINE 6",
+     "size": 26,
+     "color": "white",
+     "fx": "fade",
+     "x": 476,
+     "y": 498,
+     "font": "black",
+     "stroke": 0,
+     "shadow": false,
+     "at": {
+      "in": "15:report+0.5"
+     }
+    },
+    {
+     "t": "text",
+     "text": "Value of ALL your traditional, SEP and SIMPLE IRAs on December 31",
+     "size": 30,
+     "color": "navy",
+     "fx": "fade",
+     "x": 570,
+     "y": 498,
+     "font": "semi",
+     "stroke": 0,
+     "shadow": false,
+     "align": "left",
+     "maxw": 930,
+     "at": {
+      "in": "15:report+0.5"
+     }
+    },
+    {
+     "t": "rect",
+     "x": 960,
+     "y": 540,
+     "w": 1100,
+     "h": 3,
+     "fill": "dim",
+     "fill_alpha": 0.5,
+     "outline": "",
+     "fx": "fade",
+     "radius": 1,
+     "at": {
+      "in": "15:report+0.5"
+     }
+    },
+    {
+     "t": "rect",
+     "x": 476,
+     "y": 582,
+     "w": 136,
+     "h": 54,
+     "fill": "navy",
+     "fill_alpha": 1.0,
+     "outline": "",
+     "fx": "fade",
+     "radius": 10,
+     "at": {
+      "in": "15:report+1.0"
+     }
+    },
+    {
+     "t": "text",
+     "text": "LINE 8",
+     "size": 26,
+     "color": "white",
+     "fx": "fade",
+     "x": 476,
+     "y": 582,
+     "font": "black",
+     "stroke": 0,
+     "shadow": false,
+     "at": {
+      "in": "15:report+1.0"
+     }
+    },
+    {
+     "t": "text",
+     "text": "Amount you converted to Roth IRAs",
+     "size": 30,
+     "color": "navy",
+     "fx": "fade",
+     "x": 570,
+     "y": 582,
+     "font": "semi",
+     "stroke": 0,
+     "shadow": false,
+     "align": "left",
+     "maxw": 930,
+     "at": {
+      "in": "15:report+1.0"
+     }
+    },
+    {
+     "t": "rect",
+     "x": 960,
+     "y": 624,
+     "w": 1100,
+     "h": 3,
+     "fill": "dim",
+     "fill_alpha": 0.5,
+     "outline": "",
+     "fx": "fade",
+     "radius": 1,
+     "at": {
+      "in": "15:report+1.0"
+     }
+    },
+    {
+     "t": "rect",
+     "x": 476,
+     "y": 666,
+     "w": 136,
+     "h": 54,
+     "fill": "navy",
+     "fill_alpha": 1.0,
+     "outline": "",
+     "fx": "fade",
+     "radius": 10,
+     "at": {
+      "in": "15:report+1.5"
+     }
+    },
+    {
+     "t": "text",
+     "text": "LINE 18",
+     "size": 26,
+     "color": "white",
+     "fx": "fade",
+     "x": 476,
+     "y": 666,
+     "font": "black",
+     "stroke": 0,
+     "shadow": false,
+     "at": {
+      "in": "15:report+1.5"
+     }
+    },
+    {
+     "t": "text",
+     "text": "Taxable amount of the conversion",
+     "size": 30,
+     "color": "navy",
+     "fx": "fade",
+     "x": 570,
+     "y": 666,
+     "font": "semi",
+     "stroke": 0,
+     "shadow": false,
+     "align": "left",
+     "maxw": 930,
+     "at": {
+      "in": "15:report+1.5"
+     }
+    },
+    {
+     "t": "text",
+     "text": "IT SHOWS THE IRS THOSE DOLLARS WERE [ALREADY TAXED]",
+     "size": 40,
+     "color": "white",
+     "fx": "rise",
+     "y": 778,
+     "hi": "gold",
+     "at": {
+      "in": "15:shows"
+     }
+    },
+    {
+     "t": "chip",
+     "text": "SKIP IT: A $50 PENALTY CAN APPLY",
+     "size": 30,
+     "color": "white",
+     "fx": "pop",
+     "x": 960,
+     "y": 852,
+     "at": {
+      "in": "15:skipping"
+     },
+     "fill": "red"
+    }
+   ],
+   "tag": "Source: IRS, 2026 Form 8606; IRS, Instructions for Form 8606 (2025, and the 2026 draft)"
+  },
+  {
+   "id": "clean",
+   "plate_from": "steps",
+   "at": {
+    "start": "16-0.08"
+   },
+   "overlays": [
+    {
+     "t": "text",
+     "text": "NO OTHER TRADITIONAL IRA MONEY?",
+     "size": 56,
+     "color": "white",
+     "fx": "settle",
+     "x": 90,
+     "y": 128,
+     "align": "left"
+    },
+    {
+     "t": "text",
+     "text": "THE MATH IS SIMPLE",
+     "size": 36,
+     "color": "dim",
+     "fx": "fade",
+     "x": 90,
+     "y": 196,
+     "align": "left",
+     "at": {
+      "in": "16:math"
+     }
+    },
+    {
+     "t": "chip",
+     "text": "TRADITIONAL IRA",
+     "size": 28,
+     "color": "white",
+     "fx": "none",
+     "anchor": "under_trad",
+     "dy": 30,
+     "fill": "blue"
+    },
+    {
+     "t": "chip",
+     "text": "ROTH IRA",
+     "size": 28,
+     "color": "navy",
+     "fx": "none",
+     "anchor": "under_roth",
+     "dx": -84,
+     "dy": 30,
+     "fill": "green"
+    },
+    {
+     "t": "chip",
+     "text": "NOTHING ELSE IN ANY\nTRADITIONAL, SEP OR SIMPLE IRA",
+     "size": 26,
+     "color": "navy",
+     "fx": "pop",
+     "anchor": "over_trad",
+     "dy": -30,
+     "maxw": 560,
+     "at": {
+      "in": "16:only",
+      "out": "16:seven-0.25"
+     },
+     "fill": "steel"
+    },
+    {
+     "t": "count",
+     "count_to": 7500,
+     "decimals": 0,
+     "prefix": "$",
+     "suffix": " IN",
+     "size": 64,
+     "color": "gold",
+     "fx": "pop",
+     "dur": 0.9,
+     "anchor": "over_trad",
+     "dy": -14,
+     "at": {
+      "in": "16:seven-0.1"
+     }
+    },
+    {
+     "t": "count",
+     "count_to": 7500,
+     "decimals": 0,
+     "prefix": "$",
+     "suffix": " CONVERTED",
+     "size": 56,
+     "color": "green",
+     "fx": "pop",
+     "dur": 0.9,
+     "anchor": "over_roth",
+     "dx": -70,
+     "dy": -58,
+     "maxw": 620,
+     "at": {
+      "in": "16:seven#2-0.1"
+     }
+    },
+    {
+     "t": "rect",
+     "x": 360,
+     "y": 520,
+     "w": 440,
+     "h": 300,
+     "fill": "pill",
+     "fill_alpha": 0.88,
+     "outline": "green",
+     "fx": "fade",
+     "at": {
+      "in": "16:zero-0.15"
+     }
+    },
+    {
+     "t": "text",
+     "text": "TAXABLE",
+     "size": 44,
+     "color": "white",
+     "fx": "fade",
+     "x": 360,
+     "y": 424,
+     "at": {
+      "in": "16:zero-0.1"
+     }
+    },
+    {
+     "t": "count",
+     "count_to": 0,
+     "decimals": 0,
+     "prefix": "$",
+     "suffix": "",
+     "size": 170,
+     "color": "green",
+     "fx": "pop",
+     "dur": 0.2,
+     "x": 360,
+     "y": 548,
+     "at": {
+      "in": "16:zero-0.1"
+     }
+    }
+   ],
+   "tag": "Example math: MoneyScope, with the IRS Form 8606 method. Assumes no growth between the two steps."
+  },
+  {
+   "id": "pot",
+   "plate": "pot",
+   "at": {
+    "start": "17-0.08"
+   },
+   "rows": [
+    {
+     "label": "pre_tax",
+     "value": 67500
+    },
+    {
+     "label": "after_tax",
+     "value": 7500
+    },
+    {
+     "label": "converted",
+     "value": 7500
+    },
+    {
+     "label": "taxable",
+     "value": 6750
+    },
+    {
+     "label": "tax_free",
+     "value": 750
+    }
+   ],
+   "overlays": [
+    {
+     "t": "text",
+     "text": "THE TRAP",
+     "size": 130,
+     "color": "red",
+     "fx": "pop",
+     "x": 960,
+     "y": 400,
+     "at": {
+      "in": "17:trap-0.1",
+      "out": "18-0.15"
+     }
+    },
+    {
+     "t": "text",
+     "text": "THE [PRO-RATA] RULE",
+     "size": 96,
+     "color": "white",
+     "fx": "pop",
+     "x": 960,
+     "y": 560,
+     "at": {
+      "in": "17:pro-0.1",
+      "out": "18-0.15"
+     }
+    },
+    {
+     "t": "text",
+     "text": "THE MAIN WAY A BACKDOOR ROTH GOES WRONG",
+     "size": 36,
+     "color": "dim",
+     "fx": "fade",
+     "x": 960,
+     "y": 676,
+     "at": {
+      "in": "17:main",
+      "out": "18-0.15"
+     }
+    },
+    {
+     "t": "text",
+     "text": "THE [PRO-RATA] RULE",
+     "size": 62,
+     "color": "white",
+     "fx": "fade",
+     "x": 90,
+     "y": 128,
+     "align": "left",
+     "hi": "red",
+     "at": {
+      "in": "18-0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "ALL YOUR TRADITIONAL IRAs = [ONE POT]",
+     "size": 36,
+     "color": "white",
+     "fx": "fade",
+     "x": 90,
+     "y": 200,
+     "align": "left",
+     "at": {
+      "in": "18:all",
+      "out": "19-0.12"
+     }
+    },
+    {
+     "t": "chip",
+     "text": "TRADITIONAL IRAs",
+     "size": 32,
+     "color": "white",
+     "fx": "pop",
+     "x": 566,
+     "y": 440,
+     "at": {
+      "in": "18:traditional",
+      "out": "19-0.12"
+     },
+     "fill": "blue"
+    },
+    {
+     "t": "chip",
+     "text": "SEP IRAs",
+     "size": 32,
+     "color": "white",
+     "fx": "pop",
+     "x": 566,
+     "y": 540,
+     "at": {
+      "in": "18:sep",
+      "out": "19-0.12"
+     },
+     "fill": "blue"
+    },
+    {
+     "t": "chip",
+     "text": "SIMPLE IRAs",
+     "size": 32,
+     "color": "white",
+     "fx": "pop",
+     "x": 566,
+     "y": 640,
+     "at": {
+      "in": "18:simple",
+      "out": "19-0.12"
+     },
+     "fill": "blue"
+    },
+    {
+     "t": "text",
+     "text": "EVERY DOLLAR YOU CONVERT IS\nA [BLEND] OF THE WHOLE POT",
+     "size": 50,
+     "color": "white",
+     "fx": "rise",
+     "x": 1290,
+     "y": 520,
+     "maxw": 900,
+     "at": {
+      "in": "18:every",
+      "out": "19-0.12"
+     }
+    },
+    {
+     "t": "chip",
+     "text": "EXAMPLE",
+     "size": 30,
+     "color": "navy",
+     "fx": "pop",
+     "x": 1740,
+     "y": 128,
+     "at": {
+      "in": "19-0.05"
+     },
+     "fill": "gold"
+    },
+    {
+     "t": "count",
+     "count_to": 67500,
+     "decimals": 0,
+     "prefix": "$",
+     "suffix": "",
+     "size": 58,
+     "color": "blue",
+     "fx": "pop",
+     "dur": 0.9,
+     "anchor": "pot_left",
+     "dx": -22,
+     "dy": -22,
+     "align": "right",
+     "at": {
+      "in": "19:sixty-seven-0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "PRE-TAX",
+     "size": 32,
+     "color": "white",
+     "fx": "fade",
+     "anchor": "pot_left",
+     "dx": -22,
+     "dy": 34,
+     "align": "right",
+     "at": {
+      "in": "19:all"
+     }
+    },
+    {
+     "t": "text",
+     "text": "old rollover IRA",
+     "size": 24,
+     "color": "dim",
+     "fx": "fade",
+     "font": "semi",
+     "anchor": "pot_left",
+     "dx": -22,
+     "dy": 76,
+     "align": "right",
+     "at": {
+      "in": "19:old"
+     }
+    },
+    {
+     "t": "count",
+     "count_to": 7500,
+     "decimals": 0,
+     "prefix": "$",
+     "suffix": "",
+     "size": 52,
+     "color": "gold",
+     "fx": "pop",
+     "dur": 0.5,
+     "anchor": "pot_left_after",
+     "dx": -22,
+     "dy": -26,
+     "align": "right",
+     "at": {
+      "in": "19:seven-0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "AFTER-TAX",
+     "size": 30,
+     "color": "white",
+     "fx": "fade",
+     "anchor": "pot_left_after",
+     "dx": -22,
+     "dy": 24,
+     "align": "right",
+     "at": {
+      "in": "19:after-tax"
+     }
+    },
+    {
+     "t": "count",
+     "count_to": 75000,
+     "decimals": 0,
+     "prefix": "THE POT: $",
+     "suffix": "",
+     "size": 50,
+     "color": "white",
+     "fx": "pop",
+     "dur": 0.7,
+     "count_from": 67500,
+     "anchor": "pot_top",
+     "dy": -44,
+     "at": {
+      "in": "20:seventy-five-0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "ONLY [10%]\nALREADY TAXED",
+     "size": 40,
+     "color": "white",
+     "fx": "pop",
+     "maxw": 330,
+     "anchor": "pot_after",
+     "dx": 420,
+     "dy": 4,
+     "at": {
+      "in": "20:ten-0.1"
+     }
+    },
+    {
+     "t": "line",
+     "pts": [
+      {
+       "anchor": "pot_after",
+       "dx": 250
+      },
+      {
+       "anchor": "pot_after",
+       "dx": 160
+      }
+     ],
+     "color": "gold",
+     "width": 7,
+     "arrow": true,
+     "dur": 0.4,
+     "fx": "none",
+     "at": {
+      "in": "20:ten+0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "CONVERT [$7,500]",
+     "size": 36,
+     "color": "white",
+     "fx": "pop",
+     "anchor": "small_top",
+     "dy": -40,
+     "at": {
+      "in": "21:convert-0.1",
+      "out": "21:only-0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "YOUR [$7,500] CONVERSION",
+     "size": 40,
+     "color": "white",
+     "fx": "fade",
+     "anchor": "conv_top",
+     "dy": -44,
+     "maxw": 560,
+     "at": {
+      "in": "21:only+0.5"
+     }
+    },
+    {
+     "t": "text",
+     "text": "shown 10x larger",
+     "size": 22,
+     "color": "dim",
+     "fx": "fade",
+     "font": "semi",
+     "anchor": "conv_base",
+     "dy": 34,
+     "at": {
+      "in": "21:only+0.6"
+     }
+    },
+    {
+     "t": "count",
+     "count_to": 750,
+     "decimals": 0,
+     "prefix": "$",
+     "suffix": "",
+     "size": 58,
+     "color": "gold",
+     "fx": "pop",
+     "dur": 0.5,
+     "anchor": "conv_right_free",
+     "dx": 22,
+     "dy": -26,
+     "align": "left",
+     "at": {
+      "in": "21:seven#2-0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "TAX-FREE",
+     "size": 30,
+     "color": "white",
+     "fx": "fade",
+     "anchor": "conv_right_free",
+     "dx": 22,
+     "dy": 24,
+     "align": "left",
+     "at": {
+      "in": "21:tax-free"
+     }
+    },
+    {
+     "t": "count",
+     "count_to": 6750,
+     "decimals": 0,
+     "prefix": "$",
+     "suffix": "",
+     "size": 66,
+     "color": "red",
+     "fx": "pop",
+     "dur": 0.7,
+     "anchor": "conv_right",
+     "dx": 22,
+     "dy": -26,
+     "align": "left",
+     "at": {
+      "in": "21:six-0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "TAXABLE\nINCOME",
+     "size": 32,
+     "color": "white",
+     "fx": "fade",
+     "anchor": "conv_right",
+     "dx": 22,
+     "dy": 54,
+     "align": "left",
+     "at": {
+      "in": "21:taxable"
+     }
+    },
+    {
+     "t": "rect",
+     "x": 960,
+     "y": 672,
+     "w": 400,
+     "h": 236,
+     "fill": "pill",
+     "fill_alpha": 0.88,
+     "outline": "red",
+     "fx": "fade",
+     "at": {
+      "in": "22-0.05"
+     }
+    },
+    {
+     "t": "text",
+     "text": "EXAMPLE [24%] FEDERAL RATE",
+     "size": 25,
+     "color": "white",
+     "fx": "fade",
+     "x": 960,
+     "y": 592,
+     "font": "bold",
+     "maxw": 360,
+     "at": {
+      "in": "22:example"
+     }
+    },
+    {
+     "t": "count",
+     "count_to": 1620,
+     "decimals": 0,
+     "prefix": "$",
+     "suffix": "",
+     "size": 92,
+     "color": "red",
+     "fx": "pop",
+     "dur": 0.8,
+     "x": 960,
+     "y": 672,
+     "at": {
+      "in": "22:one-0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "OF TAX",
+     "size": 32,
+     "color": "white",
+     "fx": "fade",
+     "x": 960,
+     "y": 750,
+     "at": {
+      "in": "22:tax"
+     }
+    }
+   ],
+   "tag": "Rule: Internal Revenue Code section 408(d)(2); IRS Form 8606. Example math: MoneyScope. 24% is an example federal rate."
+  },
+  {
+   "id": "ladder",
+   "plate": "taxbars",
+   "at": {
+    "start": "23-0.08"
+   },
+   "overlays": [
+    {
+     "t": "text",
+     "text": "EVEN A SMALL LEFTOVER IRA MATTERS",
+     "size": 54,
+     "color": "white",
+     "fx": "settle",
+     "x": 90,
+     "y": 128,
+     "align": "left"
+    },
+    {
+     "t": "text",
+     "text": "SHARE OF A $7,500 CONVERSION THAT IS TAXABLE",
+     "size": 30,
+     "color": "dim",
+     "fx": "fade",
+     "x": 90,
+     "y": 196,
+     "align": "left",
+     "font": "bold"
+    },
+    {
+     "t": "chip",
+     "text": "EXAMPLE",
+     "size": 30,
+     "color": "navy",
+     "fx": "settle",
+     "x": 1740,
+     "y": 128,
+     "fill": "gold"
+    },
+    {
+     "t": "count",
+     "count_to": 0,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": "%",
+     "size": 60,
+     "color": "green",
+     "fx": "pop",
+     "dur": 0.5,
+     "anchor": "top_a",
+     "dy": -44,
+     "at": {
+      "in": "23+0.75"
+     }
+    },
+    {
+     "t": "text",
+     "text": "$0",
+     "size": 30,
+     "color": "white",
+     "fx": "fade",
+     "anchor": "top_a",
+     "dy": -98,
+     "at": {
+      "in": "23+0.75"
+     }
+    },
+    {
+     "t": "count",
+     "count_to": 50,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": "%",
+     "size": 60,
+     "color": "gold",
+     "fx": "pop",
+     "dur": 0.5,
+     "anchor": "top_b",
+     "dy": -44,
+     "at": {
+      "in": "23+0.90"
+     }
+    },
+    {
+     "t": "text",
+     "text": "$7,500",
+     "size": 30,
+     "color": "white",
+     "fx": "fade",
+     "anchor": "top_b",
+     "dy": -98,
+     "at": {
+      "in": "23+0.90"
+     }
+    },
+    {
+     "t": "count",
+     "count_to": 80,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": "%",
+     "size": 60,
+     "color": "red",
+     "fx": "pop",
+     "dur": 0.5,
+     "anchor": "top_c",
+     "dy": -44,
+     "at": {
+      "in": "23+1.05"
+     }
+    },
+    {
+     "t": "text",
+     "text": "$30,000",
+     "size": 30,
+     "color": "white",
+     "fx": "fade",
+     "anchor": "top_c",
+     "dy": -98,
+     "at": {
+      "in": "23+1.05"
+     }
+    },
+    {
+     "t": "count",
+     "count_to": 90,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": "%",
+     "size": 60,
+     "color": "red",
+     "fx": "pop",
+     "dur": 0.5,
+     "anchor": "top_d",
+     "dy": -44,
+     "at": {
+      "in": "23+1.20"
+     }
+    },
+    {
+     "t": "text",
+     "text": "$67,500",
+     "size": 30,
+     "color": "white",
+     "fx": "fade",
+     "anchor": "top_d",
+     "dy": -98,
+     "at": {
+      "in": "23+1.20"
+     }
+    },
+    {
+     "t": "count",
+     "count_to": 95,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": "%",
+     "size": 60,
+     "color": "red",
+     "fx": "pop",
+     "dur": 0.5,
+     "anchor": "top_e",
+     "dy": -44,
+     "at": {
+      "in": "23+1.35"
+     }
+    },
+    {
+     "t": "text",
+     "text": "$142,500",
+     "size": 30,
+     "color": "white",
+     "fx": "fade",
+     "anchor": "top_e",
+     "dy": -98,
+     "at": {
+      "in": "23+1.35"
+     }
+    },
+    {
+     "t": "text",
+     "text": "PRE-TAX IRA MONEY ON DEC 31",
+     "size": 24,
+     "color": "dim",
+     "fx": "fade",
+     "font": "bold",
+     "anchor": "top_a",
+     "dx": -10,
+     "dy": -146,
+     "at": {
+      "in": "23+1.6"
+     }
+    },
+    {
+     "t": "rect",
+     "x": null,
+     "y": null,
+     "w": 236,
+     "h": 160,
+     "fill": "",
+     "fill_alpha": 0.0,
+     "outline": "gold",
+     "fx": "pop",
+     "outline_w": 5,
+     "anchor": "top_b",
+     "dy": -72,
+     "at": {
+      "in": "23:half-0.2"
+     }
+    },
+    {
+     "t": "chip",
+     "text": "HALF IS TAXABLE",
+     "size": 28,
+     "color": "navy",
+     "fx": "pop",
+     "anchor": "top_b",
+     "dy": -196,
+     "at": {
+      "in": "23:half"
+     },
+     "fill": "gold"
+    }
+   ],
+   "rows": [
+    {
+     "label": "$0",
+     "value": 0,
+     "color": "green"
+    },
+    {
+     "label": "$7,500",
+     "value": 50,
+     "color": "gold"
+    },
+    {
+     "label": "$30,000",
+     "value": 80,
+     "color": "red"
+    },
+    {
+     "label": "$67,500",
+     "value": 90,
+     "color": "red"
+    },
+    {
+     "label": "$142,500",
+     "value": 95,
+     "color": "red"
+    }
+   ],
+   "tag": "Example math: MoneyScope, with the IRS Form 8606 method ($7,500 after-tax contribution, all of it converted)"
+  },
+  {
+   "id": "dec31",
+   "plate_from": "pot",
+   "at": {
+    "start": "24-0.08"
+   },
+   "bg": {
+    "blur": 7,
+    "dim": 0.62
+   },
+   "overlays": [
+    {
+     "t": "text",
+     "text": "THE POT IS MEASURED ON [DECEMBER 31]",
+     "size": 64,
+     "color": "white",
+     "fx": "settle",
+     "y": 150,
+     "hi": "red"
+    },
+    {
+     "t": "text",
+     "text": "OF THE YEAR YOU CONVERT, NOT ON THE DAY YOU CONVERT",
+     "size": 32,
+     "color": "dim",
+     "fx": "fade",
+     "y": 226,
+     "at": {
+      "in": "24:year"
+     }
+    },
+    {
+     "t": "line",
+     "pts": [
+      [
+       260,
+       560
+      ],
+      [
+       1660,
+       560
+      ]
+     ],
+     "color": "white",
+     "width": 8,
+     "arrow": false,
+     "dur": 0.9,
+     "fx": "none",
+     "at": {
+      "in": "24"
+     }
+    },
+    {
+     "t": "line",
+     "pts": [
+      [
+       260,
+       534
+      ],
+      [
+       260,
+       586
+      ]
+     ],
+     "color": "white",
+     "width": 8,
+     "arrow": false,
+     "dur": 0.2,
+     "fx": "none",
+     "at": {
+      "in": "24"
+     }
+    },
+    {
+     "t": "text",
+     "text": "JAN 1",
+     "size": 30,
+     "color": "dim",
+     "fx": "fade",
+     "x": 260,
+     "y": 626,
+     "at": {
+      "in": "24+0.2"
+     }
+    },
+    {
+     "t": "ring",
+     "x": 1660,
+     "y": 560,
+     "r": 36,
+     "color": "red",
+     "width": 12,
+     "track": "",
+     "dur": 0.5,
+     "fx": "none",
+     "at": {
+      "in": "24:december-0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "DEC 31",
+     "size": 38,
+     "color": "red",
+     "fx": "pop",
+     "x": 1660,
+     "y": 644,
+     "at": {
+      "in": "24:december"
+     }
+    },
+    {
+     "t": "chip",
+     "text": "THE POT IS MEASURED HERE",
+     "size": 30,
+     "color": "white",
+     "fx": "pop",
+     "x": 1550,
+     "y": 452,
+     "at": {
+      "in": "24:december+0.2"
+     },
+     "fill": "red"
+    },
+    {
+     "t": "line",
+     "pts": [
+      [
+       640,
+       530
+      ],
+      [
+       640,
+       590
+      ]
+     ],
+     "color": "gold",
+     "width": 8,
+     "arrow": false,
+     "dur": 0.2,
+     "fx": "none",
+     "at": {
+      "in": "24:convert"
+     }
+    },
+    {
+     "t": "chip",
+     "text": "YOU CONVERT",
+     "size": 30,
+     "color": "navy",
+     "fx": "pop",
+     "x": 640,
+     "y": 468,
+     "at": {
+      "in": "24:convert"
+     },
+     "fill": "gold"
+    },
+    {
+     "t": "line",
+     "pts": [
+      [
+       1180,
+       530
+      ],
+      [
+       1180,
+       590
+      ]
+     ],
+     "color": "blue",
+     "width": 8,
+     "arrow": false,
+     "dur": 0.2,
+     "fx": "none",
+     "at": {
+      "in": "24:old"
+     }
+    },
+    {
+     "t": "chip",
+     "text": "LATER THAT YEAR: AN OLD 401(k)\nIS ROLLED INTO AN IRA",
+     "size": 28,
+     "color": "white",
+     "fx": "pop",
+     "x": 1180,
+     "y": 688,
+     "at": {
+      "in": "24:old"
+     },
+     "fill": "blue"
+    },
+    {
+     "t": "text",
+     "text": "IT [STILL COUNTS]",
+     "size": 50,
+     "color": "white",
+     "fx": "pop",
+     "x": 1180,
+     "y": 800,
+     "hi": "red",
+     "at": {
+      "in": "24:later"
+     }
+    }
+   ],
+   "tag": "Source: IRS, 2026 Form 8606, line 6 (value of all your traditional IRAs as of December 31); Internal Revenue Code section 408(d)(2)"
+  },
+  {
+   "id": "notpot",
+   "plate_from": "pot",
+   "at": {
+    "start": "25-0.08"
+   },
+   "bg": {
+    "blur": 7,
+    "dim": 0.62
+   },
+   "overlays": [
+    {
+     "t": "text",
+     "text": "WHAT'S [NOT] IN THE POT",
+     "size": 76,
+     "color": "white",
+     "fx": "settle",
+     "y": 170,
+     "hi": "green"
+    },
+    {
+     "t": "rect",
+     "x": 560,
+     "y": 540,
+     "w": 640,
+     "h": 300,
+     "fill": "pill",
+     "fill_alpha": 0.88,
+     "outline": "green",
+     "fx": "fade",
+     "at": {
+      "in": "25:money-0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "MONEY STILL INSIDE\nA [401(k)]",
+     "size": 44,
+     "color": "white",
+     "fx": "rise",
+     "x": 606,
+     "y": 540,
+     "hi": "green",
+     "maxw": 440,
+     "at": {
+      "in": "25:money"
+     }
+    },
+    {
+     "t": "line",
+     "pts": [
+      [
+       278.0,
+       543.0
+      ],
+      [
+       300.5,
+       567.0
+      ],
+      [
+       344.0,
+       510.0
+      ]
+     ],
+     "color": "green",
+     "width": 9,
+     "arrow": false,
+     "dur": 0.3,
+     "fx": "none",
+     "at": {
+      "in": "25:money+0.2"
+     }
+    },
+    {
+     "t": "rect",
+     "x": 1360,
+     "y": 540,
+     "w": 640,
+     "h": 300,
+     "fill": "pill",
+     "fill_alpha": 0.88,
+     "outline": "green",
+     "fx": "fade",
+     "at": {
+      "in": "25:your-0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "YOUR SPOUSE'S\n[IRAs]",
+     "size": 44,
+     "color": "white",
+     "fx": "rise",
+     "x": 1406,
+     "y": 540,
+     "hi": "green",
+     "maxw": 440,
+     "at": {
+      "in": "25:your"
+     }
+    },
+    {
+     "t": "line",
+     "pts": [
+      [
+       1078.0,
+       543.0
+      ],
+      [
+       1100.5,
+       567.0
+      ],
+      [
+       1144.0,
+       510.0
+      ]
+     ],
+     "color": "green",
+     "width": 9,
+     "arrow": false,
+     "dur": 0.3,
+     "fx": "none",
+     "at": {
+      "in": "25:your+0.2"
+     }
+    },
+    {
+     "t": "text",
+     "text": "Each spouse has their own pot and own Form 8606.",
+     "size": 30,
+     "color": "dim",
+     "fx": "fade",
+     "y": 762,
+     "font": "semi",
+     "at": {
+      "in": "25:and"
+     }
+    }
+   ],
+   "tag": "Source: IRS, Form 8606 and its instructions; Internal Revenue Code section 408(d)(2)"
+  },
+  {
+   "id": "fix",
+   "plate": "fix",
+   "at": {
+    "start": "26-0.08"
+   },
+   "rows": [
+    {
+     "label": "pre_tax",
+     "value": 67500
+    },
+    {
+     "label": "after_tax",
+     "value": 7500
+    },
+    {
+     "label": "converted",
+     "value": 7500
+    },
+    {
+     "label": "taxable",
+     "value": 6750
+    },
+    {
+     "label": "tax_free",
+     "value": 750
+    }
+   ],
+   "overlays": [
+    {
+     "t": "text",
+     "text": "HOW SOME PEOPLE [KEEP IT CLEAN]",
+     "size": 58,
+     "color": "white",
+     "fx": "settle",
+     "x": 90,
+     "y": 128,
+     "align": "left",
+     "hi": "green"
+    },
+    {
+     "t": "text",
+     "text": "WORKPLACE PLAN",
+     "size": 32,
+     "color": "white",
+     "fx": "settle",
+     "anchor": "plan_top",
+     "dy": -130
+    },
+    {
+     "t": "text",
+     "text": "such as a 401(k)",
+     "size": 24,
+     "color": "dim",
+     "fx": "fade",
+     "font": "semi",
+     "anchor": "plan_top",
+     "dy": -92
+    },
+    {
+     "t": "text",
+     "text": "YOUR IRA POT",
+     "size": 32,
+     "color": "white",
+     "fx": "settle",
+     "anchor": "pot_top",
+     "dy": -92
+    },
+    {
+     "t": "text",
+     "text": "all traditional, SEP and SIMPLE IRAs",
+     "size": 24,
+     "color": "dim",
+     "fx": "fade",
+     "font": "semi",
+     "anchor": "pot_top",
+     "dy": -54,
+     "maxw": 470
+    },
+    {
+     "t": "text",
+     "text": "YOUR CONVERSION",
+     "size": 32,
+     "color": "white",
+     "fx": "settle",
+     "anchor": "conv_top",
+     "dy": -92
+    },
+    {
+     "t": "text",
+     "text": "shown 10x larger",
+     "size": 24,
+     "color": "dim",
+     "fx": "fade",
+     "font": "semi",
+     "anchor": "conv_top",
+     "dy": -54
+    },
+    {
+     "t": "line",
+     "pts": [
+      [
+       784,
+       540
+      ],
+      [
+       504,
+       540
+      ]
+     ],
+     "color": "blue",
+     "width": 9,
+     "arrow": true,
+     "dur": 0.6,
+     "fx": "none",
+     "at": {
+      "in": "26:roll"
+     }
+    },
+    {
+     "t": "text",
+     "text": "ROLL [PRE-TAX]\nMONEY IN",
+     "size": 28,
+     "color": "white",
+     "fx": "fade",
+     "x": 644,
+     "y": 456,
+     "hi": "blue",
+     "maxw": 270,
+     "at": {
+      "in": "26:roll"
+     }
+    },
+    {
+     "t": "text",
+     "text": "ONLY IF THE PLAN ACCEPTS IT",
+     "size": 25,
+     "color": "gold",
+     "fx": "fade",
+     "font": "bold",
+     "anchor": "plan_base",
+     "dy": 36,
+     "maxw": 430,
+     "at": {
+      "in": "26:if"
+     }
+    },
+    {
+     "t": "text",
+     "text": "ONLY PRE-TAX DOLLARS CAN MOVE",
+     "size": 25,
+     "color": "white",
+     "fx": "fade",
+     "font": "bold",
+     "anchor": "pot_base",
+     "dy": 36,
+     "maxw": 430,
+     "at": {
+      "in": "26:only"
+     }
+    },
+    {
+     "t": "chip",
+     "text": "POT ON DEC 31:\nALL AFTER-TAX",
+     "size": 28,
+     "color": "navy",
+     "fx": "pop",
+     "x": 1256,
+     "y": 470,
+     "at": {
+      "in": "26:so"
+     },
+     "fill": "gold"
+    },
+    {
+     "t": "text",
+     "text": "ALL AFTER-TAX: [$0 TAXABLE]",
+     "size": 27,
+     "color": "white",
+     "fx": "pop",
+     "hi": "green",
+     "font": "bold",
+     "anchor": "conv_base",
+     "dy": 36,
+     "maxw": 470,
+     "at": {
+      "in": "26:all"
+     }
+    }
+   ],
+   "tag": "Source: Internal Revenue Code section 408(d)(3); IRS rollover chart; IRS: a plan is not required to accept rollovers"
+  },
+  {
+   "id": "rules",
+   "plate_from": "steps",
+   "at": {
+    "start": "27-0.08"
+   },
+   "bg": {
+    "blur": 7,
+    "dim": 0.62
+   },
+   "overlays": [
+    {
+     "t": "text",
+     "text": "[3 MORE RULES] TO KNOW",
+     "size": 66,
+     "color": "white",
+     "fx": "settle",
+     "y": 150
+    },
+    {
+     "t": "rect",
+     "x": 340,
+     "y": 540,
+     "w": 580,
+     "h": 560,
+     "fill": "pill",
+     "fill_alpha": 0.88,
+     "outline": "red",
+     "fx": "fade",
+     "at": {
+      "in": "27:one-0.1"
+     }
+    },
+    {
+     "t": "chip",
+     "text": "1",
+     "size": 40,
+     "color": "white",
+     "fx": "pop",
+     "x": 340,
+     "y": 318,
+     "at": {
+      "in": "27:one"
+     },
+     "fill": "red"
+    },
+    {
+     "t": "text",
+     "text": "NO UNDO",
+     "size": 64,
+     "color": "red",
+     "fx": "pop",
+     "x": 340,
+     "y": 420,
+     "at": {
+      "in": "27:one+0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "A conversion can't\nbe reversed.",
+     "size": 34,
+     "color": "white",
+     "fx": "fade",
+     "x": 340,
+     "y": 548,
+     "font": "bold",
+     "maxw": 500,
+     "at": {
+      "in": "27:conversion"
+     }
+    },
+    {
+     "t": "text",
+     "text": "That option ended in 2018.",
+     "size": 28,
+     "color": "dim",
+     "fx": "fade",
+     "x": 340,
+     "y": 668,
+     "font": "semi",
+     "maxw": 500,
+     "at": {
+      "in": "27:that"
+     }
+    },
+    {
+     "t": "rect",
+     "x": 960,
+     "y": 540,
+     "w": 580,
+     "h": 560,
+     "fill": "pill",
+     "fill_alpha": 0.88,
+     "outline": "gold",
+     "fx": "fade",
+     "at": {
+      "in": "28:two-0.1"
+     }
+    },
+    {
+     "t": "chip",
+     "text": "2",
+     "size": 40,
+     "color": "navy",
+     "fx": "pop",
+     "x": 960,
+     "y": 318,
+     "at": {
+      "in": "28:two"
+     },
+     "fill": "gold"
+    },
+    {
+     "t": "ring",
+     "x": 764,
+     "y": 420,
+     "r": 40,
+     "color": "gold",
+     "width": 11,
+     "track": "steel",
+     "dur": 2.4,
+     "fx": "none",
+     "at": {
+      "in": "28:five-year"
+     }
+    },
+    {
+     "t": "text",
+     "text": "5-YEAR CLOCK",
+     "size": 44,
+     "color": "gold",
+     "fx": "pop",
+     "x": 1006,
+     "y": 396,
+     "maxw": 400,
+     "at": {
+      "in": "28:five-year-0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "FOR EACH CONVERSION",
+     "size": 26,
+     "color": "white",
+     "fx": "fade",
+     "x": 1006,
+     "y": 448,
+     "font": "bold",
+     "maxw": 400,
+     "at": {
+      "in": "28:five-year+0.2"
+     }
+    },
+    {
+     "t": "text",
+     "text": "Take out converted money\nthat was taxable\nbefore 5 years and before age 59½:",
+     "size": 28,
+     "color": "white",
+     "fx": "fade",
+     "x": 960,
+     "y": 570,
+     "font": "bold",
+     "maxw": 520,
+     "at": {
+      "in": "28:take"
+     }
+    },
+    {
+     "t": "text",
+     "text": "A [10% PENALTY] CAN APPLY",
+     "size": 36,
+     "color": "white",
+     "fx": "pop",
+     "x": 960,
+     "y": 716,
+     "hi": "red",
+     "maxw": 520,
+     "at": {
+      "in": "28:ten"
+     }
+    },
+    {
+     "t": "rect",
+     "x": 1580,
+     "y": 540,
+     "w": 580,
+     "h": 560,
+     "fill": "pill",
+     "fill_alpha": 0.88,
+     "outline": "green",
+     "fx": "fade",
+     "at": {
+      "in": "29:three-0.1"
+     }
+    },
+    {
+     "t": "chip",
+     "text": "3",
+     "size": 40,
+     "color": "navy",
+     "fx": "pop",
+     "x": 1580,
+     "y": 318,
+     "at": {
+      "in": "29:three"
+     },
+     "fill": "green"
+    },
+    {
+     "t": "text",
+     "text": "EARNINGS",
+     "size": 64,
+     "color": "green",
+     "fx": "pop",
+     "x": 1580,
+     "y": 420,
+     "at": {
+      "in": "29:earnings-0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "Generally tax-free only after",
+     "size": 30,
+     "color": "white",
+     "fx": "fade",
+     "x": 1580,
+     "y": 540,
+     "font": "bold",
+     "maxw": 520,
+     "at": {
+      "in": "29:generally"
+     }
+    },
+    {
+     "t": "text",
+     "text": "[5 YEARS]\nAND AGE [59½]",
+     "size": 50,
+     "color": "white",
+     "fx": "pop",
+     "x": 1580,
+     "y": 652,
+     "hi": "green",
+     "maxw": 520,
+     "at": {
+      "in": "29:five"
+     }
+    }
+   ],
+   "tag": "Source: IRS, Retirement plans FAQs regarding IRAs; Internal Revenue Code section 408A(d); IRS Form 5329 instructions"
+  },
+  {
+   "id": "recap",
+   "plate_from": "legal",
+   "at": {
+    "start": "30-0.08"
+   },
+   "bg": {
+    "blur": 7,
+    "dim": 0.62
+   },
+   "overlays": [
+    {
+     "t": "text",
+     "text": "THE [CLEAN] VERSION",
+     "size": 72,
+     "color": "white",
+     "fx": "settle",
+     "y": 150,
+     "hi": "green"
+    },
+    {
+     "t": "rect",
+     "x": 960,
+     "y": 440,
+     "w": 1180,
+     "h": 400,
+     "fill": "pill",
+     "fill_alpha": 0.88,
+     "outline": "steel",
+     "fx": "fade",
+     "at": {
+      "in": "30+0.1"
+     }
+    },
+    {
+     "t": "line",
+     "pts": [
+      [
+       445.0,
+       302.5
+      ],
+      [
+       463.75,
+       322.5
+      ],
+      [
+       500.0,
+       275.0
+      ]
+     ],
+     "color": "green",
+     "width": 9,
+     "arrow": false,
+     "dur": 0.3,
+     "fx": "none",
+     "at": {
+      "in": "30:check+0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "CHECK FOR PRE-TAX IRA MONEY FIRST",
+     "size": 42,
+     "color": "white",
+     "fx": "fade",
+     "x": 530,
+     "y": 300,
+     "align": "left",
+     "maxw": 960,
+     "at": {
+      "in": "30:check"
+     }
+    },
+    {
+     "t": "line",
+     "pts": [
+      [
+       445.0,
+       394.5
+      ],
+      [
+       463.75,
+       414.5
+      ],
+      [
+       500.0,
+       367.0
+      ]
+     ],
+     "color": "green",
+     "width": 9,
+     "arrow": false,
+     "dur": 0.3,
+     "fx": "none",
+     "at": {
+      "in": "30:contribute+0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "CONTRIBUTE AFTER-TAX",
+     "size": 42,
+     "color": "white",
+     "fx": "fade",
+     "x": 530,
+     "y": 392,
+     "align": "left",
+     "maxw": 960,
+     "at": {
+      "in": "30:contribute"
+     }
+    },
+    {
+     "t": "line",
+     "pts": [
+      [
+       445.0,
+       486.5
+      ],
+      [
+       463.75,
+       506.5
+      ],
+      [
+       500.0,
+       459.0
+      ]
+     ],
+     "color": "green",
+     "width": 9,
+     "arrow": false,
+     "dur": 0.3,
+     "fx": "none",
+     "at": {
+      "in": "30:convert+0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "CONVERT",
+     "size": 42,
+     "color": "white",
+     "fx": "fade",
+     "x": 530,
+     "y": 484,
+     "align": "left",
+     "maxw": 960,
+     "at": {
+      "in": "30:convert"
+     }
+    },
+    {
+     "t": "line",
+     "pts": [
+      [
+       445.0,
+       578.5
+      ],
+      [
+       463.75,
+       598.5
+      ],
+      [
+       500.0,
+       551.0
+      ]
+     ],
+     "color": "green",
+     "width": 9,
+     "arrow": false,
+     "dur": 0.3,
+     "fx": "none",
+     "at": {
+      "in": "30:file+0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "FILE FORM 8606 EVERY YEAR YOU DO IT",
+     "size": 42,
+     "color": "white",
+     "fx": "fade",
+     "x": 530,
+     "y": 576,
+     "align": "left",
+     "maxw": 960,
+     "at": {
+      "in": "30:file"
+     }
+    },
+    {
+     "t": "rect",
+     "x": 960,
+     "y": 760,
+     "w": 1380,
+     "h": 176,
+     "fill": "gold",
+     "fill_alpha": 0.97,
+     "outline": "",
+     "fx": "fade",
+     "radius": 24,
+     "at": {
+      "in": "31-0.05"
+     }
+    },
+    {
+     "t": "text",
+     "text": "ROLLOVER, SEP OR SIMPLE IRA? NOT SURE WHAT COUNTS?",
+     "size": 32,
+     "color": "navy",
+     "fx": "fade",
+     "x": 960,
+     "y": 716,
+     "font": "black",
+     "stroke": 0,
+     "shadow": false,
+     "at": {
+      "in": "31"
+     }
+    },
+    {
+     "t": "text",
+     "text": "TALK TO A TAX PROFESSIONAL BEFORE YOU CONVERT",
+     "size": 44,
+     "color": "navy",
+     "fx": "pop",
+     "x": 960,
+     "y": 786,
+     "font": "black",
+     "stroke": 0,
+     "shadow": false,
+     "maxw": 1300,
+     "at": {
+      "in": "31:that's-0.2"
+     }
+    }
+   ],
+   "tag": "Educational example, federal rules as of December 2026. Not tax or financial advice."
+  },
+  {
+   "id": "cta",
+   "plate_from": "hook",
+   "at": {
+    "start": "32-0.08"
+   },
+   "overlays": [
+    {
+     "t": "text",
+     "text": "WHICH DOOR IS YOURS?",
+     "size": 88,
+     "color": "white",
+     "fx": "settle",
+     "y": 140
+    },
+    {
+     "t": "chip",
+     "text": "FRONT",
+     "size": 44,
+     "color": "navy",
+     "fx": "pop",
+     "anchor": "front_mid",
+     "dy": -176,
+     "at": {
+      "in": "32:front"
+     },
+     "fill": "steel"
+    },
+    {
+     "t": "chip",
+     "text": "BACK",
+     "size": 44,
+     "color": "navy",
+     "fx": "pop",
+     "anchor": "back_top",
+     "dy": -10,
+     "at": {
+      "in": "32:back"
+     },
+     "fill": "green"
+    },
+    {
+     "t": "chip",
+     "text": "STILL DECIDING",
+     "size": 38,
+     "color": "navy",
+     "fx": "pop",
+     "x": 1000,
+     "y": 452,
+     "maxw": 470,
+     "at": {
+      "in": "32:still"
+     },
+     "fill": "gold"
+    },
+    {
+     "t": "text",
+     "text": "COMMENT:\n[FRONT] · [BACK] · [DECIDING]",
+     "size": 40,
+     "color": "white",
+     "fx": "pop",
+     "x": 1000,
+     "y": 576,
+     "maxw": 470,
+     "at": {
+      "in": "33"
+     }
+    },
+    {
+     "t": "chip",
+     "text": "SEND THIS TO ANYONE\nWHO JUST ROLLED A 401(k)\nINTO AN IRA",
+     "size": 26,
+     "color": "white",
+     "fx": "pop",
+     "x": 1000,
+     "y": 716,
+     "maxw": 470,
+     "at": {
+      "in": "33:send"
+     },
+     "fill": "blue"
+    },
+    {
+     "t": "text",
+     "text": "FOLLOW [MONEYSCOPE]",
+     "size": 44,
+     "color": "white",
+     "fx": "pop",
+     "x": 1000,
+     "y": 846,
+     "maxw": 470,
+     "at": {
+      "in": "33:follow"
+     }
+    }
+   ],
+   "tag": "Educational example, federal rules as of December 2026. Not tax or financial advice."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Roth IRA contribution phase-out for 2026, single and head of household (modified adjusted gross income)",
+   "value": "$153,000 to $168,000",
+   "source": "IRS news release IR-2025-111, Nov. 13, 2025 (Notice 2025-67)",
+   "url": "https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500"
+  },
+  {
+   "claim": "Roth IRA contribution phase-out for 2026, married filing jointly",
+   "value": "$242,000 to $252,000",
+   "source": "IRS news release IR-2025-111, Nov. 13, 2025 (Notice 2025-67)",
+   "url": "https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500"
+  },
+  {
+   "claim": "Roth IRA contribution phase-out, married filing separately (lived with spouse); not indexed",
+   "value": "$0 to $10,000",
+   "source": "IRS news releases IR-2025-111 and IR-2026-136",
+   "url": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500"
+  },
+  {
+   "claim": "Roth IRA contribution phase-out for 2027, single and head of household",
+   "value": "$158,000 to $173,000",
+   "source": "IRS news release IR-2026-136, Nov. 12, 2026, and IRS Notice 2026-66",
+   "url": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500"
+  },
+  {
+   "claim": "Roth IRA contribution phase-out for 2027, married filing jointly",
+   "value": "$250,000 to $260,000",
+   "source": "IRS news release IR-2026-136, Nov. 12, 2026, and IRS Notice 2026-66",
+   "url": "https://www.irs.gov/pub/irs-drop/n-26-66.pdf"
+  },
+  {
+   "claim": "IRA contribution limit for 2026 and for 2027; catch-up at age 50 and over",
+   "value": "$7,500; catch-up $1,100 (so $8,600 at age 50 and over)",
+   "source": "IRS news releases IR-2025-111 (2026) and IR-2026-136 (2027: the limit 'remains $7,500', the catch-up 'remains $1,100')",
+   "url": "https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500"
+  },
+  {
+   "claim": "Deadline for 2026 IRA contributions (description only)",
+   "value": "April 15, 2027",
+   "source": "IRS, 2026 Form 8606 (line 4) and draft 2026 instructions (Sept. 21, 2026)",
+   "url": "https://www.irs.gov/pub/irs-dft/i8606--dft.pdf"
+  },
+  {
+   "claim": "A designated Roth account in a 401(k) has no income limit",
+   "value": "No income limitation to participate",
+   "source": "IRS, Roth comparison chart (page last reviewed Sept. 4, 2026)",
+   "url": "https://www.irs.gov/retirement-plans/roth-comparison-chart"
+  },
+  {
+   "claim": "Anyone with taxable compensation can contribute to a traditional IRA; the deduction, not the contribution, is limited by income for people covered by a workplace plan",
+   "value": "You can contribute if you received taxable compensation during the year",
+   "source": "IRS Publication 590-A (2025); IRS, Retirement plans FAQs regarding IRAs (page last reviewed Nov. 17, 2026)",
+   "url": "https://www.irs.gov/publications/p590a"
+  },
+  {
+   "claim": "No income limit on converting a traditional IRA to a Roth IRA since 2010",
+   "value": "The $100,000 income limit on conversions was removed for tax years beginning after December 31, 2009 (so, since 2010)",
+   "source": "Internal Revenue Code (26 U.S.C.) section 408A(c)(3), as amended by Public Law 109-222, section 512",
+   "url": "https://www.law.cornell.edu/uscode/text/26/408A"
+  },
+  {
+   "claim": "Conference report on the 2017 tax law: a person over the Roth income limit can contribute to a traditional IRA and convert it",
+   "value": "\"...the individual can make a contribution to a traditional IRA and convert the traditional IRA to a Roth IRA.\"",
+   "source": "House Report 115-466 (conference report on H.R. 1, Tax Cuts and Jobs Act, Dec. 15, 2017), page 289, footnotes 268 and 269 (repeated in 276 and 277)",
+   "url": "https://www.govinfo.gov/content/pkg/CRPT-115hrpt466/html/CRPT-115hrpt466.htm"
+  },
+  {
+   "claim": "An IRS official said in 2018, on a tax webcast, that the backdoor Roth is allowed under the law (informal remarks, not formal guidance)",
+   "value": "\"But in this one that we're talking about, it's allowed under the law.\"",
+   "source": "Donald Kieffer Jr., tax law specialist, IRS Tax-Exempt and Government Entities Division, Tax Talk Today webcast, July 10, 2018, as reported by Tax Notes Today (July 11, 2018); read in Ed Zollars, Current Federal Tax Developments, July 12, 2018, and Ed Slott, Financial Advisor magazine, July 11, 2018",
+   "url": "https://www.currentfederaltaxdevelopments.com/blog/2018/7/12/irs-indicates-agency-accepts-back-door-roth-ira-contribution-technique"
+  },
+  {
+   "claim": "A conversion is taxed on any untaxed amounts and is reported on Form 8606",
+   "value": "A conversion to a Roth IRA results in taxation of any untaxed amounts in the traditional IRA",
+   "source": "IRS, Retirement plans FAQs regarding IRAs (page last reviewed Nov. 17, 2026)",
+   "url": "https://www.irs.gov/retirement-plans/retirement-plans-faqs-regarding-iras"
+  },
+  {
+   "claim": "Form 8606 for 2026: what the lines hold",
+   "value": "Line 1 nondeductible contributions; line 6 value of all your traditional IRAs as of December 31, 2026; line 8 net amount converted to Roth IRAs; line 10 = line 5 divided by line 9; line 18 taxable amount",
+   "source": "IRS, 2026 Form 8606, Nondeductible IRAs",
+   "url": "https://www.irs.gov/pub/irs-pdf/f8606.pdf"
+  },
+  {
+   "claim": "Penalty for not filing Form 8606 to report a nondeductible contribution",
+   "value": "$50, unless you can show reasonable cause ($100 for overstating nondeductible contributions)",
+   "source": "IRS, Instructions for Form 8606 (2025, dated Dec. 10, 2025; same in the 2026 draft)",
+   "url": "https://www.irs.gov/pub/irs-pdf/i8606.pdf"
+  },
+  {
+   "claim": "Pro-rata rule: all IRAs are treated as one contract, valued at the close of the calendar year",
+   "value": "All individual retirement plans shall be treated as 1 contract; value computed as of the close of the calendar year",
+   "source": "Internal Revenue Code (26 U.S.C.) section 408(d)(2)",
+   "url": "https://www.law.cornell.edu/uscode/text/26/408"
+  },
+  {
+   "claim": "On Form 8606, 'traditional IRA' includes SEP and SIMPLE IRAs; each spouse files a separate form",
+   "value": "The term traditional IRA includes traditional SEP IRAs and traditional SIMPLE IRAs",
+   "source": "IRS, Instructions for Form 8606 (2025, and the 2026 draft)",
+   "url": "https://www.irs.gov/pub/irs-pdf/i8606.pdf"
+  },
+  {
+   "claim": "Only pre-tax IRA money can be rolled into a workplace plan, and it is treated as leaving the IRA first",
+   "value": "Roll-in limited to the portion includible in gross income; traditional IRA to qualified plan (pre-tax): Yes",
+   "source": "Internal Revenue Code (26 U.S.C.) section 408(d)(3)(A)(ii) and (H); IRS rollover chart",
+   "url": "https://www.irs.gov/pub/irs-tege/rollover_chart.pdf"
+  },
+  {
+   "claim": "A workplace plan does not have to accept rollovers",
+   "value": "Your retirement plan is not required to accept rollover contributions",
+   "source": "IRS, Rollovers of retirement plan and IRA distributions (page last reviewed May 31, 2026)",
+   "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/rollovers-of-retirement-plan-and-ira-distributions"
+  },
+  {
+   "claim": "A conversion cannot be undone (recharacterized) since 2018",
+   "value": "Effective January 1, 2018, a conversion to a Roth IRA cannot be recharacterized",
+   "source": "IRS, Retirement plans FAQs regarding IRAs (page last reviewed Nov. 17, 2026)",
+   "url": "https://www.irs.gov/retirement-plans/retirement-plans-faqs-regarding-iras"
+  },
+  {
+   "claim": "Five-year rules: earnings are tax-free in a qualified distribution (5 tax years and age 59½, death, disability or a first home); each conversion has its own 5-year period for the 10% additional tax on the part that was taxable",
+   "value": "5-taxable-year period; age 59½; 10% additional tax on early distributions",
+   "source": "Internal Revenue Code (26 U.S.C.) sections 408A(d)(2), 408A(d)(3)(F) and 72(t); IRS, Instructions for Form 5329 (2025, dated Nov. 19, 2025); IRS Publication 590-B (2025)",
+   "url": "https://www.irs.gov/pub/irs-pdf/i5329.pdf"
+  },
+  {
+   "claim": "24% is a 2026 federal income tax bracket (used only as an example rate)",
+   "value": "24% for incomes over $105,700 ($211,400 for married couples filing jointly)",
+   "source": "IRS news release IR-2025-103, Oct. 9, 2025 (Revenue Procedure 2025-32)",
+   "url": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill"
+  }
+ ],
+ "checks": [
+  {
+   "expr": "pro_rata(7500, 67500, 7500)['pot']",
+   "expect": 75000,
+   "why": "the example pot: $67,500 pre-tax + $7,500 after-tax (Form 8606 line 9)"
+  },
+  {
+   "expr": "round(pro_rata(7500, 67500, 7500)['ratio'] * 100)",
+   "expect": 10,
+   "why": "share of the pot already taxed (Form 8606 line 10 = 0.100)"
+  },
+  {
+   "expr": "pro_rata(7500, 67500, 7500)['nontaxable']",
+   "expect": 750,
+   "why": "tax-free part of the $7,500 conversion"
+  },
+  {
+   "expr": "pro_rata(7500, 67500, 7500)['taxable']",
+   "expect": 6750,
+   "why": "taxable part of the $7,500 conversion"
+  },
+  {
+   "expr": "pro_rata(7500, 67500, 7500)['taxable_pct']",
+   "expect": 90,
+   "why": "taxable share in the example"
+  },
+  {
+   "expr": "pro_rata(7500, 67500, 7500)['basis_left']",
+   "expect": 6750,
+   "why": "after-tax money left in the pot for later years"
+  },
+  {
+   "expr": "tax_at(6750, 24)",
+   "expect": 1620,
+   "why": "tax on $6,750 at an example 24% federal rate"
+  },
+  {
+   "expr": "pro_rata(7500, 0, 7500)['taxable']",
+   "expect": 0,
+   "why": "clean case: no other traditional IRA money, nothing taxable"
+  },
+  {
+   "expr": "pro_rata(7500, 0, 7500)['taxable_pct']",
+   "expect": 0,
+   "why": "ladder: $0 pre-tax"
+  },
+  {
+   "expr": "pro_rata(7500, 7500, 7500)['taxable_pct']",
+   "expect": 50,
+   "why": "ladder: $7,500 pre-tax, half is taxable"
+  },
+  {
+   "expr": "pro_rata(7500, 30000, 7500)['taxable_pct']",
+   "expect": 80,
+   "why": "ladder: $30,000 pre-tax"
+  },
+  {
+   "expr": "pro_rata(7500, 142500, 7500)['taxable_pct']",
+   "expect": 95,
+   "why": "ladder: $142,500 pre-tax"
+  },
+  {
+   "expr": "7500 + 1100",
+   "expect": 8600,
+   "why": "IRA limit plus catch-up at age 50 and over"
+  },
+  {
+   "expr": "67500 + 7500",
+   "expect": 75000,
+   "why": "pre-tax plus after-tax"
+  },
+  {
+   "expr": "30000 + 0",
+   "expect": 30000,
+   "why": "ladder input: example pre-tax balance"
+  },
+  {
+   "expr": "142500 + 0",
+   "expect": 142500,
+   "why": "ladder input: example pre-tax balance"
+  },
+  {
+   "expr": "67500 + 0",
+   "expect": 67500,
+   "why": "example pre-tax rollover IRA balance"
+  }
+ ],
+ "allowed_numbers": [
+  {
+   "n": 2026,
+   "why": "tax year"
+  },
+  {
+   "n": 2027,
+   "why": "tax year"
+  },
+  {
+   "n": 2010,
+   "why": "year conversions lost their income limit"
+  },
+  {
+   "n": 2017,
+   "why": "year of the tax law"
+  },
+  {
+   "n": 2018,
+   "why": "year of the IRS official's remark and the end of recharacterized conversions"
+  },
+  {
+   "n": 31,
+   "why": "December 31"
+  },
+  {
+   "n": 401,
+   "why": "401(k)"
+  },
+  {
+   "n": 8606,
+   "why": "IRS form number"
+  },
+  {
+   "n": 5329,
+   "why": "IRS form number"
+  },
+  {
+   "n": 59,
+   "why": "age 59½"
+  },
+  {
+   "n": 50,
+   "why": "age 50 and over / $50 penalty"
+  },
+  {
+   "n": 3,
+   "why": "three steps / three rules"
+  },
+  {
+   "n": 5,
+   "why": "five-year rules"
+  },
+  {
+   "n": 1,
+   "why": "step, rule or line number"
+  },
+  {
+   "n": 2,
+   "why": "step or rule number"
+  },
+  {
+   "n": 6,
+   "why": "Form 8606 line number"
+  },
+  {
+   "n": 8,
+   "why": "Form 8606 line number"
+  },
+  {
+   "n": 18,
+   "why": "Form 8606 line number"
+  },
+  {
+   "n": 10,
+   "why": "10% / shown 10x larger"
+  },
+  {
+   "n": 24,
+   "why": "example federal rate, a 2026 bracket"
+  },
+  {
+   "n": 0,
+   "why": "zero taxable"
+  },
+  {
+   "n": 408,
+   "why": "Internal Revenue Code section 408 / 408A"
+  },
+  {
+   "n": 590,
+   "why": "IRS Publication 590-A / 590-B"
+  },
+  {
+   "n": 2025,
+   "why": "publication year"
+  },
+  {
+   "n": 27,
+   "why": "layout anchor name for the 2027 bar positions (single_a27 ...), never shown"
+  },
+  {
+   "n": 150,
+   "why": "vidIQ monthly credits, in the internal using_vidiq note (not posted)"
+  },
+  {
+   "n": 8429668,
+   "why": "Metricool brand id, in the internal using_vidiq note (not posted)"
+  },
+  {
+   "n": 892,
+   "why": "TikTok views of the Roth Short (Metricool), internal using_vidiq note"
+  },
+  {
+   "n": 157,
+   "why": "YouTube views of the Roth Short (Metricool), internal using_vidiq note"
+  },
+  {
+   "n": 124,
+   "why": "average view seconds of the earlier long-form (Metricool), internal using_vidiq note"
+  },
+  {
+   "n": 22,
+   "why": "vidIQ credit reset date, internal using_vidiq note"
+  },
+  {
+   "n": 12,
+   "why": "month number in a date, internal using_vidiq note"
+  },
+  {
+   "n": 4,
+   "why": "chapter timestamp"
+  },
+  {
+   "n": 14,
+   "why": "chapter timestamp"
+  },
+  {
+   "n": 30,
+   "why": "chapter timestamp"
+  },
+  {
+   "n": 44,
+   "why": "chapter timestamp"
+  },
+  {
+   "n": 57,
+   "why": "chapter timestamp"
+  },
+  {
+   "n": 24500.0,
+   "why": "part of a source link"
+  },
+  {
+   "n": 7500.0,
+   "why": "part of a source link"
+  },
+  {
+   "n": 25500.0,
+   "why": "part of a source link"
+  },
+  {
+   "n": 26.0,
+   "why": "part of a source link"
+  },
+  {
+   "n": 115.0,
+   "why": "part of a source link"
+  },
+  {
+   "n": 466.0,
+   "why": "part of a source link"
+  }
+ ],
+ "thumbnail": {
+  "image": "build/thumb_plate.png",
+  "kicker": "IRS RULES · 2026 & 2027",
+  "lines": [
+   [
+    "BACKDOOR",
+    "white"
+   ],
+   [
+    "ROTH IRA",
+    "green"
+   ],
+   [
+    "THE DEC 31",
+    "white"
+   ],
+   [
+    "TAX TRAP",
+    "red"
+   ]
+  ],
+  "footer": "Who needs it · the 3 steps · the pro-rata rule"
+ },
+ "metadata": {
+  "youtube_title": "Backdoor Roth IRA 2026 & 2027: Who Needs It + the Dec 31 Tax Trap",
+  "pinned_comment": "Which door is yours: FRONT (under the income limit), BACK (over it) or still DECIDING? One word 👇",
+  "using_vidiq": "vidIQ had 0 of 150 credits (resets 2026-12-22), so no paid lookups; Metricool read-only analytics for brand 8429668 and web searches were used instead. Metricool: the Roth IRA Short is the channel's best video on TikTok (892 views) and second best on YouTube (157 views), and the one earlier long-form held 124 s average view. Web: the IRS's 2027 limits (Nov. 12, 2026) raised the Roth cutoffs, and year-end backdoor Roth coverage centres on the pro-rata rule and its December 31 date. Choices made from that: 'Backdoor Roth IRA' plus both years first in the title, the December 31 number as the hook, and the example's 90% taxable on frame 1.",
+  "youtube_tags": [
+   "backdoor roth ira",
+   "backdoor roth",
+   "roth ira",
+   "roth ira income limits 2026",
+   "roth ira income limits 2027",
+   "backdoor roth ira 2026",
+   "backdoor roth ira 2027",
+   "pro rata rule",
+   "form 8606",
+   "roth conversion",
+   "traditional ira",
+   "high earners",
+   "retirement",
+   "taxes",
+   "personal finance",
+   "moneyscope"
+  ],
+  "hashtags": "#BackdoorRoth #RothIRA #Taxes #RetirementPlanning #PersonalFinance #MoneyMath",
+  "description": "Backdoor Roth IRA, step by step, with the IRS's 2026 and 2027 numbers: who needs one, why it's legal, the 3 steps, and the December 31 pro-rata rule that can turn a \"tax-free\" conversion 90% taxable (in our example).\n\nChapters:\n0:00 The December 31 number\n0:14 Who needs a backdoor Roth (2026 and 2027 income limits)\n1:02 Why it's legal\n1:44 The 3 steps\n2:30 The trap: the pro-rata rule\n3:44 How people keep it clean\n3:57 3 more rules: no undo and the 5-year clocks\n4:22 Recap, and when to call a tax pro\n\nThe numbers (IRS):\n• Roth IRA income phase-out for 2026: $153,000 to $168,000 (single, head of household) · $242,000 to $252,000 (married filing jointly) · $0 to $10,000 (married filing separately, lived with spouse). Income means modified adjusted gross income.\n• For 2027: $158,000 to $173,000 (single, head of household) · $250,000 to $260,000 (married filing jointly).\n• IRA contribution limit for 2026 and 2027: $7,500, or $8,600 at age 50 and over. Contributions for 2026 can be made until April 15, 2027.\n• No income limit on converting a traditional IRA to a Roth IRA since 2010, and none on a Roth 401(k) at work.\n\nThe 3 steps: (1) contribute to a traditional IRA and take no deduction; (2) convert it to a Roth IRA (any growth in between is taxable); (3) report it on Form 8606 with your tax return (skipping the form can mean a $50 penalty).\n\nThe trap, the pro-rata rule (EXAMPLE numbers):\n• The tax code treats all your traditional, SEP and SIMPLE IRAs as one pot, measured on December 31 of the year you convert (Form 8606, line 6).\n• Pot: $67,500 pre-tax (an old rollover IRA) + $7,500 after-tax = $75,000. Only 10% has been taxed.\n• Convert $7,500: $750 is tax-free and $6,750 is taxable income (90%). At an example 24% federal rate, that's $1,620 of tax.\n• Pre-tax IRA money on December 31 → taxable share of a $7,500 conversion: $0 → 0% · $7,500 → 50% · $30,000 → 80% · $67,500 → 90% · $142,500 → 95%.\n• Not in the pot: money inside a 401(k) or other workplace plan, Roth IRAs, and your spouse's IRAs.\n• Some people first roll pre-tax IRA money into a workplace plan, so the pot holds only after-tax money on December 31. Only pre-tax dollars can make that move, and a plan is not required to accept it.\n\n3 more rules: a conversion can't be undone (that option ended in 2018) · each conversion starts its own 5-year clock for the 10% early-withdrawal penalty on the part that was taxable, before age 59½ · earnings generally come out tax-free only after 5 years and age 59½ (other cases: death, disability, a first home).\n\nHow the math works: the Form 8606 method. Tax-free share = your after-tax money ÷ (all traditional, SEP and SIMPLE IRA balances on December 31 + the amount converted that year). Examples assume no gains or losses between the steps and no other withdrawals. Federal income tax only: state taxes, Medicare premium effects and the \"mega backdoor\" 401(k) move are left out. The IRS has published no waiting period between the two steps; the 2018 remark by an IRS official was informal, not formal guidance. If you have a rollover, SEP or SIMPLE IRA, or you're not sure what counts, talk to a tax professional before you convert.\n\nWhich door is yours: FRONT, BACK or still DECIDING? 👇\n\n#BackdoorRoth #RothIRA #Taxes #RetirementPlanning #PersonalFinance #MoneyMath\n\nSources:\nIRS news release IR-2025-111 (Nov. 13, 2025), 2026 limits. https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500\nIRS news release IR-2026-136 (Nov. 12, 2026), 2027 limits. https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500\nIRS, Form 8606 (2026) and Instructions for Form 8606. https://www.irs.gov/pub/irs-pdf/f8606.pdf · https://www.irs.gov/pub/irs-pdf/i8606.pdf\nInternal Revenue Code sections 408(d)(2), 408(d)(3) and 408A. https://www.law.cornell.edu/uscode/text/26/408 · https://www.law.cornell.edu/uscode/text/26/408A\nHouse Report 115-466 (2017 tax law conference report), footnotes 268 and 269. https://www.govinfo.gov/content/pkg/CRPT-115hrpt466/html/CRPT-115hrpt466.htm\nIRS, Retirement plans FAQs regarding IRAs. https://www.irs.gov/retirement-plans/retirement-plans-faqs-regarding-iras\nIRS, Roth comparison chart. https://www.irs.gov/retirement-plans/roth-comparison-chart\nIRS, Rollovers of retirement plan and IRA distributions. https://www.irs.gov/retirement-plans/plan-participant-employee/rollovers-of-retirement-plan-and-ira-distributions\nIRS Publications 590-A and 590-B (2025). https://www.irs.gov/publications/p590a\nIRS news release IR-2025-103 (2026 tax brackets; 24% is only an example rate). https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill\nIRS official's remark: Tax Talk Today webcast, July 10, 2018, as reported by Tax Notes.\nExample math: MoneyScope calculation.\n\nNot financial advice.",
+  "tiktok_caption": "Backdoor Roth IRA: one number on December 31 decides if it's tax-free or, in our example, 90% taxable 🚪\n\nThe trap is the pro-rata rule: the tax code counts ALL your traditional, SEP and SIMPLE IRAs as one pot on Dec 31 (IRS Form 8606, line 6). Example: $67,500 pre-tax + $7,500 after-tax → convert $7,500 and $6,750 of it is taxable. Roth IRA income phase-out for 2026: $153,000 to $168,000 single, $242,000 to $252,000 married filing jointly (IRS, Nov. 2025).\n\nWhich door is yours: front, back or still deciding? 👇\n\n▶ More money math on YouTube: search \"MoneyScope\" 💸\n\n#moneytok #personalfinance #rothira #backdoorroth #taxes #moneyscope\n\nSource: IRS news releases IR-2025-111 and IR-2026-136; IRS Form 8606 (2026); Internal Revenue Code section 408(d)(2). Example math: MoneyScope. Have a rollover, SEP or SIMPLE IRA? Talk to a tax professional before you convert.\n\nNot financial advice."
+ }
+}

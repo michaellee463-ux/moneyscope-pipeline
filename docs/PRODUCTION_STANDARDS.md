@@ -35,7 +35,7 @@ If a rule here cannot be met, the run does **not** post; it writes a failure not
 - `audio.py` QC must pass: no question > 1 dB louder than its neighbours, no clicks at pauses, no clipping, peak ≤ −1 dBFS.
 
 ## 4. Visuals
-- 1080×1920, 30 fps, H.264 + AAC, rendered headless in Blender. **Shorts use the 3D look** (`"renderer": "3d"`: real Cycles 3D scenes from the episode's `plates.py`, with text, count-up numbers and captions composed on top; Michael passed the first one on Dec 6, 2026). Long-form, and a Short whose 3D build runs out of time, use the classic renderer (`pipeline/render.py`, flat emission shading).
+- 1080×1920, 30 fps, H.264 + AAC, rendered headless in Blender. **Shorts use the 3D look** (`"renderer": "3d"`: real Cycles 3D scenes from the episode's `plates.py`, with text, count-up numbers and captions composed on top; Michael passed the first one on Dec 6, 2026). Long-form can use the same 3D look since Dec 9, 2026 (`"format": "long"` + `"renderer": "3d"`: 1280×720 plates composed at 1920×1080, see `learnings.md` item 21). A build that runs out of time for 3D uses the classic renderer (`pipeline/render.py`, flat emission shading).
 - Dark navy background; accents green (good), gold (neutral/brand), red (cost/danger); Archivo Black font; burned-in captions.
 - Classic renderer scene types: `big_number`, `statement`, `title`, `ladder`, `compare`, `end_card`. Each scene starts at a sentence index (`at`); ladder rows reveal at sentence indices.
 - Every data scene has a `tag` with the source and year (e.g. "Q3 2026 · Federal Reserve G.19").
