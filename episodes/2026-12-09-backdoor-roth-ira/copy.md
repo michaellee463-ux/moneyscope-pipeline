@@ -63,7 +63,7 @@ Not financial advice.
 ## YouTube tags (271 characters)
 backdoor roth ira, backdoor roth, roth ira, roth ira income limits 2026, roth ira income limits 2027, backdoor roth ira 2026, backdoor roth ira 2027, pro rata rule, form 8606, roth conversion, traditional ira, high earners, retirement, taxes, personal finance, moneyscope
 
-## TikTok caption (889 characters)
+## TikTok caption (890 characters)
 ```
 Backdoor Roth IRA: one number on December 31 decides if it's tax-free or, in our example, 90% taxable 🚪
 
@@ -75,7 +75,9 @@ Which door is yours: front, back or still deciding? 👇
 
 #moneytok #personalfinance #rothira #backdoorroth #taxes #moneyscope
 
-Source: IRS news releases IR-2025-111 and IR-2026-136; IRS Form 8606 (2026); Internal Revenue Code section 408(d)(2). Example math: MoneyScope. Have a rollover, SEP or SIMPLE IRA? Talk to a tax professional before you convert.
+Have a rollover, SEP or SIMPLE IRA? Talk to a tax professional before you convert.
+
+Source: IRS news releases IR-2025-111 and IR-2026-136; IRS Form 8606 (2026); Internal Revenue Code section 408(d)(2). Example math: MoneyScope.
 
 Not financial advice.
 ```

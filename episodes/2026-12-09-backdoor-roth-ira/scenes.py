@@ -689,7 +689,9 @@ Which door is yours: front, back or still deciding? 👇
 
 #moneytok #personalfinance #rothira #backdoorroth #taxes #moneyscope
 
-Source: IRS news releases IR-2025-111 and IR-2026-136; IRS Form 8606 (2026); Internal Revenue Code section 408(d)(2). Example math: MoneyScope. Have a rollover, SEP or SIMPLE IRA? Talk to a tax professional before you convert.
+Have a rollover, SEP or SIMPLE IRA? Talk to a tax professional before you convert.
+
+Source: IRS news releases IR-2025-111 and IR-2026-136; IRS Form 8606 (2026); Internal Revenue Code section 408(d)(2). Example math: MoneyScope.
 
 Not financial advice."""
 
