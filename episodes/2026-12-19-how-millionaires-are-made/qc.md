@@ -90,3 +90,8 @@ Measured by code on the final `video.mp4` and `thumbnail.jpg` (`ffprobe`) and re
   earlier text with exactly the two replacements.
 - Lengths: title 64 characters; YouTube description 4,983 characters and 4,996 UTF-8 bytes (limit 5,000 bytes); TikTok
   caption 1,440 characters (limit 2,200); pinned comment 237 characters. `copy.md` holds the same strings as `spec.json`.
+
+## Scheduled (2026-12-19, 08:53 ET)
+- YouTube Short 475893019 and TikTok 475893295 through Metricool brand 8429668 for 2026-12-19 16:00 America/New_York,
+  auto-publish; both PENDING at read-back, and the texts read back match `spec.json` and `copy.md` (compared in code).
+  Media: the commit-pinned raw URLs at 2b03938 (HTTP 200, same sha256 as above). See `runs/2026-12-19-POSTED.md`.

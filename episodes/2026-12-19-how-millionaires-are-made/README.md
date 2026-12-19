@@ -10,7 +10,11 @@ are unchanged.
 
 **Update, Dec 19 after the re-check of the fixed copy:** two more wording fixes in the YouTube description (the Fidelity
 bullet and the Fidelity scope note; see `research.md`, "Re-check of the fixed copy"); with them the copy passes.
-`video.mp4` and `thumbnail.jpg` are unchanged. Posting details are in `posted.md` and `runs/2026-12-19-POSTED.md`.
+`video.mp4` and `thumbnail.jpg` are unchanged.
+
+**Scheduled on Dec 19 at 08:53 ET:** YouTube Short and TikTok through Metricool brand 8429668 for Saturday Dec 19, 2026 at
+4:00 PM ET, auto-publish (YouTube 475893019, TikTok 475893295). The topic line is now under "Used" in the queue. Details:
+`runs/2026-12-19-POSTED.md` and `posted.md`.
 
 - `video.mp4`: 67.4 s, 1080x1920, 30 fps, H.264 + AAC, all QC passed (see `qc.md`). `thumbnail.jpg`: vertical 1080x1920 cover,
   headline "Self-made or inherited?" with the kicker "1,200 new millionaires a day".
