@@ -206,3 +206,20 @@ Where two sets of figures come from:
 
 Checks after the fixes: `pipeline/verify.py` ok (237 numbers checked against 87 sourced or computed values); title 64
 characters; TikTok caption 1,440 characters (limit 2,200); `copy.md` regenerated from `spec.json` by the same code as before.
+
+## Re-check of the fixed copy (Dec 19, 2026)
+A second independent check of the fixed copy asked for two more wording changes in the YouTube description; with them it
+passes. `video.mp4` and `thumbnail.jpg` are still the files as built.
+5. Fidelity bullet: "The average 401(k) millionaire was 58 and had been saving for 25 years, putting away 17.3% of pay, or
+   25.8% with employer money" could be read as 25 years of saving at that rate (the same join as fix 1). Now: "The average
+   401(k) millionaire was 58, had been saving for 25 years and was putting away 17.3% of pay, or 25.8% with employer money".
+   Three separate figures, as in the source (Money, Sept. 9, 2026).
+6. Scope note: "Fidelity counts accounts in the workplace plans it runs (about 3% hold $1 million; its 25 years describes only
+   them)" became "Fidelity counts 401(k) accounts in the plans it runs (about 3% hold $1 million or more; its 25 years
+   describes only them)". The 3% is a share of Fidelity's 401(k) accounts, and the threshold is at least $1 million (CBS News,
+   Sept. 4, 2026: "About 3% of Fidelity's 25.8 million 401(k) accounts have balances of at least $1 million.").
+
+Checks after the re-check fixes: in code, the new description equals the earlier one with exactly these two replacements
+(title, tags, hashtags, TikTok caption and pinned comment are the same strings as before); description 4,983 characters and
+4,996 UTF-8 bytes (limit 5,000 bytes); `pipeline/verify.py` ok (238 numbers checked against 87 sourced or computed values);
+`copy.md` regenerated from `spec.json` by the same code.

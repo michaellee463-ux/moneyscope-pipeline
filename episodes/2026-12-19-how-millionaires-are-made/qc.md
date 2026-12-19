@@ -80,3 +80,13 @@ Measured by code on the final `video.mp4` and `thumbnail.jpg` (`ffprobe`) and re
   TikTok caption has the YouTube pointer line, six hashtags (with #moneytok #personalfinance #moneyscope, no #shorts) and
   the wh-question; `copy.md` holds the same strings as `spec.json`.
 - Still not scheduled or posted.
+
+## After the re-check (2026-12-19, copy only)
+- A second independent check of the fixed copy asked for two more wording changes in the YouTube description (the Fidelity
+  bullet and the Fidelity scope note; `research.md`, "Re-check of the fixed copy"); with them it passes. No re-render:
+  `video.mp4` and `thumbnail.jpg` still have the sha256 values listed above (checked in code).
+- Number gate again (`pipeline/verify.py`): verify ok: 238 numbers checked against 87 sourced/computed values
+- `spec.json` compared in code with the version before the re-check: only `metadata.description` changed, and it equals the
+  earlier text with exactly the two replacements.
+- Lengths: title 64 characters; YouTube description 4,983 characters and 4,996 UTF-8 bytes (limit 5,000 bytes); TikTok
+  caption 1,440 characters (limit 2,200); pinned comment 237 characters. `copy.md` holds the same strings as `spec.json`.

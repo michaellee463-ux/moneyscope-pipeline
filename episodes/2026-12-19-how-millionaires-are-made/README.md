@@ -6,7 +6,11 @@ the topic is still in the queue and `posted.md` is unchanged.**
 
 **Update, Dec 19 after the independent fact-check:** it failed the upload copy only. Its three copy fixes are applied in
 `scenes.py`, `spec.json` and `copy.md` (see `research.md`, "After the independent fact-check"); `video.mp4` and `thumbnail.jpg`
-are unchanged. Still not posted or scheduled.
+are unchanged.
+
+**Update, Dec 19 after the re-check of the fixed copy:** two more wording fixes in the YouTube description (the Fidelity
+bullet and the Fidelity scope note; see `research.md`, "Re-check of the fixed copy"); with them the copy passes.
+`video.mp4` and `thumbnail.jpg` are unchanged. Posting details are in `posted.md` and `runs/2026-12-19-POSTED.md`.
 
 - `video.mp4`: 67.4 s, 1080x1920, 30 fps, H.264 + AAC, all QC passed (see `qc.md`). `thumbnail.jpg`: vertical 1080x1920 cover,
   headline "Self-made or inherited?" with the kicker "1,200 new millionaires a day".
