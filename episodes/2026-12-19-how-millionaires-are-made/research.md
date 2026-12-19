@@ -136,7 +136,7 @@ host; pages open through WebFetch).
      $1 million or more"; they "worked, saved and invested for an average of 28 years before hitting the million-dollar mark".
    - "The nationally representative sample was fielded November 17, 2017, to January 31, 2018," "using a third-party research
      panel and our Ramsey Solutions research panel."
-   - No millionaire definition, weighting or margin of error is published, and the sponsor is a personal-finance company.
+   - The study page gives no millionaire definition, weighting or margin of error, and the sponsor is a personal-finance company.
      Its 21% is far below the 38% to 49% in Fed survey data. Not used in the video; the description says why.
 9. Banque de France blog post by Garbinti, "the share of inheritance in aggregate wealth", December 21, 2018 (description only).
    https://www.banque-france.fr/en/publications-and-statistics/publications/share-inheritance-aggregate-wealth
@@ -172,3 +172,37 @@ Bank of America's 2026 Study of Wealthy Americans (the page would not load its t
 - The Fed survey's dollar amounts of inheritances (stored on Dec 6, not reproduced by a second run) are left out.
 - "New millionaires a day" is UBS's net change in the count. The script asks how most millionaires are made, not how those
   particular people were.
+
+## After the independent fact-check (Dec 19, 2026)
+The independent fact-check failed the upload copy only. `video.mp4` and `thumbnail.jpg` were not re-rendered and are the same
+files as built. The fixes were made in `scenes.py`, which feeds `spec.json` and `copy.md`:
+1. TikTok caption (and the internal `angle` note): "average 58 years old after 25 years of saving about 26% of pay" could be
+   read as 25 years of saving 26% of pay. The two figures are separate in the source: the average 401(k) millionaire "had been
+   saving for 25 years", and the average savings rate "rose to 25.8%" with employer contributions (Money, Sept. 9, 2026). Now:
+   "average 58 years old and have been saving for 25 years; they put away about 26% of pay, employer money included (June 2026)."
+2. YouTube description: "Ramsey publishes no millionaire definition or margin of error" became "Ramsey's study page gives no
+   millionaire definition or margin of error". Only the study page was read (opened again on Dec 19: no definition, no margin
+   of error and no weighting method on it), so that is all the copy claims.
+3. YouTube description: after "Fidelity counts accounts in the workplace plans it runs", added "(about 3% hold $1 million; its
+   25 years describes only them)". Source for the 3%: CBS News, September 4, 2026, "Sturdy stock market mints a record number
+   of 401(k) millionaires" (https://cbsnews.com/news/401k-millionaires-record-fidelity-retirement-savings, opened on Dec 19):
+   "About 3% of Fidelity's 25.8 million 401(k) accounts have balances of at least $1 million." In code: 769,000 / 25,800,000 =
+   2.98% (a new line in the `spec.json` checks, plus a new fact with the CBS link). The average of 25 years of saving describes
+   that 3%, not all of Fidelity's savers.
+4. Length. With fixes 2 and 3 the description was 4,994 characters but 5,007 UTF-8 bytes, and YouTube's limit for a description
+   is 5,000 bytes (YouTube Data API reference, `snippet.description`; each "•" takes 3 bytes and "÷" takes 2). So the month
+   names in the Sources block are abbreviated (Nov. 4, 2025; Dec. 6, 2026; Sept. 9, 2026; Nov. 23, 2026; Dec. 21, 2018):
+   4,974 characters, 4,987 bytes. No other wording changed, and the dates are the same dates.
+
+Where two sets of figures come from:
+- The Fidelity 401(k)-millionaire figures (769,000 and 755,000 accounts, average age 58, 25 years of saving, 17.3% and 25.8% of
+  pay) come from press reports of Fidelity's data: Money, September 9 and November 23, 2026 (and CBS News, September 4, 2026,
+  for the 3% share). They are not from a Fidelity document (see source 6 above: Fidelity's own quarterly pages do not state
+  the millionaire counts). The description and the on-screen source lines say "via Money" and "reported by Money".
+- The Federal Reserve 49% / 51% split is MoneyScope's own tabulation of the 2025 Survey of Consumer Finances public data
+  (48.55% yes, 51.45% no), not a figure the Federal Reserve publishes. The independent fact-check's own bracket for the "yes"
+  share is about 47% to 49%, which fits "about half" in the narration. The description and the on-screen source line name
+  the analysis as MoneyScope's.
+
+Checks after the fixes: `pipeline/verify.py` ok (237 numbers checked against 87 sourced or computed values); title 64
+characters; TikTok caption 1,440 characters (limit 2,200); `copy.md` regenerated from `spec.json` by the same code as before.

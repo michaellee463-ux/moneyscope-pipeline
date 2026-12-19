@@ -4,6 +4,10 @@
 made in the USA". Build step only: the independent fact-check and the posting step come next. Nothing is posted or scheduled,
 the topic is still in the queue and `posted.md` is unchanged.**
 
+**Update, Dec 19 after the independent fact-check:** it failed the upload copy only. Its three copy fixes are applied in
+`scenes.py`, `spec.json` and `copy.md` (see `research.md`, "After the independent fact-check"); `video.mp4` and `thumbnail.jpg`
+are unchanged. Still not posted or scheduled.
+
 - `video.mp4`: 67.4 s, 1080x1920, 30 fps, H.264 + AAC, all QC passed (see `qc.md`). `thumbnail.jpg`: vertical 1080x1920 cover,
   headline "Self-made or inherited?" with the kicker "1,200 new millionaires a day".
 - Upload copy: `copy.md` (the same text as `spec.json` under `metadata`: `youtube_title`, `description`, `youtube_tags`,

@@ -64,3 +64,19 @@ Measured by code on the final `video.mp4` and `thumbnail.jpg` (`ffprobe`) and re
   microdata (`episodes/2026-12-06-millionaire-billionaire-paths/research/`); the Fed's files cannot be downloaded in the
   cloud workspace, so it was not re-run today. The Fidelity figures were read in press coverage of Fidelity's quarterly
   analysis (the Q3 account count from one outlet). See `research.md` for what each source does and does not show.
+
+## After the independent fact-check (2026-12-19, copy only)
+- The independent fact-check failed the upload copy only. Its three copy fixes are applied in `scenes.py`, `spec.json` and
+  `copy.md` (what changed and why: `research.md`, "After the independent fact-check"). No re-render: `video.mp4` and
+  `thumbnail.jpg` still have the sha256 values listed above (checked in code).
+- Number gate again (`pipeline/verify.py`): verify ok: 237 numbers checked against 87 sourced/computed values
+- `spec.json` compared in code with the built version: sentences, scenes, thumbnail, title, tags, hashtags and pinned comment
+  are identical. Changed: `metadata.description`, `metadata.tiktok_caption`, `metadata.angle`, one new fact (CBS News, the 3%
+  share of Fidelity's 401(k) accounts), one reworded fact note (Ramsey) and one new check (769,000 / 25.8 million = 3%).
+- Lengths: title 64 characters; YouTube description 4,974 characters and 4,987 UTF-8 bytes (YouTube's limit is 5,000 bytes;
+  with the fixes alone it was 5,007 bytes, so the months in the Sources block are abbreviated); TikTok caption 1,440
+  characters (limit 2,200); pinned comment 237 characters.
+- Copy rules checked in code: the description and the TikTok caption end with "Not financial advice." and list sources; the
+  TikTok caption has the YouTube pointer line, six hashtags (with #moneytok #personalfinance #moneyscope, no #shorts) and
+  the wh-question; `copy.md` holds the same strings as `spec.json`.
+- Still not scheduled or posted.

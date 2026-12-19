@@ -27,6 +27,9 @@ MONEY_Q2 = "https://money.com/401k-millionaires-fidelity-retirement-savings/"
 FID_Q2_SRC = ("Fidelity Investments retirement data for Q2 2026 (as of June 30, 2026), as reported by Money on September 9, 2026 "
               "(figures confirmed to Money by a Fidelity spokesperson) and by CBS News on September 4, 2026")
 MONEY_Q3 = "https://money.com/retirement-savings-401k-millionaires-drop-market-volatility/"
+CBS_Q2 = "https://cbsnews.com/news/401k-millionaires-record-fidelity-retirement-savings"
+FID_CBS_SRC = ("Fidelity Investments retirement data for Q2 2026, as reported by CBS News on September 4, 2026 "
+               "(Sturdy stock market mints a record number of 401(k) millionaires)")
 FID_Q3_SRC = ("Fidelity Investments retirement data for Q3 2026 (as of September 30, 2026), as reported by Money on November 23, 2026")
 RAMSEY = "https://www.ramseysolutions.com/retirement/the-national-study-of-millionaires-research"
 RAMSEY_SRC = "Ramsey Solutions, The National Study of Millionaires (survey fielded November 17, 2017, to January 31, 2018)"
@@ -235,10 +238,13 @@ def build(spec):
          "quarter'; 'The typical 401(k) millionaire is 58 years old and has an average savings rate of about 17%', 'or 26% counting "
          "employer matching'", "source": FID_Q3_SRC, "url": MONEY_Q3},
         # description only (not in the video)
+        {"value": "3", "claim": "'About 3% of Fidelity's 25.8 million 401(k) accounts have balances of at least $1 million.' "
+         "(behind 'about 3% hold $1 million' in the description)",
+         "source": FID_CBS_SRC, "url": CBS_Q2},
         {"value": "10,000", "claim": "Survey of 'over 10,000 U.S. millionaires': 'The overwhelming majority (79%) of millionaires in the "
          "U.S. did not receive any inheritance at all'; 'one in five millionaires (21%) received some inheritance'; 'only 3% received "
-         "an inheritance of $1 million or more'; they 'worked, saved and invested for an average of 28 years'. No millionaire "
-         "definition, weighting or margin of error is published", "source": RAMSEY_SRC, "url": RAMSEY},
+         "an inheritance of $1 million or more'; they 'worked, saved and invested for an average of 28 years'. The study page "
+         "gives no millionaire definition, weighting or margin of error", "source": RAMSEY_SRC, "url": RAMSEY},
         {"value": "80", "claim": "'Franco Modigliani estimate[d] the share of inherited wealth in the United States at 20-30%', while "
          "'Laurence J. Kotlikoff and Lawrence H. Summers argued that it was 80%'; such estimates are 'by nature, fragile'",
          "source": BDF_SRC, "url": BDF},
@@ -263,6 +269,8 @@ def build(spec):
         {"expr": "round(25.8)", "expect": 26, "why": "about twenty-six percent of pay"},
         {"expr": "round(17.3)", "expect": 17, "why": "about 17% from their own pay (matches Fidelity's Q3 wording)"},
         {"expr": "round(100 * (769000 - 755000) / 769000)", "expect": 2, "why": "drop from June 30 to September 30, % (matches 'about 2%')"},
+        {"expr": "round(100 * 769000 / 25800000)", "expect": 3,
+         "why": "share of Fidelity's 25.8 million 401(k) accounts with $1 million or more, % (CBS News: 'about 3%')"},
     ]
     spec["allowed_numbers"] = [
         {"n": 1, "why": "$1 million, the millionaire threshold"},
@@ -304,28 +312,29 @@ def build(spec):
         "shown as 49% and 51%. The employer share, 8.5% of pay, is 25.8% minus 17.3%.\n\n"
         "What each source does and does not show: the groups are not the same people. UBS counts adults by net worth, the Fed survey "
         "counts households by net worth, the Harris Poll counts adults with $1 million or more to invest outside retirement plans "
-        "and homes, and Fidelity counts accounts in the workplace plans it runs. The Harris Poll is self-reported. The Fed survey "
+        "and homes, and Fidelity counts accounts in the workplace plans it runs (about 3% hold $1 million; its 25 years describes "
+        "only them). The Harris Poll is self-reported. The Fed survey "
         "shows whether a household ever received an inheritance or a substantial gift, not how each fortune was built; Wolff and "
         "Gittleman note that such answers likely under-report transfers, and help such as paid tuition is not counted. The inherited "
         "share of wealth depends on the growth rate assumed for past gifts, which is why estimates differ so widely. A Ramsey "
         "Solutions survey (over 10,000 millionaires, 2017-2018) says 79% received no inheritance. That does not match the Fed's "
-        "data, and Ramsey publishes no millionaire definition or margin of error, so it is not used here. The opening scene, the "
+        "data, and Ramsey's study page gives no millionaire definition or margin of error, so it is not used here. The opening scene, the "
         "ten figures (49% and 51% shown as five each) and the stairs are illustrations; the charts are drawn to scale.\n\n"
         + " ".join(hashtags) + "\n\n"
         "Sources:\n"
         "UBS, Global Wealth Report 2026 (June 30, 2026): over 440,000 new U.S. millionaires in 2025, over 1,200 a day: " + UBS_PDF + "\n"
-        "Northwestern Mutual, 2025 Planning & Progress Study, conducted by The Harris Poll (November 4, 2025): 79% self-made, "
+        "Northwestern Mutual, 2025 Planning & Progress Study, conducted by The Harris Poll (Nov. 4, 2025): 79% self-made, "
         "12% inherited, 5% windfall: " + NM + "\n"
-        "Federal Reserve Board, 2025 Survey of Consumer Finances, public data (MoneyScope analysis, December 6, 2026: 48.55% yes, "
+        "Federal Reserve Board, 2025 Survey of Consumer Finances, public data (MoneyScope analysis, Dec. 6, 2026: 48.55% yes, "
         "51.45% never): " + SCF + "\n"
         "Wolff and Gittleman, \"Inheritances and the Distribution of Wealth\" (BLS Working Paper 445, 2011; Journal of Economic "
         "Inequality, 2014): 18.7% of net worth, households worth $1 million or more (1998 dollars), 1989-2007 average: " + WG + "\n"
         "Feiveson and Sabelhaus, \"How Does Intergenerational Wealth Transmission Affect Wealth Concentration?\" FEDS "
         "Notes, Federal Reserve Board, June 1, 2018: 26% at a 3% real return, 51% at 5%: " + FS + "\n"
-        "Fidelity Investments, Q2 2026 data, via Money (September 9, 2026): 769,000 accounts, age 58, 25 years, 17.3% and 25.8%: "
+        "Fidelity Investments, Q2 2026 data, via Money (Sept. 9, 2026): 769,000 accounts, age 58, 25 years, 17.3% and 25.8%: "
         + MONEY_Q2 + "\n"
-        "Fidelity Investments, Q3 2026 data, via Money (November 23, 2026): 755,000 accounts: " + MONEY_Q3 + "\n"
-        "Banque de France blog (Garbinti, December 21, 2018): Modigliani's 20-30% and Kotlikoff and Summers's 80%: " + BDF + "\n"
+        "Fidelity Investments, Q3 2026 data, via Money (Nov. 23, 2026): 755,000 accounts: " + MONEY_Q3 + "\n"
+        "Banque de France blog (Garbinti, Dec. 21, 2018): Modigliani's 20-30% and Kotlikoff and Summers's 80%: " + BDF + "\n"
         "Ramsey Solutions, The National Study of Millionaires: " + RAMSEY + "\n\n"
         "Not financial advice."
     )
@@ -335,8 +344,8 @@ def build(spec):
         "inherited. But in the Federal Reserve's 2025 Survey of Consumer Finances, 49% of millionaire households report an "
         "inheritance or a large gift and 51% report none. A study of earlier Fed surveys put those transfers at under a fifth of "
         "millionaires' wealth, and Fed researchers get 26% or 51% of all U.S. wealth depending on the growth rate assumed. What does "
-        "show up is time: Fidelity's 401(k) millionaires average 58 years old after 25 years of saving about 26% of pay, employer "
-        "money included (June 2026).\n\n"
+        "show up is time: Fidelity's 401(k) millionaires average 58 years old and have been saving for 25 years; they put away "
+        "about 26% of pay, employer money included (June 2026).\n\n"
         "What percent of YOUR pay do you invest?\n\n"
         "▶ More money math on YouTube: search \"MoneyScope\" \U0001F4B8\n\n"
         "#moneytok #personalfinance #moneyscope #millionaire #selfmade #investing\n\n"
@@ -360,7 +369,8 @@ def build(spec):
                   "shows (about half have received an inheritance or a large gift), how much of their wealth that explains (under a "
                   "fifth on average in an academic study, and economists disagree: 26% or 51% of all wealth depending on the growth "
                   "rate assumed), and the one thing that does show up: time (Fidelity's 401(k) millionaires average 58 years old "
-                  "after 25 years of saving about 26% of pay). Different from the earlier December Short, which was about what "
+                  "and have been saving for 25 years; they put away about 26% of pay, employer money included). Different from "
+                  "the earlier December Short, which was about what "
                   "millionaire households own; this one is about where the wealth came from."),
         "youtube_title": "America Added 1,200+ Millionaires a Day: Self-Made or Inherited?",
         "youtube_tags": ["how millionaires are made", "self made millionaire", "inherited wealth", "millionaire statistics",

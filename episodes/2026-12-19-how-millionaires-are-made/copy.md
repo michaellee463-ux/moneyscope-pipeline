@@ -1,11 +1,11 @@
 # Upload copy (2026-12-19 Short)
 
-Written from `spec.json` `metadata` by code, so it is the same text. Nothing is posted or scheduled yet: the independent fact-check and the posting step come after this build.
+Written from `spec.json` `metadata` by code, so it is the same text. Updated on 2026-12-19 after the independent fact-check: three copy-only fixes (the TikTok caption's Fidelity sentence; in the YouTube description, the Ramsey wording and what Fidelity's figures cover), and the months in the Sources block are abbreviated so the description stays under YouTube's 5,000-byte limit. `video.mp4` and `thumbnail.jpg` are unchanged. Nothing is posted or scheduled yet. Details: `research.md`, "After the independent fact-check".
 
 ## YouTube title (64 characters)
 America Added 1,200+ Millionaires a Day: Self-Made or Inherited?
 
-## YouTube description (4,924 characters; limit 5,000)
+## YouTube description (4,974 characters, 4,987 bytes; limit 5,000 bytes)
 ```
 How are most American millionaires made: self-made or inherited? What the data shows, what it does not show, and where researchers disagree.
 
@@ -18,19 +18,19 @@ How are most American millionaires made: self-made or inherited? What the data s
 
 How the math works: 440,000 new millionaires ÷ 365 days is about 1,205 a day. "About half" is 48.55% yes and 51.45% never, shown as 49% and 51%. The employer share, 8.5% of pay, is 25.8% minus 17.3%.
 
-What each source does and does not show: the groups are not the same people. UBS counts adults by net worth, the Fed survey counts households by net worth, the Harris Poll counts adults with $1 million or more to invest outside retirement plans and homes, and Fidelity counts accounts in the workplace plans it runs. The Harris Poll is self-reported. The Fed survey shows whether a household ever received an inheritance or a substantial gift, not how each fortune was built; Wolff and Gittleman note that such answers likely under-report transfers, and help such as paid tuition is not counted. The inherited share of wealth depends on the growth rate assumed for past gifts, which is why estimates differ so widely. A Ramsey Solutions survey (over 10,000 millionaires, 2017-2018) says 79% received no inheritance. That does not match the Fed's data, and Ramsey publishes no millionaire definition or margin of error, so it is not used here. The opening scene, the ten figures (49% and 51% shown as five each) and the stairs are illustrations; the charts are drawn to scale.
+What each source does and does not show: the groups are not the same people. UBS counts adults by net worth, the Fed survey counts households by net worth, the Harris Poll counts adults with $1 million or more to invest outside retirement plans and homes, and Fidelity counts accounts in the workplace plans it runs (about 3% hold $1 million; its 25 years describes only them). The Harris Poll is self-reported. The Fed survey shows whether a household ever received an inheritance or a substantial gift, not how each fortune was built; Wolff and Gittleman note that such answers likely under-report transfers, and help such as paid tuition is not counted. The inherited share of wealth depends on the growth rate assumed for past gifts, which is why estimates differ so widely. A Ramsey Solutions survey (over 10,000 millionaires, 2017-2018) says 79% received no inheritance. That does not match the Fed's data, and Ramsey's study page gives no millionaire definition or margin of error, so it is not used here. The opening scene, the ten figures (49% and 51% shown as five each) and the stairs are illustrations; the charts are drawn to scale.
 
 #Millionaire #SelfMade #Inheritance #PersonalFinance #MoneyMath #Shorts
 
 Sources:
 UBS, Global Wealth Report 2026 (June 30, 2026): over 440,000 new U.S. millionaires in 2025, over 1,200 a day: https://www.ubs.com/content/dam/assets/wm/static/gwr/global-wealth-report-en-2026.pdf
-Northwestern Mutual, 2025 Planning & Progress Study, conducted by The Harris Poll (November 4, 2025): 79% self-made, 12% inherited, 5% windfall: https://news.northwesternmutual.com/2025-11-04-Only-half-of-American-millionaires-plan-to-leave-an-inheritance-and-just-one-third-consider-themselves-wealthy,-according-to-Northwestern-Mutual-Planning-Progress-Study
-Federal Reserve Board, 2025 Survey of Consumer Finances, public data (MoneyScope analysis, December 6, 2026: 48.55% yes, 51.45% never): https://www.federalreserve.gov/econres/scfindex.htm
+Northwestern Mutual, 2025 Planning & Progress Study, conducted by The Harris Poll (Nov. 4, 2025): 79% self-made, 12% inherited, 5% windfall: https://news.northwesternmutual.com/2025-11-04-Only-half-of-American-millionaires-plan-to-leave-an-inheritance-and-just-one-third-consider-themselves-wealthy,-according-to-Northwestern-Mutual-Planning-Progress-Study
+Federal Reserve Board, 2025 Survey of Consumer Finances, public data (MoneyScope analysis, Dec. 6, 2026: 48.55% yes, 51.45% never): https://www.federalreserve.gov/econres/scfindex.htm
 Wolff and Gittleman, "Inheritances and the Distribution of Wealth" (BLS Working Paper 445, 2011; Journal of Economic Inequality, 2014): 18.7% of net worth, households worth $1 million or more (1998 dollars), 1989-2007 average: https://www.bls.gov/osmr/research-papers/2011/pdf/ec110030.pdf
 Feiveson and Sabelhaus, "How Does Intergenerational Wealth Transmission Affect Wealth Concentration?" FEDS Notes, Federal Reserve Board, June 1, 2018: 26% at a 3% real return, 51% at 5%: https://www.federalreserve.gov/econres/notes/feds-notes/how-does-intergenerational-wealth-transmission-affect-wealth-concentration-20180601.htm
-Fidelity Investments, Q2 2026 data, via Money (September 9, 2026): 769,000 accounts, age 58, 25 years, 17.3% and 25.8%: https://money.com/401k-millionaires-fidelity-retirement-savings/
-Fidelity Investments, Q3 2026 data, via Money (November 23, 2026): 755,000 accounts: https://money.com/retirement-savings-401k-millionaires-drop-market-volatility/
-Banque de France blog (Garbinti, December 21, 2018): Modigliani's 20-30% and Kotlikoff and Summers's 80%: https://www.banque-france.fr/en/publications-and-statistics/publications/share-inheritance-aggregate-wealth
+Fidelity Investments, Q2 2026 data, via Money (Sept. 9, 2026): 769,000 accounts, age 58, 25 years, 17.3% and 25.8%: https://money.com/401k-millionaires-fidelity-retirement-savings/
+Fidelity Investments, Q3 2026 data, via Money (Nov. 23, 2026): 755,000 accounts: https://money.com/retirement-savings-401k-millionaires-drop-market-volatility/
+Banque de France blog (Garbinti, Dec. 21, 2018): Modigliani's 20-30% and Kotlikoff and Summers's 80%: https://www.banque-france.fr/en/publications-and-statistics/publications/share-inheritance-aggregate-wealth
 Ramsey Solutions, The National Study of Millionaires: https://www.ramseysolutions.com/retirement/the-national-study-of-millionaires-research
 
 Not financial advice.
@@ -42,11 +42,11 @@ how millionaires are made, self made millionaire, inherited wealth, millionaire 
 ## Hashtags (YouTube)
 #Millionaire #SelfMade #Inheritance #PersonalFinance #MoneyMath #Shorts
 
-## TikTok caption (1,416 characters; limit 2,200)
+## TikTok caption (1,440 characters; limit 2,200)
 ```
 America added over 1,200 new millionaires a day last year. Self-made or inherited?
 
-In a Harris Poll for Northwestern Mutual (2025), 79% of American millionaires called their wealth self-made and 12% inherited. But in the Federal Reserve's 2025 Survey of Consumer Finances, 49% of millionaire households report an inheritance or a large gift and 51% report none. A study of earlier Fed surveys put those transfers at under a fifth of millionaires' wealth, and Fed researchers get 26% or 51% of all U.S. wealth depending on the growth rate assumed. What does show up is time: Fidelity's 401(k) millionaires average 58 years old after 25 years of saving about 26% of pay, employer money included (June 2026).
+In a Harris Poll for Northwestern Mutual (2025), 79% of American millionaires called their wealth self-made and 12% inherited. But in the Federal Reserve's 2025 Survey of Consumer Finances, 49% of millionaire households report an inheritance or a large gift and 51% report none. A study of earlier Fed surveys put those transfers at under a fifth of millionaires' wealth, and Fed researchers get 26% or 51% of all U.S. wealth depending on the growth rate assumed. What does show up is time: Fidelity's 401(k) millionaires average 58 years old and have been saving for 25 years; they put away about 26% of pay, employer money included (June 2026).
 
 What percent of YOUR pay do you invest?
 
