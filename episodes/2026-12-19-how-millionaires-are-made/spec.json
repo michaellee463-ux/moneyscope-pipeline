@@ -1,0 +1,1201 @@
+{
+ "slug": "2026-12-19-how-millionaires-are-made",
+ "series": "One-off (self-made or inherited)",
+ "status": "Built 2026-12-19 for the Saturday Short (Michael's queued topic). Posting details are in posted.md and runs/.",
+ "topic": "Based on data, how are most millionaires made in the USA (Michael's queued topic). Angle: self-made or inherited? What millionaires say (Harris Poll for Northwestern Mutual), what Federal Reserve survey data shows about inheritances and gifts, how much of their wealth those transfers explain and why economists disagree, and the one thing every source shows: time (Fidelity's 401(k) millionaires).",
+ "renderer": "3d",
+ "sentences": [
+  {
+   "say": "America added over twelve hundred new millionaires a day last year.",
+   "caption": "America added over 1,200 new millionaires a day last year",
+   "kind": "hook"
+  },
+  {
+   "say": "How are most millionaires actually made?",
+   "caption": "How are most millionaires actually MADE?",
+   "kind": "question"
+  },
+  {
+   "say": "In a Harris Poll, seventy-nine percent of American millionaires called their wealth self-made, twelve percent inherited, and five percent a windfall.",
+   "caption": "In a Harris Poll, 79% of American millionaires called their wealth self-made, 12% inherited, and 5% a windfall",
+   "kind": "normal"
+  },
+  {
+   "say": "But in Federal Reserve survey data, about half of millionaire households report an inheritance or a large gift, and about half report none.",
+   "caption": "But in Federal Reserve survey data, about half of millionaire households report an inheritance or a large gift, and about half report none",
+   "kind": "reveal"
+  },
+  {
+   "say": "A study of earlier Fed surveys found those transfers averaged under a fifth of millionaires' wealth.",
+   "caption": "A study of earlier Fed surveys found those transfers averaged under a fifth of millionaires' wealth",
+   "kind": "normal"
+  },
+  {
+   "say": "And economists disagree: Fed researchers traced twenty-six percent of all American wealth to inheritances and gifts, or fifty-one percent, depending on the growth rate assumed.",
+   "caption": "And economists disagree: Fed researchers traced 26% of all American wealth to inheritances and gifts, or 51%, depending on the growth rate assumed",
+   "kind": "reveal"
+  },
+  {
+   "say": "What does show up is time: Fidelity's four oh one k millionaires average fifty-eight years old, and have been saving for twenty-five years.",
+   "caption": "What does show up is time: Fidelity's 401(k) millionaires average 58 years old, and have been saving for 25 years",
+   "kind": "normal"
+  },
+  {
+   "say": "They put away about twenty-six percent of pay, counting employer money.",
+   "caption": "They put away about 26% of pay, counting employer money",
+   "kind": "normal"
+  },
+  {
+   "say": "So the data points to slow: decades of steady investing, and for about half, an inheritance or a large gift.",
+   "caption": "So the data points to SLOW: decades of steady investing, and for about half, an inheritance or a large gift",
+   "kind": "reveal"
+  },
+  {
+   "say": "What percent of your pay do you invest?",
+   "caption": "What percent of YOUR pay do you invest?",
+   "kind": "question"
+  },
+  {
+   "say": "Comment your number, and follow MoneyScope for more money math.",
+   "caption": "Comment YOUR number, and follow MoneyScope for more money math",
+   "kind": "normal"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "plate": "paths",
+   "at": {
+    "start": "0"
+   },
+   "drift": 0.04,
+   "tag": "Source: UBS Global Wealth Report 2026 · over 440,000 more U.S. millionaires in 2025\nMillionaire here: an adult with a net worth of $1 million or more",
+   "overlays": [
+    {
+     "t": "text",
+     "text": "AMERICA ADDED",
+     "size": 56,
+     "color": "white",
+     "fx": "settle",
+     "y": 292
+    },
+    {
+     "t": "text",
+     "text": "[1,200+]",
+     "size": 170,
+     "color": "white",
+     "fx": "settle",
+     "y": 410,
+     "maxw": 900
+    },
+    {
+     "t": "text",
+     "text": "NEW MILLIONAIRES A DAY",
+     "size": 64,
+     "color": "white",
+     "fx": "settle",
+     "y": 540,
+     "maxw": 900
+    },
+    {
+     "t": "text",
+     "text": "IN 2025 · UBS GLOBAL WEALTH REPORT",
+     "size": 30,
+     "color": "dim",
+     "fx": "settle",
+     "y": 612,
+     "font": "bold",
+     "stroke": 0,
+     "at": {
+      "out": "1-0.12"
+     }
+    },
+    {
+     "t": "chip",
+     "text": "HOW ARE THEY MADE?",
+     "size": 52,
+     "color": "navy",
+     "fx": "pop",
+     "y": 628,
+     "at": {
+      "in": "1-0.04"
+     },
+     "fill": "white"
+    },
+    {
+     "t": "text",
+     "text": "INHERITED?",
+     "size": 40,
+     "color": "gold",
+     "fx": "settle",
+     "anchor": "over_a",
+     "dy": -38
+    },
+    {
+     "t": "text",
+     "text": "SELF-MADE?",
+     "size": 40,
+     "color": "green",
+     "fx": "settle",
+     "anchor": "over_b",
+     "dy": -38
+    },
+    {
+     "t": "text",
+     "text": "WINDFALL?",
+     "size": 40,
+     "color": "steel",
+     "fx": "settle",
+     "anchor": "over_c",
+     "dy": -38
+    }
+   ]
+  },
+  {
+   "id": "poll",
+   "plate": "poll",
+   "at": {
+    "start": "2-0.10"
+   },
+   "overlays": [
+    {
+     "t": "text",
+     "text": "WHAT MILLIONAIRES [SAY]",
+     "size": 62,
+     "color": "white",
+     "fx": "rise",
+     "y": 296,
+     "at": {
+      "in": "2-0.02"
+     }
+    },
+    {
+     "t": "text",
+     "text": "THE HARRIS POLL FOR NORTHWESTERN MUTUAL · 2025",
+     "size": 29,
+     "color": "dim",
+     "fx": "rise",
+     "y": 368,
+     "at": {
+      "in": "2+0.05"
+     },
+     "font": "bold",
+     "stroke": 0
+    },
+    {
+     "t": "count",
+     "count_to": 79,
+     "decimals": 0,
+     "suffix": "%",
+     "size": 100,
+     "color": "green",
+     "fx": "pop",
+     "dur": 0.7,
+     "at": {
+      "in": "2:seventy-nine-0.12"
+     },
+     "anchor": "top_a",
+     "dy": -62
+    },
+    {
+     "t": "text",
+     "text": "MOST CALL IT\n[SELF-MADE]",
+     "size": 64,
+     "color": "white",
+     "fx": "rise",
+     "y": 640,
+     "at": {
+      "in": "2:called-0.05"
+     },
+     "hi": "green",
+     "x": 742
+    },
+    {
+     "t": "text",
+     "text": "12%",
+     "size": 66,
+     "color": "gold",
+     "fx": "pop",
+     "at": {
+      "in": "2:twelve-0.08"
+     },
+     "anchor": "top_b",
+     "dy": -46
+    },
+    {
+     "t": "text",
+     "text": "5%",
+     "size": 66,
+     "color": "steel",
+     "fx": "pop",
+     "at": {
+      "in": "2:twelve+0.12"
+     },
+     "anchor": "top_c",
+     "dy": -46
+    },
+    {
+     "t": "text",
+     "text": "SELF-MADE",
+     "size": 30,
+     "color": "green",
+     "fx": "fade",
+     "at": {
+      "in": "2+0.15"
+     },
+     "anchor": "base_a",
+     "dy": 34
+    },
+    {
+     "t": "text",
+     "text": "INHERITED",
+     "size": 30,
+     "color": "gold",
+     "fx": "fade",
+     "at": {
+      "in": "2+0.15"
+     },
+     "anchor": "base_b",
+     "dy": 34
+    },
+    {
+     "t": "text",
+     "text": "WINDFALL",
+     "size": 30,
+     "color": "steel",
+     "fx": "fade",
+     "at": {
+      "in": "2+0.15"
+     },
+     "anchor": "base_c",
+     "dy": 34
+    }
+   ],
+   "tag": "Source: Northwestern Mutual 2025 Planning & Progress Study (The Harris Poll)\n969 adults with $1 million+ in investable assets · 4% other or not sure · to scale",
+   "rows": [
+    {
+     "label": "SELF-MADE",
+     "value": 79,
+     "color": "green"
+    },
+    {
+     "label": "INHERITED",
+     "value": 12,
+     "color": "gold"
+    },
+    {
+     "label": "WINDFALL",
+     "value": 5,
+     "color": "steel"
+    }
+   ]
+  },
+  {
+   "id": "fed",
+   "plate": "halves",
+   "at": {
+    "start": "3-0.08"
+   },
+   "tag": "Federal Reserve 2025 Survey of Consumer Finances · public data, MoneyScope analysis\nHouseholds worth $1 million+ · ever received an inheritance, trust or large gift",
+   "overlays": [
+    {
+     "t": "text",
+     "text": "FEDERAL RESERVE SURVEY DATA",
+     "size": 54,
+     "color": "white",
+     "fx": "rise",
+     "y": 296,
+     "at": {
+      "in": "3:federal-0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "U.S. HOUSEHOLDS WORTH $1 MILLION OR MORE · 2025",
+     "size": 29,
+     "color": "dim",
+     "fx": "rise",
+     "y": 364,
+     "at": {
+      "in": "3:federal+0.1"
+     },
+     "font": "bold",
+     "stroke": 0
+    },
+    {
+     "t": "text",
+     "text": "[ABOUT HALF] REPORT AN\nINHERITANCE OR LARGE GIFT",
+     "size": 54,
+     "color": "white",
+     "fx": "pop",
+     "y": 500,
+     "at": {
+      "in": "3:half-0.08"
+     }
+    },
+    {
+     "t": "count",
+     "count_to": 49,
+     "decimals": 0,
+     "suffix": "%",
+     "size": 92,
+     "color": "gold",
+     "fx": "pop",
+     "dur": 0.6,
+     "at": {
+      "in": "3:half-0.04"
+     },
+     "anchor": "over_a",
+     "dy": -96
+    },
+    {
+     "t": "text",
+     "text": "INHERITANCE OR GIFT",
+     "size": 27,
+     "color": "gold",
+     "fx": "fade",
+     "at": {
+      "in": "3:half+0.1"
+     },
+     "anchor": "over_a",
+     "dy": -30
+    },
+    {
+     "t": "count",
+     "count_to": 51,
+     "decimals": 0,
+     "suffix": "%",
+     "size": 92,
+     "color": "white",
+     "fx": "pop",
+     "dur": 0.6,
+     "at": {
+      "in": "3:half+0.2"
+     },
+     "anchor": "over_b",
+     "dy": -96
+    },
+    {
+     "t": "text",
+     "text": "NONE",
+     "size": 30,
+     "color": "white",
+     "fx": "fade",
+     "at": {
+      "in": "3:half+0.35"
+     },
+     "anchor": "over_b",
+     "dy": -30
+    }
+   ]
+  },
+  {
+   "id": "slice",
+   "plate": "slice",
+   "at": {
+    "start": "4-0.08"
+   },
+   "tag": "Study: Wolff & Gittleman (2014), Federal Reserve surveys 1989–2007 · net worth $1 million+\nPast transfers grown at 3% a year after inflation · by survey year: 8.9% to 26.4% · to scale",
+   "rows": [
+    {
+     "label": "INHERITANCES & GIFTS",
+     "value": 18.7,
+     "color": "gold"
+    },
+    {
+     "label": "EVERYTHING ELSE",
+     "value": 81.3,
+     "color": "steel"
+    }
+   ],
+   "overlays": [
+    {
+     "t": "text",
+     "text": "HOW MUCH OF THEIR WEALTH?",
+     "size": 58,
+     "color": "white",
+     "fx": "rise",
+     "y": 296,
+     "at": {
+      "in": "4-0.02"
+     }
+    },
+    {
+     "t": "text",
+     "text": "MILLIONAIRE HOUSEHOLDS · FED SURVEYS, 1989–2007",
+     "size": 29,
+     "color": "dim",
+     "fx": "rise",
+     "y": 366,
+     "at": {
+      "in": "4+0.05"
+     },
+     "font": "bold",
+     "stroke": 0
+    },
+    {
+     "t": "text",
+     "text": "[UNDER A FIFTH]",
+     "size": 92,
+     "color": "white",
+     "fx": "pop",
+     "y": 486,
+     "at": {
+      "in": "4:under-0.06"
+     }
+    },
+    {
+     "t": "count",
+     "count_to": 18.7,
+     "decimals": 1,
+     "suffix": "%",
+     "size": 88,
+     "color": "gold",
+     "fx": "pop",
+     "dur": 0.6,
+     "at": {
+      "in": "4:those-0.08"
+     },
+     "anchor": "mid_a",
+     "dx": 40,
+     "dy": -22,
+     "align": "left"
+    },
+    {
+     "t": "text",
+     "text": "INHERITANCES\n& GIFTS",
+     "size": 30,
+     "color": "gold",
+     "fx": "fade",
+     "at": {
+      "in": "4:those+0.05"
+     },
+     "anchor": "mid_a",
+     "dx": 44,
+     "dy": 62,
+     "align": "left"
+    },
+    {
+     "t": "count",
+     "count_to": 81.3,
+     "decimals": 1,
+     "suffix": "%",
+     "size": 64,
+     "color": "white",
+     "fx": "pop",
+     "dur": 0.6,
+     "at": {
+      "in": "4:averaged-0.05"
+     },
+     "anchor": "mid_b",
+     "dx": 40,
+     "dy": -18,
+     "align": "left"
+    },
+    {
+     "t": "text",
+     "text": "EVERYTHING ELSE",
+     "size": 30,
+     "color": "white",
+     "fx": "fade",
+     "at": {
+      "in": "4:averaged+0.1"
+     },
+     "anchor": "mid_b",
+     "dx": 44,
+     "dy": 34,
+     "align": "left"
+    }
+   ]
+  },
+  {
+   "id": "argue",
+   "plate": "estimates",
+   "at": {
+    "start": "5-0.08"
+   },
+   "overlays": [
+    {
+     "t": "text",
+     "text": "ECONOMISTS [DISAGREE]",
+     "size": 64,
+     "color": "white",
+     "fx": "rise",
+     "y": 296,
+     "at": {
+      "in": "5:economists-0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "SHARE OF ALL U.S. WEALTH TRACED TO INHERITANCES & GIFTS",
+     "size": 27,
+     "color": "dim",
+     "fx": "rise",
+     "y": 368,
+     "at": {
+      "in": "5:fed-0.05"
+     },
+     "font": "bold",
+     "stroke": 0
+    },
+    {
+     "t": "chip",
+     "text": "SAME SURVEYS · DIFFERENT ASSUMPTION",
+     "size": 38,
+     "color": "navy",
+     "fx": "pop",
+     "y": 468,
+     "at": {
+      "in": "5:depending-0.05"
+     },
+     "fill": "white"
+    },
+    {
+     "t": "text",
+     "text": "ALL U.S. WEALTH",
+     "size": 26,
+     "color": "white",
+     "fx": "fade",
+     "at": {
+      "in": "5+0.7"
+     },
+     "anchor": "top_a",
+     "dy": -66
+    },
+    {
+     "t": "count",
+     "count_to": 26,
+     "decimals": 0,
+     "suffix": "%",
+     "size": 84,
+     "color": "navy",
+     "fx": "pop",
+     "dur": 0.7,
+     "at": {
+      "in": "5:twenty-six-0.12"
+     },
+     "anchor": "mid_a",
+     "stroke": 0,
+     "shadow": false
+    },
+    {
+     "t": "text",
+     "text": "IF PAST GIFTS GREW\n3% A YEAR",
+     "size": 28,
+     "color": "gold",
+     "fx": "fade",
+     "at": {
+      "in": "5:twenty-six+0.25"
+     },
+     "anchor": "base_a",
+     "dy": 48
+    },
+    {
+     "t": "text",
+     "text": "ALL U.S. WEALTH",
+     "size": 26,
+     "color": "white",
+     "fx": "fade",
+     "at": {
+      "in": "5+0.7"
+     },
+     "anchor": "top_b",
+     "dy": -66
+    },
+    {
+     "t": "count",
+     "count_to": 51,
+     "decimals": 0,
+     "suffix": "%",
+     "size": 84,
+     "color": "navy",
+     "fx": "pop",
+     "dur": 0.7,
+     "at": {
+      "in": "5:fifty-one-0.12"
+     },
+     "anchor": "mid_b",
+     "stroke": 0,
+     "shadow": false
+    },
+    {
+     "t": "text",
+     "text": "IF THEY GREW\n5% A YEAR",
+     "size": 28,
+     "color": "gold",
+     "fx": "fade",
+     "at": {
+      "in": "5:fifty-one+0.25"
+     },
+     "anchor": "base_b",
+     "dy": 48
+    }
+   ],
+   "tag": "Source: Feiveson & Sabelhaus, Federal Reserve FEDS Notes (June 1, 2018)\nInheritances and gifts received, grown at 3% or 5% a year after inflation · to scale",
+   "rows": [
+    {
+     "label": "IF PAST GIFTS GREW 3% A YEAR",
+     "value": 26
+    },
+    {
+     "label": "IF THEY GREW 5% A YEAR",
+     "value": 51
+    }
+   ]
+  },
+  {
+   "id": "time",
+   "plate": "stairs",
+   "at": {
+    "start": "6-0.08"
+   },
+   "tag": "Fidelity Investments data for June 30, 2026, reported by Money (Sept. 9, 2026)\n401(k) accounts of $1 million+ at Fidelity · 755,000 on Sept. 30 · one step per year (illustration)",
+   "overlays": [
+    {
+     "t": "text",
+     "text": "WHAT DOES SHOW UP: [TIME]",
+     "size": 62,
+     "color": "white",
+     "fx": "rise",
+     "y": 296,
+     "at": {
+      "in": "6-0.02"
+     }
+    },
+    {
+     "t": "text",
+     "text": "FIDELITY'S 401(K) MILLIONAIRES · JUNE 2026",
+     "size": 29,
+     "color": "dim",
+     "fx": "rise",
+     "y": 368,
+     "at": {
+      "in": "6:fidelity's-0.05"
+     },
+     "font": "bold",
+     "stroke": 0
+    },
+    {
+     "t": "chip",
+     "text": "A RECORD 769,000 ACCOUNTS",
+     "size": 40,
+     "color": "navy",
+     "fx": "pop",
+     "y": 452,
+     "at": {
+      "in": "6:millionaires-0.05"
+     },
+     "fill": "white"
+    },
+    {
+     "t": "text",
+     "text": "AVERAGE AGE",
+     "size": 28,
+     "color": "white",
+     "fx": "fade",
+     "at": {
+      "in": "6:average-0.05"
+     },
+     "anchor": "pawn_over",
+     "dy": -112
+    },
+    {
+     "t": "count",
+     "count_to": 58,
+     "decimals": 0,
+     "suffix": "",
+     "size": 84,
+     "color": "green",
+     "fx": "pop",
+     "dur": 0.6,
+     "at": {
+      "in": "6:fifty-eight-0.12"
+     },
+     "anchor": "pawn_over",
+     "dy": -50
+    },
+    {
+     "t": "count",
+     "count_to": 25,
+     "decimals": 0,
+     "suffix": "",
+     "size": 170,
+     "color": "gold",
+     "fx": "pop",
+     "dur": 0.8,
+     "y": 700,
+     "at": {
+      "in": "6:saving-0.25"
+     },
+     "x": 300
+    },
+    {
+     "t": "text",
+     "text": "YEARS OF SAVING",
+     "size": 40,
+     "color": "white",
+     "fx": "rise",
+     "y": 818,
+     "at": {
+      "in": "6:saving-0.2"
+     },
+     "x": 300
+    }
+   ]
+  },
+  {
+   "id": "rate",
+   "plate": "gauge",
+   "at": {
+    "start": "7-0.08"
+   },
+   "tag": "Fidelity Investments data, Q2 2026, reported by Money (Sept. 9, 2026) · full ring = 100% of pay\nAverage for Fidelity's 401(k) millionaires: 17.3% own pay + 8.5% employer = 25.8% · to scale",
+   "rows": [
+    {
+     "label": "THEIR OWN PAY",
+     "value": 17.3,
+     "color": "gold"
+    },
+    {
+     "label": "EMPLOYER",
+     "value": 8.5,
+     "color": "green"
+    }
+   ],
+   "overlays": [
+    {
+     "t": "text",
+     "text": "THEY PUT AWAY",
+     "size": 54,
+     "color": "white",
+     "fx": "rise",
+     "y": 292,
+     "at": {
+      "in": "7-0.02"
+     }
+    },
+    {
+     "t": "text",
+     "text": "ABOUT [26%] OF PAY",
+     "size": 92,
+     "color": "white",
+     "fx": "pop",
+     "y": 392,
+     "at": {
+      "in": "7:about-0.08"
+     }
+    },
+    {
+     "t": "text",
+     "text": "COUNTING EMPLOYER MONEY",
+     "size": 40,
+     "color": "white",
+     "fx": "rise",
+     "y": 486,
+     "at": {
+      "in": "7:twenty-six+0.3"
+     }
+    },
+    {
+     "t": "chip",
+     "text": "17.3% OWN PAY",
+     "size": 32,
+     "color": "navy",
+     "fx": "pop",
+     "at": {
+      "in": "7:put-0.05"
+     },
+     "anchor": "center",
+     "dy": -38,
+     "fill": "gold"
+    },
+    {
+     "t": "chip",
+     "text": "8.5% EMPLOYER",
+     "size": 32,
+     "color": "navy",
+     "fx": "pop",
+     "at": {
+      "in": "7:twenty-six+0.05"
+     },
+     "anchor": "center",
+     "dy": 38,
+     "fill": "green"
+    }
+   ]
+  },
+  {
+   "id": "answer",
+   "plate_from": "time",
+   "at": {
+    "start": "8-0.08"
+   },
+   "drift": 0.05,
+   "tag": "Sources: UBS · The Harris Poll · Federal Reserve · Wolff & Gittleman · Fidelity (links in the description)",
+   "overlays": [
+    {
+     "t": "dim",
+     "alpha": 0.66,
+     "fx": "fade"
+    },
+    {
+     "t": "text",
+     "text": "THE DATA POINTS TO",
+     "size": 58,
+     "color": "white",
+     "fx": "rise",
+     "y": 430,
+     "at": {
+      "in": "8-0.02"
+     }
+    },
+    {
+     "t": "text",
+     "text": "[SLOW]",
+     "size": 230,
+     "color": "white",
+     "fx": "pop",
+     "y": 590,
+     "at": {
+      "in": "8:slow-0.08"
+     }
+    },
+    {
+     "t": "text",
+     "text": "DECADES OF\nSTEADY INVESTING",
+     "size": 66,
+     "color": "white",
+     "fx": "rise",
+     "y": 810,
+     "at": {
+      "in": "8:decades-0.05"
+     }
+    },
+    {
+     "t": "text",
+     "text": "FOR ABOUT HALF:\n[AN INHERITANCE OR LARGE GIFT]",
+     "size": 52,
+     "color": "white",
+     "fx": "rise",
+     "y": 1030,
+     "at": {
+      "in": "8:and-0.05"
+     },
+     "maxw": 940
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "plate_from": "hook",
+   "at": {
+    "start": "9-0.14"
+   },
+   "drift": 0.03,
+   "tag": "Sources: UBS (2026) · The Harris Poll for Northwestern Mutual (2025) · Federal Reserve · Fidelity (2026)",
+   "overlays": [
+    {
+     "t": "dim",
+     "alpha": 0.74,
+     "fx": "fade"
+    },
+    {
+     "t": "text",
+     "text": "WHAT % OF [YOUR] PAY",
+     "size": 84,
+     "color": "white",
+     "fx": "pop",
+     "y": 540,
+     "at": {
+      "in": "9-0.05"
+     }
+    },
+    {
+     "t": "text",
+     "text": "[DO YOU INVEST?]",
+     "size": 108,
+     "color": "white",
+     "fx": "pop",
+     "y": 668,
+     "at": {
+      "in": "9:do-0.06"
+     }
+    },
+    {
+     "t": "chip",
+     "text": "COMMENT YOUR NUMBER",
+     "size": 56,
+     "color": "navy",
+     "fx": "pop",
+     "y": 840,
+     "at": {
+      "in": "10-0.05"
+     },
+     "fill": "gold"
+    },
+    {
+     "t": "chip",
+     "text": "FOLLOW MONEYSCOPE",
+     "size": 58,
+     "color": "navy",
+     "fx": "pop",
+     "y": 1040,
+     "at": {
+      "in": "10:follow-0.05"
+     },
+     "fill": "white"
+    },
+    {
+     "t": "text",
+     "text": "FOR MORE MONEY MATH",
+     "size": 34,
+     "color": "white",
+     "fx": "rise",
+     "y": 1128,
+     "at": {
+      "in": "10:for-0.05"
+     }
+    },
+    {
+     "t": "text",
+     "text": "Not financial advice.",
+     "size": 34,
+     "color": "dim",
+     "fx": "fade",
+     "y": 1262,
+     "font": "bold",
+     "stroke": 0
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "value": "1,200",
+   "claim": "Page 21: 'the United States stands out by virtue of having created over 440,000 new millionaires in 2025', 'an increase of 1.9% over 2024, or over 1,200 new millionaires per day'; 'over 40% of the world's USD millionaires live in the United States', 'more than 23.6 million people out of the roughly 57.5 million millionaires in our sample'. Page 38: net worth or wealth is 'the value of financial assets and real assets (principally housing) owned by private individuals, less their debts'",
+   "source": "UBS, Global Wealth Report 2026, published June 30, 2026",
+   "url": "https://www.ubs.com/content/dam/assets/wm/static/gwr/global-wealth-report-en-2026.pdf"
+  },
+  {
+   "value": "79",
+   "claim": "'Nearly eight in 10 (79%) American millionaires say their net worth was \"self-made,\" while just 12% inherited their wealth, and 5% came into it through a windfall event like winning the lottery.' Deck: self-made 79%, inherited 12%, windfall 5%, other 2%, not sure 2%; base 969 high-net-worth adults, defined as total household investable assets, excluding pensions, retirement plans and property, greater than $1,000,000; online survey of 4,626 U.S. adults, January 2 to 19, 2025",
+   "source": "Northwestern Mutual, 2025 Planning & Progress Study, conducted by The Harris Poll, news release of November 4, 2025 (and the study's high-net-worth results deck dated 10-30-2025)",
+   "url": "https://news.northwesternmutual.com/2025-11-04-Only-half-of-American-millionaires-plan-to-leave-an-inheritance-and-just-one-third-consider-themselves-wealthy,-according-to-Northwestern-Mutual-Planning-Progress-Study"
+  },
+  {
+   "value": "48.55",
+   "claim": "Households with a net worth of $1,000,000 or more (29,064,321 households, 21.53% of all households, 2025 dollars, home equity included): 48.55% answered yes and 51.45% no to 'Have you (or your spouse/partner) ever received an inheritance, or been given substantial assets in a trust or in some other form?' (variable X5801); all households: 26.16% yes. Median age of the reference person in millionaire households: 63. Public files released October 9, 2026",
+   "source": "Federal Reserve Board, 2025 Survey of Consumer Finances, public data files; MoneyScope analysis of December 6, 2026 (scripts and stored results in episodes/2026-12-06-millionaire-billionaire-paths/research/)",
+   "url": "https://www.federalreserve.gov/econres/scfindex.htm"
+  },
+  {
+   "value": "18.7",
+   "claim": "Table 8, present value of wealth transfers as a percent of net worth, wealth class $1,000,000 or over (1998 dollars): 23.6 (1989), 26.4 (1992), 21.4 (1995), 16.5 (1998), 8.9 (2001), 17.8 (2004), 16.1 (2007); unweighted average 1989-2007: 18.7. Table 4, percent of that class receiving a wealth transfer: 47.9, 46.1, 48.2, 44.9, 40.4, 38.4, 47.3; average 44.7. Transfers are accumulated 'at a real interest rate of 3.0 percent'; the recall method 'is likely to have serious under-reporting problems'. Abstract: for all households transfers fell from 29 to 19 percent of net worth",
+   "source": "Edward N. Wolff and Maury Gittleman, Inheritances and the Distribution of Wealth, Or Whatever Happened to the Great Inheritance Boom?, U.S. Bureau of Labor Statistics Working Paper 445, January 2011 (published in the Journal of Economic Inequality, 2014)",
+   "url": "https://www.bls.gov/osmr/research-papers/2011/pdf/ec110030.pdf"
+  },
+  {
+   "value": "26",
+   "claim": "'we estimate that 26 percent of total wealth can be accounted for by intergenerational transfers' (3 percent real return); 'Using a real interest rate of 5 percent, the estimated share of wealth accounted for by intergenerational transfers jumps to 51 percent'; the choice of interest rate 'clearly matters' and 'is one of the main points of contention in the older literature'; the survey does not capture in-kind transfers such as tuition, and inheritances exclude transfers to surviving spouses",
+   "source": "Laura Feiveson and John Sabelhaus, How Does Intergenerational Wealth Transmission Affect Wealth Concentration?, FEDS Notes, Board of Governors of the Federal Reserve System, June 1, 2018",
+   "url": "https://www.federalreserve.gov/econres/notes/feds-notes/how-does-intergenerational-wealth-transmission-affect-wealth-concentration-20180601.htm"
+  },
+  {
+   "value": "769,000",
+   "claim": "'A record 769,000 savers had at least $1 million in their workplace retirement accounts at the end of June'; 'The average 401(k) millionaire was 58 years old and had been saving for 25 years'; 'The average individual savings rate among 401(k) millionaires was 17.3%'; 'When employer contributions were included, the average savings rate rose to 25.8%'. CBS News: a record 769,000 in the second quarter, up 19% from the first quarter",
+   "source": "Fidelity Investments retirement data for Q2 2026 (as of June 30, 2026), as reported by Money on September 9, 2026 (figures confirmed to Money by a Fidelity spokesperson) and by CBS News on September 4, 2026",
+   "url": "https://money.com/401k-millionaires-fidelity-retirement-savings/"
+  },
+  {
+   "value": "755,000",
+   "claim": "755,000 Fidelity 401(k) accounts 'held at least $1 million, a drop of about 2% from the previous quarter'; 'The typical 401(k) millionaire is 58 years old and has an average savings rate of about 17%', 'or 26% counting employer matching'",
+   "source": "Fidelity Investments retirement data for Q3 2026 (as of September 30, 2026), as reported by Money on November 23, 2026",
+   "url": "https://money.com/retirement-savings-401k-millionaires-drop-market-volatility/"
+  },
+  {
+   "value": "10,000",
+   "claim": "Survey of 'over 10,000 U.S. millionaires': 'The overwhelming majority (79%) of millionaires in the U.S. did not receive any inheritance at all'; 'one in five millionaires (21%) received some inheritance'; 'only 3% received an inheritance of $1 million or more'; they 'worked, saved and invested for an average of 28 years'. No millionaire definition, weighting or margin of error is published",
+   "source": "Ramsey Solutions, The National Study of Millionaires (survey fielded November 17, 2017, to January 31, 2018)",
+   "url": "https://www.ramseysolutions.com/retirement/the-national-study-of-millionaires-research"
+  },
+  {
+   "value": "80",
+   "claim": "'Franco Modigliani estimate[d] the share of inherited wealth in the United States at 20-30%', while 'Laurence J. Kotlikoff and Lawrence H. Summers argued that it was 80%'; such estimates are 'by nature, fragile'",
+   "source": "Banque de France blog post by Garbinti on the share of inheritance in aggregate wealth, December 21, 2018",
+   "url": "https://www.banque-france.fr/en/publications-and-statistics/publications/share-inheritance-aggregate-wealth"
+  }
+ ],
+ "checks": [
+  {
+   "expr": "round(440000 / 365)",
+   "expect": 1205,
+   "why": "440,000 new millionaires in a 365-day year: about 1,205 a day (UBS: 'over 1,200')"
+  },
+  {
+   "expr": "int(440000 / 365 > 1200)",
+   "expect": 1,
+   "why": "'over twelve hundred a day' holds for UBS's 'over 440,000'"
+  },
+  {
+   "expr": "79 + 12 + 5 + 2 + 2",
+   "expect": 100,
+   "why": "the Harris Poll answers add up (self-made, inherited, windfall, other, not sure)"
+  },
+  {
+   "expr": "2 + 2",
+   "expect": 4,
+   "why": "other (2%) plus not sure (2%)"
+  },
+  {
+   "expr": "round(48.55)",
+   "expect": 49,
+   "why": "share of millionaire households that ever received an inheritance or large gift, rounded"
+  },
+  {
+   "expr": "round(51.45)",
+   "expect": 51,
+   "why": "share that never did, rounded"
+  },
+  {
+   "expr": "round(48.55 + 51.45, 2)",
+   "expect": 100.0,
+   "why": "the two halves add up"
+  },
+  {
+   "expr": "round(48.55 / 10)",
+   "expect": 5,
+   "why": "five of the ten figures in the scene received one"
+  },
+  {
+   "expr": "round(51.45 / 10)",
+   "expect": 5,
+   "why": "and five did not"
+  },
+  {
+   "expr": "round((23.6 + 26.4 + 21.4 + 16.5 + 8.9 + 17.8 + 16.1) / 7, 1)",
+   "expect": 18.7,
+   "why": "average of the seven surveys (matches the paper's printed unweighted average)"
+  },
+  {
+   "expr": "int(18.7 < 100 / 5)",
+   "expect": 1,
+   "why": "18.7% is under a fifth (20%)"
+  },
+  {
+   "expr": "100 / 5",
+   "expect": 20,
+   "why": "a fifth, in percent"
+  },
+  {
+   "expr": "round(100 - 18.7, 1)",
+   "expect": 81.3,
+   "why": "the rest of millionaires' net worth"
+  },
+  {
+   "expr": "round(25.8 - 17.3, 1)",
+   "expect": 8.5,
+   "why": "employer money: total savings rate minus the saver's own rate"
+  },
+  {
+   "expr": "round(17.3 + 8.5, 1)",
+   "expect": 25.8,
+   "why": "own pay plus employer adds back to the total"
+  },
+  {
+   "expr": "round(25.8)",
+   "expect": 26,
+   "why": "about twenty-six percent of pay"
+  },
+  {
+   "expr": "round(17.3)",
+   "expect": 17,
+   "why": "about 17% from their own pay (matches Fidelity's Q3 wording)"
+  },
+  {
+   "expr": "round(100 * (769000 - 755000) / 769000)",
+   "expect": 2,
+   "why": "drop from June 30 to September 30, % (matches 'about 2%')"
+  }
+ ],
+ "allowed_numbers": [
+  {
+   "n": 1,
+   "why": "$1 million, the millionaire threshold"
+  },
+  {
+   "n": 401,
+   "why": "401(k), the name of the workplace retirement plan"
+  },
+  {
+   "n": 365,
+   "why": "days in a year"
+  },
+  {
+   "n": 30,
+   "why": "calendar dates: June 30 and September 30, the ends of Fidelity's second and third quarters"
+  },
+  {
+   "n": 11,
+   "why": "month number inside the Northwestern Mutual link (2025-11-04)"
+  },
+  {
+   "n": 110030,
+   "why": "file number inside the Bureau of Labor Statistics link (ec110030.pdf)"
+  },
+  {
+   "n": 20180601,
+   "why": "date inside the Federal Reserve link (20180601 = June 1, 2018)"
+  }
+ ],
+ "thumbnail": {
+  "image": "build/thumb_plate.png",
+  "kicker": "1,200 NEW MILLIONAIRES A DAY",
+  "lines": [
+   [
+    "SELF-MADE",
+    "green"
+   ],
+   [
+    "OR",
+    "white",
+    120
+   ],
+   [
+    "INHERITED?",
+    "gold"
+   ]
+  ],
+  "text_bottom": 1040
+ },
+ "metadata": {
+  "using_vidiq": "Using vidIQ: no credits today (the balance was checked first and was zero; the plan resets later this month), so no paid vidIQ lookups ran. Used instead: Metricool analytics for the MoneyScope brand (read-only) and web trends. Metricool: the earlier December millionaire Short is the third most-viewed video on both YouTube and TikTok over the last five weeks and has the channel's best TikTok like rate, and myth or 'where do you rank' frames lead on YouTube. Web trends: UBS's 'over 1,200 new U.S. millionaires a day' was widely covered this summer, and '79% of millionaires are self-made' pieces keep circulating. So: the news number on the first frame, a two-option question in the title and on the cover (self-made or inherited?), and a one-number comment prompt. The exact figures are in research.md.",
+  "angle": "Self-made or inherited? What millionaires say (79% self-made in a Harris Poll), what Federal Reserve survey data shows (about half have received an inheritance or a large gift), how much of their wealth that explains (under a fifth on average in an academic study, and economists disagree: 26% or 51% of all wealth depending on the growth rate assumed), and the one thing that does show up: time (Fidelity's 401(k) millionaires average 58 years old after 25 years of saving about 26% of pay). Different from the earlier December Short, which was about what millionaire households own; this one is about where the wealth came from.",
+  "youtube_title": "America Added 1,200+ Millionaires a Day: Self-Made or Inherited?",
+  "youtube_tags": [
+   "how millionaires are made",
+   "self made millionaire",
+   "inherited wealth",
+   "millionaire statistics",
+   "how most millionaires got rich",
+   "millionaires in america",
+   "inheritance",
+   "401k millionaire",
+   "Federal Reserve Survey of Consumer Finances",
+   "personal finance",
+   "money math",
+   "MoneyScope"
+  ],
+  "hashtags": [
+   "#Millionaire",
+   "#SelfMade",
+   "#Inheritance",
+   "#PersonalFinance",
+   "#MoneyMath",
+   "#Shorts"
+  ],
+  "description": "How are most American millionaires made: self-made or inherited? What the data shows, what it does not show, and where researchers disagree.\n\n• The U.S. gained over 440,000 millionaires in 2025, over 1,200 a day (UBS Global Wealth Report 2026; adults with a net worth of $1 million or more, homes included)\n• What millionaires say: 79% call their wealth self-made, 12% inherited and 5% a windfall (The Harris Poll for Northwestern Mutual, January 2025; 969 adults with $1 million or more in investable assets)\n• What Federal Reserve survey data shows: 49% of households worth $1 million or more have received an inheritance, a trust or a large gift, and 51% never have (2025 Survey of Consumer Finances; MoneyScope analysis of the public data)\n• How much of their wealth that explains: 18.7% on average across the Fed's 1989 to 2007 surveys, so under a fifth (Wolff and Gittleman). By survey year it ranged from 8.9% to 26.4%\n• Where economists disagree: Federal Reserve researchers traced 26% of all U.S. household wealth to inheritances and gifts if those are assumed to grow 3% a year after inflation, and 51% at 5%. Older estimates run from 20-30% (Modigliani) to 80% (Kotlikoff and Summers)\n• What does show up is time: Fidelity counted a record 769,000 401(k) accounts with $1 million or more on June 30, 2026 (755,000 on September 30). The average 401(k) millionaire was 58 and had been saving for 25 years, putting away 17.3% of pay, or 25.8% with employer money\n\nHow the math works: 440,000 new millionaires ÷ 365 days is about 1,205 a day. \"About half\" is 48.55% yes and 51.45% never, shown as 49% and 51%. The employer share, 8.5% of pay, is 25.8% minus 17.3%.\n\nWhat each source does and does not show: the groups are not the same people. UBS counts adults by net worth, the Fed survey counts households by net worth, the Harris Poll counts adults with $1 million or more to invest outside retirement plans and homes, and Fidelity counts accounts in the workplace plans it runs. The Harris Poll is self-reported. The Fed survey shows whether a household ever received an inheritance or a substantial gift, not how each fortune was built; Wolff and Gittleman note that such answers likely under-report transfers, and help such as paid tuition is not counted. The inherited share of wealth depends on the growth rate assumed for past gifts, which is why estimates differ so widely. A Ramsey Solutions survey (over 10,000 millionaires, 2017-2018) says 79% received no inheritance. That does not match the Fed's data, and Ramsey publishes no millionaire definition or margin of error, so it is not used here. The opening scene, the ten figures (49% and 51% shown as five each) and the stairs are illustrations; the charts are drawn to scale.\n\n#Millionaire #SelfMade #Inheritance #PersonalFinance #MoneyMath #Shorts\n\nSources:\nUBS, Global Wealth Report 2026 (June 30, 2026): over 440,000 new U.S. millionaires in 2025, over 1,200 a day: https://www.ubs.com/content/dam/assets/wm/static/gwr/global-wealth-report-en-2026.pdf\nNorthwestern Mutual, 2025 Planning & Progress Study, conducted by The Harris Poll (November 4, 2025): 79% self-made, 12% inherited, 5% windfall: https://news.northwesternmutual.com/2025-11-04-Only-half-of-American-millionaires-plan-to-leave-an-inheritance-and-just-one-third-consider-themselves-wealthy,-according-to-Northwestern-Mutual-Planning-Progress-Study\nFederal Reserve Board, 2025 Survey of Consumer Finances, public data (MoneyScope analysis, December 6, 2026: 48.55% yes, 51.45% never): https://www.federalreserve.gov/econres/scfindex.htm\nWolff and Gittleman, \"Inheritances and the Distribution of Wealth\" (BLS Working Paper 445, 2011; Journal of Economic Inequality, 2014): 18.7% of net worth, households worth $1 million or more (1998 dollars), 1989-2007 average: https://www.bls.gov/osmr/research-papers/2011/pdf/ec110030.pdf\nFeiveson and Sabelhaus, \"How Does Intergenerational Wealth Transmission Affect Wealth Concentration?\" FEDS Notes, Federal Reserve Board, June 1, 2018: 26% at a 3% real return, 51% at 5%: https://www.federalreserve.gov/econres/notes/feds-notes/how-does-intergenerational-wealth-transmission-affect-wealth-concentration-20180601.htm\nFidelity Investments, Q2 2026 data, via Money (September 9, 2026): 769,000 accounts, age 58, 25 years, 17.3% and 25.8%: https://money.com/401k-millionaires-fidelity-retirement-savings/\nFidelity Investments, Q3 2026 data, via Money (November 23, 2026): 755,000 accounts: https://money.com/retirement-savings-401k-millionaires-drop-market-volatility/\nBanque de France blog (Garbinti, December 21, 2018): Modigliani's 20-30% and Kotlikoff and Summers's 80%: https://www.banque-france.fr/en/publications-and-statistics/publications/share-inheritance-aggregate-wealth\nRamsey Solutions, The National Study of Millionaires: https://www.ramseysolutions.com/retirement/the-national-study-of-millionaires-research\n\nNot financial advice.",
+  "tiktok_caption": "America added over 1,200 new millionaires a day last year. Self-made or inherited?\n\nIn a Harris Poll for Northwestern Mutual (2025), 79% of American millionaires called their wealth self-made and 12% inherited. But in the Federal Reserve's 2025 Survey of Consumer Finances, 49% of millionaire households report an inheritance or a large gift and 51% report none. A study of earlier Fed surveys put those transfers at under a fifth of millionaires' wealth, and Fed researchers get 26% or 51% of all U.S. wealth depending on the growth rate assumed. What does show up is time: Fidelity's 401(k) millionaires average 58 years old after 25 years of saving about 26% of pay, employer money included (June 2026).\n\nWhat percent of YOUR pay do you invest?\n\n▶ More money math on YouTube: search \"MoneyScope\" 💸\n\n#moneytok #personalfinance #moneyscope #millionaire #selfmade #investing\n\nSource: UBS Global Wealth Report 2026; Northwestern Mutual 2025 Planning & Progress Study (The Harris Poll); Federal Reserve 2025 Survey of Consumer Finances (MoneyScope analysis of public data); Wolff & Gittleman (2014); Feiveson & Sabelhaus, FEDS Notes (2018); Fidelity Investments via Money (Sept. 9, 2026). Millionaire means different things by source: UBS and the Fed use a net worth of $1 million or more, the Harris Poll $1 million or more in investable assets, Fidelity a 401(k) balance of $1 million or more.\n\nNot financial advice.",
+  "pinned_comment": "What percent of your pay do you invest, counting any employer match? Fidelity's 401(k) millionaires average about 26% with employer money (17.3% on their own). Drop your number below. Sources are in the description. Not financial advice."
+ }
+}
