@@ -8,6 +8,10 @@ Nothing is posted or scheduled, the topic is still in the queue and `posted.md` 
 re-render) and asked for one required and two optional fixes to the upload copy. All three are applied in `scenes.py`,
 `spec.json` and `copy.md` (see `research.md`, "After the independent fact-check").
 
+**Scheduled on Dec 21 at 05:57 ET:** YouTube Short and TikTok through Metricool brand 8429668 for Monday Dec 21, 2026 at
+4:00 PM ET, auto-publish (YouTube 478297733, TikTok 478298257). The topic line is now under "Used" in the queue. Details:
+`runs/2026-12-21-POSTED-stocks-vs-bonds-since-1928.md` and `posted.md`.
+
 - `video.mp4`: vertical Short, 1080x1920, 30 fps, H.264 + AAC (length and QC results in `qc.md`). `thumbnail.jpg`: vertical
   1080x1920 cover, headline "Stocks or bonds?" with the kicker "$100 since 1928" over the finished chart.
 - Upload copy: `copy.md` (the same text as `spec.json` under `metadata`: `youtube_title`, `description`, `youtube_tags`,

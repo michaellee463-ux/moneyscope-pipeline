@@ -1,6 +1,6 @@
 # Upload copy (2026-12-21 Short)
 
-Written from `spec.json` `metadata` by code, so it is the same text. Updated on 2026-12-21 after the independent fact-check, which passed the video: three copy-only fixes (in the YouTube description, the note on the 2025 bond value now names the round figures that hold with either value and the one that moves, 4.14 to 4.12, and the 1930s bullet adds that stocks were below their end-of-1928 value again at every year-end from 1937 through 1943; in the TikTok caption, "the same study says" became "the same book says"). `video.mp4` and `thumbnail.jpg` are unchanged. Details of the fixes: `research.md`, "After the independent fact-check". Not scheduled yet at this commit.
+Written from `spec.json` `metadata` by code, so it is the same text. Updated on 2026-12-21 after the independent fact-check, which passed the video: three copy-only fixes (in the YouTube description, the note on the 2025 bond value now names the round figures that hold with either value and the one that moves, 4.14 to 4.12, and the 1930s bullet adds that stocks were below their end-of-1928 value again at every year-end from 1937 through 1943; in the TikTok caption, "the same study says" became "the same book says"). `video.mp4` and `thumbnail.jpg` are unchanged. Details of the fixes: `research.md`, "After the independent fact-check". This is the text that was scheduled; posting details are in `posted.md` and `runs/2026-12-21-POSTED-stocks-vs-bonds-since-1928.md`.
 
 ## YouTube title (56 characters)
 Stocks vs Bonds Since 1928: $100 Became $1.16M or $7,753

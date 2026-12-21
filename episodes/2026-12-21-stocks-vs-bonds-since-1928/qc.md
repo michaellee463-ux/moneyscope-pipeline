@@ -96,3 +96,9 @@ Measured by code on the final `video.mp4` and `thumbnail.jpg` (`ffprobe`) and re
   TikTok caption has the YouTube pointer line, six hashtags (with #moneytok #personalfinance #moneyscope, no #shorts) and
   the wh-question; `copy.md` was written from `spec.json` by code and read back (the same strings).
 - Still not scheduled or posted at this commit.
+
+## Scheduled (2026-12-21, 05:57 ET)
+- YouTube Short 478297733 and TikTok 478298257 through Metricool brand 8429668 for 2026-12-21 16:00 America/New_York,
+  auto-publish; both PENDING at read-back, and the texts read back match `spec.json` and `copy.md` (compared in code).
+  Media: the commit-pinned raw URLs at da807be (HTTP 200, same sha256 as above). See
+  `runs/2026-12-21-POSTED-stocks-vs-bonds-since-1928.md`.
