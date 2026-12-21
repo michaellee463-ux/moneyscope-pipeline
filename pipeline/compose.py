@@ -15,6 +15,8 @@ Overlay fields (spec.json scenes[].overlays[]):
   x, y (pixels, centre) or anchor (+dx, dy)  size, color, hi, font (black|bold|semi), maxw, align
   at: {"in": timeref, "out": timeref}        fx: pop | fade | rise | settle | none
   count: count_to, decimals, prefix, suffix, dur, ease ("io" = in step with a 3D sweep)
+         group (false = no thousands separator, for a year), keys [{"at": timeref, "to": value, "dur": s}, ...]
+         (a counter that runs in steps, each step tied to a narration word; starts at count_from)
 Shapes (drawn at 2x and scaled down, so edges stay smooth; they fade out with at.out like text):
   rect: w, h, fill, fill_alpha, radius, outline, outline_w, grow ("x" = from the left, "y" = from the bottom), dur
   line: pts [[x, y] | {"anchor": name, "dx": 0, "dy": 0}, ...], color, width, arrow (true), dur  (drawn progressively)
@@ -288,6 +290,8 @@ def load(ep, plates_dir):
             at = o.get("at", {})
             o["_in"] = T(at["in"]) if "in" in at else t0
             o["_out"] = T(at["out"]) if "out" in at else None
+            if "keys" in o:  # a stepped counter: every step starts on its own narration word
+                o["keys"] = [dict(k, _t=T(k["at"])) for k in o["keys"]]
             ovs.append(o)
         scenes.append({"id": sc["id"], "t0": t0, "t1": t1, "f0": int(math.floor(t0 * FPS + 1e-6)) + 1, "src": src, "meta": meta,
                        "overlays": ovs, "tag": sc.get("tag", ""), "drift": sc.get("drift", 0.05), "hold": sc.get("plate_from") is not None, "bg": sc.get("bg")})
@@ -415,8 +419,8 @@ def anchor_px(sc, name, z, focus=(0.5, 0.5)):
     return W * (u * z - focus[0] * (z - 1)), H * (v * z - focus[1] * (z - 1))
 
 
-def fmt_num(v, decimals):
-    return f"{v:,.{decimals}f}"
+def fmt_num(v, decimals, group=True):
+    return f"{v:,.{decimals}f}" if group else f"{v:.{decimals}f}"
 
 
 def draw_overlay(canvas, sc, o, t, z):
@@ -478,9 +482,17 @@ def draw_overlay(canvas, sc, o, t, z):
         paste(canvas, cross_tile(o.get("size", 110)), x, y, scale, alpha)
         return
     if kind == "count":
-        k = (ease_io if o.get("ease") == "io" else ease_out)(clamp((t - t_in) / o.get("dur", 0.9)))
-        v = o.get("count_from", 0) + (o["count_to"] - o.get("count_from", 0)) * k
-        text = o.get("prefix", "") + fmt_num(v, o.get("decimals", 0)) + o.get("suffix", "")
+        ez = ease_io if o.get("ease") == "io" else ease_out
+        if "keys" in o:  # stepped: each key runs from where the one before it ended
+            v = o.get("count_from", 0)
+            for key in o["keys"]:
+                if t < key["_t"]:
+                    break
+                v = v + (key["to"] - v) * ez(clamp((t - key["_t"]) / max(0.01, key.get("dur", 0.9))))
+        else:
+            k = ez(clamp((t - t_in) / o.get("dur", 0.9)))
+            v = o.get("count_from", 0) + (o["count_to"] - o.get("count_from", 0)) * k
+        text = o.get("prefix", "") + fmt_num(v, o.get("decimals", 0), o.get("group", True)) + o.get("suffix", "")
     else:
         text = o["text"]
     if kind == "chip":

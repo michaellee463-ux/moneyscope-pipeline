@@ -1,0 +1,3548 @@
+{
+ "slug": "2026-12-21-stocks-vs-bonds-since-1928",
+ "series": "One-off (stocks or bonds)",
+ "status": "Built 2026-12-21 for the Monday Short (Michael's queued topic). Posting details are in posted.md and runs/.",
+ "topic": "Choosing stocks or bonds? Show their growth side by side over the last 100 years (Michael's queued topic). Angle: $100 in U.S. stocks at the start of 1928 became $1.16 million by the end of 2025, and under $8,000 in 10-year Treasury bonds (NYU Stern data, 98 years), so why does anyone own bonds? Because in 21 of the 26 years stocks fell, bonds rose. But bonds have their own risk, inflation. A new 100-year study (1926 to 2025) shows a similar gap, and the same book warns that the 1800s looked different.",
+ "renderer": "3d",
+ "sentences": [
+  {
+   "say": "One hundred dollars in U.S. stocks in nineteen twenty-eight grew to one point one six million by twenty twenty-five.",
+   "caption": "$100 in U.S. stocks in 1928 grew to $1.16 million by 2025",
+   "kind": "hook"
+  },
+  {
+   "say": "In Treasury bonds: under eight thousand.",
+   "caption": "In Treasury bonds: under $8,000",
+   "kind": "normal"
+  },
+  {
+   "say": "Why does anyone still own bonds?",
+   "caption": "WHY does anyone still own bonds?",
+   "kind": "question"
+  },
+  {
+   "say": "By nineteen thirty-two, stocks had crashed sixty-five percent, and took until nineteen thirty-six to recover.",
+   "caption": "By 1932, stocks had crashed 65%, and took until 1936 to recover",
+   "kind": "normal"
+  },
+  {
+   "say": "In two thousand eight they lost thirty-seven percent, while bonds gained twenty.",
+   "caption": "In 2008 they lost 37%, while bonds gained 20%",
+   "kind": "normal"
+  },
+  {
+   "say": "Still, stocks ended with about a hundred fifty times as much.",
+   "caption": "Still, stocks ended with about 150 times as much",
+   "kind": "normal"
+  },
+  {
+   "say": "One reason people hold bonds: in twenty-one of the twenty-six years stocks fell, bonds rose.",
+   "caption": "One reason people hold bonds: in 21 of the 26 years stocks fell, bonds rose",
+   "kind": "reveal"
+  },
+  {
+   "say": "But after inflation, bonds bought at the end of nineteen forty took fifty-one years to break even.",
+   "caption": "But after inflation, bonds bought at the end of 1940 took 51 years to break even",
+   "kind": "normal"
+  },
+  {
+   "say": "Over all ninety-eight years, their buying power grew about four times. Stocks: over six hundred times.",
+   "caption": "Over all 98 years, their buying power grew about 4 times. Stocks: over 600 times",
+   "kind": "normal"
+  },
+  {
+   "say": "A new hundred-year study shows a similar gap: one dollar became almost fifteen thousand in stocks, a hundred seventeen in bonds.",
+   "caption": "A new 100-year study shows a similar gap: $1 became almost $15,000 in stocks, $117 in bonds",
+   "kind": "normal"
+  },
+  {
+   "say": "But that's history before fees and taxes, not a promise: in the eighteen hundreds, the same study says, they ran like a horse race.",
+   "caption": "But that's history before fees and taxes, not a promise: in the 1800s, the same study says, they ran like a horse race",
+   "kind": "reveal"
+  },
+  {
+   "say": "Which do you hold: stocks, bonds, or both?",
+   "caption": "Which do YOU hold: stocks, bonds, or both?",
+   "kind": "question"
+  },
+  {
+   "say": "Comment one word, and follow MoneyScope for more money math.",
+   "caption": "Comment ONE word, and follow MoneyScope for more money math",
+   "kind": "normal"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "plate": "towers",
+   "mode": "wide",
+   "at": {
+    "start": "0",
+    "glow": "0:point-0.3"
+   },
+   "drift": 0.045,
+   "rows": [
+    {
+     "label": "STOCKS",
+     "value": 1157598.95,
+     "color": "green"
+    },
+    {
+     "label": "BONDS",
+     "value": 7752.88,
+     "color": "gold"
+    }
+   ],
+   "tag": "Source: NYU Stern (A. Damodaran), historical returns data, Jan. 2026 · to scale\nS&P 500 with dividends vs 10-year Treasury bonds · before fees and taxes",
+   "overlays": [
+    {
+     "t": "text",
+     "text": "$100 INVESTED IN 1928",
+     "size": 56,
+     "color": "white",
+     "fx": "settle",
+     "y": 286
+    },
+    {
+     "t": "text",
+     "text": "[$1.16 MILLION]",
+     "size": 132,
+     "color": "white",
+     "fx": "settle",
+     "y": 402,
+     "hi": "green",
+     "maxw": 900
+    },
+    {
+     "t": "text",
+     "text": "IN U.S. STOCKS BY THE END OF 2025",
+     "size": 38,
+     "color": "white",
+     "fx": "settle",
+     "y": 508,
+     "maxw": 900
+    },
+    {
+     "t": "text",
+     "text": "[$7,753]",
+     "size": 84,
+     "color": "white",
+     "fx": "settle",
+     "hi": "gold",
+     "anchor": "top_b",
+     "dy": -98
+    },
+    {
+     "t": "text",
+     "text": "STOCKS",
+     "size": 36,
+     "color": "green",
+     "fx": "settle",
+     "anchor": "base_a",
+     "dy": 22
+    },
+    {
+     "t": "text",
+     "text": "BONDS",
+     "size": 36,
+     "color": "gold",
+     "fx": "settle",
+     "anchor": "base_b",
+     "dy": 34
+    }
+   ]
+  },
+  {
+   "id": "bonds",
+   "plate": "towers",
+   "mode": "close",
+   "at": {
+    "start": "1-0.08",
+    "bump": "1:under-0.12"
+   },
+   "drift": 0.04,
+   "rows": [
+    {
+     "label": "STOCKS",
+     "value": 1157598.95,
+     "color": "green"
+    },
+    {
+     "label": "BONDS",
+     "value": 7752.88,
+     "color": "gold"
+    }
+   ],
+   "tag": "Source: NYU Stern (A. Damodaran), historical returns data, Jan. 2026 · to scale\nS&P 500 with dividends vs 10-year Treasury bonds · before fees and taxes",
+   "overlays": [
+    {
+     "t": "text",
+     "text": "IN TREASURY BONDS",
+     "size": 58,
+     "color": "white",
+     "fx": "rise",
+     "y": 300,
+     "at": {
+      "in": "1-0.04"
+     },
+     "x": 640,
+     "maxw": 760
+    },
+    {
+     "t": "text",
+     "text": "[$7,753]",
+     "size": 180,
+     "color": "white",
+     "fx": "pop",
+     "y": 452,
+     "at": {
+      "in": "1:under-0.1"
+     },
+     "hi": "gold",
+     "x": 640,
+     "maxw": 760
+    },
+    {
+     "t": "text",
+     "text": "SAME $100 · SAME 98 YEARS",
+     "size": 30,
+     "color": "dim",
+     "fx": "rise",
+     "y": 572,
+     "at": {
+      "in": "1:under+0.1"
+     },
+     "font": "bold",
+     "stroke": 0,
+     "x": 640
+    },
+    {
+     "t": "chip",
+     "text": "SO WHY OWN BONDS?",
+     "size": 58,
+     "color": "navy",
+     "fx": "pop",
+     "y": 770,
+     "at": {
+      "in": "2-0.22"
+     },
+     "x": 655,
+     "maxw": 760,
+     "fill": "white"
+    },
+    {
+     "t": "text",
+     "text": "STOCKS",
+     "size": 34,
+     "color": "white",
+     "fx": "fade",
+     "at": {
+      "in": "1+0.1"
+     },
+     "anchor": "wall",
+     "dx": 40
+    }
+   ]
+  },
+  {
+   "id": "ride",
+   "plate": "ride",
+   "at": {
+    "start": "3-0.10"
+   },
+   "rows": [
+    {
+     "series": "stocks",
+     "label": "1927",
+     "value": 100.0
+    },
+    {
+     "series": "stocks",
+     "label": "1928",
+     "value": 143.81
+    },
+    {
+     "series": "stocks",
+     "label": "1929",
+     "value": 131.88
+    },
+    {
+     "series": "stocks",
+     "label": "1930",
+     "value": 98.75
+    },
+    {
+     "series": "stocks",
+     "label": "1931",
+     "value": 55.46
+    },
+    {
+     "series": "stocks",
+     "label": "1932",
+     "value": 50.66
+    },
+    {
+     "series": "stocks",
+     "label": "1933",
+     "value": 75.99
+    },
+    {
+     "series": "stocks",
+     "label": "1934",
+     "value": 75.09
+    },
+    {
+     "series": "stocks",
+     "label": "1935",
+     "value": 110.18
+    },
+    {
+     "series": "stocks",
+     "label": "1936",
+     "value": 145.38
+    },
+    {
+     "series": "stocks",
+     "label": "1937",
+     "value": 94.0
+    },
+    {
+     "series": "stocks",
+     "label": "1938",
+     "value": 121.53
+    },
+    {
+     "series": "stocks",
+     "label": "1939",
+     "value": 120.2
+    },
+    {
+     "series": "stocks",
+     "label": "1940",
+     "value": 107.37
+    },
+    {
+     "series": "stocks",
+     "label": "1941",
+     "value": 93.66
+    },
+    {
+     "series": "stocks",
+     "label": "1942",
+     "value": 111.61
+    },
+    {
+     "series": "stocks",
+     "label": "1943",
+     "value": 139.59
+    },
+    {
+     "series": "stocks",
+     "label": "1944",
+     "value": 166.15
+    },
+    {
+     "series": "stocks",
+     "label": "1945",
+     "value": 225.67
+    },
+    {
+     "series": "stocks",
+     "label": "1946",
+     "value": 206.65
+    },
+    {
+     "series": "stocks",
+     "label": "1947",
+     "value": 217.39
+    },
+    {
+     "series": "stocks",
+     "label": "1948",
+     "value": 229.79
+    },
+    {
+     "series": "stocks",
+     "label": "1949",
+     "value": 271.85
+    },
+    {
+     "series": "stocks",
+     "label": "1950",
+     "value": 355.6
+    },
+    {
+     "series": "stocks",
+     "label": "1951",
+     "value": 439.8
+    },
+    {
+     "series": "stocks",
+     "label": "1952",
+     "value": 519.62
+    },
+    {
+     "series": "stocks",
+     "label": "1953",
+     "value": 513.35
+    },
+    {
+     "series": "stocks",
+     "label": "1954",
+     "value": 783.18
+    },
+    {
+     "series": "stocks",
+     "label": "1955",
+     "value": 1038.47
+    },
+    {
+     "series": "stocks",
+     "label": "1956",
+     "value": 1115.73
+    },
+    {
+     "series": "stocks",
+     "label": "1957",
+     "value": 999.05
+    },
+    {
+     "series": "stocks",
+     "label": "1958",
+     "value": 1435.84
+    },
+    {
+     "series": "stocks",
+     "label": "1959",
+     "value": 1608.95
+    },
+    {
+     "series": "stocks",
+     "label": "1960",
+     "value": 1614.37
+    },
+    {
+     "series": "stocks",
+     "label": "1961",
+     "value": 2044.4
+    },
+    {
+     "series": "stocks",
+     "label": "1962",
+     "value": 1864.26
+    },
+    {
+     "series": "stocks",
+     "label": "1963",
+     "value": 2285.8
+    },
+    {
+     "series": "stocks",
+     "label": "1964",
+     "value": 2661.02
+    },
+    {
+     "series": "stocks",
+     "label": "1965",
+     "value": 2990.97
+    },
+    {
+     "series": "stocks",
+     "label": "1966",
+     "value": 2692.74
+    },
+    {
+     "series": "stocks",
+     "label": "1967",
+     "value": 3333.69
+    },
+    {
+     "series": "stocks",
+     "label": "1968",
+     "value": 3694.23
+    },
+    {
+     "series": "stocks",
+     "label": "1969",
+     "value": 3389.77
+    },
+    {
+     "series": "stocks",
+     "label": "1970",
+     "value": 3510.49
+    },
+    {
+     "series": "stocks",
+     "label": "1971",
+     "value": 4009.72
+    },
+    {
+     "series": "stocks",
+     "label": "1972",
+     "value": 4761.76
+    },
+    {
+     "series": "stocks",
+     "label": "1973",
+     "value": 4080.44
+    },
+    {
+     "series": "stocks",
+     "label": "1974",
+     "value": 3023.54
+    },
+    {
+     "series": "stocks",
+     "label": "1975",
+     "value": 4142.1
+    },
+    {
+     "series": "stocks",
+     "label": "1976",
+     "value": 5129.2
+    },
+    {
+     "series": "stocks",
+     "label": "1977",
+     "value": 4771.2
+    },
+    {
+     "series": "stocks",
+     "label": "1978",
+     "value": 5081.77
+    },
+    {
+     "series": "stocks",
+     "label": "1979",
+     "value": 6022.89
+    },
+    {
+     "series": "stocks",
+     "label": "1980",
+     "value": 7934.26
+    },
+    {
+     "series": "stocks",
+     "label": "1981",
+     "value": 7561.16
+    },
+    {
+     "series": "stocks",
+     "label": "1982",
+     "value": 9105.08
+    },
+    {
+     "series": "stocks",
+     "label": "1983",
+     "value": 11138.9
+    },
+    {
+     "series": "stocks",
+     "label": "1984",
+     "value": 11823.51
+    },
+    {
+     "series": "stocks",
+     "label": "1985",
+     "value": 15516.6
+    },
+    {
+     "series": "stocks",
+     "label": "1986",
+     "value": 18386.33
+    },
+    {
+     "series": "stocks",
+     "label": "1987",
+     "value": 19455.08
+    },
+    {
+     "series": "stocks",
+     "label": "1988",
+     "value": 22672.4
+    },
+    {
+     "series": "stocks",
+     "label": "1989",
+     "value": 29808.58
+    },
+    {
+     "series": "stocks",
+     "label": "1990",
+     "value": 28895.11
+    },
+    {
+     "series": "stocks",
+     "label": "1991",
+     "value": 37631.51
+    },
+    {
+     "series": "stocks",
+     "label": "1992",
+     "value": 40451.51
+    },
+    {
+     "series": "stocks",
+     "label": "1993",
+     "value": 44483.33
+    },
+    {
+     "series": "stocks",
+     "label": "1994",
+     "value": 45073.14
+    },
+    {
+     "series": "stocks",
+     "label": "1995",
+     "value": 61838.19
+    },
+    {
+     "series": "stocks",
+     "label": "1996",
+     "value": 75863.69
+    },
+    {
+     "series": "stocks",
+     "label": "1997",
+     "value": 100977.34
+    },
+    {
+     "series": "stocks",
+     "label": "1998",
+     "value": 129592.25
+    },
+    {
+     "series": "stocks",
+     "label": "1999",
+     "value": 156658.05
+    },
+    {
+     "series": "stocks",
+     "label": "2000",
+     "value": 142508.98
+    },
+    {
+     "series": "stocks",
+     "label": "2001",
+     "value": 125622.01
+    },
+    {
+     "series": "stocks",
+     "label": "2002",
+     "value": 98027.82
+    },
+    {
+     "series": "stocks",
+     "label": "2003",
+     "value": 125824.39
+    },
+    {
+     "series": "stocks",
+     "label": "2004",
+     "value": 139341.42
+    },
+    {
+     "series": "stocks",
+     "label": "2005",
+     "value": 146077.85
+    },
+    {
+     "series": "stocks",
+     "label": "2006",
+     "value": 168884.34
+    },
+    {
+     "series": "stocks",
+     "label": "2007",
+     "value": 178147.2
+    },
+    {
+     "series": "stocks",
+     "label": "2008",
+     "value": 113030.22
+    },
+    {
+     "series": "stocks",
+     "label": "2009",
+     "value": 142344.87
+    },
+    {
+     "series": "stocks",
+     "label": "2010",
+     "value": 163441.94
+    },
+    {
+     "series": "stocks",
+     "label": "2011",
+     "value": 166871.56
+    },
+    {
+     "series": "stocks",
+     "label": "2012",
+     "value": 193388.43
+    },
+    {
+     "series": "stocks",
+     "label": "2013",
+     "value": 255553.31
+    },
+    {
+     "series": "stocks",
+     "label": "2014",
+     "value": 290115.42
+    },
+    {
+     "series": "stocks",
+     "label": "2015",
+     "value": 294115.79
+    },
+    {
+     "series": "stocks",
+     "label": "2016",
+     "value": 328742.28
+    },
+    {
+     "series": "stocks",
+     "label": "2017",
+     "value": 399768.64
+    },
+    {
+     "series": "stocks",
+     "label": "2018",
+     "value": 382870.94
+    },
+    {
+     "series": "stocks",
+     "label": "2019",
+     "value": 502371.39
+    },
+    {
+     "series": "stocks",
+     "label": "2020",
+     "value": 592914.8
+    },
+    {
+     "series": "stocks",
+     "label": "2021",
+     "value": 761710.83
+    },
+    {
+     "series": "stocks",
+     "label": "2022",
+     "value": 624317.2
+    },
+    {
+     "series": "stocks",
+     "label": "2023",
+     "value": 787018.53
+    },
+    {
+     "series": "stocks",
+     "label": "2024",
+     "value": 982817.82
+    },
+    {
+     "series": "stocks",
+     "label": "2025",
+     "value": 1157598.95
+    },
+    {
+     "series": "bonds",
+     "label": "1927",
+     "value": 100.0
+    },
+    {
+     "series": "bonds",
+     "label": "1928",
+     "value": 100.84
+    },
+    {
+     "series": "bonds",
+     "label": "1929",
+     "value": 105.07
+    },
+    {
+     "series": "bonds",
+     "label": "1930",
+     "value": 109.85
+    },
+    {
+     "series": "bonds",
+     "label": "1931",
+     "value": 107.03
+    },
+    {
+     "series": "bonds",
+     "label": "1932",
+     "value": 116.44
+    },
+    {
+     "series": "bonds",
+     "label": "1933",
+     "value": 118.6
+    },
+    {
+     "series": "bonds",
+     "label": "1934",
+     "value": 128.05
+    },
+    {
+     "series": "bonds",
+     "label": "1935",
+     "value": 133.78
+    },
+    {
+     "series": "bonds",
+     "label": "1936",
+     "value": 140.49
+    },
+    {
+     "series": "bonds",
+     "label": "1937",
+     "value": 142.43
+    },
+    {
+     "series": "bonds",
+     "label": "1938",
+     "value": 148.43
+    },
+    {
+     "series": "bonds",
+     "label": "1939",
+     "value": 154.98
+    },
+    {
+     "series": "bonds",
+     "label": "1940",
+     "value": 163.35
+    },
+    {
+     "series": "bonds",
+     "label": "1941",
+     "value": 160.04
+    },
+    {
+     "series": "bonds",
+     "label": "1942",
+     "value": 163.72
+    },
+    {
+     "series": "bonds",
+     "label": "1943",
+     "value": 167.79
+    },
+    {
+     "series": "bonds",
+     "label": "1944",
+     "value": 172.12
+    },
+    {
+     "series": "bonds",
+     "label": "1945",
+     "value": 178.67
+    },
+    {
+     "series": "bonds",
+     "label": "1946",
+     "value": 184.26
+    },
+    {
+     "series": "bonds",
+     "label": "1947",
+     "value": 185.95
+    },
+    {
+     "series": "bonds",
+     "label": "1948",
+     "value": 189.58
+    },
+    {
+     "series": "bonds",
+     "label": "1949",
+     "value": 198.42
+    },
+    {
+     "series": "bonds",
+     "label": "1950",
+     "value": 199.27
+    },
+    {
+     "series": "bonds",
+     "label": "1951",
+     "value": 198.68
+    },
+    {
+     "series": "bonds",
+     "label": "1952",
+     "value": 203.19
+    },
+    {
+     "series": "bonds",
+     "label": "1953",
+     "value": 211.61
+    },
+    {
+     "series": "bonds",
+     "label": "1954",
+     "value": 218.57
+    },
+    {
+     "series": "bonds",
+     "label": "1955",
+     "value": 215.65
+    },
+    {
+     "series": "bonds",
+     "label": "1956",
+     "value": 210.79
+    },
+    {
+     "series": "bonds",
+     "label": "1957",
+     "value": 225.11
+    },
+    {
+     "series": "bonds",
+     "label": "1958",
+     "value": 220.39
+    },
+    {
+     "series": "bonds",
+     "label": "1959",
+     "value": 214.56
+    },
+    {
+     "series": "bonds",
+     "label": "1960",
+     "value": 239.53
+    },
+    {
+     "series": "bonds",
+     "label": "1961",
+     "value": 244.46
+    },
+    {
+     "series": "bonds",
+     "label": "1962",
+     "value": 258.38
+    },
+    {
+     "series": "bonds",
+     "label": "1963",
+     "value": 262.74
+    },
+    {
+     "series": "bonds",
+     "label": "1964",
+     "value": 272.53
+    },
+    {
+     "series": "bonds",
+     "label": "1965",
+     "value": 274.49
+    },
+    {
+     "series": "bonds",
+     "label": "1966",
+     "value": 282.47
+    },
+    {
+     "series": "bonds",
+     "label": "1967",
+     "value": 278.01
+    },
+    {
+     "series": "bonds",
+     "label": "1968",
+     "value": 287.11
+    },
+    {
+     "series": "bonds",
+     "label": "1969",
+     "value": 272.71
+    },
+    {
+     "series": "bonds",
+     "label": "1970",
+     "value": 318.41
+    },
+    {
+     "series": "bonds",
+     "label": "1971",
+     "value": 349.57
+    },
+    {
+     "series": "bonds",
+     "label": "1972",
+     "value": 359.42
+    },
+    {
+     "series": "bonds",
+     "label": "1973",
+     "value": 372.57
+    },
+    {
+     "series": "bonds",
+     "label": "1974",
+     "value": 379.98
+    },
+    {
+     "series": "bonds",
+     "label": "1975",
+     "value": 393.68
+    },
+    {
+     "series": "bonds",
+     "label": "1976",
+     "value": 456.61
+    },
+    {
+     "series": "bonds",
+     "label": "1977",
+     "value": 462.5
+    },
+    {
+     "series": "bonds",
+     "label": "1978",
+     "value": 458.9
+    },
+    {
+     "series": "bonds",
+     "label": "1979",
+     "value": 461.98
+    },
+    {
+     "series": "bonds",
+     "label": "1980",
+     "value": 448.17
+    },
+    {
+     "series": "bonds",
+     "label": "1981",
+     "value": 484.91
+    },
+    {
+     "series": "bonds",
+     "label": "1982",
+     "value": 644.04
+    },
+    {
+     "series": "bonds",
+     "label": "1983",
+     "value": 664.65
+    },
+    {
+     "series": "bonds",
+     "label": "1984",
+     "value": 755.92
+    },
+    {
+     "series": "bonds",
+     "label": "1985",
+     "value": 950.29
+    },
+    {
+     "series": "bonds",
+     "label": "1986",
+     "value": 1181.06
+    },
+    {
+     "series": "bonds",
+     "label": "1987",
+     "value": 1122.47
+    },
+    {
+     "series": "bonds",
+     "label": "1988",
+     "value": 1214.78
+    },
+    {
+     "series": "bonds",
+     "label": "1989",
+     "value": 1429.72
+    },
+    {
+     "series": "bonds",
+     "label": "1990",
+     "value": 1518.87
+    },
+    {
+     "series": "bonds",
+     "label": "1991",
+     "value": 1746.77
+    },
+    {
+     "series": "bonds",
+     "label": "1992",
+     "value": 1910.3
+    },
+    {
+     "series": "bonds",
+     "label": "1993",
+     "value": 2181.77
+    },
+    {
+     "series": "bonds",
+     "label": "1994",
+     "value": 2006.43
+    },
+    {
+     "series": "bonds",
+     "label": "1995",
+     "value": 2477.55
+    },
+    {
+     "series": "bonds",
+     "label": "1996",
+     "value": 2512.94
+    },
+    {
+     "series": "bonds",
+     "label": "1997",
+     "value": 2762.71
+    },
+    {
+     "series": "bonds",
+     "label": "1998",
+     "value": 3174.95
+    },
+    {
+     "series": "bonds",
+     "label": "1999",
+     "value": 2912.88
+    },
+    {
+     "series": "bonds",
+     "label": "2000",
+     "value": 3398.03
+    },
+    {
+     "series": "bonds",
+     "label": "2001",
+     "value": 3587.37
+    },
+    {
+     "series": "bonds",
+     "label": "2002",
+     "value": 4129.65
+    },
+    {
+     "series": "bonds",
+     "label": "2003",
+     "value": 4145.15
+    },
+    {
+     "series": "bonds",
+     "label": "2004",
+     "value": 4331.3
+    },
+    {
+     "series": "bonds",
+     "label": "2005",
+     "value": 4455.5
+    },
+    {
+     "series": "bonds",
+     "label": "2006",
+     "value": 4542.87
+    },
+    {
+     "series": "bonds",
+     "label": "2007",
+     "value": 5006.69
+    },
+    {
+     "series": "bonds",
+     "label": "2008",
+     "value": 6013.1
+    },
+    {
+     "series": "bonds",
+     "label": "2009",
+     "value": 5344.65
+    },
+    {
+     "series": "bonds",
+     "label": "2010",
+     "value": 5796.96
+    },
+    {
+     "series": "bonds",
+     "label": "2011",
+     "value": 6726.52
+    },
+    {
+     "series": "bonds",
+     "label": "2012",
+     "value": 6926.4
+    },
+    {
+     "series": "bonds",
+     "label": "2013",
+     "value": 6295.79
+    },
+    {
+     "series": "bonds",
+     "label": "2014",
+     "value": 6972.34
+    },
+    {
+     "series": "bonds",
+     "label": "2015",
+     "value": 7061.89
+    },
+    {
+     "series": "bonds",
+     "label": "2016",
+     "value": 7110.65
+    },
+    {
+     "series": "bonds",
+     "label": "2017",
+     "value": 7309.87
+    },
+    {
+     "series": "bonds",
+     "label": "2018",
+     "value": 7308.65
+    },
+    {
+     "series": "bonds",
+     "label": "2019",
+     "value": 8012.89
+    },
+    {
+     "series": "bonds",
+     "label": "2020",
+     "value": 8920.9
+    },
+    {
+     "series": "bonds",
+     "label": "2021",
+     "value": 8526.95
+    },
+    {
+     "series": "bonds",
+     "label": "2022",
+     "value": 7006.75
+    },
+    {
+     "series": "bonds",
+     "label": "2023",
+     "value": 7278.61
+    },
+    {
+     "series": "bonds",
+     "label": "2024",
+     "value": 7159.45
+    },
+    {
+     "series": "bonds",
+     "label": "2025",
+     "value": 7752.88
+    }
+   ],
+   "race": [
+    {
+     "at": "3+0.2",
+     "year": 1932,
+     "dur": 1.3
+    },
+    {
+     "at": "3:took-0.05",
+     "year": 1936,
+     "dur": 0.8
+    },
+    {
+     "at": "3$-0.1",
+     "year": 2007,
+     "dur": 1.0
+    },
+    {
+     "at": "4:lost-0.1",
+     "year": 2008,
+     "dur": 0.35
+    },
+    {
+     "at": "5-0.05",
+     "year": 2025,
+     "dur": 0.9
+    }
+   ],
+   "overlays": [
+    {
+     "t": "text",
+     "text": "GROWTH OF [$100]",
+     "size": 58,
+     "color": "white",
+     "fx": "rise",
+     "y": 286,
+     "at": {
+      "in": "3-0.08"
+     }
+    },
+    {
+     "t": "text",
+     "text": "START OF 1928 TO END OF 2025 · EACH LINE IS 10× THE ONE BELOW",
+     "size": 26,
+     "color": "dim",
+     "fx": "rise",
+     "y": 344,
+     "at": {
+      "in": "3-0.02"
+     },
+     "font": "bold",
+     "stroke": 0
+    },
+    {
+     "t": "count",
+     "count_from": 1928,
+     "group": false,
+     "ease": "io",
+     "size": 118,
+     "color": "white",
+     "fx": "fade",
+     "y": 446,
+     "at": {
+      "in": "3-0.08"
+     },
+     "keys": [
+      {
+       "at": "3+0.2",
+       "to": 1932,
+       "dur": 1.3
+      },
+      {
+       "at": "3:took-0.05",
+       "to": 1936,
+       "dur": 0.8
+      },
+      {
+       "at": "3$-0.1",
+       "to": 2007,
+       "dur": 1.0
+      },
+      {
+       "at": "4:lost-0.1",
+       "to": 2008,
+       "dur": 0.35
+      },
+      {
+       "at": "5-0.05",
+       "to": 2025,
+       "dur": 0.9
+      }
+     ]
+    },
+    {
+     "t": "text",
+     "text": "STOCKS · S&P 500",
+     "size": 30,
+     "color": "green",
+     "fx": "fade",
+     "y": 548,
+     "at": {
+      "in": "3-0.02"
+     },
+     "x": 300
+    },
+    {
+     "t": "text",
+     "text": "10-YEAR TREASURY BONDS",
+     "size": 30,
+     "color": "gold",
+     "fx": "fade",
+     "y": 548,
+     "at": {
+      "in": "3-0.02"
+     },
+     "x": 745
+    },
+    {
+     "t": "text",
+     "text": "$100",
+     "size": 24,
+     "color": "dim",
+     "fx": "fade",
+     "at": {
+      "in": "3-0.05"
+     },
+     "anchor": "g100",
+     "dx": -12,
+     "align": "right",
+     "font": "bold",
+     "stroke": 3
+    },
+    {
+     "t": "text",
+     "text": "$1K",
+     "size": 24,
+     "color": "dim",
+     "fx": "fade",
+     "at": {
+      "in": "3-0.05"
+     },
+     "anchor": "g1k",
+     "dx": -12,
+     "align": "right",
+     "font": "bold",
+     "stroke": 3
+    },
+    {
+     "t": "text",
+     "text": "$10K",
+     "size": 24,
+     "color": "dim",
+     "fx": "fade",
+     "at": {
+      "in": "3-0.05"
+     },
+     "anchor": "g10k",
+     "dx": -12,
+     "align": "right",
+     "font": "bold",
+     "stroke": 3
+    },
+    {
+     "t": "text",
+     "text": "$100K",
+     "size": 24,
+     "color": "dim",
+     "fx": "fade",
+     "at": {
+      "in": "3-0.05"
+     },
+     "anchor": "g100k",
+     "dx": -12,
+     "align": "right",
+     "font": "bold",
+     "stroke": 3
+    },
+    {
+     "t": "text",
+     "text": "$1M",
+     "size": 24,
+     "color": "dim",
+     "fx": "fade",
+     "at": {
+      "in": "3-0.05"
+     },
+     "anchor": "g1m",
+     "dx": -12,
+     "align": "right",
+     "font": "bold",
+     "stroke": 3
+    },
+    {
+     "t": "text",
+     "text": "1928",
+     "size": 23,
+     "color": "dim",
+     "fx": "fade",
+     "at": {
+      "in": "3-0.05"
+     },
+     "anchor": "t1928",
+     "dy": 27,
+     "font": "bold",
+     "stroke": 3
+    },
+    {
+     "t": "text",
+     "text": "1950",
+     "size": 23,
+     "color": "dim",
+     "fx": "fade",
+     "at": {
+      "in": "3-0.05"
+     },
+     "anchor": "t1950",
+     "dy": 27,
+     "font": "bold",
+     "stroke": 3
+    },
+    {
+     "t": "text",
+     "text": "1975",
+     "size": 23,
+     "color": "dim",
+     "fx": "fade",
+     "at": {
+      "in": "3-0.05"
+     },
+     "anchor": "t1975",
+     "dy": 27,
+     "font": "bold",
+     "stroke": 3
+    },
+    {
+     "t": "text",
+     "text": "2000",
+     "size": 23,
+     "color": "dim",
+     "fx": "fade",
+     "at": {
+      "in": "3-0.05"
+     },
+     "anchor": "t2000",
+     "dy": 27,
+     "font": "bold",
+     "stroke": 3
+    },
+    {
+     "t": "text",
+     "text": "2025",
+     "size": 23,
+     "color": "dim",
+     "fx": "fade",
+     "at": {
+      "in": "3-0.05"
+     },
+     "anchor": "t2025",
+     "dx": 8,
+     "dy": 27,
+     "align": "right",
+     "font": "bold",
+     "stroke": 3
+    },
+    {
+     "t": "ring",
+     "r": 20,
+     "width": 6,
+     "color": "red",
+     "anchor": "s1932",
+     "dur": 0.4,
+     "at": {
+      "in": "3:crashed-0.05",
+      "out": "4:lost-0.25"
+     }
+    },
+    {
+     "t": "line",
+     "pts": [
+      [
+       176,
+       938
+      ],
+      {
+       "anchor": "s1932",
+       "dx": 0,
+       "dy": -26
+      }
+     ],
+     "color": "red",
+     "width": 5,
+     "arrow": true,
+     "dur": 0.4,
+     "at": {
+      "in": "3:sixty-five-0.1",
+      "out": "4:lost-0.25"
+     }
+    },
+    {
+     "t": "text",
+     "text": "[−65%]",
+     "size": 124,
+     "color": "white",
+     "fx": "pop",
+     "y": 762,
+     "hi": "red",
+     "x": 400,
+     "at": {
+      "in": "3:sixty-five-0.1",
+      "out": "4:lost-0.25"
+     }
+    },
+    {
+     "t": "text",
+     "text": "YEAR-END 1928 TO YEAR-END 1932",
+     "size": 26,
+     "color": "dim",
+     "fx": "rise",
+     "y": 846,
+     "font": "bold",
+     "stroke": 0,
+     "x": 400,
+     "at": {
+      "in": "3:sixty-five+0.05",
+      "out": "4:lost-0.25"
+     }
+    },
+    {
+     "t": "text",
+     "text": "BACK BY THE END OF [1936]",
+     "size": 34,
+     "color": "white",
+     "fx": "rise",
+     "y": 902,
+     "x": 400,
+     "at": {
+      "in": "3:nineteen#2-0.05",
+      "out": "4:lost-0.25"
+     }
+    },
+    {
+     "t": "ring",
+     "r": 20,
+     "width": 6,
+     "color": "red",
+     "anchor": "s2008",
+     "dur": 0.3,
+     "at": {
+      "in": "4:lost-0.05",
+      "out": "5:about-0.15"
+     }
+    },
+    {
+     "t": "ring",
+     "r": 20,
+     "width": 6,
+     "color": "gold",
+     "anchor": "b2008",
+     "dur": 0.3,
+     "at": {
+      "in": "4:bonds-0.05",
+      "out": "5:about-0.15"
+     }
+    },
+    {
+     "t": "text",
+     "text": "2008",
+     "size": 54,
+     "color": "white",
+     "fx": "rise",
+     "y": 716,
+     "x": 380,
+     "at": {
+      "in": "4:lost-0.12",
+      "out": "5:about-0.15"
+     }
+    },
+    {
+     "t": "text",
+     "text": "STOCKS [−37%]",
+     "size": 60,
+     "color": "white",
+     "fx": "pop",
+     "y": 798,
+     "hi": "red",
+     "x": 380,
+     "at": {
+      "in": "4:lost-0.02",
+      "out": "5:about-0.15"
+     }
+    },
+    {
+     "t": "text",
+     "text": "BONDS [+20%]",
+     "size": 60,
+     "color": "white",
+     "fx": "pop",
+     "y": 878,
+     "hi": "gold",
+     "x": 380,
+     "at": {
+      "in": "4:bonds-0.05",
+      "out": "5:about-0.15"
+     }
+    },
+    {
+     "t": "text",
+     "text": "[$1.16 MILLION]",
+     "size": 46,
+     "color": "white",
+     "fx": "pop",
+     "at": {
+      "in": "5:ended+0.35"
+     },
+     "hi": "green",
+     "anchor": "s_end",
+     "dx": -100,
+     "dy": 42,
+     "align": "right"
+    },
+    {
+     "t": "text",
+     "text": "[$7,753]",
+     "size": 46,
+     "color": "white",
+     "fx": "pop",
+     "at": {
+      "in": "5:ended+0.45"
+     },
+     "hi": "gold",
+     "anchor": "b_end",
+     "dx": -10,
+     "dy": 62,
+     "align": "right"
+    },
+    {
+     "t": "text",
+     "text": "[≈150×]",
+     "size": 66,
+     "color": "white",
+     "fx": "pop",
+     "y": 872,
+     "at": {
+      "in": "5:about-0.05"
+     },
+     "hi": "white",
+     "x": 835
+    },
+    {
+     "t": "text",
+     "text": "AS MUCH",
+     "size": 28,
+     "color": "white",
+     "fx": "rise",
+     "y": 926,
+     "at": {
+      "in": "5:about-0.05"
+     },
+     "x": 835
+    }
+   ],
+   "tag": "Source: NYU Stern (A. Damodaran), Jan. 2026 · year-end values · log scale\nS&P 500 with dividends vs 10-year Treasury bonds · before fees and taxes"
+  },
+  {
+   "id": "cushion",
+   "plate": "cushion",
+   "rows": [
+    {
+     "label": "1929",
+     "value": 4.2,
+     "up": true
+    },
+    {
+     "label": "1930",
+     "value": 4.54,
+     "up": true
+    },
+    {
+     "label": "1931",
+     "value": 2.56,
+     "up": false
+    },
+    {
+     "label": "1932",
+     "value": 8.79,
+     "up": true
+    },
+    {
+     "label": "1934",
+     "value": 7.96,
+     "up": true
+    },
+    {
+     "label": "1937",
+     "value": 1.38,
+     "up": true
+    },
+    {
+     "label": "1939",
+     "value": 4.41,
+     "up": true
+    },
+    {
+     "label": "1940",
+     "value": 5.4,
+     "up": true
+    },
+    {
+     "label": "1941",
+     "value": 2.02,
+     "up": false
+    },
+    {
+     "label": "1946",
+     "value": 3.13,
+     "up": true
+    },
+    {
+     "label": "1953",
+     "value": 4.14,
+     "up": true
+    },
+    {
+     "label": "1957",
+     "value": 6.8,
+     "up": true
+    },
+    {
+     "label": "1962",
+     "value": 5.69,
+     "up": true
+    },
+    {
+     "label": "1966",
+     "value": 2.91,
+     "up": true
+    },
+    {
+     "label": "1969",
+     "value": 5.01,
+     "up": false
+    },
+    {
+     "label": "1973",
+     "value": 3.66,
+     "up": true
+    },
+    {
+     "label": "1974",
+     "value": 1.99,
+     "up": true
+    },
+    {
+     "label": "1977",
+     "value": 1.29,
+     "up": true
+    },
+    {
+     "label": "1981",
+     "value": 8.2,
+     "up": true
+    },
+    {
+     "label": "1990",
+     "value": 6.24,
+     "up": true
+    },
+    {
+     "label": "2000",
+     "value": 16.66,
+     "up": true
+    },
+    {
+     "label": "2001",
+     "value": 5.57,
+     "up": true
+    },
+    {
+     "label": "2002",
+     "value": 15.12,
+     "up": true
+    },
+    {
+     "label": "2008",
+     "value": 20.1,
+     "up": true
+    },
+    {
+     "label": "2018",
+     "value": 0.02,
+     "up": false
+    },
+    {
+     "label": "2022",
+     "value": 17.83,
+     "up": false
+    }
+   ],
+   "overlays": [
+    {
+     "t": "text",
+     "text": "WHY PEOPLE HOLD [BONDS]",
+     "size": 60,
+     "color": "white",
+     "fx": "rise",
+     "y": 290,
+     "at": {
+      "in": "6-0.02"
+     }
+    },
+    {
+     "t": "text",
+     "text": "EACH TILE: A YEAR U.S. STOCKS LOST MONEY · 1928 TO 2025",
+     "size": 27,
+     "color": "dim",
+     "fx": "rise",
+     "y": 356,
+     "at": {
+      "in": "6+0.05"
+     },
+     "font": "bold",
+     "stroke": 0
+    },
+    {
+     "t": "text",
+     "text": "[21 OF 26]",
+     "size": 112,
+     "color": "white",
+     "fx": "pop",
+     "y": 468,
+     "at": {
+      "in": "6:twenty-one-0.08"
+     }
+    },
+    {
+     "t": "text",
+     "text": "YEARS STOCKS FELL, BONDS [ROSE]",
+     "size": 42,
+     "color": "white",
+     "fx": "rise",
+     "y": 566,
+     "at": {
+      "in": "6:years-0.05"
+     },
+     "maxw": 940
+    },
+    {
+     "t": "text",
+     "text": "BOTH FELL IN [5]: 1931 · 1941 · 1969 · 2018 · 2022",
+     "size": 29,
+     "color": "white",
+     "fx": "rise",
+     "at": {
+      "in": "6:twenty-six-0.1"
+     },
+     "hi": "red",
+     "anchor": "front",
+     "dy": 46,
+     "maxw": 900
+    },
+    {
+     "t": "text",
+     "text": "1929",
+     "size": 22,
+     "color": "white",
+     "fx": "fade",
+     "at": {
+      "in": "6+0.45"
+     },
+     "anchor": "tile_a",
+     "font": "bold",
+     "stroke": 3
+    },
+    {
+     "t": "text",
+     "text": "1930",
+     "size": 22,
+     "color": "white",
+     "fx": "fade",
+     "at": {
+      "in": "6+0.45"
+     },
+     "anchor": "tile_b",
+     "font": "bold",
+     "stroke": 3
+    },
+    {
+     "t": "text",
+     "text": "1931",
+     "size": 22,
+     "color": "white",
+     "fx": "fade",
+     "at": {
+      "in": "6+0.45"
+     },
+     "anchor": "tile_c",
+     "font": "bold",
+     "stroke": 3
+    },
+    {
+     "t": "text",
+     "text": "1932",
+     "size": 22,
+     "color": "white",
+     "fx": "fade",
+     "at": {
+      "in": "6+0.45"
+     },
+     "anchor": "tile_d",
+     "font": "bold",
+     "stroke": 3
+    },
+    {
+     "t": "text",
+     "text": "1934",
+     "size": 22,
+     "color": "white",
+     "fx": "fade",
+     "at": {
+      "in": "6+0.45"
+     },
+     "anchor": "tile_e",
+     "font": "bold",
+     "stroke": 3
+    },
+    {
+     "t": "text",
+     "text": "1937",
+     "size": 22,
+     "color": "white",
+     "fx": "fade",
+     "at": {
+      "in": "6+0.45"
+     },
+     "anchor": "tile_f",
+     "font": "bold",
+     "stroke": 3
+    },
+    {
+     "t": "text",
+     "text": "1939",
+     "size": 22,
+     "color": "white",
+     "fx": "fade",
+     "at": {
+      "in": "6+0.45"
+     },
+     "anchor": "tile_g",
+     "font": "bold",
+     "stroke": 3
+    },
+    {
+     "t": "text",
+     "text": "1940",
+     "size": 22,
+     "color": "white",
+     "fx": "fade",
+     "at": {
+      "in": "6+0.45"
+     },
+     "anchor": "tile_h",
+     "font": "bold",
+     "stroke": 3
+    },
+    {
+     "t": "text",
+     "text": "1941",
+     "size": 22,
+     "color": "white",
+     "fx": "fade",
+     "at": {
+      "in": "6+0.45"
+     },
+     "anchor": "tile_i",
+     "font": "bold",
+     "stroke": 3
+    },
+    {
+     "t": "text",
+     "text": "1946",
+     "size": 22,
+     "color": "white",
+     "fx": "fade",
+     "at": {
+      "in": "6+0.45"
+     },
+     "anchor": "tile_j",
+     "font": "bold",
+     "stroke": 3
+    },
+    {
+     "t": "text",
+     "text": "1953",
+     "size": 22,
+     "color": "white",
+     "fx": "fade",
+     "at": {
+      "in": "6+0.45"
+     },
+     "anchor": "tile_k",
+     "font": "bold",
+     "stroke": 3
+    },
+    {
+     "t": "text",
+     "text": "1957",
+     "size": 22,
+     "color": "white",
+     "fx": "fade",
+     "at": {
+      "in": "6+0.45"
+     },
+     "anchor": "tile_l",
+     "font": "bold",
+     "stroke": 3
+    },
+    {
+     "t": "text",
+     "text": "1962",
+     "size": 22,
+     "color": "white",
+     "fx": "fade",
+     "at": {
+      "in": "6+0.45"
+     },
+     "anchor": "tile_m",
+     "font": "bold",
+     "stroke": 3
+    },
+    {
+     "t": "text",
+     "text": "1966",
+     "size": 22,
+     "color": "white",
+     "fx": "fade",
+     "at": {
+      "in": "6+0.45"
+     },
+     "anchor": "tile_n",
+     "font": "bold",
+     "stroke": 3
+    },
+    {
+     "t": "text",
+     "text": "1969",
+     "size": 22,
+     "color": "white",
+     "fx": "fade",
+     "at": {
+      "in": "6+0.45"
+     },
+     "anchor": "tile_o",
+     "font": "bold",
+     "stroke": 3
+    },
+    {
+     "t": "text",
+     "text": "1973",
+     "size": 22,
+     "color": "white",
+     "fx": "fade",
+     "at": {
+      "in": "6+0.45"
+     },
+     "anchor": "tile_p",
+     "font": "bold",
+     "stroke": 3
+    },
+    {
+     "t": "text",
+     "text": "1974",
+     "size": 22,
+     "color": "white",
+     "fx": "fade",
+     "at": {
+      "in": "6+0.45"
+     },
+     "anchor": "tile_q",
+     "font": "bold",
+     "stroke": 3
+    },
+    {
+     "t": "text",
+     "text": "1977",
+     "size": 22,
+     "color": "white",
+     "fx": "fade",
+     "at": {
+      "in": "6+0.45"
+     },
+     "anchor": "tile_r",
+     "font": "bold",
+     "stroke": 3
+    },
+    {
+     "t": "text",
+     "text": "1981",
+     "size": 22,
+     "color": "white",
+     "fx": "fade",
+     "at": {
+      "in": "6+0.45"
+     },
+     "anchor": "tile_s",
+     "font": "bold",
+     "stroke": 3
+    },
+    {
+     "t": "text",
+     "text": "1990",
+     "size": 22,
+     "color": "white",
+     "fx": "fade",
+     "at": {
+      "in": "6+0.45"
+     },
+     "anchor": "tile_t",
+     "font": "bold",
+     "stroke": 3
+    },
+    {
+     "t": "text",
+     "text": "2000",
+     "size": 22,
+     "color": "white",
+     "fx": "fade",
+     "at": {
+      "in": "6+0.45"
+     },
+     "anchor": "tile_u",
+     "font": "bold",
+     "stroke": 3
+    },
+    {
+     "t": "text",
+     "text": "2001",
+     "size": 22,
+     "color": "white",
+     "fx": "fade",
+     "at": {
+      "in": "6+0.45"
+     },
+     "anchor": "tile_v",
+     "font": "bold",
+     "stroke": 3
+    },
+    {
+     "t": "text",
+     "text": "2002",
+     "size": 22,
+     "color": "white",
+     "fx": "fade",
+     "at": {
+      "in": "6+0.45"
+     },
+     "anchor": "tile_w",
+     "font": "bold",
+     "stroke": 3
+    },
+    {
+     "t": "text",
+     "text": "2008",
+     "size": 22,
+     "color": "white",
+     "fx": "fade",
+     "at": {
+      "in": "6+0.45"
+     },
+     "anchor": "tile_x",
+     "font": "bold",
+     "stroke": 3
+    },
+    {
+     "t": "text",
+     "text": "2018",
+     "size": 22,
+     "color": "white",
+     "fx": "fade",
+     "at": {
+      "in": "6+0.45"
+     },
+     "anchor": "tile_y",
+     "font": "bold",
+     "stroke": 3
+    },
+    {
+     "t": "text",
+     "text": "2022",
+     "size": 22,
+     "color": "white",
+     "fx": "fade",
+     "at": {
+      "in": "6+0.45"
+     },
+     "anchor": "tile_z",
+     "font": "bold",
+     "stroke": 3
+    }
+   ],
+   "at": {
+    "start": "6-0.08",
+    "up": "6:twenty-one-0.1",
+    "down": "6:twenty-six-0.1"
+   },
+   "tag": "Source: NYU Stern (A. Damodaran), Jan. 2026 · calendar-year total returns\nS&P 500 with dividends vs 10-year Treasury bonds · gold = bonds rose that year"
+  },
+  {
+   "id": "under",
+   "plate": "under",
+   "rows": [
+    {
+     "label": "1940",
+     "value": 100.0
+    },
+    {
+     "label": "1941",
+     "value": 89.12
+    },
+    {
+     "label": "1942",
+     "value": 83.62
+    },
+    {
+     "label": "1943",
+     "value": 83.24
+    },
+    {
+     "label": "1944",
+     "value": 83.47
+    },
+    {
+     "label": "1945",
+     "value": 84.74
+    },
+    {
+     "label": "1946",
+     "value": 73.98
+    },
+    {
+     "label": "1947",
+     "value": 68.59
+    },
+    {
+     "label": "1948",
+     "value": 67.9
+    },
+    {
+     "label": "1949",
+     "value": 72.57
+    },
+    {
+     "label": "1950",
+     "value": 68.8
+    },
+    {
+     "label": "1951",
+     "value": 64.72
+    },
+    {
+     "label": "1952",
+     "value": 65.69
+    },
+    {
+     "label": "1953",
+     "value": 67.9
+    },
+    {
+     "label": "1954",
+     "value": 70.66
+    },
+    {
+     "label": "1955",
+     "value": 69.46
+    },
+    {
+     "label": "1956",
+     "value": 65.92
+    },
+    {
+     "label": "1957",
+     "value": 68.42
+    },
+    {
+     "label": "1958",
+     "value": 65.83
+    },
+    {
+     "label": "1959",
+     "value": 62.99
+    },
+    {
+     "label": "1960",
+     "value": 69.38
+    },
+    {
+     "label": "1961",
+     "value": 70.34
+    },
+    {
+     "label": "1962",
+     "value": 73.36
+    },
+    {
+     "label": "1963",
+     "value": 73.4
+    },
+    {
+     "label": "1964",
+     "value": 75.4
+    },
+    {
+     "label": "1965",
+     "value": 74.51
+    },
+    {
+     "label": "1966",
+     "value": 74.11
+    },
+    {
+     "label": "1967",
+     "value": 70.79
+    },
+    {
+     "label": "1968",
+     "value": 69.81
+    },
+    {
+     "label": "1969",
+     "value": 62.44
+    },
+    {
+     "label": "1970",
+     "value": 69.06
+    },
+    {
+     "label": "1971",
+     "value": 73.42
+    },
+    {
+     "label": "1972",
+     "value": 73.0
+    },
+    {
+     "label": "1973",
+     "value": 69.61
+    },
+    {
+     "label": "1974",
+     "value": 63.2
+    },
+    {
+     "label": "1975",
+     "value": 61.23
+    },
+    {
+     "label": "1976",
+     "value": 67.72
+    },
+    {
+     "label": "1977",
+     "value": 64.29
+    },
+    {
+     "label": "1978",
+     "value": 58.51
+    },
+    {
+     "label": "1979",
+     "value": 51.99
+    },
+    {
+     "label": "1980",
+     "value": 44.83
+    },
+    {
+     "label": "1981",
+     "value": 44.53
+    },
+    {
+     "label": "1982",
+     "value": 56.96
+    },
+    {
+     "label": "1983",
+     "value": 56.63
+    },
+    {
+     "label": "1984",
+     "value": 61.97
+    },
+    {
+     "label": "1985",
+     "value": 75.05
+    },
+    {
+     "label": "1986",
+     "value": 92.26
+    },
+    {
+     "label": "1987",
+     "value": 83.96
+    },
+    {
+     "label": "1988",
+     "value": 87.02
+    },
+    {
+     "label": "1989",
+     "value": 97.87
+    },
+    {
+     "label": "1990",
+     "value": 97.99
+    },
+    {
+     "label": "1991",
+     "value": 109.34
+    }
+   ],
+   "race": [
+    {
+     "at": "7:bonds+0.2",
+     "year": 1991,
+     "dur": 2.0
+    }
+   ],
+   "at": {
+    "start": "7-0.08"
+   },
+   "tag": "Sources: NYU Stern (A. Damodaran) returns · BLS CPI-U via FRED · MoneyScope math\n10-year Treasury bonds, rolled over every year · year-end values · to scale",
+   "overlays": [
+    {
+     "t": "text",
+     "text": "BONDS [AFTER INFLATION]",
+     "size": 60,
+     "color": "white",
+     "fx": "rise",
+     "y": 290,
+     "at": {
+      "in": "7-0.02"
+     }
+    },
+    {
+     "t": "text",
+     "text": "BUYING POWER OF BONDS BOUGHT AT THE END OF 1940",
+     "size": 27,
+     "color": "dim",
+     "fx": "rise",
+     "y": 356,
+     "at": {
+      "in": "7+0.05"
+     },
+     "font": "bold",
+     "stroke": 0
+    },
+    {
+     "t": "text",
+     "text": "[51 YEARS]",
+     "size": 124,
+     "color": "white",
+     "fx": "pop",
+     "y": 472,
+     "at": {
+      "in": "7:took-0.05"
+     }
+    },
+    {
+     "t": "text",
+     "text": "TO BREAK EVEN",
+     "size": 48,
+     "color": "white",
+     "fx": "rise",
+     "y": 576,
+     "at": {
+      "in": "7:took-0.05"
+     }
+    },
+    {
+     "t": "text",
+     "text": "1940 LEVEL",
+     "size": 25,
+     "color": "white",
+     "fx": "fade",
+     "at": {
+      "in": "7+0.1"
+     },
+     "anchor": "level_l",
+     "dx": 6,
+     "dy": -24,
+     "align": "left",
+     "font": "bold",
+     "stroke": 3
+    },
+    {
+     "t": "text",
+     "text": "1940",
+     "size": 24,
+     "color": "dim",
+     "fx": "fade",
+     "at": {
+      "in": "7+0.1"
+     },
+     "anchor": "floor_l",
+     "dy": 28,
+     "align": "left",
+     "font": "bold",
+     "stroke": 3
+    },
+    {
+     "t": "text",
+     "text": "1991",
+     "size": 24,
+     "color": "dim",
+     "fx": "fade",
+     "at": {
+      "in": "7+0.1"
+     },
+     "anchor": "floor_r",
+     "dy": 28,
+     "align": "right",
+     "font": "bold",
+     "stroke": 3
+    },
+    {
+     "t": "text",
+     "text": "BUYS LESS THAN IN 1940",
+     "size": 27,
+     "color": "dim",
+     "fx": "fade",
+     "y": 1166,
+     "at": {
+      "in": "7:bonds"
+     },
+     "x": 400,
+     "font": "bold",
+     "stroke": 3
+    },
+    {
+     "t": "text",
+     "text": "1981: [−55%]",
+     "size": 40,
+     "color": "white",
+     "fx": "pop",
+     "at": {
+      "in": "7:forty-0.1"
+     },
+     "hi": "red",
+     "anchor": "low",
+     "dy": 54
+    }
+   ]
+  },
+  {
+   "id": "real",
+   "plate": "cubes",
+   "at": {
+    "start": "8-0.08",
+    "bonds": "8:grew-0.1",
+    "stocks": "8:stocks-0.1"
+   },
+   "rows": [
+    {
+     "label": "BONDS",
+     "value": 4.14
+    },
+    {
+     "label": "STOCKS",
+     "value": 618.0
+    }
+   ],
+   "tag": "Sources: NYU Stern (A. Damodaran) · BLS CPI-U via FRED · MoneyScope math\nPrices rose 18.7× from Dec. 1927 to Dec. 2025 · cube counts to scale",
+   "overlays": [
+    {
+     "t": "text",
+     "text": "AFTER INFLATION · [98 YEARS]",
+     "size": 58,
+     "color": "white",
+     "fx": "rise",
+     "y": 290,
+     "at": {
+      "in": "8-0.02"
+     }
+    },
+    {
+     "t": "text",
+     "text": "1 CUBE = WHAT THE $100 COULD BUY IN 1928",
+     "size": 27,
+     "color": "dim",
+     "fx": "rise",
+     "y": 356,
+     "at": {
+      "in": "8+0.05"
+     },
+     "font": "bold",
+     "stroke": 0
+    },
+    {
+     "t": "text",
+     "text": "[≈4×]",
+     "size": 84,
+     "color": "white",
+     "fx": "pop",
+     "at": {
+      "in": "8:four-0.15"
+     },
+     "hi": "gold",
+     "anchor": "bond_top",
+     "dy": -58
+    },
+    {
+     "t": "text",
+     "text": "BONDS",
+     "size": 34,
+     "color": "gold",
+     "fx": "fade",
+     "at": {
+      "in": "8+0.2"
+     },
+     "anchor": "bond_base",
+     "dy": 34
+    },
+    {
+     "t": "text",
+     "text": "[618×]",
+     "size": 100,
+     "color": "white",
+     "fx": "pop",
+     "at": {
+      "in": "8:stocks+0.15"
+     },
+     "hi": "green",
+     "anchor": "stock_top",
+     "dy": -70
+    },
+    {
+     "t": "text",
+     "text": "STOCKS",
+     "size": 34,
+     "color": "green",
+     "fx": "fade",
+     "at": {
+      "in": "8+0.2"
+     },
+     "anchor": "stock_base",
+     "dy": 6
+    }
+   ]
+  },
+  {
+   "id": "century",
+   "plate": "towers",
+   "mode": "grow",
+   "mirror": true,
+   "at": {
+    "start": "9-0.08",
+    "grow": "9:became-0.1"
+   },
+   "rows": [
+    {
+     "label": "STOCKS",
+     "value": 14751,
+     "color": "green"
+    },
+    {
+     "label": "BONDS",
+     "value": 117,
+     "color": "gold"
+    }
+   ],
+   "tag": "Source: Ibbotson et al., Exponential Wealth, CFA Institute Research Foundation\nSept. 2026 · large U.S. stocks vs long-term Treasury bonds · to scale",
+   "overlays": [
+    {
+     "t": "text",
+     "text": "A NEW [100-YEAR] STUDY",
+     "size": 60,
+     "color": "white",
+     "fx": "rise",
+     "y": 290,
+     "at": {
+      "in": "9-0.02"
+     }
+    },
+    {
+     "t": "text",
+     "text": "1926 TO 2025 · CFA INSTITUTE RESEARCH FOUNDATION, 2026",
+     "size": 27,
+     "color": "dim",
+     "fx": "rise",
+     "y": 356,
+     "at": {
+      "in": "9+0.1"
+     },
+     "font": "bold",
+     "stroke": 0
+    },
+    {
+     "t": "text",
+     "text": "$1 BECAME",
+     "size": 50,
+     "color": "white",
+     "fx": "rise",
+     "y": 452,
+     "at": {
+      "in": "9:one-0.1"
+     },
+     "x": 300
+    },
+    {
+     "t": "text",
+     "text": "[$14,751]",
+     "size": 84,
+     "color": "white",
+     "fx": "pop",
+     "at": {
+      "in": "9:almost-0.05"
+     },
+     "hi": "green",
+     "anchor": "top_a",
+     "dy": -78
+    },
+    {
+     "t": "text",
+     "text": "STOCKS",
+     "size": 36,
+     "color": "green",
+     "fx": "fade",
+     "at": {
+      "in": "9:became"
+     },
+     "anchor": "base_a",
+     "dy": 22
+    },
+    {
+     "t": "text",
+     "text": "[$117]",
+     "size": 80,
+     "color": "white",
+     "fx": "pop",
+     "at": {
+      "in": "9:stocks+0.3"
+     },
+     "hi": "gold",
+     "anchor": "top_b",
+     "dy": -76
+    },
+    {
+     "t": "text",
+     "text": "BONDS",
+     "size": 36,
+     "color": "gold",
+     "fx": "fade",
+     "at": {
+      "in": "9:became"
+     },
+     "anchor": "base_b",
+     "dy": 34
+    }
+   ]
+  },
+  {
+   "id": "caveat",
+   "plate_from": "ride",
+   "at": {
+    "start": "10-0.08"
+   },
+   "bg": {
+    "blur": 7,
+    "dim": 0.62
+   },
+   "tag": "Sources: Exponential Wealth (CFA Institute Research Foundation, Sept. 2026)\nChapter 2 (Ibbotson, Siegel, Idzorek) and chapter 10 (McQuarrie)",
+   "overlays": [
+    {
+     "t": "text",
+     "text": "THAT'S [HISTORY]",
+     "size": 84,
+     "color": "white",
+     "fx": "rise",
+     "y": 400,
+     "at": {
+      "in": "10:history-0.1"
+     }
+    },
+    {
+     "t": "chip",
+     "text": "BEFORE FEES & TAXES",
+     "size": 46,
+     "color": "navy",
+     "fx": "pop",
+     "y": 520,
+     "at": {
+      "in": "10:before-0.05"
+     },
+     "fill": "white"
+    },
+    {
+     "t": "text",
+     "text": "[NOT A PROMISE]",
+     "size": 98,
+     "color": "white",
+     "fx": "pop",
+     "y": 652,
+     "at": {
+      "in": "10:not-0.05"
+     },
+     "maxw": 920
+    },
+    {
+     "t": "text",
+     "text": "IN THE 1800s",
+     "size": 52,
+     "color": "white",
+     "fx": "rise",
+     "y": 850,
+     "at": {
+      "in": "10:in-0.05"
+     }
+    },
+    {
+     "t": "text",
+     "text": "STOCKS & BONDS RAN LIKE\n[A HORSE RACE]",
+     "size": 60,
+     "color": "white",
+     "fx": "rise",
+     "y": 968,
+     "at": {
+      "in": "10:the#2-0.05"
+     },
+     "maxw": 800
+    },
+    {
+     "t": "text",
+     "text": "EDWARD McQUARRIE, IN THE SAME 2026 BOOK",
+     "size": 27,
+     "color": "dim",
+     "fx": "rise",
+     "y": 1100,
+     "at": {
+      "in": "10:study-0.05"
+     },
+     "font": "bold",
+     "stroke": 0
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "plate_from": "hook",
+   "at": {
+    "start": "11-0.14"
+   },
+   "drift": 0.03,
+   "tag": "Sources: NYU Stern (Damodaran, 2026) · BLS via FRED · CFA Institute RF (2026)",
+   "overlays": [
+    {
+     "t": "dim",
+     "alpha": 0.76,
+     "fx": "fade"
+    },
+    {
+     "t": "text",
+     "text": "WHICH DO [YOU] HOLD?",
+     "size": 84,
+     "color": "white",
+     "fx": "pop",
+     "y": 540,
+     "at": {
+      "in": "11-0.05"
+     },
+     "maxw": 940
+    },
+    {
+     "t": "text",
+     "text": "STOCKS",
+     "size": 60,
+     "color": "green",
+     "fx": "pop",
+     "y": 690,
+     "at": {
+      "in": "11:stocks-0.05"
+     },
+     "x": 210
+    },
+    {
+     "t": "text",
+     "text": "BONDS",
+     "size": 60,
+     "color": "gold",
+     "fx": "pop",
+     "y": 690,
+     "at": {
+      "in": "11:bonds-0.05"
+     },
+     "x": 545
+    },
+    {
+     "t": "text",
+     "text": "BOTH",
+     "size": 60,
+     "color": "white",
+     "fx": "pop",
+     "y": 690,
+     "at": {
+      "in": "11:both-0.05"
+     },
+     "x": 860
+    },
+    {
+     "t": "chip",
+     "text": "COMMENT ONE WORD",
+     "size": 56,
+     "color": "navy",
+     "fx": "pop",
+     "y": 860,
+     "at": {
+      "in": "12-0.05"
+     },
+     "fill": "gold"
+    },
+    {
+     "t": "chip",
+     "text": "FOLLOW MONEYSCOPE",
+     "size": 58,
+     "color": "navy",
+     "fx": "pop",
+     "y": 1040,
+     "at": {
+      "in": "12:follow-0.05"
+     },
+     "fill": "white"
+    },
+    {
+     "t": "text",
+     "text": "FOR MORE MONEY MATH",
+     "size": 34,
+     "color": "white",
+     "fx": "rise",
+     "y": 1128,
+     "at": {
+      "in": "12:for-0.05"
+     }
+    },
+    {
+     "t": "text",
+     "text": "Not financial advice.",
+     "size": 34,
+     "color": "dim",
+     "fx": "fade",
+     "y": 1262,
+     "font": "bold",
+     "stroke": 0
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "value": "1,157,598.95",
+   "claim": "Columns used: 'S&P 500 (includes dividends)', '3-month T.Bill' and 'US T. Bond (10-year)', annual returns, and the value at each year-end of $100 invested at the start of 1928 in each. Year: S&P 500 return, T-bill return, T-bond return; S&P 500 value, T-bill value, T-bond value. 1928: 43.81%, 3.08%, 0.84%; $143.81, $103.08, $100.84 | 1929: -8.30%, 3.16%, 4.20%; $131.88, $106.34, $105.07 | 1930: -25.12%, 4.55%, 4.54%; $98.75, $111.18, $109.85 | 1931: -43.84%, 2.31%, -2.56%; $55.46, $113.74, $107.03 | 1932: -8.64%, 1.07%, 8.79%; $50.66, $114.96, $116.44 | 1933: 49.98%, 0.96%, 1.86%; $75.99, $116.06, $118.60 | 1934: -1.19%, 0.28%, 7.96%; $75.09, $116.39, $128.05 | 1935: 46.74%, 0.17%, 4.47%; $110.18, $116.58, $133.78 | 1936: 31.94%, 0.17%, 5.02%; $145.38, $116.78, $140.49 | 1937: -35.34%, 0.28%, 1.38%; $94.00, $117.11, $142.43 | 1938: 29.28%, 0.07%, 4.21%; $121.53, $117.18, $148.43 | 1939: -1.10%, 0.05%, 4.41%; $120.20, $117.24, $154.98 | 1940: -10.67%, 0.04%, 5.40%; $107.37, $117.28, $163.35 | 1941: -12.77%, 0.13%, -2.02%; $93.66, $117.43, $160.04 | 1942: 19.17%, 0.34%, 2.29%; $111.61, $117.83, $163.72 | 1943: 25.06%, 0.38%, 2.49%; $139.59, $118.28, $167.79 | 1944: 19.03%, 0.38%, 2.58%; $166.15, $118.73, $172.12 | 1945: 35.82%, 0.38%, 3.80%; $225.67, $119.18, $178.67 | 1946: -8.43%, 0.38%, 3.13%; $206.65, $119.63, $184.26 | 1947: 5.20%, 0.60%, 0.92%; $217.39, $120.35, $185.95 | 1948: 5.70%, 1.05%, 1.95%; $229.79, $121.61, $189.58 | 1949: 18.30%, 1.12%, 4.66%; $271.85, $122.96, $198.42 | 1950: 30.81%, 1.20%, 0.43%; $355.60, $124.44, $199.27 | 1951: 23.68%, 1.52%, -0.30%; $439.80, $126.33, $198.68 | 1952: 18.15%, 1.72%, 2.27%; $519.62, $128.51, $203.19 | 1953: -1.21%, 1.89%, 4.14%; $513.35, $130.94, $211.61 | 1954: 52.56%, 0.94%, 3.29%; $783.18, $132.17, $218.57 | 1955: 32.60%, 1.72%, -1.34%; $1038.47, $134.45, $215.65 | 1956: 7.44%, 2.62%, -2.26%; $1115.73, $137.97, $210.79 | 1957: -10.46%, 3.22%, 6.80%; $999.05, $142.42, $225.11 | 1958: 43.72%, 1.77%, -2.10%; $1435.84, $144.93, $220.39 | 1959: 12.06%, 3.39%, -2.65%; $1608.95, $149.84, $214.56 | 1960: 0.34%, 2.87%, 11.64%; $1614.37, $154.15, $239.53 | 1961: 26.64%, 2.35%, 2.06%; $2044.40, $157.77, $244.46 | 1962: -8.81%, 2.77%, 5.69%; $1864.26, $162.15, $258.38 | 1963: 22.61%, 3.16%, 1.68%; $2285.80, $167.27, $262.74 | 1964: 16.42%, 3.55%, 3.73%; $2661.02, $173.20, $272.53 | 1965: 12.40%, 3.95%, 0.72%; $2990.97, $180.04, $274.49 | 1966: -9.97%, 4.86%, 2.91%; $2692.74, $188.78, $282.47 | 1967: 23.80%, 4.29%, -1.58%; $3333.69, $196.88, $278.01 | 1968: 10.81%, 5.34%, 3.27%; $3694.23, $207.39, $287.11 | 1969: -8.24%, 6.67%, -5.01%; $3389.77, $221.22, $272.71 | 1970: 3.56%, 6.39%, 16.75%; $3510.49, $235.36, $318.41 | 1971: 14.22%, 4.33%, 9.79%; $4009.72, $245.56, $349.57 | 1972: 18.76%, 4.06%, 2.82%; $4761.76, $255.53, $359.42 | 1973: -14.31%, 7.04%, 3.66%; $4080.44, $273.51, $372.57 | 1974: -25.90%, 7.85%, 1.99%; $3023.54, $294.97, $379.98 | 1975: 37.00%, 5.79%, 3.61%; $4142.10, $312.04, $393.68 | 1976: 23.83%, 4.98%, 15.98%; $5129.20, $327.57, $456.61 | 1977: -6.98%, 5.26%, 1.29%; $4771.20, $344.80, $462.50 | 1978: 6.51%, 7.18%, -0.78%; $5081.77, $369.55, $458.90 | 1979: 18.52%, 10.05%, 0.67%; $6022.89, $406.71, $461.98 | 1980: 31.74%, 11.39%, -2.99%; $7934.26, $453.04, $448.17 | 1981: -4.70%, 14.04%, 8.20%; $7561.16, $516.63, $484.91 | 1982: 20.42%, 11.09%, 32.81%; $9105.08, $573.93, $644.04 | 1983: 22.34%, 8.95%, 3.20%; $11138.90, $625.29, $664.65 | 1984: 6.15%, 9.92%, 13.73%; $11823.51, $687.32, $755.92 | 1985: 31.24%, 7.72%, 25.71%; $15516.60, $740.38, $950.29 | 1986: 18.49%, 6.15%, 24.28%; $18386.33, $785.92, $1181.06 | 1987: 5.81%, 5.96%, -4.96%; $19455.08, $832.76, $1122.47 | 1988: 16.54%, 6.89%, 8.22%; $22672.40, $890.13, $1214.78 | 1989: 31.48%, 8.39%, 17.69%; $29808.58, $964.81, $1429.72 | 1990: -3.06%, 7.75%, 6.24%; $28895.11, $1039.59, $1518.87 | 1991: 30.23%, 5.54%, 15.00%; $37631.51, $1097.18, $1746.77 | 1992: 7.49%, 3.51%, 9.36%; $40451.51, $1135.69, $1910.30 | 1993: 9.97%, 3.07%, 14.21%; $44483.33, $1170.56, $2181.77 | 1994: 1.33%, 4.37%, -8.04%; $45073.14, $1221.71, $2006.43 | 1995: 37.20%, 5.66%, 23.48%; $61838.19, $1290.86, $2477.55 | 1996: 22.68%, 5.15%, 1.43%; $75863.69, $1357.34, $2512.94 | 1997: 33.10%, 5.20%, 9.94%; $100977.34, $1427.92, $2762.71 | 1998: 28.34%, 4.91%, 14.92%; $129592.25, $1498.03, $3174.95 | 1999: 20.89%, 4.78%, -8.25%; $156658.05, $1569.64, $2912.88 | 2000: -9.03%, 6.00%, 16.66%; $142508.98, $1663.82, $3398.03 | 2001: -11.85%, 3.48%, 5.57%; $125622.01, $1721.72, $3587.37 | 2002: -21.97%, 1.64%, 15.12%; $98027.82, $1749.95, $4129.65 | 2003: 28.36%, 1.03%, 0.38%; $125824.39, $1767.98, $4145.15 | 2004: 10.74%, 1.40%, 4.49%; $139341.42, $1792.73, $4331.30 | 2005: 4.83%, 3.22%, 2.87%; $146077.85, $1850.46, $4455.50 | 2006: 15.61%, 4.85%, 1.96%; $168884.34, $1940.20, $4542.87 | 2007: 5.48%, 4.48%, 10.21%; $178147.20, $2027.12, $5006.69 | 2008: -36.55%, 1.40%, 20.10%; $113030.22, $2055.50, $6013.10 | 2009: 25.94%, 0.15%, -11.12%; $142344.87, $2058.59, $5344.65 | 2010: 14.82%, 0.14%, 8.46%; $163441.94, $2061.47, $5796.96 | 2011: 2.10%, 0.05%, 16.04%; $166871.56, $2062.50, $6726.52 | 2012: 15.89%, 0.09%, 2.97%; $193388.43, $2064.36, $6926.40 | 2013: 32.15%, 0.06%, -9.10%; $255553.31, $2065.59, $6295.79 | 2014: 13.52%, 0.03%, 10.75%; $290115.42, $2066.21, $6972.34 | 2015: 1.38%, 0.05%, 1.28%; $294115.79, $2067.25, $7061.89 | 2016: 11.77%, 0.32%, 0.69%; $328742.28, $2073.86, $7110.65 | 2017: 21.61%, 0.95%, 2.80%; $399768.64, $2093.56, $7309.87 | 2018: -4.23%, 1.97%, -0.02%; $382870.94, $2134.81, $7308.65 | 2019: 31.21%, 2.11%, 9.64%; $502371.39, $2179.85, $8012.89 | 2020: 18.02%, 0.36%, 11.33%; $592914.80, $2187.70, $8920.90 | 2021: 28.47%, 0.04%, -4.42%; $761710.83, $2188.57, $8526.95 | 2022: -18.04%, 2.09%, -17.83%; $624317.20, $2234.31, $7006.75 | 2023: 26.06%, 5.28%, 3.88%; $787018.53, $2352.29, $7278.61 | 2024: 24.88%, 5.18%, -1.64%; $982817.82, $2474.14, $7159.45 | 2025: 17.78%, 4.21%, 7.80%; $1157598.95, $2578.30, $7752.88. Note: for 2025 the page prints a T-bond return of 7.80% and a T-bond value of $7,752.88; 7.80% on the 2024 value ($7,159.45) gives $7,717.89, so that one pair of cells is not consistent (all other cells are)",
+   "source": "Aswath Damodaran, NYU Stern School of Business, Historical Returns on Stocks, Bonds and Bills (annual data page, dated January 2026, updated January 5, 2026; opened December 21, 2026)",
+   "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histretSP.html"
+  },
+  {
+   "value": "324.054",
+   "claim": "Index 1982-84=100, December of each year. 1927: 17.300, 1928: 17.100, 1929: 17.200, 1930: 16.100, 1931: 14.600, 1932: 13.100, 1933: 13.200, 1934: 13.400, 1935: 13.800, 1936: 14.000, 1937: 14.400, 1938: 14.000, 1939: 14.000, 1940: 14.100, 1941: 15.500, 1942: 16.900, 1943: 17.400, 1944: 17.800, 1945: 18.200, 1946: 21.500, 1947: 23.400, 1948: 24.100, 1949: 23.600, 1950: 25.000, 1951: 26.500, 1952: 26.700, 1953: 26.900, 1954: 26.700, 1955: 26.800, 1956: 27.600, 1957: 28.400, 1958: 28.900, 1959: 29.400, 1960: 29.800, 1961: 30.000, 1962: 30.400, 1963: 30.900, 1964: 31.200, 1965: 31.800, 1966: 32.900, 1967: 33.900, 1968: 35.500, 1969: 37.700, 1970: 39.800, 1971: 41.100, 1972: 42.500, 1973: 46.200, 1974: 51.900, 1975: 55.500, 1976: 58.200, 1977: 62.100, 1978: 67.700, 1979: 76.700, 1980: 86.300, 1981: 94.000, 1982: 97.600, 1983: 101.300, 1984: 105.300, 1985: 109.300, 1986: 110.500, 1987: 115.400, 1988: 120.500, 1989: 126.100, 1990: 133.800, 1991: 137.900, 1992: 141.900, 1993: 145.800, 1994: 149.700, 1995: 153.500, 1996: 158.600, 1997: 161.300, 1998: 163.900, 1999: 168.300, 2000: 174.000, 2001: 176.700, 2002: 180.900, 2003: 184.300, 2004: 190.300, 2005: 196.800, 2006: 201.800, 2007: 210.036, 2008: 210.228, 2009: 215.949, 2010: 219.179, 2011: 225.672, 2012: 229.601, 2013: 233.049, 2014: 234.812, 2015: 236.525, 2016: 241.432, 2017: 246.524, 2018: 251.233, 2019: 256.974, 2020: 260.474, 2021: 278.802, 2022: 296.797, 2023: 306.746, 2024: 315.605, 2025: 324.054",
+   "source": "U.S. Bureau of Labor Statistics, Consumer Price Index for All Urban Consumers: All Items in U.S. City Average, not seasonally adjusted (series CPIAUCNS), retrieved from FRED, Federal Reserve Bank of St. Louis (opened December 21, 2026)",
+   "url": "https://fred.stlouisfed.org/data/cpiaucns"
+  },
+  {
+   "value": "14,751",
+   "claim": "Exhibit 2.1 (page 21), growth of $1 invested at the beginning of 1926 through 2025, with dividends and income reinvested: large-cap stocks $14,751 (10.1% a year), small-cap stocks $32,425 (10.9%), long-term U.S. Treasury bonds $117 (4.9%), 30-day Treasury bills $25 (3.3%), inflation $18 (2.9%). '$1 invested in 1926 grew to almost $15,000 over the 100-year period'. Footnote 4: 'This result assumes the investor incurred no costs, such as management fees, transaction fees, or taxes.' Page 22: 'Thus, in practice, one cannot earn exactly the exponential wealth numbers that we present.'; the fall around 2008 was 'a total return of almost -50% from peak to trough on a month-end basis'. Exhibit 2.4, after inflation: stocks 6.9% a year, bonds 1.9%, bills 0.3%. Page 25: 'After inflation over the last 100 years, we would have made less than eight times our original investment in long-term US Treasury bonds'",
+   "source": "Ibbotson, Siegel and Idzorek, Highlights of the Past 100 Years, chapter 2 of Exponential Wealth: Centuries of Stock and Bond Returns (Roger G. Ibbotson, primary editor), CFA Institute Research Foundation, published September 21, 2026",
+   "url": "https://rpc.cfainstitute.org/sites/default/files/docs/research-reports/rf_ibbotson_2026_exponentialwealth_section-1_online.pdf"
+  },
+  {
+   "value": "1793",
+   "claim": "Chapter 10: in the nineteenth century the record of stocks and bonds 'resembled a horse race'; 'Only after 1900 did stocks move into an apparently permanent lead'; page 189: 'For long periods, government bonds had higher returns than common stocks.'; the patterns that start in 1926 'may be unusual rather than typical'. Exhibit 10.1: Stock and Bond Returns, January 1793 to December 2023",
+   "source": "Edward McQuarrie, US Stocks and Bonds Before 1926, chapter 10 of Exponential Wealth: Centuries of Stock and Bond Returns, CFA Institute Research Foundation, published September 21, 2026",
+   "url": "https://rpc.cfainstitute.org/sites/default/files/docs/research-reports/rf_ibbotson_2026_exponentialwealth_section-3_online.pdf"
+  },
+  {
+   "value": "6.6",
+   "claim": "Chapter 11, United States, 1900 to 2025, after inflation: equities 6.6% a year, bonds 1.6%, bills 0.5% (before inflation: 9.8%, 4.6%, 3.4%); equities in the world outside the United States: 4.5% a year after inflation; 'We caution, however, about generalizing from the United States.'",
+   "source": "Dimson, Marsh and Staunton, chapter 11 of Exponential Wealth: Centuries of Stock and Bond Returns, CFA Institute Research Foundation, published September 21, 2026",
+   "url": "https://rpc.cfainstitute.org/sites/default/files/docs/research-reports/rf_ibbotson_2026_exponentialwealth_section-3_online.pdf"
+  }
+ ],
+ "checks": [
+  {
+   "expr": "round(1157598.95 / 1e6, 2)",
+   "expect": 1.16,
+   "why": "$1,157,598.95 in millions, two decimals"
+  },
+  {
+   "expr": "round(7752.88)",
+   "expect": 7753,
+   "why": "the bond total, to the dollar"
+  },
+  {
+   "expr": "int(7752.88 < 8000)",
+   "expect": 1,
+   "why": "'under eight thousand' holds"
+  },
+  {
+   "expr": "2025 - 1928 + 1",
+   "expect": 98,
+   "why": "calendar years in the NYU table, 1928 through 2025"
+  },
+  {
+   "expr": "round(compound(100, [43.81, -8.30, -25.12, -43.84, -8.64, 49.98, -1.19, 46.74, 31.94, -35.34, 29.28, -1.10, -10.67, -12.77, 19.17, 25.06, 19.03, 35.82, -8.43, 5.20, 5.70, 18.30, 30.81, 23.68, 18.15, -1.21, 52.56, 32.60, 7.44, -10.46, 43.72, 12.06, 0.34, 26.64, -8.81, 22.61, 16.42, 12.40, -9.97, 23.80, 10.81, -8.24, 3.56, 14.22, 18.76, -14.31, -25.90, 37.00, 23.83, -6.98, 6.51, 18.52, 31.74, -4.70, 20.42, 22.34, 6.15, 31.24, 18.49, 5.81, 16.54, 31.48, -3.06, 30.23, 7.49, 9.97, 1.33, 37.20, 22.68, 33.10, 28.34, 20.89, -9.03, -11.85, -21.97, 28.36, 10.74, 4.83, 15.61, 5.48, -36.55, 25.94, 14.82, 2.10, 15.89, 32.15, 13.52, 1.38, 11.77, 21.61, -4.23, 31.21, 18.02, 28.47, -18.04, 26.06, 24.88, 17.78]) / 1157598.95, 3)",
+   "expect": 1.0,
+   "why": "the 98 printed stock returns compound to the printed end value (typing check)"
+  },
+  {
+   "expr": "round((1 - 50.66 / 143.81) * 100)",
+   "expect": 65,
+   "why": "fall from the end of 1928 ($143.81) to the end of 1932 ($50.66), %"
+  },
+  {
+   "expr": "int(145.38 > 143.81) + int(110.18 < 143.81)",
+   "expect": 2,
+   "why": "the end of 1936 ($145.38) is the first year-end above the end of 1928; the end of 1935 ($110.18) is still below"
+  },
+  {
+   "expr": "round(36.55)",
+   "expect": 37,
+   "why": "S&P 500 in 2008: down 36.55%"
+  },
+  {
+   "expr": "round(20.10)",
+   "expect": 20,
+   "why": "10-year Treasury bonds in 2008: up 20.10%"
+  },
+  {
+   "expr": "round(1157598.95 / 7752.88, 1)",
+   "expect": 149.3,
+   "why": "stocks' end value divided by bonds' end value"
+  },
+  {
+   "expr": "round(1157598.95 / 7752.88, -1)",
+   "expect": 150.0,
+   "why": "'about a hundred fifty times as much'"
+  },
+  {
+   "expr": "count_down([43.81, -8.30, -25.12, -43.84, -8.64, 49.98, -1.19, 46.74, 31.94, -35.34, 29.28, -1.10, -10.67, -12.77, 19.17, 25.06, 19.03, 35.82, -8.43, 5.20, 5.70, 18.30, 30.81, 23.68, 18.15, -1.21, 52.56, 32.60, 7.44, -10.46, 43.72, 12.06, 0.34, 26.64, -8.81, 22.61, 16.42, 12.40, -9.97, 23.80, 10.81, -8.24, 3.56, 14.22, 18.76, -14.31, -25.90, 37.00, 23.83, -6.98, 6.51, 18.52, 31.74, -4.70, 20.42, 22.34, 6.15, 31.24, 18.49, 5.81, 16.54, 31.48, -3.06, 30.23, 7.49, 9.97, 1.33, 37.20, 22.68, 33.10, 28.34, 20.89, -9.03, -11.85, -21.97, 28.36, 10.74, 4.83, 15.61, 5.48, -36.55, 25.94, 14.82, 2.10, 15.89, 32.15, 13.52, 1.38, 11.77, 21.61, -4.23, 31.21, 18.02, 28.47, -18.04, 26.06, 24.88, 17.78])",
+   "expect": 26,
+   "why": "years the S&P 500 lost money, 1928 to 2025"
+  },
+  {
+   "expr": "count_down_up([43.81, -8.30, -25.12, -43.84, -8.64, 49.98, -1.19, 46.74, 31.94, -35.34, 29.28, -1.10, -10.67, -12.77, 19.17, 25.06, 19.03, 35.82, -8.43, 5.20, 5.70, 18.30, 30.81, 23.68, 18.15, -1.21, 52.56, 32.60, 7.44, -10.46, 43.72, 12.06, 0.34, 26.64, -8.81, 22.61, 16.42, 12.40, -9.97, 23.80, 10.81, -8.24, 3.56, 14.22, 18.76, -14.31, -25.90, 37.00, 23.83, -6.98, 6.51, 18.52, 31.74, -4.70, 20.42, 22.34, 6.15, 31.24, 18.49, 5.81, 16.54, 31.48, -3.06, 30.23, 7.49, 9.97, 1.33, 37.20, 22.68, 33.10, 28.34, 20.89, -9.03, -11.85, -21.97, 28.36, 10.74, 4.83, 15.61, 5.48, -36.55, 25.94, 14.82, 2.10, 15.89, 32.15, 13.52, 1.38, 11.77, 21.61, -4.23, 31.21, 18.02, 28.47, -18.04, 26.06, 24.88, 17.78], [0.84, 4.20, 4.54, -2.56, 8.79, 1.86, 7.96, 4.47, 5.02, 1.38, 4.21, 4.41, 5.40, -2.02, 2.29, 2.49, 2.58, 3.80, 3.13, 0.92, 1.95, 4.66, 0.43, -0.30, 2.27, 4.14, 3.29, -1.34, -2.26, 6.80, -2.10, -2.65, 11.64, 2.06, 5.69, 1.68, 3.73, 0.72, 2.91, -1.58, 3.27, -5.01, 16.75, 9.79, 2.82, 3.66, 1.99, 3.61, 15.98, 1.29, -0.78, 0.67, -2.99, 8.20, 32.81, 3.20, 13.73, 25.71, 24.28, -4.96, 8.22, 17.69, 6.24, 15.00, 9.36, 14.21, -8.04, 23.48, 1.43, 9.94, 14.92, -8.25, 16.66, 5.57, 15.12, 0.38, 4.49, 2.87, 1.96, 10.21, 20.10, -11.12, 8.46, 16.04, 2.97, -9.10, 10.75, 1.28, 0.69, 2.80, -0.02, 9.64, 11.33, -4.42, -17.83, 3.88, -1.64, 7.80])",
+   "expect": 21,
+   "why": "of those, years the 10-year Treasury bond rose"
+  },
+  {
+   "expr": "count_both_down([43.81, -8.30, -25.12, -43.84, -8.64, 49.98, -1.19, 46.74, 31.94, -35.34, 29.28, -1.10, -10.67, -12.77, 19.17, 25.06, 19.03, 35.82, -8.43, 5.20, 5.70, 18.30, 30.81, 23.68, 18.15, -1.21, 52.56, 32.60, 7.44, -10.46, 43.72, 12.06, 0.34, 26.64, -8.81, 22.61, 16.42, 12.40, -9.97, 23.80, 10.81, -8.24, 3.56, 14.22, 18.76, -14.31, -25.90, 37.00, 23.83, -6.98, 6.51, 18.52, 31.74, -4.70, 20.42, 22.34, 6.15, 31.24, 18.49, 5.81, 16.54, 31.48, -3.06, 30.23, 7.49, 9.97, 1.33, 37.20, 22.68, 33.10, 28.34, 20.89, -9.03, -11.85, -21.97, 28.36, 10.74, 4.83, 15.61, 5.48, -36.55, 25.94, 14.82, 2.10, 15.89, 32.15, 13.52, 1.38, 11.77, 21.61, -4.23, 31.21, 18.02, 28.47, -18.04, 26.06, 24.88, 17.78], [0.84, 4.20, 4.54, -2.56, 8.79, 1.86, 7.96, 4.47, 5.02, 1.38, 4.21, 4.41, 5.40, -2.02, 2.29, 2.49, 2.58, 3.80, 3.13, 0.92, 1.95, 4.66, 0.43, -0.30, 2.27, 4.14, 3.29, -1.34, -2.26, 6.80, -2.10, -2.65, 11.64, 2.06, 5.69, 1.68, 3.73, 0.72, 2.91, -1.58, 3.27, -5.01, 16.75, 9.79, 2.82, 3.66, 1.99, 3.61, 15.98, 1.29, -0.78, 0.67, -2.99, 8.20, 32.81, 3.20, 13.73, 25.71, 24.28, -4.96, 8.22, 17.69, 6.24, 15.00, 9.36, 14.21, -8.04, 23.48, 1.43, 9.94, 14.92, -8.25, 16.66, 5.57, 15.12, 0.38, 4.49, 2.87, 1.96, 10.21, 20.10, -11.12, 8.46, 16.04, 2.97, -9.10, 10.75, 1.28, 0.69, 2.80, -0.02, 9.64, 11.33, -4.42, -17.83, 3.88, -1.64, 7.80])",
+   "expect": 5,
+   "why": "years both fell (1931, 1941, 1969, 2018, 2022)"
+  },
+  {
+   "expr": "21 + 5",
+   "expect": 26,
+   "why": "the two groups add up to the 26 down years"
+  },
+  {
+   "expr": "round(43.84)",
+   "expect": 44,
+   "why": "the S&P 500's worst calendar year, 1931: down 43.84%"
+  },
+  {
+   "expr": "round(18.04)",
+   "expect": 18,
+   "why": "2022: stocks down 18.04%, about 18%"
+  },
+  {
+   "expr": "round(17.83)",
+   "expect": 18,
+   "why": "2022: bonds down 17.83%, about 18%"
+  },
+  {
+   "expr": "round(324.054 / 17.3, 1)",
+   "expect": 18.7,
+   "why": "consumer prices, December 2025 divided by December 1927"
+  },
+  {
+   "expr": "round(real_value(7752.88, 324.054, 17.3) / 100, 2)",
+   "expect": 4.14,
+   "why": "bonds after inflation: times the starting buying power"
+  },
+  {
+   "expr": "round(real_value(7752.88, 324.054, 17.3) / 100)",
+   "expect": 4,
+   "why": "'about four times'"
+  },
+  {
+   "expr": "round(real_value(1157598.95, 324.054, 17.3) / 100, 1)",
+   "expect": 618.0,
+   "why": "stocks after inflation: times the starting buying power"
+  },
+  {
+   "expr": "int(real_value(1157598.95, 324.054, 17.3) / 100 > 600)",
+   "expect": 1,
+   "why": "'over six hundred times' holds"
+  },
+  {
+   "expr": "years_under_water([100.0, 89.12, 83.62, 83.24, 83.47, 84.74, 73.98, 68.59, 67.9, 72.57, 68.8, 64.72, 65.69, 67.9, 70.66, 69.46, 65.92, 68.42, 65.83, 62.99, 69.38, 70.34, 73.36, 73.4, 75.4, 74.51, 74.11, 70.79, 69.81, 62.44, 69.06, 73.42, 73.0, 69.61, 63.2, 61.23, 67.72, 64.29, 58.51, 51.99, 44.83, 44.53, 56.96, 56.63, 61.97, 75.05, 92.26, 83.96, 87.02, 97.87, 97.99, 109.34])",
+   "expect": 51,
+   "why": "year-ends until bonds bought at the end of 1940 were back to their 1940 buying power"
+  },
+  {
+   "expr": "1991 - 1940",
+   "expect": 51,
+   "why": "end of 1940 to end of 1991"
+  },
+  {
+   "expr": "round(100 - lowest([100.0, 89.12, 83.62, 83.24, 83.47, 84.74, 73.98, 68.59, 67.9, 72.57, 68.8, 64.72, 65.69, 67.9, 70.66, 69.46, 65.92, 68.42, 65.83, 62.99, 69.38, 70.34, 73.36, 73.4, 75.4, 74.51, 74.11, 70.79, 69.81, 62.44, 69.06, 73.42, 73.0, 69.61, 63.2, 61.23, 67.72, 64.29, 58.51, 51.99, 44.83, 44.53, 56.96, 56.63, 61.97, 75.05, 92.26, 83.96, 87.02, 97.87, 97.99, 109.34])[1])",
+   "expect": 55,
+   "why": "deepest loss of buying power on the way (end of 1981), %"
+  },
+  {
+   "expr": "lowest([100.0, 89.12, 83.62, 83.24, 83.47, 84.74, 73.98, 68.59, 67.9, 72.57, 68.8, 64.72, 65.69, 67.9, 70.66, 69.46, 65.92, 68.42, 65.83, 62.99, 69.38, 70.34, 73.36, 73.4, 75.4, 74.51, 74.11, 70.79, 69.81, 62.44, 69.06, 73.42, 73.0, 69.61, 63.2, 61.23, 67.72, 64.29, 58.51, 51.99, 44.83, 44.53, 56.96, 56.63, 61.97, 75.05, 92.26, 83.96, 87.02, 97.87, 97.99, 109.34])[0] + 1940",
+   "expect": 1981,
+   "why": "the year-end of that low"
+  },
+  {
+   "expr": "windows_behind([100, 143.81, 131.88, 98.75, 55.46, 50.66, 75.99, 75.09, 110.18, 145.38, 94.00, 121.53, 120.20, 107.37, 93.66, 111.61, 139.59, 166.15, 225.67, 206.65, 217.39, 229.79, 271.85, 355.60, 439.80, 519.62, 513.35, 783.18, 1038.47, 1115.73, 999.05, 1435.84, 1608.95, 1614.37, 2044.40, 1864.26, 2285.80, 2661.02, 2990.97, 2692.74, 3333.69, 3694.23, 3389.77, 3510.49, 4009.72, 4761.76, 4080.44, 3023.54, 4142.10, 5129.20, 4771.20, 5081.77, 6022.89, 7934.26, 7561.16, 9105.08, 11138.90, 11823.51, 15516.60, 18386.33, 19455.08, 22672.40, 29808.58, 28895.11, 37631.51, 40451.51, 44483.33, 45073.14, 61838.19, 75863.69, 100977.34, 129592.25, 156658.05, 142508.98, 125622.01, 98027.82, 125824.39, 139341.42, 146077.85, 168884.34, 178147.20, 113030.22, 142344.87, 163441.94, 166871.56, 193388.43, 255553.31, 290115.42, 294115.79, 328742.28, 399768.64, 382870.94, 502371.39, 592914.80, 761710.83, 624317.20, 787018.53, 982817.82, 1157598.95], [100, 100.84, 105.07, 109.85, 107.03, 116.44, 118.60, 128.05, 133.78, 140.49, 142.43, 148.43, 154.98, 163.35, 160.04, 163.72, 167.79, 172.12, 178.67, 184.26, 185.95, 189.58, 198.42, 199.27, 198.68, 203.19, 211.61, 218.57, 215.65, 210.79, 225.11, 220.39, 214.56, 239.53, 244.46, 258.38, 262.74, 272.53, 274.49, 282.47, 278.01, 287.11, 272.71, 318.41, 349.57, 359.42, 372.57, 379.98, 393.68, 456.61, 462.50, 458.90, 461.98, 448.17, 484.91, 644.04, 664.65, 755.92, 950.29, 1181.06, 1122.47, 1214.78, 1429.72, 1518.87, 1746.77, 1910.30, 2181.77, 2006.43, 2477.55, 2512.94, 2762.71, 3174.95, 2912.88, 3398.03, 3587.37, 4129.65, 4145.15, 4331.30, 4455.50, 4542.87, 5006.69, 6013.10, 5344.65, 5796.96, 6726.52, 6926.40, 6295.79, 6972.34, 7061.89, 7110.65, 7309.87, 7308.65, 8012.89, 8920.90, 8526.95, 7006.75, 7278.61, 7159.45, 7752.88], 10)[0]",
+   "expect": 13,
+   "why": "ten-year periods in which bonds grew more than stocks"
+  },
+  {
+   "expr": "windows_behind([100, 143.81, 131.88, 98.75, 55.46, 50.66, 75.99, 75.09, 110.18, 145.38, 94.00, 121.53, 120.20, 107.37, 93.66, 111.61, 139.59, 166.15, 225.67, 206.65, 217.39, 229.79, 271.85, 355.60, 439.80, 519.62, 513.35, 783.18, 1038.47, 1115.73, 999.05, 1435.84, 1608.95, 1614.37, 2044.40, 1864.26, 2285.80, 2661.02, 2990.97, 2692.74, 3333.69, 3694.23, 3389.77, 3510.49, 4009.72, 4761.76, 4080.44, 3023.54, 4142.10, 5129.20, 4771.20, 5081.77, 6022.89, 7934.26, 7561.16, 9105.08, 11138.90, 11823.51, 15516.60, 18386.33, 19455.08, 22672.40, 29808.58, 28895.11, 37631.51, 40451.51, 44483.33, 45073.14, 61838.19, 75863.69, 100977.34, 129592.25, 156658.05, 142508.98, 125622.01, 98027.82, 125824.39, 139341.42, 146077.85, 168884.34, 178147.20, 113030.22, 142344.87, 163441.94, 166871.56, 193388.43, 255553.31, 290115.42, 294115.79, 328742.28, 399768.64, 382870.94, 502371.39, 592914.80, 761710.83, 624317.20, 787018.53, 982817.82, 1157598.95], [100, 100.84, 105.07, 109.85, 107.03, 116.44, 118.60, 128.05, 133.78, 140.49, 142.43, 148.43, 154.98, 163.35, 160.04, 163.72, 167.79, 172.12, 178.67, 184.26, 185.95, 189.58, 198.42, 199.27, 198.68, 203.19, 211.61, 218.57, 215.65, 210.79, 225.11, 220.39, 214.56, 239.53, 244.46, 258.38, 262.74, 272.53, 274.49, 282.47, 278.01, 287.11, 272.71, 318.41, 349.57, 359.42, 372.57, 379.98, 393.68, 456.61, 462.50, 458.90, 461.98, 448.17, 484.91, 644.04, 664.65, 755.92, 950.29, 1181.06, 1122.47, 1214.78, 1429.72, 1518.87, 1746.77, 1910.30, 2181.77, 2006.43, 2477.55, 2512.94, 2762.71, 3174.95, 2912.88, 3398.03, 3587.37, 4129.65, 4145.15, 4331.30, 4455.50, 4542.87, 5006.69, 6013.10, 5344.65, 5796.96, 6726.52, 6926.40, 6295.79, 6972.34, 7061.89, 7110.65, 7309.87, 7308.65, 8012.89, 8920.90, 8526.95, 7006.75, 7278.61, 7159.45, 7752.88], 10)[1]",
+   "expect": 89,
+   "why": "number of ten-year periods, 1928-1937 to 2016-2025"
+  },
+  {
+   "expr": "windows_behind([100, 143.81, 131.88, 98.75, 55.46, 50.66, 75.99, 75.09, 110.18, 145.38, 94.00, 121.53, 120.20, 107.37, 93.66, 111.61, 139.59, 166.15, 225.67, 206.65, 217.39, 229.79, 271.85, 355.60, 439.80, 519.62, 513.35, 783.18, 1038.47, 1115.73, 999.05, 1435.84, 1608.95, 1614.37, 2044.40, 1864.26, 2285.80, 2661.02, 2990.97, 2692.74, 3333.69, 3694.23, 3389.77, 3510.49, 4009.72, 4761.76, 4080.44, 3023.54, 4142.10, 5129.20, 4771.20, 5081.77, 6022.89, 7934.26, 7561.16, 9105.08, 11138.90, 11823.51, 15516.60, 18386.33, 19455.08, 22672.40, 29808.58, 28895.11, 37631.51, 40451.51, 44483.33, 45073.14, 61838.19, 75863.69, 100977.34, 129592.25, 156658.05, 142508.98, 125622.01, 98027.82, 125824.39, 139341.42, 146077.85, 168884.34, 178147.20, 113030.22, 142344.87, 163441.94, 166871.56, 193388.43, 255553.31, 290115.42, 294115.79, 328742.28, 399768.64, 382870.94, 502371.39, 592914.80, 761710.83, 624317.20, 787018.53, 982817.82, 1157598.95], [100, 100.84, 105.07, 109.85, 107.03, 116.44, 118.60, 128.05, 133.78, 140.49, 142.43, 148.43, 154.98, 163.35, 160.04, 163.72, 167.79, 172.12, 178.67, 184.26, 185.95, 189.58, 198.42, 199.27, 198.68, 203.19, 211.61, 218.57, 215.65, 210.79, 225.11, 220.39, 214.56, 239.53, 244.46, 258.38, 262.74, 272.53, 274.49, 282.47, 278.01, 287.11, 272.71, 318.41, 349.57, 359.42, 372.57, 379.98, 393.68, 456.61, 462.50, 458.90, 461.98, 448.17, 484.91, 644.04, 664.65, 755.92, 950.29, 1181.06, 1122.47, 1214.78, 1429.72, 1518.87, 1746.77, 1910.30, 2181.77, 2006.43, 2477.55, 2512.94, 2762.71, 3174.95, 2912.88, 3398.03, 3587.37, 4129.65, 4145.15, 4331.30, 4455.50, 4542.87, 5006.69, 6013.10, 5344.65, 5796.96, 6726.52, 6926.40, 6295.79, 6972.34, 7061.89, 7110.65, 7309.87, 7308.65, 8012.89, 8920.90, 8526.95, 7006.75, 7278.61, 7159.45, 7752.88], 20)[0]",
+   "expect": 1,
+   "why": "twenty-year periods in which bonds grew more (1929 to 1948)"
+  },
+  {
+   "expr": "windows_behind([100, 143.81, 131.88, 98.75, 55.46, 50.66, 75.99, 75.09, 110.18, 145.38, 94.00, 121.53, 120.20, 107.37, 93.66, 111.61, 139.59, 166.15, 225.67, 206.65, 217.39, 229.79, 271.85, 355.60, 439.80, 519.62, 513.35, 783.18, 1038.47, 1115.73, 999.05, 1435.84, 1608.95, 1614.37, 2044.40, 1864.26, 2285.80, 2661.02, 2990.97, 2692.74, 3333.69, 3694.23, 3389.77, 3510.49, 4009.72, 4761.76, 4080.44, 3023.54, 4142.10, 5129.20, 4771.20, 5081.77, 6022.89, 7934.26, 7561.16, 9105.08, 11138.90, 11823.51, 15516.60, 18386.33, 19455.08, 22672.40, 29808.58, 28895.11, 37631.51, 40451.51, 44483.33, 45073.14, 61838.19, 75863.69, 100977.34, 129592.25, 156658.05, 142508.98, 125622.01, 98027.82, 125824.39, 139341.42, 146077.85, 168884.34, 178147.20, 113030.22, 142344.87, 163441.94, 166871.56, 193388.43, 255553.31, 290115.42, 294115.79, 328742.28, 399768.64, 382870.94, 502371.39, 592914.80, 761710.83, 624317.20, 787018.53, 982817.82, 1157598.95], [100, 100.84, 105.07, 109.85, 107.03, 116.44, 118.60, 128.05, 133.78, 140.49, 142.43, 148.43, 154.98, 163.35, 160.04, 163.72, 167.79, 172.12, 178.67, 184.26, 185.95, 189.58, 198.42, 199.27, 198.68, 203.19, 211.61, 218.57, 215.65, 210.79, 225.11, 220.39, 214.56, 239.53, 244.46, 258.38, 262.74, 272.53, 274.49, 282.47, 278.01, 287.11, 272.71, 318.41, 349.57, 359.42, 372.57, 379.98, 393.68, 456.61, 462.50, 458.90, 461.98, 448.17, 484.91, 644.04, 664.65, 755.92, 950.29, 1181.06, 1122.47, 1214.78, 1429.72, 1518.87, 1746.77, 1910.30, 2181.77, 2006.43, 2477.55, 2512.94, 2762.71, 3174.95, 2912.88, 3398.03, 3587.37, 4129.65, 4145.15, 4331.30, 4455.50, 4542.87, 5006.69, 6013.10, 5344.65, 5796.96, 6726.52, 6926.40, 6295.79, 6972.34, 7061.89, 7110.65, 7309.87, 7308.65, 8012.89, 8920.90, 8526.95, 7006.75, 7278.61, 7159.45, 7752.88], 20)[1]",
+   "expect": 79,
+   "why": "number of twenty-year periods"
+  },
+  {
+   "expr": "round(cagr_pct(100, 1157598.95, 98), 1)",
+   "expect": 10.0,
+   "why": "stocks, growth per year, %"
+  },
+  {
+   "expr": "round(cagr_pct(100, 7752.88, 98), 1)",
+   "expect": 4.5,
+   "why": "bonds, growth per year, %"
+  },
+  {
+   "expr": "round(7159.45 * (1 + 7.80 / 100), 2)",
+   "expect": 7717.89,
+   "why": "the 2025 bond value implied by the printed 2025 return"
+  },
+  {
+   "expr": "round(1157598.95 / 7717.89, -1)",
+   "expect": 150.0,
+   "why": "'about 150 times' also holds with that value"
+  },
+  {
+   "expr": "round(real_value(7717.89, 324.054, 17.3) / 100)",
+   "expect": 4,
+   "why": "'about four times' also holds with that value"
+  },
+  {
+   "expr": "round(14751 / 117)",
+   "expect": 126,
+   "why": "Ibbotson: stocks' end value divided by bonds' end value"
+  },
+  {
+   "expr": "2025 - 1926 + 1",
+   "expect": 100,
+   "why": "calendar years in the Ibbotson study, 1926 through 2025"
+  },
+  {
+   "expr": "round(real_value(163.35, 14.100, 14.100) / 163.35 * 100, 2)",
+   "expect": 100.0,
+   "why": "buying power at the end of 1940 of bonds bought at the end of 1940 (1940 = 100)"
+  },
+  {
+   "expr": "round(real_value(160.04, 15.500, 14.100) / 163.35 * 100, 2)",
+   "expect": 89.12,
+   "why": "buying power at the end of 1941 of bonds bought at the end of 1940 (1940 = 100)"
+  },
+  {
+   "expr": "round(real_value(163.72, 16.900, 14.100) / 163.35 * 100, 2)",
+   "expect": 83.62,
+   "why": "buying power at the end of 1942 of bonds bought at the end of 1940 (1940 = 100)"
+  },
+  {
+   "expr": "round(real_value(167.79, 17.400, 14.100) / 163.35 * 100, 2)",
+   "expect": 83.24,
+   "why": "buying power at the end of 1943 of bonds bought at the end of 1940 (1940 = 100)"
+  },
+  {
+   "expr": "round(real_value(172.12, 17.800, 14.100) / 163.35 * 100, 2)",
+   "expect": 83.47,
+   "why": "buying power at the end of 1944 of bonds bought at the end of 1940 (1940 = 100)"
+  },
+  {
+   "expr": "round(real_value(178.67, 18.200, 14.100) / 163.35 * 100, 2)",
+   "expect": 84.74,
+   "why": "buying power at the end of 1945 of bonds bought at the end of 1940 (1940 = 100)"
+  },
+  {
+   "expr": "round(real_value(184.26, 21.500, 14.100) / 163.35 * 100, 2)",
+   "expect": 73.98,
+   "why": "buying power at the end of 1946 of bonds bought at the end of 1940 (1940 = 100)"
+  },
+  {
+   "expr": "round(real_value(185.95, 23.400, 14.100) / 163.35 * 100, 2)",
+   "expect": 68.59,
+   "why": "buying power at the end of 1947 of bonds bought at the end of 1940 (1940 = 100)"
+  },
+  {
+   "expr": "round(real_value(189.58, 24.100, 14.100) / 163.35 * 100, 2)",
+   "expect": 67.9,
+   "why": "buying power at the end of 1948 of bonds bought at the end of 1940 (1940 = 100)"
+  },
+  {
+   "expr": "round(real_value(198.42, 23.600, 14.100) / 163.35 * 100, 2)",
+   "expect": 72.57,
+   "why": "buying power at the end of 1949 of bonds bought at the end of 1940 (1940 = 100)"
+  },
+  {
+   "expr": "round(real_value(199.27, 25.000, 14.100) / 163.35 * 100, 2)",
+   "expect": 68.8,
+   "why": "buying power at the end of 1950 of bonds bought at the end of 1940 (1940 = 100)"
+  },
+  {
+   "expr": "round(real_value(198.68, 26.500, 14.100) / 163.35 * 100, 2)",
+   "expect": 64.72,
+   "why": "buying power at the end of 1951 of bonds bought at the end of 1940 (1940 = 100)"
+  },
+  {
+   "expr": "round(real_value(203.19, 26.700, 14.100) / 163.35 * 100, 2)",
+   "expect": 65.69,
+   "why": "buying power at the end of 1952 of bonds bought at the end of 1940 (1940 = 100)"
+  },
+  {
+   "expr": "round(real_value(211.61, 26.900, 14.100) / 163.35 * 100, 2)",
+   "expect": 67.9,
+   "why": "buying power at the end of 1953 of bonds bought at the end of 1940 (1940 = 100)"
+  },
+  {
+   "expr": "round(real_value(218.57, 26.700, 14.100) / 163.35 * 100, 2)",
+   "expect": 70.66,
+   "why": "buying power at the end of 1954 of bonds bought at the end of 1940 (1940 = 100)"
+  },
+  {
+   "expr": "round(real_value(215.65, 26.800, 14.100) / 163.35 * 100, 2)",
+   "expect": 69.46,
+   "why": "buying power at the end of 1955 of bonds bought at the end of 1940 (1940 = 100)"
+  },
+  {
+   "expr": "round(real_value(210.79, 27.600, 14.100) / 163.35 * 100, 2)",
+   "expect": 65.92,
+   "why": "buying power at the end of 1956 of bonds bought at the end of 1940 (1940 = 100)"
+  },
+  {
+   "expr": "round(real_value(225.11, 28.400, 14.100) / 163.35 * 100, 2)",
+   "expect": 68.42,
+   "why": "buying power at the end of 1957 of bonds bought at the end of 1940 (1940 = 100)"
+  },
+  {
+   "expr": "round(real_value(220.39, 28.900, 14.100) / 163.35 * 100, 2)",
+   "expect": 65.83,
+   "why": "buying power at the end of 1958 of bonds bought at the end of 1940 (1940 = 100)"
+  },
+  {
+   "expr": "round(real_value(214.56, 29.400, 14.100) / 163.35 * 100, 2)",
+   "expect": 62.99,
+   "why": "buying power at the end of 1959 of bonds bought at the end of 1940 (1940 = 100)"
+  },
+  {
+   "expr": "round(real_value(239.53, 29.800, 14.100) / 163.35 * 100, 2)",
+   "expect": 69.38,
+   "why": "buying power at the end of 1960 of bonds bought at the end of 1940 (1940 = 100)"
+  },
+  {
+   "expr": "round(real_value(244.46, 30.000, 14.100) / 163.35 * 100, 2)",
+   "expect": 70.34,
+   "why": "buying power at the end of 1961 of bonds bought at the end of 1940 (1940 = 100)"
+  },
+  {
+   "expr": "round(real_value(258.38, 30.400, 14.100) / 163.35 * 100, 2)",
+   "expect": 73.36,
+   "why": "buying power at the end of 1962 of bonds bought at the end of 1940 (1940 = 100)"
+  },
+  {
+   "expr": "round(real_value(262.74, 30.900, 14.100) / 163.35 * 100, 2)",
+   "expect": 73.4,
+   "why": "buying power at the end of 1963 of bonds bought at the end of 1940 (1940 = 100)"
+  },
+  {
+   "expr": "round(real_value(272.53, 31.200, 14.100) / 163.35 * 100, 2)",
+   "expect": 75.4,
+   "why": "buying power at the end of 1964 of bonds bought at the end of 1940 (1940 = 100)"
+  },
+  {
+   "expr": "round(real_value(274.49, 31.800, 14.100) / 163.35 * 100, 2)",
+   "expect": 74.51,
+   "why": "buying power at the end of 1965 of bonds bought at the end of 1940 (1940 = 100)"
+  },
+  {
+   "expr": "round(real_value(282.47, 32.900, 14.100) / 163.35 * 100, 2)",
+   "expect": 74.11,
+   "why": "buying power at the end of 1966 of bonds bought at the end of 1940 (1940 = 100)"
+  },
+  {
+   "expr": "round(real_value(278.01, 33.900, 14.100) / 163.35 * 100, 2)",
+   "expect": 70.79,
+   "why": "buying power at the end of 1967 of bonds bought at the end of 1940 (1940 = 100)"
+  },
+  {
+   "expr": "round(real_value(287.11, 35.500, 14.100) / 163.35 * 100, 2)",
+   "expect": 69.81,
+   "why": "buying power at the end of 1968 of bonds bought at the end of 1940 (1940 = 100)"
+  },
+  {
+   "expr": "round(real_value(272.71, 37.700, 14.100) / 163.35 * 100, 2)",
+   "expect": 62.44,
+   "why": "buying power at the end of 1969 of bonds bought at the end of 1940 (1940 = 100)"
+  },
+  {
+   "expr": "round(real_value(318.41, 39.800, 14.100) / 163.35 * 100, 2)",
+   "expect": 69.06,
+   "why": "buying power at the end of 1970 of bonds bought at the end of 1940 (1940 = 100)"
+  },
+  {
+   "expr": "round(real_value(349.57, 41.100, 14.100) / 163.35 * 100, 2)",
+   "expect": 73.42,
+   "why": "buying power at the end of 1971 of bonds bought at the end of 1940 (1940 = 100)"
+  },
+  {
+   "expr": "round(real_value(359.42, 42.500, 14.100) / 163.35 * 100, 2)",
+   "expect": 73.0,
+   "why": "buying power at the end of 1972 of bonds bought at the end of 1940 (1940 = 100)"
+  },
+  {
+   "expr": "round(real_value(372.57, 46.200, 14.100) / 163.35 * 100, 2)",
+   "expect": 69.61,
+   "why": "buying power at the end of 1973 of bonds bought at the end of 1940 (1940 = 100)"
+  },
+  {
+   "expr": "round(real_value(379.98, 51.900, 14.100) / 163.35 * 100, 2)",
+   "expect": 63.2,
+   "why": "buying power at the end of 1974 of bonds bought at the end of 1940 (1940 = 100)"
+  },
+  {
+   "expr": "round(real_value(393.68, 55.500, 14.100) / 163.35 * 100, 2)",
+   "expect": 61.23,
+   "why": "buying power at the end of 1975 of bonds bought at the end of 1940 (1940 = 100)"
+  },
+  {
+   "expr": "round(real_value(456.61, 58.200, 14.100) / 163.35 * 100, 2)",
+   "expect": 67.72,
+   "why": "buying power at the end of 1976 of bonds bought at the end of 1940 (1940 = 100)"
+  },
+  {
+   "expr": "round(real_value(462.50, 62.100, 14.100) / 163.35 * 100, 2)",
+   "expect": 64.29,
+   "why": "buying power at the end of 1977 of bonds bought at the end of 1940 (1940 = 100)"
+  },
+  {
+   "expr": "round(real_value(458.90, 67.700, 14.100) / 163.35 * 100, 2)",
+   "expect": 58.51,
+   "why": "buying power at the end of 1978 of bonds bought at the end of 1940 (1940 = 100)"
+  },
+  {
+   "expr": "round(real_value(461.98, 76.700, 14.100) / 163.35 * 100, 2)",
+   "expect": 51.99,
+   "why": "buying power at the end of 1979 of bonds bought at the end of 1940 (1940 = 100)"
+  },
+  {
+   "expr": "round(real_value(448.17, 86.300, 14.100) / 163.35 * 100, 2)",
+   "expect": 44.83,
+   "why": "buying power at the end of 1980 of bonds bought at the end of 1940 (1940 = 100)"
+  },
+  {
+   "expr": "round(real_value(484.91, 94.000, 14.100) / 163.35 * 100, 2)",
+   "expect": 44.53,
+   "why": "buying power at the end of 1981 of bonds bought at the end of 1940 (1940 = 100)"
+  },
+  {
+   "expr": "round(real_value(644.04, 97.600, 14.100) / 163.35 * 100, 2)",
+   "expect": 56.96,
+   "why": "buying power at the end of 1982 of bonds bought at the end of 1940 (1940 = 100)"
+  },
+  {
+   "expr": "round(real_value(664.65, 101.300, 14.100) / 163.35 * 100, 2)",
+   "expect": 56.63,
+   "why": "buying power at the end of 1983 of bonds bought at the end of 1940 (1940 = 100)"
+  },
+  {
+   "expr": "round(real_value(755.92, 105.300, 14.100) / 163.35 * 100, 2)",
+   "expect": 61.97,
+   "why": "buying power at the end of 1984 of bonds bought at the end of 1940 (1940 = 100)"
+  },
+  {
+   "expr": "round(real_value(950.29, 109.300, 14.100) / 163.35 * 100, 2)",
+   "expect": 75.05,
+   "why": "buying power at the end of 1985 of bonds bought at the end of 1940 (1940 = 100)"
+  },
+  {
+   "expr": "round(real_value(1181.06, 110.500, 14.100) / 163.35 * 100, 2)",
+   "expect": 92.26,
+   "why": "buying power at the end of 1986 of bonds bought at the end of 1940 (1940 = 100)"
+  },
+  {
+   "expr": "round(real_value(1122.47, 115.400, 14.100) / 163.35 * 100, 2)",
+   "expect": 83.96,
+   "why": "buying power at the end of 1987 of bonds bought at the end of 1940 (1940 = 100)"
+  },
+  {
+   "expr": "round(real_value(1214.78, 120.500, 14.100) / 163.35 * 100, 2)",
+   "expect": 87.02,
+   "why": "buying power at the end of 1988 of bonds bought at the end of 1940 (1940 = 100)"
+  },
+  {
+   "expr": "round(real_value(1429.72, 126.100, 14.100) / 163.35 * 100, 2)",
+   "expect": 97.87,
+   "why": "buying power at the end of 1989 of bonds bought at the end of 1940 (1940 = 100)"
+  },
+  {
+   "expr": "round(real_value(1518.87, 133.800, 14.100) / 163.35 * 100, 2)",
+   "expect": 97.99,
+   "why": "buying power at the end of 1990 of bonds bought at the end of 1940 (1940 = 100)"
+  },
+  {
+   "expr": "round(real_value(1746.77, 137.900, 14.100) / 163.35 * 100, 2)",
+   "expect": 109.34,
+   "why": "buying power at the end of 1991 of bonds bought at the end of 1940 (1940 = 100)"
+  }
+ ],
+ "allowed_numbers": [
+  {
+   "n": 8000,
+   "why": "'under $8,000': the round number the bond total ($7,752.88) stays under (see checks)"
+  },
+  {
+   "n": 600,
+   "why": "'over 600 times': the round number the stock result (618 times) is above (see checks)"
+  },
+  {
+   "n": 1800,
+   "why": "the 1800s, the nineteenth century, the period McQuarrie's chapter calls a horse race"
+  }
+ ],
+ "thumbnail": {
+  "image": "build/thumb_plate.png",
+  "kicker": "$100 SINCE 1928",
+  "lines": [
+   [
+    "STOCKS",
+    "green"
+   ],
+   [
+    "OR",
+    "white",
+    120
+   ],
+   [
+    "BONDS?",
+    "gold"
+   ]
+  ],
+  "text_bottom": 955
+ },
+ "metadata": {
+  "using_vidiq": "Using vidIQ: no credits today (the balance was checked first and was zero; the plan renews tomorrow), so no paid vidIQ lookups ran. Used instead: Metricool analytics for the MoneyScope brand (read-only) and web research. Metricool, last five weeks: the Short with the best average view time by far was a side-by-side investing comparison built on one big example number, and the most-viewed Shorts opened on a single surprising number. So: a 'vs' comparison with both totals on the first frame and in the title, a why-question as the cliffhanger, real charts instead of talk, and a one-word comment prompt. The exact figures are in research.md.",
+  "angle": "$100 in U.S. stocks at the start of 1928 became $1.16 million by the end of 2025; in 10-year Treasury bonds, $7,753 (NYU Stern data, 98 years). So why does anyone own bonds? The ride year by year on a log chart (stocks down 65% by the end of 1932, down 37% in 2008 while bonds gained 20%); one reason to hold bonds (they rose in 21 of the 26 years stocks fell); the bond risk (after inflation, bonds bought at the end of 1940 took 51 years to break even; over all 98 years bonds grew about 4 times in buying power, stocks about 618 times); a similar gap in a new 100-year study (1926 to 2025: $1 became $14,751 or $117); and the caveat that this is history before fees and taxes, not a promise (the same book says the 1800s looked like a horse race).",
+  "youtube_title": "Stocks vs Bonds Since 1928: $100 Became $1.16M or $7,753",
+  "youtube_tags": [
+   "stocks vs bonds",
+   "stocks or bonds",
+   "stock market history",
+   "100 years of stock market returns",
+   "S&P 500 historical returns",
+   "treasury bonds",
+   "bonds vs stocks returns",
+   "inflation and bonds",
+   "long term investing",
+   "investing for beginners",
+   "personal finance",
+   "money math",
+   "MoneyScope"
+  ],
+  "hashtags": [
+   "#StocksVsBonds",
+   "#Investing",
+   "#StockMarket",
+   "#Bonds",
+   "#PersonalFinance",
+   "#MoneyMath",
+   "#Shorts"
+  ],
+  "description": "$100 in U.S. stocks at the start of 1928 grew to about $1.16 million by the end of 2025. The same $100 in 10-year U.S. Treasury bonds grew to $7,753. So why does anyone own bonds? Both lines, side by side, with the crashes left in.\n\n• Stocks: $100 became $1,157,598.95, about 10.0% a year (S&P 500 with dividends reinvested; NYU Stern data, 98 calendar years)\n• Bonds: $100 became $7,752.88, about 4.5% a year (10-year U.S. Treasury bonds). Stocks ended with about 150 times as much\n• The ride: on year-end values, stocks fell 65% from 1928 to 1932 and were not back until the end of 1936. In 2008 they lost 37% while bonds gained 20%. Stocks lost money in 26 of the 98 years; the worst was 1931, down 44%\n• One reason people hold bonds: in 21 of those 26 years, bonds rose. In the other 5 they fell too: 1931, 1941, 1969, 2018 and 2022 (in 2022 both lost about 18%)\n• Bonds have their own risk, inflation. Consumer prices rose 18.7 times from December 1927 to December 2025. In buying power, bonds bought at the end of 1940 were down 55% by the end of 1981 and took 51 years, until the end of 1991, to break even\n• After inflation, over all 98 years: bonds grew about 4 times (4.14), stocks about 618 times\n• Shorter stretches are far less one-sided: bonds beat stocks in 13 of the 89 ten-year periods and in 1 of the 79 twenty-year periods (1929 to 1948)\n• The last 100 years, from a second source: $1 at the start of 1926 grew to $14,751 in large U.S. stocks and $117 in long-term Treasury bonds by the end of 2025 (Ibbotson and co-authors, CFA Institute Research Foundation, September 2026)\n\nWhat this does and does not show: these are index returns before fees, taxes and trading costs, so no real investor earned exactly these numbers. Values are year-end; falls inside a year were deeper (the Ibbotson chapter puts the fall around 2008 at almost 50% from peak to trough on month-end data). The bond series is a 10-year Treasury bond rolled over every year, not one bond held to maturity. The NYU table prints a 2025 bond return of 7.80% and a 2025 bond value of $7,752.88; that return applied to the 2024 value gives $7,717.89. The video shows the printed value, and every rounded figure here holds either way. The past is not a forecast: in the same 2026 book, Edward McQuarrie writes that stocks and bonds in the 1800s \"resembled a horse race\" and that the pattern since 1926 may be unusual rather than typical, and Dimson, Marsh and Staunton caution against generalizing from the United States (1900 to 2025, after inflation: U.S. stocks 6.6% a year, U.S. bonds 1.6%, stocks outside the U.S. 4.5%). The data ends in 2025. No stock, bond or fund is recommended here. The cube and tile scenes are counts; the charts are drawn to scale (the long chart uses a log scale).\n\n#StocksVsBonds #Investing #StockMarket #Bonds #PersonalFinance #MoneyMath #Shorts\n\nSources:\nNYU Stern School of Business, Aswath Damodaran, Historical Returns on Stocks, Bonds and Bills (data of January 2026): https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histretSP.html\nU.S. Bureau of Labor Statistics, Consumer Price Index for All Urban Consumers (CPIAUCNS), via FRED, Federal Reserve Bank of St. Louis: https://fred.stlouisfed.org/data/cpiaucns\nRoger G. Ibbotson (primary editor), Exponential Wealth: Centuries of Stock and Bond Returns, CFA Institute Research Foundation, September 21, 2026: https://rpc.cfainstitute.org/research/foundation/2026/exponential-wealth-centuries-stocks-bond-returns\nChapter 2, Highlights of the Past 100 Years (Ibbotson, Siegel, Idzorek): https://rpc.cfainstitute.org/sites/default/files/docs/research-reports/rf_ibbotson_2026_exponentialwealth_section-1_online.pdf\nChapter 10 (McQuarrie) and chapter 11 (Dimson, Marsh, Staunton): https://rpc.cfainstitute.org/sites/default/files/docs/research-reports/rf_ibbotson_2026_exponentialwealth_section-3_online.pdf\nAll math is in code: research/analysis.py in the episode folder of the MoneyScope pipeline.\n\nNot financial advice.",
+  "tiktok_caption": "$100 in U.S. stocks in 1928 grew to $1.16 million by 2025. In Treasury bonds: under $8,000. So why does anyone own bonds?\n\nOne reason: in 21 of the 26 years stocks lost money, bonds rose (2008: stocks down 37%, bonds up 20%). But bonds have their own risk, inflation: in buying power, bonds bought at the end of 1940 took 51 years to break even. After inflation, over all 98 years, bonds grew about 4 times and stocks about 618 times. A new 100-year study (1926 to 2025) shows a similar gap: $1 became $14,751 in stocks and $117 in bonds. That is history before fees and taxes, not a promise: the same study says that in the 1800s the two ran like a horse race.\n\nWhich do YOU hold: stocks, bonds, or both?\n\n▶ More money math on YouTube: search \"MoneyScope\" 💸\n\n#moneytok #personalfinance #moneyscope #investing #stocks #bonds\n\nSource: NYU Stern (Aswath Damodaran), Historical Returns on Stocks, Bonds and Bills, January 2026 data: S&P 500 with dividends and 10-year U.S. Treasury bonds, start of 1928 to end of 2025, year-end values. U.S. Bureau of Labor Statistics consumer prices via FRED. Exponential Wealth (Roger G. Ibbotson, primary editor), CFA Institute Research Foundation, September 2026. Index returns, before fees and taxes.\n\nNot financial advice.",
+  "pinned_comment": "Which do you hold: stocks, bonds, or both? One word below. The data: $100 from the start of 1928 to the end of 2025 became about $1.16 million in the S&P 500 with dividends and $7,753 in 10-year Treasury bonds, before fees, taxes and inflation. Sources are in the description. Not financial advice."
+ }
+}

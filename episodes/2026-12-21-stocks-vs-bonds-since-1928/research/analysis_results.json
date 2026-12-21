@@ -1,0 +1,421 @@
+{
+ "years": [
+  1928,
+  2025
+ ],
+ "n_years": 98,
+ "transcription_check": {
+  "max_relative_gap_compounded_vs_printed": {
+   "sp500": 0.00025,
+   "tbill": 0.00037,
+   "tbond": 0.00503
+  },
+  "rows_where_printed_return_and_printed_value_disagree": [
+   {
+    "series": "tbond",
+    "year": 2025,
+    "previous_value": 7159.45,
+    "printed_return_pct": 7.8,
+    "printed_value": 7752.88,
+    "value_from_printed_return": 7717.89,
+    "return_implied_by_printed_values_pct": 8.29,
+    "gap_pct": 0.45
+   }
+  ],
+  "end_value_compounded_from_printed_returns": {
+   "sp500": 1157590.84,
+   "tbill": 2579.18,
+   "tbond": 7713.89
+  }
+ },
+ "end_value_of_100": {
+  "sp500": 1157598.95,
+  "tbill": 2578.3,
+  "tbond": 7752.88
+ },
+ "multiple": {
+  "sp500": 11575.99,
+  "tbill": 25.78,
+  "tbond": 77.53
+ },
+ "stocks_vs_bonds_ratio": 149.3,
+ "cagr_pct": {
+  "sp500": 10.02,
+  "tbill": 3.37,
+  "tbond": 4.54
+ },
+ "cpi": {
+  "dec_1927": 17.3,
+  "dec_2025": 324.054,
+  "price_level_multiple": 18.731,
+  "inflation_cagr_pct": 3.04
+ },
+ "real_end_value_of_100": {
+  "sp500": 61799.77,
+  "tbill": 137.65,
+  "tbond": 413.9
+ },
+ "real_multiple": {
+  "sp500": 618.0,
+  "tbill": 1.38,
+  "tbond": 4.14
+ },
+ "real_cagr_pct": {
+  "sp500": 6.78,
+  "tbill": 0.33,
+  "tbond": 1.46
+ },
+ "stocks": {
+  "down_years": 26,
+  "down_year_share_pct": 26.5,
+  "down_year_list": [
+   1929,
+   1930,
+   1931,
+   1932,
+   1934,
+   1937,
+   1939,
+   1940,
+   1941,
+   1946,
+   1953,
+   1957,
+   1962,
+   1966,
+   1969,
+   1973,
+   1974,
+   1977,
+   1981,
+   1990,
+   2000,
+   2001,
+   2002,
+   2008,
+   2018,
+   2022
+  ],
+  "worst_year": [
+   1931,
+   -43.84
+  ],
+  "best_year": [
+   1954,
+   52.56
+  ],
+  "deepest_year_end_drawdown_nominal": {
+   "pct": -64.8,
+   "from_year_end": 1928,
+   "to_year_end": 1932
+  },
+  "longest_underwater_nominal_years": [
+   1928,
+   1936,
+   8
+  ],
+  "deepest_year_end_drawdown_real": {
+   "pct": -54.8,
+   "from_year_end": 1928,
+   "to_year_end": 1931
+  },
+  "longest_underwater_real": {
+   "from_year_end": 1999,
+   "back_above_at_year_end": 2013,
+   "years": 14
+  },
+  "underwater_spans_real_10y_plus": [
+   [
+    1972,
+    1984,
+    12
+   ],
+   [
+    1999,
+    2013,
+    14
+   ]
+  ]
+ },
+ "bonds": {
+  "down_years": 20,
+  "down_year_share_pct": 20.4,
+  "down_year_list": [
+   1931,
+   1941,
+   1951,
+   1955,
+   1956,
+   1958,
+   1959,
+   1967,
+   1969,
+   1978,
+   1980,
+   1987,
+   1994,
+   1999,
+   2009,
+   2013,
+   2018,
+   2021,
+   2022,
+   2024
+  ],
+  "worst_year": [
+   2022,
+   -17.83
+  ],
+  "best_year": [
+   1982,
+   32.81
+  ],
+  "deepest_year_end_drawdown_nominal": {
+   "pct": -21.5,
+   "from_year_end": 2020,
+   "to_year_end": 2022
+  },
+  "longest_underwater_nominal_years": [
+   2020,
+   null,
+   5
+  ],
+  "deepest_year_end_drawdown_real": {
+   "pct": -55.5,
+   "from_year_end": 1940,
+   "to_year_end": 1981
+  },
+  "longest_underwater_real": {
+   "from_year_end": 1940,
+   "back_above_at_year_end": 1991,
+   "years": 51
+  },
+  "underwater_spans_real_10y_plus": [
+   [
+    1940,
+    1991,
+    51
+   ]
+  ]
+ },
+ "bills": {
+  "down_years": 0,
+  "down_year_share_pct": 0.0,
+  "down_year_list": [],
+  "worst_year": [
+   2014,
+   0.03
+  ],
+  "best_year": [
+   1981,
+   14.04
+  ]
+ },
+ "years_both_down": [
+  1931,
+  1941,
+  1969,
+  2018,
+  2022
+ ],
+ "years_stocks_down_bonds_up": 21,
+ "stocks_beat_bonds_years": 63,
+ "crash_1929_1932": {
+  "value_end_1928": 143.81,
+  "value_end_1932": 50.66,
+  "loss_pct_from_end_1928": -64.8,
+  "compounded_from_returns_pct": -64.8,
+  "first_year_end_back_above_end_1928": 1936,
+  "bonds_change_pct_same_years": 15.5
+ },
+ "year_2008": {
+  "stocks_pct": -36.55,
+  "bonds_pct": 20.1
+ },
+ "year_2022": {
+  "stocks_pct": -18.04,
+  "bonds_pct": -17.83
+ },
+ "real_value_by_year_end": {
+  "tbond": {
+   "1940": 200.42,
+   "1981": 89.24,
+   "1985": 150.41,
+   "1990": 196.39,
+   "1991": 219.14,
+   "1992": 232.9,
+   "2020": 592.5,
+   "2025": 413.9
+  }
+ },
+ "rolling": {
+  "1": {
+   "windows": 98,
+   "bonds_ahead": 35,
+   "bonds_ahead_windows": [
+    "1929-1929",
+    "1930-1930",
+    "1931-1931",
+    "1932-1932",
+    "1934-1934",
+    "1937-1937",
+    "1939-1939",
+    "1940-1940",
+    "1941-1941",
+    "1946-1946",
+    "1953-1953",
+    "1957-1957",
+    "1960-1960",
+    "1962-1962",
+    "1966-1966",
+    "1969-1969",
+    "1970-1970",
+    "1973-1973",
+    "1974-1974",
+    "1977-1977",
+    "1981-1981",
+    "1982-1982",
+    "1984-1984",
+    "1986-1986",
+    "1990-1990",
+    "1992-1992",
+    "1993-1993",
+    "2000-2000",
+    "2001-2001",
+    "2002-2002",
+    "2007-2007",
+    "2008-2008",
+    "2011-2011",
+    "2018-2018",
+    "2022-2022"
+   ],
+   "stocks_down_nominal": 26,
+   "stocks_down_real": 31,
+   "bonds_down_real": 42,
+   "worst_stock_window": "1931-1931",
+   "worst_stock_cagr_pct": -43.84,
+   "bonds_ahead_share_pct": 35.7
+  },
+  "5": {
+   "windows": 94,
+   "bonds_ahead": 22,
+   "bonds_ahead_windows": [
+    "1928-1932",
+    "1929-1933",
+    "1930-1934",
+    "1931-1935",
+    "1936-1940",
+    "1937-1941",
+    "1969-1973",
+    "1970-1974",
+    "1971-1975",
+    "1972-1976",
+    "1973-1977",
+    "1981-1985",
+    "1982-1986",
+    "1998-2002",
+    "1999-2003",
+    "2000-2004",
+    "2001-2005",
+    "2004-2008",
+    "2005-2009",
+    "2006-2010",
+    "2007-2011",
+    "2008-2012"
+   ],
+   "stocks_down_nominal": 11,
+   "stocks_down_real": 22,
+   "bonds_down_real": 37,
+   "worst_stock_window": "1928-1932",
+   "worst_stock_cagr_pct": -12.72,
+   "bonds_ahead_share_pct": 23.4
+  },
+  "10": {
+   "windows": 89,
+   "bonds_ahead": 13,
+   "bonds_ahead_windows": [
+    "1928-1937",
+    "1929-1938",
+    "1930-1939",
+    "1931-1940",
+    "1965-1974",
+    "1966-1975",
+    "1968-1977",
+    "1969-1978",
+    "1998-2007",
+    "1999-2008",
+    "2000-2009",
+    "2001-2010",
+    "2002-2011"
+   ],
+   "stocks_down_nominal": 5,
+   "stocks_down_real": 11,
+   "bonds_down_real": 33,
+   "worst_stock_window": "1929-1938",
+   "worst_stock_cagr_pct": -1.67,
+   "bonds_ahead_share_pct": 14.6
+  },
+  "20": {
+   "windows": 79,
+   "bonds_ahead": 1,
+   "bonds_ahead_windows": [
+    "1929-1948"
+   ],
+   "stocks_down_nominal": 0,
+   "stocks_down_real": 0,
+   "bonds_down_real": 26,
+   "worst_stock_window": "1929-1948",
+   "worst_stock_cagr_pct": 2.37,
+   "bonds_ahead_share_pct": 1.3
+  },
+  "30": {
+   "windows": 69,
+   "bonds_ahead": 0,
+   "bonds_ahead_windows": [],
+   "stocks_down_nominal": 0,
+   "stocks_down_real": 0,
+   "bonds_down_real": 23,
+   "worst_stock_window": "1929-1958",
+   "worst_stock_cagr_pct": 7.97,
+   "bonds_ahead_share_pct": 0.0
+  }
+ },
+ "checkpoints": {
+  "1928": {
+   "stocks": 143.81,
+   "bonds": 100.84
+  },
+  "1932": {
+   "stocks": 50.66,
+   "bonds": 116.44
+  },
+  "1936": {
+   "stocks": 145.38,
+   "bonds": 140.49
+  },
+  "1950": {
+   "stocks": 355.6,
+   "bonds": 199.27
+  },
+  "1975": {
+   "stocks": 4142.1,
+   "bonds": 393.68
+  },
+  "2000": {
+   "stocks": 142508.98,
+   "bonds": 3398.03
+  },
+  "2007": {
+   "stocks": 178147.2,
+   "bonds": 5006.69
+  },
+  "2008": {
+   "stocks": 113030.22,
+   "bonds": 6013.1
+  },
+  "2025": {
+   "stocks": 1157598.95,
+   "bonds": 7752.88
+  }
+ }
+}

@@ -153,3 +153,60 @@ def pro_rata(basis, year_end_value, converted, other_distributions=0.0):
 def tax_at(amount, rate_pct):
     """Tax on `amount` at one flat EXAMPLE rate (a label on screen says it is an example)."""
     return float(amount) * float(rate_pct) / 100
+
+
+def compound(start, returns_pct):
+    """Value of `start` after earning each yearly return in turn (returns in percent)."""
+    v = float(start)
+    for r in returns_pct:
+        v *= 1 + r / 100.0
+    return v
+
+
+def cagr_pct(start, end, years):
+    """Compound annual growth rate in percent."""
+    return ((float(end) / float(start)) ** (1.0 / years) - 1) * 100
+
+
+def count_down(returns_pct):
+    """How many of the yearly returns are below zero."""
+    return sum(1 for r in returns_pct if r < 0)
+
+
+def count_down_up(a_pct, b_pct):
+    """How many years series a fell while series b rose (same years, same order)."""
+    return sum(1 for x, y in zip(a_pct, b_pct) if x < 0 and y > 0)
+
+
+def count_both_down(a_pct, b_pct):
+    """How many years both series fell."""
+    return sum(1 for x, y in zip(a_pct, b_pct) if x < 0 and y < 0)
+
+
+def real_value(nominal, cpi_then, cpi_base):
+    """Nominal value expressed in the buying power of the base date: nominal / (cpi_then / cpi_base)."""
+    return float(nominal) / (float(cpi_then) / float(cpi_base))
+
+
+def years_under_water(values, start_index=0):
+    """Starting from values[start_index], how many steps until the series is back at or above that level
+    (None if it never is)."""
+    level = values[start_index]
+    for k in range(start_index + 1, len(values)):
+        if values[k] >= level:
+            return k - start_index
+    return None
+
+
+def windows_behind(a_values, b_values, width):
+    """Rolling windows of `width` steps over two value series that share a starting point (index 0 = start):
+    in how many did b grow more than a? Returns [windows where b grew more, number of windows]."""
+    n = len(a_values) - width
+    k = sum(1 for i in range(n) if b_values[i + width] / b_values[i] > a_values[i + width] / a_values[i])
+    return [k, n]
+
+
+def lowest(values):
+    """[index, value] of the lowest value in a series."""
+    i = min(range(len(values)), key=lambda k: values[k])
+    return [i, values[i]]

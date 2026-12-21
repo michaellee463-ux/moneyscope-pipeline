@@ -92,6 +92,12 @@ def main(ep):
                 seen.append(float(o["count_to"]))
                 if not ok(float(o["count_to"])):
                     errors.append(f"UNVERIFIED overlay count_to {o['count_to']} in scene {sc.get('id')}")
+            for key in o.get("keys", []):  # stepped counters (compose.py "keys"): every stop is a number on screen
+                seen.append(float(key["to"]))
+                if not ok(float(key["to"])):
+                    errors.append(f"UNVERIFIED overlay counter stop {key['to']} in scene {sc.get('id')}")
+            if "count_from" in o and o["count_from"] and not ok(float(o["count_from"])):
+                errors.append(f"UNVERIFIED overlay count_from {o['count_from']} in scene {sc.get('id')}")
         for r in sc.get("rows", []):
             if not ok(round(r["value"], 2)) and not ok(r["value"]):
                 errors.append(f"UNVERIFIED bar value {r['value']}")
