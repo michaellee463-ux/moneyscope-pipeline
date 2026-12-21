@@ -129,3 +129,31 @@ printed value ($7,753) and says "under eight thousand"; "about 150 times" (149.3
   times" became "over 600 times" (618).
 - Left alone on purpose: the hook sentence is long (7.7 s) because it has to carry the amount, the asset, both dates and the
   result; the numbers are on screen from the first frame.
+
+## After the independent fact-check (Dec 21, 2026)
+The independent fact-check passed the video. `video.mp4` and `thumbnail.jpg` were not re-rendered and are the same files as
+built. It asked for one required and two optional changes to the upload copy. All three were made in `scenes.py`, which feeds
+`spec.json` and `copy.md`:
+1. Required, YouTube description, the note on the 2025 bond value. "The video shows the printed value, and every rounded
+   figure here holds either way." was too broad: the description also gives the two-decimal figure 4.14 (bonds after
+   inflation), and with the value the printed return implies ($7,717.89) that figure is 4.12. Now: "The video shows the
+   printed value; the round figures (under $8,000, about 4.5% a year, about 150 times, about 4 times after inflation) hold
+   either way, and 4.14 would be 4.12." In code (`research/analysis.py`, section 9a, and new lines in the `spec.json`
+   checks), with $7,752.88 and with $7,717.89: both are under $8,000; growth is 4.54% and 4.53% a year, both 4.5%; stocks
+   end with 149.3 and 150.0 times as much, both about 150; buying power grows 4.14 and 4.12 times, both about 4.
+2. Optional, YouTube description, the 1930s bullet. After "were not back until the end of 1936" it now says "(and were
+   below their end-of-1928 value again at every year-end from 1937 through 1943)", because the 1936 recovery did not last.
+   NYU's year-end values of the $100: $143.81 (1928), $145.38 (1936), then $94.00 (1937), $121.53, $120.20, $107.37, $93.66,
+   $111.61 and $139.59 (1943), and $166.15 at the end of 1944; no later year-end is below the 1928 value
+   (`research/analysis.py`, section 9b). The narration's "took until nineteen thirty-six to recover" is unchanged: 1936 is
+   the first year-end back above the 1928 level.
+3. Optional, TikTok caption. "the same study says that in the 1800s the two ran like a horse race" became "the same book
+   says ...". The 100-year figures are from chapter 2 (Ibbotson, Siegel, Idzorek) and the horse-race line is from chapter 10
+   (McQuarrie) of the same book, Exponential Wealth. The narration still says "the same study"; the screen names McQuarrie
+   and "the same 2026 book", and the fact-check passed it.
+
+Checks after the fixes: in code, the new description equals the built one with exactly the two replacements and the new
+TikTok caption equals the built one with exactly the one replacement; title, tags, hashtags, pinned comment, sentences,
+scenes, facts and thumbnail are the same as built; description 4,180 characters and 4,196 UTF-8 bytes (YouTube's limit is
+5,000 bytes); TikTok caption 1,257 characters (limit 2,200); `pipeline/verify.py` ok (605 numbers checked against 870 sourced
+or computed values); `copy.md` written from `spec.json` by code and read back (the same strings).

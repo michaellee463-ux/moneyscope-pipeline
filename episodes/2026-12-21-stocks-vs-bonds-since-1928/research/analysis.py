@@ -165,6 +165,32 @@ def main():
     out["checkpoints"] = {str(y): {"stocks": val["sp500"][years.index(y)], "bonds": val["tbond"][years.index(y)]}
                           for y in (1928, 1932, 1936, 1950, 1975, 2000, 2007, 2008, 2025)}
 
+    # ---- 9. added after the independent fact-check (Dec 21, 2026): two notes in the YouTube description
+    # 9a. the one inconsistent cell pair (2025 T-bond): the rounded bond figures with the printed 2025 value and with the
+    #     value that the printed 2025 return implies (7,159.45 x 1.0780 = 7,717.89)
+    implied = round(val["tbond"][-2] * (1 + ret["tbond"][-1] / 100), 2)
+    assert implied == 7717.89, implied
+
+    def rounded_bond_figures(b_end):
+        return {"bond_end_value": b_end, "under_8000": b_end < 8000,
+                "bond_cagr_pct_1_decimal": round(cagr(b_end, 100, n), 1),
+                "stocks_vs_bonds_to_nearest_10": round(end["sp500"] / b_end, -1),
+                "bond_real_multiple_whole": round(b_end / infl / 100),
+                "bond_real_multiple_2_decimals": round(b_end / infl / 100, 2)}
+    printed_f, implied_f = rounded_bond_figures(end["tbond"]), rounded_bond_figures(implied)
+    same = [k for k in printed_f if k != "bond_end_value" and printed_f[k] == implied_f[k]]
+    assert same == ["under_8000", "bond_cagr_pct_1_decimal", "stocks_vs_bonds_to_nearest_10", "bond_real_multiple_whole"], same
+    assert (printed_f["bond_real_multiple_2_decimals"], implied_f["bond_real_multiple_2_decimals"]) == (4.14, 4.12)
+    out["bond_2025_printed_vs_implied"] = {"printed_value": printed_f, "value_implied_by_printed_return": implied_f,
+                                           "figures_that_are_the_same_either_way": same}
+    # 9b. the 1936 recovery did not last: year-ends after 1936 at which stocks were below their end-of-1928 value again
+    below_again = [y for y, v in zip(years, val["sp500"]) if y > 1936 and v < v1928]
+    assert below_again == list(range(1937, 1944)), below_again
+    out["stocks_below_end_1928_value_again_after_1936"] = {
+        "value_end_1928": v1928, "value_end_1936": val["sp500"][years.index(1936)],
+        "year_ends_below": {str(y): val["sp500"][years.index(y)] for y in below_again},
+        "first_year_end_back_above": [below_again[-1] + 1, val["sp500"][years.index(below_again[-1] + 1)]]}
+
     (HERE / "analysis_results.json").write_text(json.dumps(out, indent=1) + "\n")
     print(json.dumps(out, indent=1))
 

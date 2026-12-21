@@ -4,6 +4,10 @@
 growth sided by side over the last 100 years". Build step only: the independent fact-check and the posting step come next.
 Nothing is posted or scheduled, the topic is still in the queue and `posted.md` is unchanged.**
 
+**Update, Dec 21 after the independent fact-check:** it passed the video (`video.mp4` and `thumbnail.jpg` are unchanged, no
+re-render) and asked for one required and two optional fixes to the upload copy. All three are applied in `scenes.py`,
+`spec.json` and `copy.md` (see `research.md`, "After the independent fact-check").
+
 - `video.mp4`: vertical Short, 1080x1920, 30 fps, H.264 + AAC (length and QC results in `qc.md`). `thumbnail.jpg`: vertical
   1080x1920 cover, headline "Stocks or bonds?" with the kicker "$100 since 1928" over the finished chart.
 - Upload copy: `copy.md` (the same text as `spec.json` under `metadata`: `youtube_title`, `description`, `youtube_tags`,
@@ -32,7 +36,8 @@ Nothing is posted or scheduled, the topic is still in the queue and `posted.md` 
   WebFetch in four parts and typed into `research/damodaran_histretSP.csv`. `research/analysis.py` proves the typing: each
   printed year-end value follows from the one before it and the printed return. Spot-check any row against the page.
 - One cell pair in the source does not agree with itself: 2025 T-bond return 7.80% and value $7,752.88 (7.80% on the 2024
-  value gives $7,717.89). The video uses the printed value; every rounded claim holds with either (see `research.md`).
+  value gives $7,717.89). The video uses the printed value; the round figures (under $8,000, about 4.5% a year, about 150
+  times, about 4 times after inflation) hold with either, and the description's 4.14 would be 4.12 (see `research.md`).
 - "The last 100 years" is satisfied by the Ibbotson figures (1926 to 2025). The NYU numbers cover 98 years and are never
   called 100 years; the screen says "start of 1928 to end of 2025" and "98 years".
 - "Crashed 65%" is year-end 1928 to year-end 1932 with dividends, and the screen says so. Falls inside those years were deeper.

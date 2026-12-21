@@ -417,5 +417,46 @@
    "stocks": 1157598.95,
    "bonds": 7752.88
   }
+ },
+ "bond_2025_printed_vs_implied": {
+  "printed_value": {
+   "bond_end_value": 7752.88,
+   "under_8000": true,
+   "bond_cagr_pct_1_decimal": 4.5,
+   "stocks_vs_bonds_to_nearest_10": 150.0,
+   "bond_real_multiple_whole": 4,
+   "bond_real_multiple_2_decimals": 4.14
+  },
+  "value_implied_by_printed_return": {
+   "bond_end_value": 7717.89,
+   "under_8000": true,
+   "bond_cagr_pct_1_decimal": 4.5,
+   "stocks_vs_bonds_to_nearest_10": 150.0,
+   "bond_real_multiple_whole": 4,
+   "bond_real_multiple_2_decimals": 4.12
+  },
+  "figures_that_are_the_same_either_way": [
+   "under_8000",
+   "bond_cagr_pct_1_decimal",
+   "stocks_vs_bonds_to_nearest_10",
+   "bond_real_multiple_whole"
+  ]
+ },
+ "stocks_below_end_1928_value_again_after_1936": {
+  "value_end_1928": 143.81,
+  "value_end_1936": 145.38,
+  "year_ends_below": {
+   "1937": 94.0,
+   "1938": 121.53,
+   "1939": 120.2,
+   "1940": 107.37,
+   "1941": 93.66,
+   "1942": 111.61,
+   "1943": 139.59
+  },
+  "first_year_end_back_above": [
+   1944,
+   166.15
+  ]
  }
 }

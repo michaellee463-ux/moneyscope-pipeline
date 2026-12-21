@@ -79,3 +79,20 @@ Measured by code on the final `video.mp4` and `thumbnail.jpg` (`ffprobe`) and re
 ## Not done by design (posting step)
 - No independent fact-check yet. Nothing is scheduled or posted. The topic is still in the queue, `posted.md` is unchanged,
   and the tracker was not touched. Those belong to the next steps.
+
+## After the independent fact-check (2026-12-21, copy only)
+- The independent fact-check passed the video and asked for one required and two optional copy fixes. All three are applied
+  in `scenes.py`, `spec.json` and `copy.md` (what changed and why: `research.md`, "After the independent fact-check"). No
+  re-render: `video.mp4` and `thumbnail.jpg` still have the sha256 values listed above (checked in code).
+- Number gate again (`pipeline/verify.py`): verify ok: 605 numbers checked against 870 sourced/computed values
+- `spec.json` compared in code with the built version: sentences, scenes, facts, allowed numbers, thumbnail, title, tags,
+  hashtags, pinned comment and angle are identical. Changed: `metadata.description` (the built text with exactly two
+  replacements), `metadata.tiktok_caption` (the built text with exactly one replacement) and five new checks (4.12, under
+  $8,000 and 4.5% a year with the implied 2025 bond value; the year-ends of 1937 through 1943 below the end of 1928; the
+  ends of 1936 and 1944 above it). `research/analysis.py` has the same math in a new section 9 (results file re-written).
+- Lengths: title 56 characters; YouTube description 4,180 characters and 4,196 UTF-8 bytes (YouTube's limit is 5,000 bytes);
+  TikTok caption 1,257 characters (limit 2,200); pinned comment 298 characters.
+- Copy rules checked in code: the description and the TikTok caption end with "Not financial advice." and list sources; the
+  TikTok caption has the YouTube pointer line, six hashtags (with #moneytok #personalfinance #moneyscope, no #shorts) and
+  the wh-question; `copy.md` was written from `spec.json` by code and read back (the same strings).
+- Still not scheduled or posted at this commit.

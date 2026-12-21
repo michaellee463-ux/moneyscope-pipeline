@@ -275,6 +275,7 @@ def build(spec):
     sv = "[100, " + ", ".join(r["sp500_value"] for r in data) + "]"
     bv = "[100, " + ", ".join(r["tbond_value"] for r in data) + "]"
     real40 = "[" + ", ".join(str(r["value"]) for r in rows_under(S)) + "]"
+    s_raw = {int(r["year"]): r["sp500_value"] for r in data}  # year-end stock values exactly as printed in the table
     spec["checks"] = [
         {"expr": "round(1157598.95 / 1e6, 2)", "expect": 1.16, "why": "$1,157,598.95 in millions, two decimals"},
         {"expr": "round(7752.88)", "expect": 7753, "why": "the bond total, to the dollar"},
@@ -314,6 +315,15 @@ def build(spec):
         {"expr": "round(7159.45 * (1 + 7.80 / 100), 2)", "expect": 7717.89, "why": "the 2025 bond value implied by the printed 2025 return"},
         {"expr": "round(1157598.95 / 7717.89, -1)", "expect": 150.0, "why": "'about 150 times' also holds with that value"},
         {"expr": "round(real_value(7717.89, 324.054, 17.3) / 100)", "expect": 4, "why": "'about four times' also holds with that value"},
+        # added after the independent fact-check (Dec 21, 2026): the description now names the figures that hold either way
+        {"expr": "round(real_value(7717.89, 324.054, 17.3) / 100, 2)", "expect": 4.12, "why": "with that value, 4.14 times the starting buying power would be 4.12"},
+        {"expr": "int(7717.89 < 8000)", "expect": 1, "why": "'under $8,000' also holds with that value"},
+        {"expr": "round(cagr_pct(100, 7717.89, 98), 1)", "expect": 4.5, "why": "'about 4.5% a year' also holds with that value"},
+        {"expr": " * ".join(f"int({s_raw[y]} < {s_raw[1928]})" for y in range(1937, 1944)), "expect": 1,
+         "why": "stocks were below their end-of-1928 value ($143.81) again at every year-end from 1937 through 1943 "
+                "($94.00, $121.53, $120.20, $107.37, $93.66, $111.61, $139.59)"},
+        {"expr": f"int({s_raw[1944]} > {s_raw[1928]}) * int({s_raw[1936]} > {s_raw[1928]})", "expect": 1,
+         "why": "the end of 1936 ($145.38) and the end of 1944 ($166.15) are above the end of 1928, so 1937 through 1943 is the whole second stretch"},
         {"expr": "round(14751 / 117)", "expect": 126, "why": "Ibbotson: stocks' end value divided by bonds' end value"},
         {"expr": "2025 - 1926 + 1", "expect": 100, "why": "calendar years in the Ibbotson study, 1926 through 2025"},
     ] + under_checks
@@ -337,7 +347,8 @@ def build(spec):
         "Treasury bonds grew to $7,753. So why does anyone own bonds? Both lines, side by side, with the crashes left in.\n\n"
         "• Stocks: $100 became $1,157,598.95, about 10.0% a year (S&P 500 with dividends reinvested; NYU Stern data, 98 calendar years)\n"
         "• Bonds: $100 became $7,752.88, about 4.5% a year (10-year U.S. Treasury bonds). Stocks ended with about 150 times as much\n"
-        "• The ride: on year-end values, stocks fell 65% from 1928 to 1932 and were not back until the end of 1936. In 2008 they "
+        "• The ride: on year-end values, stocks fell 65% from 1928 to 1932 and were not back until the end of 1936 (and were "
+        "below their end-of-1928 value again at every year-end from 1937 through 1943). In 2008 they "
         "lost 37% while bonds gained 20%. Stocks lost money in 26 of the 98 years; the worst was 1931, down 44%\n"
         "• One reason people hold bonds: in 21 of those 26 years, bonds rose. In the other 5 they fell too: 1931, 1941, 1969, 2018 "
         "and 2022 (in 2022 both lost about 18%)\n"
@@ -352,8 +363,9 @@ def build(spec):
         "earned exactly these numbers. Values are year-end; falls inside a year were deeper (the Ibbotson chapter puts the fall "
         "around 2008 at almost 50% from peak to trough on month-end data). The bond series is a 10-year Treasury bond rolled over "
         "every year, not one bond held to maturity. The NYU table prints a 2025 bond return of 7.80% and a 2025 bond value of "
-        "$7,752.88; that return applied to the 2024 value gives $7,717.89. The video shows the printed value, and every rounded "
-        "figure here holds either way. The past is not a forecast: in the same 2026 book, Edward McQuarrie writes that stocks and "
+        "$7,752.88; that return applied to the 2024 value gives $7,717.89. The video shows the printed value; the round figures "
+        "(under $8,000, about 4.5% a year, about 150 times, about 4 times after inflation) hold either way, and 4.14 would be "
+        "4.12. The past is not a forecast: in the same 2026 book, Edward McQuarrie writes that stocks and "
         "bonds in the 1800s \"resembled a horse race\" and that the pattern since 1926 may be unusual rather than typical, and "
         "Dimson, Marsh and Staunton caution against generalizing from the United States (1900 to 2025, after inflation: U.S. "
         "stocks 6.6% a year, U.S. bonds 1.6%, stocks outside the U.S. 4.5%). The data ends in 2025. No stock, bond or fund is "
@@ -377,7 +389,7 @@ def build(spec):
         "their own risk, inflation: in buying power, bonds bought at the end of 1940 took 51 years to break even. After "
         "inflation, over all 98 years, bonds grew about 4 times and stocks about 618 times. A new 100-year study (1926 to 2025) "
         "shows a similar gap: $1 became $14,751 in stocks and $117 in bonds. That is history before fees and taxes, not a promise: "
-        "the same study says that in the 1800s the two ran like a horse race.\n\n"
+        "the same book says that in the 1800s the two ran like a horse race.\n\n"
         "Which do YOU hold: stocks, bonds, or both?\n\n"
         "▶ More money math on YouTube: search \"MoneyScope\" \U0001F4B8\n\n"
         "#moneytok #personalfinance #moneyscope #investing #stocks #bonds\n\n"
