@@ -2,9 +2,9 @@
 
 Written by `docs.py` from `spec.json` `metadata`, so it is the same text, byte for byte (the strings inside the code fences; no line was wrapped). The posting step should take the text from here or from `spec.json`.
 
-## YouTube title (68 characters; limit 70 here, 100 on YouTube)
+## YouTube title (69 characters; limit 70 here, 100 on YouTube)
 ```
-Salary by Age in America: How Do You Compare? (2026 Data, Every Age)
+Salary by Age in America: How Do You Compare? (2026, Every Age Group)
 ```
 
 ## YouTube description (3,531 characters, 3,602 UTF-8 bytes; limit 5,000 bytes)

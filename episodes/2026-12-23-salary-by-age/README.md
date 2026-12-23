@@ -1,4 +1,4 @@
-# Salary by Age in America: How Do You Compare? (2026 Data, Every Age)
+# Salary by Age in America: How Do You Compare? (2026, Every Age Group)
 
 **Built on Wednesday Dec 23, 2026 (the Wednesday long-form) from the first long-form line in Michael's topic queue: "Where do you stand with the average/median salary of someone of YOUR age. Do every age group." Build step only: the independent fact-check and the posting step come next. Nothing is posted or scheduled, the topic is still in the queue and `posted.md` is unchanged.**
 

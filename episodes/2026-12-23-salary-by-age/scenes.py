@@ -484,7 +484,7 @@ ALLOWED = [
     (1028, "TikTok views of the middle-class Short (Metricool), internal note"), (1, "frame 1, internal using_vidiq note"),
 ]
 
-TITLE = "Salary by Age in America: How Do You Compare? (2026 Data, Every Age)"
+TITLE = "Salary by Age in America: How Do You Compare? (2026, Every Age Group)"
 PINNED = ("Where do you stand? Comment your age group + ABOVE or BELOW the median 👇 Median full-time pay per year: 16–19 $35,500 · "
           "20–24 $41,700 · 25–34 $61,000 · 35–44 $73,500 · 45–54 $73,200 · 55–64 $71,600 · 65+ $60,600 (BLS, July–September 2026, weekly pay × 52)")
 TAGS = ["salary by age", "average salary by age", "median salary by age", "income by age", "average income by age",

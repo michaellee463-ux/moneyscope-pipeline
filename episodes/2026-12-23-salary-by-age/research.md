@@ -70,3 +70,8 @@ Opened with WebFetch on Dec 23, 2026. The workspace proxy refuses `curl` to bls.
 - Race and ethnicity, occupation and state breakdowns: each needs its own caveats and would have doubled the length.
 - Part-time workers, household income, net worth by age: different populations or different measures (net worth by age is a separate video on the channel).
 - Any "you should earn X by age Y" rule, and any advice on asking for a raise: not what the data measures. The one general line at the end ("a bigger paycheck only builds wealth when part of it gets saved and invested") is education, not a recommendation of any product.
+
+## After the independent fact-check (Dec 23, 2026)
+The independent fact-check (an agent that had not seen the build) returned PASS with no required fixes. `video.mp4` and `thumbnail.jpg` were not re-rendered and are the same files as built.
+- Applied, optional: the title. "Salary by Age in America: How Do You Compare? (2026 Data, Every Age)" is now "Salary by Age in America: How Do You Compare? (2026, Every Age Group)" (69 characters; limit 70 here). Changed in `scenes.py`, which feeds `spec.json` and `copy.md`; `python3 make_spec.py` and `python3 docs.py copy` were run again and the only lines that differ are the title lines; `pipeline/verify.py` is still ok (578 numbers). Nothing else in the upload copy changed. The vidIQ title score of 95 above was for the earlier wording; the new wording was not scored.
+- Not applied, polish for the next build (the first two would need a re-render): the in-between values the count-up numbers pass through, the offsets at the tops of the 3D columns, and "over 25" where the source's wording is "25 and older".
