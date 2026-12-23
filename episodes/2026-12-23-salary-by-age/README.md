@@ -2,6 +2,8 @@
 
 **Built on Wednesday Dec 23, 2026 (the Wednesday long-form) from the first long-form line in Michael's topic queue: "Where do you stand with the average/median salary of someone of YOUR age. Do every age group." Build step only: the independent fact-check and the posting step come next. Nothing is posted or scheduled, the topic is still in the queue and `posted.md` is unchanged.**
 
+**Posting step, same day: the independent fact-check returned PASS (no required fixes; the title's ending was polished to "(2026, Every Age Group)"), and the video is scheduled through Metricool for Wednesday Dec 23, 2026, 4:00 PM Eastern: YouTube 482444532 and TikTok 482445250. The topic is in "Used" and `posted.md` has its row; details are in `runs/2026-12-23-POSTED.md`.**
+
 - `video.mp4`: long-form, 16:9, 1920x1080, 30 fps, H.264 + AAC, 5:11 (length and QC results in `qc.md`). `thumbnail.jpg`: 1280x720, headline "SALARY BY AGE / WHERE DO YOU STAND?", kicker "2026 DATA · EVERY AGE GROUP", the seven age columns in 3D with the tallest one green and its figure ($73,500, ages 35–44) above it.
 - Upload copy: `copy.md` (the same text as `spec.json` under `metadata`: `youtube_title`, `description` with chapters and sources, `youtube_tags`, `hashtags`, `tiktok_caption`, `pinned_comment`).
 - For the fact-check: `script.md` (every sentence with its times, every text on screen with its times, the source line of every scene, the values each 3D chart is built from) and `research.md` (sources with what was read, what each number is, the math, what the data does not show, what was left out).
