@@ -1,0 +1,206 @@
+{
+ "ages": {
+  "16-19": {
+   "workers_k": 1842,
+   "weekly": 682,
+   "annual": 35464,
+   "annual_100": 35500,
+   "annual_1000": 35000,
+   "workers_m": 1.8
+  },
+  "20-24": {
+   "workers_k": 9454,
+   "weekly": 802,
+   "annual": 41704,
+   "annual_100": 41700,
+   "annual_1000": 42000,
+   "workers_m": 9.5
+  },
+  "25-34": {
+   "workers_k": 30075,
+   "weekly": 1173,
+   "annual": 60996,
+   "annual_100": 61000,
+   "annual_1000": 61000,
+   "workers_m": 30.1
+  },
+  "35-44": {
+   "workers_k": 29874,
+   "weekly": 1414,
+   "annual": 73528,
+   "annual_100": 73500,
+   "annual_1000": 74000,
+   "workers_m": 29.9
+  },
+  "45-54": {
+   "workers_k": 25113,
+   "weekly": 1407,
+   "annual": 73164,
+   "annual_100": 73200,
+   "annual_1000": 73000,
+   "workers_m": 25.1
+  },
+  "55-64": {
+   "workers_k": 20013,
+   "weekly": 1376,
+   "annual": 71552,
+   "annual_100": 71600,
+   "annual_1000": 72000,
+   "workers_m": 20.0
+  },
+  "65+": {
+   "workers_k": 5818,
+   "weekly": 1165,
+   "annual": 60580,
+   "annual_100": 60600,
+   "annual_1000": 61000,
+   "workers_m": 5.8
+  }
+ },
+ "ladder": [
+  {
+   "name": "first decile",
+   "weekly": 634,
+   "annual": 32968,
+   "annual_1000": 33000
+  },
+  {
+   "name": "first quartile",
+   "weekly": 849,
+   "annual": 44148,
+   "annual_1000": 44000
+  },
+  {
+   "name": "median",
+   "weekly": 1232,
+   "annual": 64064,
+   "annual_1000": 64000
+  },
+  {
+   "name": "third quartile",
+   "weekly": 1908,
+   "annual": 99216,
+   "annual_1000": 99000
+  },
+  {
+   "name": "ninth decile",
+   "weekly": 2919,
+   "annual": 151788,
+   "annual_1000": 152000
+  }
+ ],
+ "men": {
+  "16-19": {
+   "weekly": 704,
+   "annual": 36608,
+   "annual_100": 36600
+  },
+  "20-24": {
+   "weekly": 843,
+   "annual": 43836,
+   "annual_100": 43800
+  },
+  "25-34": {
+   "weekly": 1228,
+   "annual": 63856,
+   "annual_100": 63900
+  },
+  "35-44": {
+   "weekly": 1536,
+   "annual": 79872,
+   "annual_100": 79900
+  },
+  "45-54": {
+   "weekly": 1563,
+   "annual": 81276,
+   "annual_100": 81300
+  },
+  "55-64": {
+   "weekly": 1545,
+   "annual": 80340,
+   "annual_100": 80300
+  },
+  "65+": {
+   "weekly": 1278,
+   "annual": 66456,
+   "annual_100": 66500
+  }
+ },
+ "women": {
+  "16-19": {
+   "weekly": 621,
+   "annual": 32292,
+   "annual_100": 32300,
+   "pct_of_men": 88
+  },
+  "20-24": {
+   "weekly": 740,
+   "annual": 38480,
+   "annual_100": 38500,
+   "pct_of_men": 88
+  },
+  "25-34": {
+   "weekly": 1103,
+   "annual": 57356,
+   "annual_100": 57400,
+   "pct_of_men": 90
+  },
+  "35-44": {
+   "weekly": 1263,
+   "annual": 65676,
+   "annual_100": 65700,
+   "pct_of_men": 82
+  },
+  "45-54": {
+   "weekly": 1230,
+   "annual": 63960,
+   "annual_100": 64000,
+   "pct_of_men": 79
+  },
+  "55-64": {
+   "weekly": 1177,
+   "annual": 61204,
+   "annual_100": 61200,
+   "pct_of_men": 76
+  },
+  "65+": {
+   "weekly": 1042,
+   "annual": 54184,
+   "annual_100": 54200,
+   "pct_of_men": 82
+  }
+ },
+ "all": {
+  "weekly": 1232,
+  "annual": 64064,
+  "annual_1000": 64000,
+  "workers_m": 122.2
+ },
+ "jump_25_34_pct": 46,
+ "flat_diff": 7,
+ "max_age_gap_over25": 249,
+ "edu_gap": 759,
+ "ssa": {
+  "avg": 69862,
+  "med": 46798,
+  "avg_100": 69900,
+  "med_100": 46800,
+  "ratio_pct": 67
+ },
+ "example": {
+  "paychecks": [
+   30000,
+   40000,
+   50000,
+   60000,
+   70000
+  ],
+  "top_after_jump": 170000,
+  "mean0": 50000.0,
+  "mean1": 70000.0,
+  "median": 50000,
+  "below_mean": 4,
+  "of": 5
+ },
+ "yoy_all_pct": 1.5
+}

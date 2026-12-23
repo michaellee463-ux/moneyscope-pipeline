@@ -20,8 +20,12 @@ if [ "$RENDERER" = "3d" ]; then
   echo "== 2/7 narration";       "$PY" "$HERE/voice.py" "$EP"
   echo "== 3/7 music + mix + audio QC"; "$PY" "$HERE/audio.py" "$EP"
   echo "== 4/7 word timings + never-cut-off check"; "$PY" "$HERE/wordtimes.py" "$EP"
+  # nothing a viewer has to read may flash by (unspoken notes 3 s or longer); DWELL=0 skips it for an old episode
+  if [ "${DWELL:-1}" != "0" ]; then echo "== 4b on-screen dwell check"; "$PY" "$HERE/dwell.py" "$EP"; fi
   echo "== 5/7 3D plates (only the frames in which something moves)"
-  "$PY" "$HERE/render3d.py" "$EP" > "$EP/build/render3d.log" 2>&1 || { tail -30 "$EP/build/render3d.log"; echo "3D render failed"; exit 1; }
+  # RENDER3D_ARGS: extra options for the plates, e.g. RENDER3D_ARGS="--fast-denoise" for a long-form episode
+  # shellcheck disable=SC2086
+  "$PY" "$HERE/render3d.py" "$EP" ${RENDER3D_ARGS:-} > "$EP/build/render3d.log" 2>&1 || { tail -30 "$EP/build/render3d.log"; echo "3D render failed"; exit 1; }
   grep -E "^PLATE|^RENDER3D DONE" "$EP/build/render3d.log"
   # one more still for the vertical thumbnail (plates.THUMB); thumbnail.py puts the headline on it
   "$PY" "$HERE/render3d.py" "$EP" --thumb > "$EP/build/render3d_thumb.log" 2>&1 || { tail -30 "$EP/build/render3d_thumb.log"; echo "thumbnail still failed"; exit 1; }

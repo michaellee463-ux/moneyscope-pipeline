@@ -210,3 +210,40 @@ def lowest(values):
     """[index, value] of the lowest value in a series."""
     i = min(range(len(values)), key=lambda k: values[k])
     return [i, values[i]]
+
+
+def annualize(weekly, weeks=52):
+    """A weekly amount times the paid weeks in a year (52 unless told otherwise)."""
+    return weekly * weeks
+
+
+def pct_more(a, b):
+    """How much bigger a is than b, in percent."""
+    return (a / b - 1) * 100
+
+
+def pct_of(a, b):
+    """a as a percent of b."""
+    return a / b * 100
+
+
+def mean(values):
+    """Arithmetic average."""
+    return sum(values) / len(values)
+
+
+def median(values):
+    """Middle value (the average of the two middle values when the count is even)."""
+    s = sorted(values)
+    n = len(s)
+    return s[n // 2] if n % 2 else (s[n // 2 - 1] + s[n // 2]) / 2
+
+
+def count_below(values, x):
+    """How many of the values are under x."""
+    return sum(1 for v in values if v < x)
+
+
+def spread(values):
+    """Largest value minus smallest value."""
+    return max(values) - min(values)

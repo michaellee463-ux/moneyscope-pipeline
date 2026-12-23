@@ -1,6 +1,6 @@
 """Render the 3D plates of an episode with Cycles (Blender `bpy` module).
 
-Usage: python3 render3d.py <episode_dir> [--preview] [--only id,id] [--res 720] [--spp 12] [--part k/n]
+Usage: python3 render3d.py <episode_dir> [--preview] [--only id,id] [--res 720] [--spp 12] [--part k/n] [--fast-denoise]
        python3 render3d.py <episode_dir> --thumb      (one 1080x1920 still for the thumbnail, from plates.THUMB;
                                                        1280x720 for a long-form episode)
 
@@ -108,6 +108,10 @@ def main():
     # size changed (Blender 5.3 bpy module, OpenImageDenoise). --persistent turns it back on for experiments.
     persistent = "--persistent" in args
     denoise = "--no-denoise" not in args
+    # --fast-denoise: denoiser prefilter FAST + quality BALANCED instead of Blender's defaults (ACCURATE + HIGH).
+    # Measured on a 4-core machine at 960x540, 8 samples: 2.0 s a frame instead of 4.3 s, with the same picture
+    # apart from very slightly rougher edges. For long-form episodes, which draw hundreds of frames.
+    fast_dn = "--fast-denoise" in args
     todo = [(i, sc) for i, sc in enumerate(spec["scenes"]) if sc.get("plate") and (not only or sc["id"] in only)]
     todo = [x for j, x in enumerate(todo) if j % pn == pk - 1]
     grand = time.time()
@@ -116,7 +120,7 @@ def main():
         # one in the same process can pick up stale shaders from it (seen once as pure black chart bars).
         import subprocess
         base = [sys.executable, str(Path(__file__).resolve()), str(ep), "--res", str(res), "--spp", str(spp), "--child"]
-        for flag in ("--preview", "--persistent", "--no-denoise"):
+        for flag in ("--preview", "--persistent", "--no-denoise", "--fast-denoise"):
             if flag in args:
                 base.append(flag)
         for key in ("--out", "--frames"):
@@ -135,6 +139,9 @@ def main():
         import bpy
         bpy.context.scene.render.use_persistent_data = persistent
         bpy.context.scene.cycles.use_denoising = denoise
+        if fast_dn:
+            bpy.context.scene.cycles.denoising_prefilter = "FAST"
+            bpy.context.scene.cycles.denoising_quality = "BALANCED"
         K = Ctx()
         K.sc, K.T, K.t0, K.t1, K.anim = sc, T, t0, t1, s3.Anim()
         got = plates.PLATES[sc["plate"]](K)

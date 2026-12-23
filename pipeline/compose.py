@@ -48,7 +48,7 @@ FONTS = {"black": ROOT / "assets" / "fonts" / "ArchivoBlack-Regular.ttf",
          "semi": ROOT / "assets" / "fonts" / "Inter-SemiBold.otf"}
 C = {"bg": (10, 22, 48), "navy": (10, 22, 48), "pill": (5, 11, 26), "green": (43, 214, 123), "gold": (245, 183, 0),
      "red": (255, 77, 77), "white": (255, 255, 255), "dim": (159, 176, 208), "steel": (140, 164, 226), "ink": (8, 16, 36),
-     "blue": (86, 146, 255), "paper": (244, 246, 250)}
+     "blue": (86, 146, 255), "paper": (244, 246, 250), "teal": (25, 182, 164)}
 CAP_Y, TAG_Y = 1400, 1492
 LONG = False
 LAY = {"cap_size": 58, "cap_maxw": 900, "cap_chars": 24, "cap_comma": 11, "tag_size": 27, "tag_maxw": 1010, "tag_gap": 36,
@@ -342,7 +342,8 @@ def build_captions(spec, tim, words):
         if cur:
             groups.append(cur)
         if len(groups) > 1 and len(" ".join(cap[j] for j in groups[-1])) < 8:
-            groups[-2] += groups.pop()
+            tail = groups.pop()  # (not `groups[-2] += groups.pop()`: that stored the merged chunk one slot too early,
+            groups[-1] += tail   #  so a chunk was lost and shown twice, or the build stopped when there were two chunks)
         nxt = tim["sentences"][i + 1]["start"] if i + 1 < len(tim["sentences"]) else st["end"] + 0.6
         for gi, g in enumerate(groups):
             a = times[g[0]][0] - 0.04 if gi else st["start"] - 0.02

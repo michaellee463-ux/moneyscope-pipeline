@@ -1,0 +1,54 @@
+age    workers(k)  weekly      x52     ~100 millions
+16-19       1,842     682   35,464   35,500      1.8
+20-24       9,454     802   41,704   41,700      9.5
+25-34      30,075   1,173   60,996   61,000     30.1
+35-44      29,874   1,414   73,528   73,500     29.9
+45-54      25,113   1,407   73,164   73,200     25.1
+55-64      20,013   1,376   71,552   71,600     20.0
+65+         5,818   1,165   60,580   60,600      5.8
+sum of the seven age groups (thousands): 122189 vs 16+ total 122190
+all 16+: 1232 x52 = 64064 ~ 64000 | workers (millions) 122.2
+men 16+ x52: 70304 women 16+ x52: 58604 ratio 83.4
+
+steps between age groups (weekly $, %):
+  16-19 -> 20-24: +120  +17.6%
+  20-24 -> 25-34: +371  +46.3%
+  25-34 -> 35-44: +241  +20.5%
+  35-44 -> 45-54: -7  -0.5%
+  45-54 -> 55-64: -31  -2.2%
+  55-64 -> 65+: -211  -15.3%
+25-34 vs 20-24: +46% | 35-44 minus 45-54: 7 | widest gap between age groups over 25: 249 | bachelor's+ minus high school: 759
+peak vs 20-24: 76.3% more | 55-64 vs peak: -2.7% | 65+ vs peak: -17.6%
+
+men / women by age: weekly, x52, women as % of men
+  16-19  men   704 (36,608)  women   621 (32,292)   88.2%
+  20-24  men   843 (43,836)  women   740 (38,480)   87.8%
+  25-34  men 1,228 (63,856)  women 1,103 (57,356)   89.8%
+  35-44  men 1,536 (79,872)  women 1,263 (65,676)   82.2%
+  45-54  men 1,563 (81,276)  women 1,230 (63,960)   78.7%
+  55-64  men 1,545 (80,340)  women 1,177 (61,204)   76.2%
+  65+    men 1,278 (66,456)  women 1,042 (54,184)   81.5%
+men's peak: 45-54 women's peak: 35-44
+
+ladder (all full-time workers 16+): weekly, x52, ~1000
+  first decile       634   32,968   33,000
+  first quartile     849   44,148   44,000
+  median           1,232   64,064   64,000
+  third quartile   1,908   99,216   99,000
+  ninth decile     2,919  151,788  152,000
+
+SSA 2025: average 69861.77 median 46797.9 | rounded 69862 46798 | ~100: 69900.0 46800.0 | median/average 66.986% | average is 49.3% above the median
+Census 2025 medians: full-time year-round 66620 | all workers 52770 | BLS weekly x52: 64064 | difference 4.0%
+
+example: 5 made-up paychecks [30000, 40000, 50000, 60000, 70000] mean 50000.0 median 50000
+after the top one jumps to 170000 : mean 70000.0 median 50000 | below the mean: 4 of 5
+
+year over year, Q3 2025 -> Q3 2026 (BLS says overall +1.5%, CPI-U +3.5%):
+  all: +1.5%
+  16-19    622 ->   682  +9.6%
+  20-24    796 ->   802  +0.8%
+  25-34  1,150 -> 1,173  +2.0%
+  35-44  1,385 -> 1,414  +2.1%
+  45-54  1,377 -> 1,407  +2.2%
+  55-64  1,322 -> 1,376  +4.1%
+  65+    1,193 -> 1,165  -2.3%

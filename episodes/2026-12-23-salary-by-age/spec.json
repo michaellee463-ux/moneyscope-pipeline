@@ -1,0 +1,4262 @@
+{
+ "slug": "2026-12-23-salary-by-age",
+ "format": "long",
+ "renderer": "3d",
+ "series": "One-off (long-form explainer)",
+ "status": "Built 2026-12-23 for the Wednesday long-form (Michael's queued topic). Posting details are added to posted.md and runs/ by the posting step.",
+ "topic": "Where do you stand with the average/median salary of someone of YOUR age. Do every age group. (Michael's topic.) Angle: find your age group: the median full-time pay for every age (BLS, July-September 2026), why median and not average, where pay peaks, men and women by age, and the weekly pay that starts the top 25% and top 10%.",
+ "post_at_et": "2026-12-23T16:00:00-05:00",
+ "chapters": [
+  {
+   "title": "Salary by age: the full chart",
+   "start_sentence": 0,
+   "short": "Salary by age"
+  },
+  {
+   "title": "What these numbers are (median vs. average)",
+   "start_sentence": 3,
+   "short": "What the numbers are"
+  },
+  {
+   "title": "Every age group, 16-19 to 65+",
+   "start_sentence": 10,
+   "short": "Every age group"
+  },
+  {
+   "title": "The shape, and one caution",
+   "start_sentence": 18,
+   "short": "The shape + one caution"
+  },
+  {
+   "title": "Men and women by age",
+   "start_sentence": 23,
+   "short": "Men and women by age"
+  },
+  {
+   "title": "Top 25% and top 10%: where the lines are",
+   "start_sentence": 28,
+   "short": "Top 25% and top 10%"
+  },
+  {
+   "title": "Pay vs. prices",
+   "start_sentence": 34,
+   "short": "Pay vs. prices"
+  },
+  {
+   "title": "Recap",
+   "start_sentence": 36,
+   "short": "Recap"
+  }
+ ],
+ "sentences": [
+  {
+   "say": "This is the typical full-time pay in America at every age: about thirty-five thousand five hundred dollars a year for teenagers, about seventy-three thousand five hundred for ages thirty-five to forty-four, and no older group earns more.",
+   "caption": "This is the typical full-time pay in America at every age: about $35,500 a year for teenagers, about $73,500 for ages 35 to 44, and no older group earns more",
+   "kind": "hook"
+  },
+  {
+   "say": "Where do you stand for your age?",
+   "caption": "Where do you stand for your age?",
+   "kind": "question"
+  },
+  {
+   "say": "Find your age group, and stay for the number that puts a paycheck in the top ten percent.",
+   "caption": "Find your age group, and stay for the number that puts a paycheck in the top 10%",
+   "kind": "normal",
+   "pause_after": 0.45
+  },
+  {
+   "say": "These numbers come from the Bureau of Labor Statistics, for July through September of twenty twenty-six, and they cover one hundred twenty-two million full-time wage and salary workers.",
+   "caption": "These numbers come from the Bureau of Labor Statistics, for July through September of 2026, and they cover 122 million full-time wage and salary workers",
+   "kind": "normal"
+  },
+  {
+   "say": "It's their usual weekly pay before taxes, including the overtime, tips and commissions they usually get, and we multiply it by fifty-two weeks to show a year.",
+   "caption": "It's their usual weekly pay before taxes, including the overtime, tips and commissions they usually get, and we multiply it by 52 weeks to show a year",
+   "kind": "normal"
+  },
+  {
+   "say": "Full-time means thirty-five hours a week or more, so part-time workers and the self-employed are not in these numbers.",
+   "caption": "Full-time means 35 hours a week or more, so part-time workers and the self-employed are not in these numbers",
+   "kind": "normal"
+  },
+  {
+   "say": "And every figure is a median: line up all the workers by pay, and the median is the one in the middle.",
+   "caption": "And every figure is a median: line up all the workers by pay, and the median is the one in the middle",
+   "kind": "normal"
+  },
+  {
+   "say": "An average is different, because the biggest paychecks pull it up.",
+   "caption": "An average is different, because the biggest paychecks pull it up",
+   "kind": "normal"
+  },
+  {
+   "say": "Social Security's wage data for twenty twenty-five shows it: the average was about sixty-nine thousand nine hundred dollars, but the median was about forty-six thousand eight hundred.",
+   "caption": "Social Security's wage data for 2025 shows it: the average was about $69,900, but the median was about $46,800",
+   "kind": "normal"
+  },
+  {
+   "say": "So most workers earn less than the average, and that's why we use the median here.",
+   "caption": "So most workers earn less than the average, and that's why we use the median here",
+   "kind": "normal",
+   "pause_after": 0.45
+  },
+  {
+   "say": "Start with teenagers, sixteen to nineteen: six hundred eighty-two dollars a week, about thirty-five thousand five hundred a year. Fewer than two million of them work full-time.",
+   "caption": "Start with teenagers, 16 to 19: $682 a week, about $35,500 a year. Fewer than 2 million of them work full-time",
+   "kind": "normal"
+  },
+  {
+   "say": "Ages twenty to twenty-four: eight hundred two dollars a week, about forty-one thousand seven hundred a year.",
+   "caption": "Ages 20 to 24: $802 a week, about $41,700 a year",
+   "kind": "normal"
+  },
+  {
+   "say": "Twenty-five to thirty-four: one thousand one hundred seventy-three dollars a week, about sixty-one thousand a year. That's forty-six percent more than ages twenty to twenty-four, the biggest step on the chart.",
+   "caption": "25 to 34: $1,173 a week, about $61,000 a year. That's 46% more than ages 20 to 24, the biggest step on the chart",
+   "kind": "normal"
+  },
+  {
+   "say": "Thirty-five to forty-four: one thousand four hundred fourteen dollars a week, about seventy-three thousand five hundred a year, the highest of any age group.",
+   "caption": "35 to 44: $1,414 a week, about $73,500 a year, the highest of any age group",
+   "kind": "reveal"
+  },
+  {
+   "say": "Forty-five to fifty-four: one thousand four hundred seven dollars a week, about seventy-three thousand two hundred a year. That's seven dollars a week less, basically a tie.",
+   "caption": "45 to 54: $1,407 a week, about $73,200 a year. That's $7 a week less, basically a tie",
+   "kind": "normal"
+  },
+  {
+   "say": "Fifty-five to sixty-four: one thousand three hundred seventy-six dollars a week, about seventy-one thousand six hundred a year.",
+   "caption": "55 to 64: $1,376 a week, about $71,600 a year",
+   "kind": "normal"
+  },
+  {
+   "say": "And sixty-five and older, for the nearly six million still working full-time: one thousand one hundred sixty-five dollars a week, about sixty thousand six hundred a year.",
+   "caption": "And 65 and older, for the nearly 6 million still working full-time: $1,165 a week, about $60,600 a year",
+   "kind": "normal"
+  },
+  {
+   "say": "If you work full-time and earn more than your group's number, you're in the top half for your age. Earn less, and you're in the bottom half.",
+   "caption": "If you work full-time and earn more than your group's number, you're in the top half for your age. Earn less, and you're in the bottom half",
+   "kind": "normal",
+   "pause_after": 0.45
+  },
+  {
+   "say": "Look at the shape: a steep climb to the thirty-five to forty-four group, almost flat through fifty-four, then lower.",
+   "caption": "Look at the shape: a steep climb to the 35 to 44 group, almost flat through 54, then lower",
+   "kind": "normal"
+  },
+  {
+   "say": "One caution: this is a snapshot of different people in the same three months, not a forecast of your own pay.",
+   "caption": "One caution: this is a snapshot of different people in the same 3 months, not a forecast of your own pay",
+   "kind": "normal"
+  },
+  {
+   "say": "It doesn't say your pay stops rising at forty-five. It says the people who are forty-five to fifty-four today earn about the same as the group ten years younger.",
+   "caption": "It doesn't say your pay stops rising at 45. It says the people who are 45 to 54 today earn about the same as the group 10 years younger",
+   "kind": "normal"
+  },
+  {
+   "say": "And age is not the biggest divider. Among full-time workers twenty-five and older, those with a bachelor's degree or more have a median of one thousand seven hundred fifty-two dollars a week, against nine hundred ninety-three for those with only a high school diploma.",
+   "caption": "And age is not the biggest divider. Among full-time workers 25 and older, those with a bachelor's degree or more have a median of $1,752 a week, against $993 for those with only a high school diploma",
+   "kind": "normal"
+  },
+  {
+   "say": "That gap, seven hundred fifty-nine dollars a week, is about three times the widest gap between any two age groups over twenty-five.",
+   "caption": "That gap, $759 a week, is about 3 times the widest gap between any two age groups over 25",
+   "kind": "normal",
+   "pause_after": 0.45
+  },
+  {
+   "say": "Now split each age group into men and women.",
+   "caption": "Now split each age group into men and women",
+   "kind": "normal"
+  },
+  {
+   "say": "Men's median is highest at forty-five to fifty-four: one thousand five hundred sixty-three dollars a week, about eighty-one thousand three hundred a year.",
+   "caption": "Men's median is highest at 45 to 54: $1,563 a week, about $81,300 a year",
+   "kind": "normal"
+  },
+  {
+   "say": "Women's median is highest one group earlier, at thirty-five to forty-four: one thousand two hundred sixty-three dollars a week, about sixty-five thousand seven hundred a year.",
+   "caption": "Women's median is highest one group earlier, at 35 to 44: $1,263 a week, about $65,700 a year",
+   "kind": "normal"
+  },
+  {
+   "say": "And the gap is wider in the older groups: women's median is about ninety percent of men's at twenty-five to thirty-four, and about seventy-six percent at fifty-five to sixty-four.",
+   "caption": "And the gap is wider in the older groups: women's median is about 90% of men's at 25 to 34, and about 76% at 55 to 64",
+   "kind": "normal"
+  },
+  {
+   "say": "These are raw medians: they don't adjust for occupation, hours or experience.",
+   "caption": "These are raw medians: they don't adjust for occupation, hours or experience",
+   "kind": "normal",
+   "pause_after": 0.45
+  },
+  {
+   "say": "Now forget age, and rank yourself against all one hundred twenty-two million full-time workers.",
+   "caption": "Now forget age, and rank yourself against all 122 million full-time workers",
+   "kind": "normal"
+  },
+  {
+   "say": "The bottom ten percent earn less than six hundred thirty-four dollars a week, about thirty-three thousand a year.",
+   "caption": "The bottom 10% earn less than $634 a week, about $33,000 a year",
+   "kind": "normal"
+  },
+  {
+   "say": "A quarter earn less than eight hundred forty-nine dollars a week, about forty-four thousand a year.",
+   "caption": "A quarter earn less than $849 a week, about $44,000 a year",
+   "kind": "normal"
+  },
+  {
+   "say": "The middle is one thousand two hundred thirty-two dollars a week, about sixty-four thousand a year.",
+   "caption": "The middle is $1,232 a week, about $64,000 a year",
+   "kind": "normal"
+  },
+  {
+   "say": "Above one thousand nine hundred eight dollars a week, about ninety-nine thousand a year, you're in the top quarter.",
+   "caption": "Above $1,908 a week, about $99,000 a year, you're in the top quarter",
+   "kind": "normal"
+  },
+  {
+   "say": "And the top ten percent starts at two thousand nine hundred nineteen dollars a week: about one hundred fifty-two thousand dollars a year.",
+   "caption": "And the top 10% starts at $2,919 a week: about $152,000 a year",
+   "kind": "reveal",
+   "pause_after": 0.5
+  },
+  {
+   "say": "One more number: over the past year, that median paycheck grew one point five percent, while consumer prices rose three point five percent.",
+   "caption": "One more number: over the past year, that median paycheck grew 1.5%, while consumer prices rose 3.5%",
+   "kind": "normal"
+  },
+  {
+   "say": "So the typical paycheck lost ground to prices.",
+   "caption": "So the typical paycheck lost ground to prices",
+   "kind": "normal",
+   "pause_after": 0.45
+  },
+  {
+   "say": "So: find your age group's median, see which side of it you're on, and remember it measures a paycheck, not wealth.",
+   "caption": "So: find your age group's median, see which side of it you're on, and remember it measures a paycheck, not wealth",
+   "kind": "normal"
+  },
+  {
+   "say": "A bigger paycheck only builds wealth when part of it gets saved and invested.",
+   "caption": "A bigger paycheck only builds wealth when part of it gets saved and invested",
+   "kind": "normal"
+  },
+  {
+   "say": "Where do you stand: above or below the median for your age?",
+   "caption": "Where do you stand: above or below the median for your age?",
+   "kind": "question"
+  },
+  {
+   "say": "Comment your age group and above or below, send this to someone who's about to ask for a raise, and follow MoneyScope for more money math.",
+   "caption": "Comment your age group and ABOVE or BELOW, send this to someone who's about to ask for a raise, and follow MoneyScope for more money math",
+   "kind": "normal"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "plate": "agebars",
+   "at": {
+    "start": "0",
+    "teen": "0:teenagers",
+    "peak": "0:seventy-three",
+    "older": "0:no"
+   },
+   "rows": [
+    {
+     "label": "16–19",
+     "value": 682
+    },
+    {
+     "label": "20–24",
+     "value": 802
+    },
+    {
+     "label": "25–34",
+     "value": 1173
+    },
+    {
+     "label": "35–44",
+     "value": 1414
+    },
+    {
+     "label": "45–54",
+     "value": 1407
+    },
+    {
+     "label": "55–64",
+     "value": 1376
+    },
+    {
+     "label": "65+",
+     "value": 1165
+    }
+   ],
+   "overlays": [
+    {
+     "t": "text",
+     "text": "SALARY BY AGE IN AMERICA",
+     "size": 56,
+     "color": "white",
+     "fx": "settle",
+     "x": 90,
+     "y": 124,
+     "align": "left",
+     "hi": "gold"
+    },
+    {
+     "t": "text",
+     "text": "median pay per year (weekly pay × 52) · full-time workers · July–September 2026",
+     "size": 26,
+     "color": "dim",
+     "fx": "settle",
+     "x": 90,
+     "y": 182,
+     "align": "left",
+     "font": "semi"
+    },
+    {
+     "t": "text",
+     "text": "16–19",
+     "size": 34,
+     "color": "white",
+     "fx": "settle",
+     "anchor": "base_a",
+     "dy": 38
+    },
+    {
+     "t": "text",
+     "text": "20–24",
+     "size": 34,
+     "color": "white",
+     "fx": "settle",
+     "anchor": "base_b",
+     "dy": 38
+    },
+    {
+     "t": "text",
+     "text": "25–34",
+     "size": 34,
+     "color": "white",
+     "fx": "settle",
+     "anchor": "base_c",
+     "dy": 38
+    },
+    {
+     "t": "text",
+     "text": "35–44",
+     "size": 34,
+     "color": "white",
+     "fx": "settle",
+     "anchor": "base_d",
+     "dy": 38
+    },
+    {
+     "t": "text",
+     "text": "45–54",
+     "size": 34,
+     "color": "white",
+     "fx": "settle",
+     "anchor": "base_e",
+     "dy": 38
+    },
+    {
+     "t": "text",
+     "text": "55–64",
+     "size": 34,
+     "color": "white",
+     "fx": "settle",
+     "anchor": "base_f",
+     "dy": 38
+    },
+    {
+     "t": "text",
+     "text": "65+",
+     "size": 34,
+     "color": "white",
+     "fx": "settle",
+     "anchor": "base_g",
+     "dy": 38
+    },
+    {
+     "t": "text",
+     "text": "$35,500",
+     "size": 40,
+     "color": "white",
+     "fx": "settle",
+     "anchor": "top_a",
+     "dy": -40
+    },
+    {
+     "t": "text",
+     "text": "$41,700",
+     "size": 40,
+     "color": "white",
+     "fx": "settle",
+     "anchor": "top_b",
+     "dy": -40
+    },
+    {
+     "t": "text",
+     "text": "$61,000",
+     "size": 40,
+     "color": "white",
+     "fx": "settle",
+     "anchor": "top_c",
+     "dy": -40
+    },
+    {
+     "t": "text",
+     "text": "$73,500",
+     "size": 40,
+     "color": "white",
+     "fx": "settle",
+     "anchor": "top_d",
+     "dy": -40
+    },
+    {
+     "t": "text",
+     "text": "$73,200",
+     "size": 40,
+     "color": "white",
+     "fx": "settle",
+     "anchor": "top_e",
+     "dy": -40
+    },
+    {
+     "t": "text",
+     "text": "$71,600",
+     "size": 40,
+     "color": "white",
+     "fx": "settle",
+     "anchor": "top_f",
+     "dy": -40
+    },
+    {
+     "t": "text",
+     "text": "$60,600",
+     "size": 40,
+     "color": "white",
+     "fx": "settle",
+     "anchor": "top_g",
+     "dy": -40
+    },
+    {
+     "t": "rect",
+     "w": 196,
+     "h": 66,
+     "fill": "",
+     "fill_alpha": 0.0,
+     "outline": "gold",
+     "fx": "pop",
+     "outline_w": 5,
+     "anchor": "top_a",
+     "dx": 0,
+     "dy": -40,
+     "at": {
+      "in": "0:thirty-five-0.1",
+      "out": "1-0.1"
+     }
+    },
+    {
+     "t": "chip",
+     "text": "TEENAGERS",
+     "size": 26,
+     "color": "navy",
+     "fx": "pop",
+     "anchor": "top_a",
+     "dy": -104,
+     "at": {
+      "in": "0:teenagers-0.1",
+      "out": "1-0.1"
+     },
+     "fill": "gold"
+    },
+    {
+     "t": "rect",
+     "w": 196,
+     "h": 66,
+     "fill": "",
+     "fill_alpha": 0.0,
+     "outline": "green",
+     "fx": "pop",
+     "outline_w": 5,
+     "anchor": "top_d",
+     "dx": 0,
+     "dy": -40,
+     "at": {
+      "in": "0:seventy-three-0.1",
+      "out": "1-0.1"
+     }
+    },
+    {
+     "t": "chip",
+     "text": "HIGHEST",
+     "size": 28,
+     "color": "navy",
+     "fx": "pop",
+     "anchor": "top_d",
+     "dy": -106,
+     "at": {
+      "in": "0:seventy-three+0.2"
+     },
+     "fill": "green"
+    },
+    {
+     "t": "chip",
+     "text": "NO OLDER GROUP EARNS MORE",
+     "size": 26,
+     "color": "navy",
+     "fx": "pop",
+     "anchor": "top_f",
+     "dx": 30,
+     "dy": -106,
+     "maxw": 560,
+     "at": {
+      "in": "0:no-0.1",
+      "out": "2-0.1"
+     },
+     "fill": "gold"
+    },
+    {
+     "t": "text",
+     "text": "WHERE DO [YOU] STAND?",
+     "size": 52,
+     "color": "white",
+     "fx": "pop",
+     "x": 1450,
+     "y": 124,
+     "maxw": 760,
+     "at": {
+      "in": "1-0.05"
+     }
+    },
+    {
+     "t": "chip",
+     "text": "FIND YOUR AGE GROUP",
+     "size": 30,
+     "color": "navy",
+     "fx": "pop",
+     "x": 396,
+     "y": 290,
+     "maxw": 440,
+     "at": {
+      "in": "2:find"
+     },
+     "fill": "gold"
+    },
+    {
+     "t": "chip",
+     "text": "COMING UP:\nTHE TOP 10% NUMBER",
+     "size": 28,
+     "color": "navy",
+     "fx": "pop",
+     "x": 396,
+     "y": 404,
+     "maxw": 440,
+     "at": {
+      "in": "2:stay"
+     },
+     "fill": "green"
+    }
+   ],
+   "tag": "Source: U.S. Bureau of Labor Statistics, Usual Weekly Earnings, third quarter 2026 (USDL-26-1604), Table 3. Yearly = weekly × 52 (MoneyScope math)."
+  },
+  {
+   "id": "source",
+   "plate_from": "hook",
+   "at": {
+    "start": "3-0.08"
+   },
+   "bg": {
+    "blur": 7,
+    "dim": 0.62
+   },
+   "overlays": [
+    {
+     "t": "text",
+     "text": "WHAT THESE NUMBERS ARE",
+     "size": 66,
+     "color": "white",
+     "fx": "settle",
+     "y": 150
+    },
+    {
+     "t": "rect",
+     "x": 340,
+     "y": 520,
+     "w": 580,
+     "h": 560,
+     "fill": "pill",
+     "fill_alpha": 0.88,
+     "outline": "gold",
+     "fx": "settle"
+    },
+    {
+     "t": "chip",
+     "text": "THE SOURCE",
+     "size": 30,
+     "color": "navy",
+     "fx": "settle",
+     "x": 340,
+     "y": 290,
+     "fill": "gold"
+    },
+    {
+     "t": "text",
+     "text": "U.S. BUREAU OF\nLABOR STATISTICS",
+     "size": 40,
+     "color": "white",
+     "fx": "fade",
+     "x": 340,
+     "y": 398,
+     "maxw": 520,
+     "at": {
+      "in": "3:bureau-0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "JULY–SEPTEMBER [2026]",
+     "size": 34,
+     "color": "white",
+     "fx": "fade",
+     "x": 340,
+     "y": 506,
+     "maxw": 520,
+     "at": {
+      "in": "3:july-0.1"
+     }
+    },
+    {
+     "t": "count",
+     "count_to": 122,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": " MILLION",
+     "size": 80,
+     "color": "gold",
+     "fx": "pop",
+     "dur": 0.7,
+     "x": 340,
+     "y": 612,
+     "maxw": 520,
+     "at": {
+      "in": "3:one-0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "full-time wage and salary workers",
+     "size": 26,
+     "color": "dim",
+     "fx": "fade",
+     "x": 340,
+     "y": 692,
+     "font": "semi",
+     "maxw": 520,
+     "at": {
+      "in": "3:full-time-0.1"
+     }
+    },
+    {
+     "t": "rect",
+     "x": 960,
+     "y": 520,
+     "w": 580,
+     "h": 560,
+     "fill": "pill",
+     "fill_alpha": 0.88,
+     "outline": "green",
+     "fx": "fade",
+     "at": {
+      "in": "4-0.05"
+     }
+    },
+    {
+     "t": "chip",
+     "text": "WHAT IS COUNTED",
+     "size": 30,
+     "color": "navy",
+     "fx": "pop",
+     "x": 960,
+     "y": 290,
+     "at": {
+      "in": "4"
+     },
+     "fill": "green"
+    },
+    {
+     "t": "text",
+     "text": "USUAL [WEEKLY] PAY,\nBEFORE TAXES",
+     "size": 40,
+     "color": "white",
+     "fx": "fade",
+     "x": 960,
+     "y": 398,
+     "maxw": 520,
+     "at": {
+      "in": "4:usual-0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "with the overtime, tips and\ncommissions they usually get",
+     "size": 27,
+     "color": "dim",
+     "fx": "fade",
+     "x": 960,
+     "y": 506,
+     "font": "semi",
+     "maxw": 520,
+     "at": {
+      "in": "4:including-0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "WEEKLY [× 52] = A YEAR",
+     "size": 44,
+     "color": "white",
+     "fx": "pop",
+     "x": 960,
+     "y": 612,
+     "maxw": 520,
+     "at": {
+      "in": "4:multiply-0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "the × 52 is MoneyScope math",
+     "size": 26,
+     "color": "dim",
+     "fx": "fade",
+     "x": 960,
+     "y": 692,
+     "font": "semi",
+     "maxw": 520,
+     "at": {
+      "in": "4:multiply+0.2"
+     }
+    },
+    {
+     "t": "rect",
+     "x": 1580,
+     "y": 520,
+     "w": 580,
+     "h": 560,
+     "fill": "pill",
+     "fill_alpha": 0.88,
+     "outline": "steel",
+     "fx": "fade",
+     "at": {
+      "in": "5-0.05"
+     }
+    },
+    {
+     "t": "chip",
+     "text": "FULL-TIME ONLY",
+     "size": 30,
+     "color": "navy",
+     "fx": "pop",
+     "x": 1580,
+     "y": 290,
+     "at": {
+      "in": "5"
+     },
+     "fill": "steel"
+    },
+    {
+     "t": "text",
+     "text": "[35+] HOURS A WEEK",
+     "size": 44,
+     "color": "white",
+     "fx": "pop",
+     "x": 1580,
+     "y": 398,
+     "maxw": 520,
+     "at": {
+      "in": "5:thirty-five-0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "NOT IN THESE NUMBERS:",
+     "size": 28,
+     "color": "dim",
+     "fx": "fade",
+     "x": 1580,
+     "y": 506,
+     "font": "bold",
+     "maxw": 520,
+     "at": {
+      "in": "5:so"
+     }
+    },
+    {
+     "t": "chip",
+     "text": "PART-TIME WORKERS",
+     "size": 30,
+     "color": "white",
+     "fx": "pop",
+     "x": 1580,
+     "y": 592,
+     "at": {
+      "in": "5:part-time-0.1"
+     },
+     "fill": "red"
+    },
+    {
+     "t": "chip",
+     "text": "THE SELF-EMPLOYED",
+     "size": 30,
+     "color": "white",
+     "fx": "pop",
+     "x": 1580,
+     "y": 692,
+     "at": {
+      "in": "5:self-employed-0.1"
+     },
+     "fill": "red"
+    }
+   ],
+   "tag": "Source: U.S. Bureau of Labor Statistics, Usual Weekly Earnings of Wage and Salary Workers, third quarter 2026 (USDL-26-1604), technical note"
+  },
+  {
+   "id": "median",
+   "plate": "lineup",
+   "at": {
+    "start": "6-0.08",
+    "line": "6:line",
+    "mid": "6:median#2",
+    "avg": "7",
+    "jump": "7:biggest",
+    "rise": "7:pull"
+   },
+   "rows": [
+    {
+     "label": "made-up paycheck",
+     "value": 30000
+    },
+    {
+     "label": "made-up paycheck",
+     "value": 40000
+    },
+    {
+     "label": "made-up paycheck",
+     "value": 50000
+    },
+    {
+     "label": "made-up paycheck",
+     "value": 60000
+    },
+    {
+     "label": "made-up paycheck",
+     "value": 70000
+    },
+    {
+     "label": "top paycheck after the jump",
+     "value": 170000
+    }
+   ],
+   "drift": 0.03,
+   "overlays": [
+    {
+     "t": "text",
+     "text": "[MEDIAN] = THE ONE IN THE MIDDLE",
+     "size": 56,
+     "color": "white",
+     "fx": "settle",
+     "x": 90,
+     "y": 124,
+     "align": "left",
+     "hi": "green"
+    },
+    {
+     "t": "text",
+     "text": "illustration: 5 made-up paychecks, lowest to highest",
+     "size": 26,
+     "color": "dim",
+     "fx": "fade",
+     "x": 90,
+     "y": 182,
+     "align": "left",
+     "font": "semi"
+    },
+    {
+     "t": "text",
+     "text": "MEDIAN",
+     "size": 27,
+     "color": "green",
+     "fx": "pop",
+     "anchor": "med_end",
+     "dx": 18,
+     "align": "left",
+     "at": {
+      "in": "6:median#2-0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "AVERAGE",
+     "size": 27,
+     "color": "white",
+     "fx": "fade",
+     "anchor": "med_end",
+     "dx": 18,
+     "dy": -36,
+     "align": "left",
+     "at": {
+      "in": "7-0.05",
+      "out": "7:biggest+0.2"
+     }
+    },
+    {
+     "t": "text",
+     "text": "AVERAGE",
+     "size": 27,
+     "color": "white",
+     "fx": "fade",
+     "anchor": "avg_end",
+     "dx": 18,
+     "align": "left",
+     "at": {
+      "in": "7:biggest+0.8"
+     }
+    },
+    {
+     "t": "chip",
+     "text": "THE BIGGEST\nPAYCHECK",
+     "size": 24,
+     "color": "navy",
+     "fx": "pop",
+     "anchor": "tall_top",
+     "dx": -186,
+     "dy": 60,
+     "at": {
+      "in": "7:biggest-0.1",
+      "out": "8:average-0.2"
+     },
+     "fill": "gold"
+    },
+    {
+     "t": "text",
+     "text": "NOW [4 OF 5] EARN LESS\nTHAN THE AVERAGE",
+     "size": 30,
+     "color": "white",
+     "fx": "rise",
+     "anchor": "avg_end",
+     "dx": -470,
+     "dy": -150,
+     "maxw": 540,
+     "at": {
+      "in": "7:pull+0.8",
+      "out": "8:average"
+     }
+    },
+    {
+     "t": "chip",
+     "text": "SOCIAL SECURITY WAGE DATA · 2025",
+     "size": 26,
+     "color": "navy",
+     "fx": "pop",
+     "x": 1540,
+     "y": 286,
+     "maxw": 640,
+     "at": {
+      "in": "8-0.05"
+     },
+     "fill": "steel"
+    },
+    {
+     "t": "text",
+     "text": "AVERAGE",
+     "size": 30,
+     "color": "white",
+     "fx": "fade",
+     "x": 1540,
+     "y": 356,
+     "at": {
+      "in": "8:average-0.1"
+     }
+    },
+    {
+     "t": "count",
+     "count_to": 69862,
+     "decimals": 0,
+     "prefix": "$",
+     "suffix": "",
+     "size": 84,
+     "color": "gold",
+     "fx": "pop",
+     "dur": 0.8,
+     "x": 1540,
+     "y": 426,
+     "at": {
+      "in": "8:sixty-nine-0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "MEDIAN",
+     "size": 30,
+     "color": "white",
+     "fx": "fade",
+     "x": 1540,
+     "y": 520,
+     "at": {
+      "in": "8:median-0.1"
+     }
+    },
+    {
+     "t": "count",
+     "count_to": 46798,
+     "decimals": 0,
+     "prefix": "$",
+     "suffix": "",
+     "size": 84,
+     "color": "green",
+     "fx": "pop",
+     "dur": 0.8,
+     "x": 1540,
+     "y": 590,
+     "at": {
+      "in": "8:forty-six-0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "everyone with wages in 2025,\npart-time and part-year workers included",
+     "size": 23,
+     "color": "dim",
+     "fx": "fade",
+     "x": 1540,
+     "y": 678,
+     "font": "semi",
+     "maxw": 600,
+     "at": {
+      "in": "8:average+0.3"
+     }
+    },
+    {
+     "t": "text",
+     "text": "MOST WORKERS EARN\n[LESS] THAN THE AVERAGE",
+     "size": 36,
+     "color": "white",
+     "fx": "pop",
+     "x": 1540,
+     "y": 782,
+     "hi": "gold",
+     "maxw": 640,
+     "at": {
+      "in": "9:most-0.1"
+     }
+    }
+   ],
+   "tag": "Illustration: made-up paychecks. Wage data: Social Security Administration, Measures of central tendency for wage data, 2025 (net compensation)."
+  },
+  {
+   "id": "ages",
+   "plate": "agebuild",
+   "at": {
+    "start": "10-0.08",
+    "grow": [
+     "10:teenagers",
+     "11",
+     "12",
+     "13",
+     "14",
+     "15",
+     "16"
+    ],
+    "peak": "13:highest"
+   },
+   "rows": [
+    {
+     "label": "16–19",
+     "value": 682
+    },
+    {
+     "label": "20–24",
+     "value": 802
+    },
+    {
+     "label": "25–34",
+     "value": 1173
+    },
+    {
+     "label": "35–44",
+     "value": 1414
+    },
+    {
+     "label": "45–54",
+     "value": 1407
+    },
+    {
+     "label": "55–64",
+     "value": 1376
+    },
+    {
+     "label": "65+",
+     "value": 1165
+    }
+   ],
+   "drift": 0.0,
+   "overlays": [
+    {
+     "t": "text",
+     "text": "EVERY AGE GROUP: [MEDIAN] FULL-TIME PAY",
+     "size": 56,
+     "color": "white",
+     "fx": "settle",
+     "x": 90,
+     "y": 124,
+     "align": "left",
+     "hi": "gold"
+    },
+    {
+     "t": "text",
+     "text": "median pay per year (weekly pay × 52) · full-time workers · July–September 2026",
+     "size": 26,
+     "color": "dim",
+     "fx": "settle",
+     "x": 90,
+     "y": 182,
+     "align": "left",
+     "font": "semi"
+    },
+    {
+     "t": "text",
+     "text": "16–19",
+     "size": 34,
+     "color": "white",
+     "fx": "settle",
+     "anchor": "base_a",
+     "dy": 38
+    },
+    {
+     "t": "text",
+     "text": "20–24",
+     "size": 34,
+     "color": "white",
+     "fx": "settle",
+     "anchor": "base_b",
+     "dy": 38
+    },
+    {
+     "t": "text",
+     "text": "25–34",
+     "size": 34,
+     "color": "white",
+     "fx": "settle",
+     "anchor": "base_c",
+     "dy": 38
+    },
+    {
+     "t": "text",
+     "text": "35–44",
+     "size": 34,
+     "color": "white",
+     "fx": "settle",
+     "anchor": "base_d",
+     "dy": 38
+    },
+    {
+     "t": "text",
+     "text": "45–54",
+     "size": 34,
+     "color": "white",
+     "fx": "settle",
+     "anchor": "base_e",
+     "dy": 38
+    },
+    {
+     "t": "text",
+     "text": "55–64",
+     "size": 34,
+     "color": "white",
+     "fx": "settle",
+     "anchor": "base_f",
+     "dy": 38
+    },
+    {
+     "t": "text",
+     "text": "65+",
+     "size": 34,
+     "color": "white",
+     "fx": "settle",
+     "anchor": "base_g",
+     "dy": 38
+    },
+    {
+     "t": "text",
+     "text": "$682 A WEEK",
+     "size": 23,
+     "color": "dim",
+     "fx": "fade",
+     "font": "bold",
+     "anchor": "top_a",
+     "dy": -86,
+     "at": {
+      "in": "10:six-0.1"
+     }
+    },
+    {
+     "t": "count",
+     "count_to": 35500,
+     "decimals": 0,
+     "prefix": "$",
+     "suffix": "",
+     "size": 40,
+     "color": "white",
+     "fx": "pop",
+     "dur": 0.6,
+     "anchor": "top_a",
+     "dy": -40,
+     "at": {
+      "in": "10:about-0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "$802 A WEEK",
+     "size": 23,
+     "color": "dim",
+     "fx": "fade",
+     "font": "bold",
+     "anchor": "top_b",
+     "dy": -86,
+     "at": {
+      "in": "11:eight-0.1"
+     }
+    },
+    {
+     "t": "count",
+     "count_to": 41700,
+     "decimals": 0,
+     "prefix": "$",
+     "suffix": "",
+     "size": 40,
+     "color": "white",
+     "fx": "pop",
+     "dur": 0.6,
+     "anchor": "top_b",
+     "dy": -40,
+     "at": {
+      "in": "11:about-0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "$1,173 A WEEK",
+     "size": 23,
+     "color": "dim",
+     "fx": "fade",
+     "font": "bold",
+     "anchor": "top_c",
+     "dy": -86,
+     "at": {
+      "in": "12:one-0.1"
+     }
+    },
+    {
+     "t": "count",
+     "count_to": 61000,
+     "decimals": 0,
+     "prefix": "$",
+     "suffix": "",
+     "size": 40,
+     "color": "white",
+     "fx": "pop",
+     "dur": 0.6,
+     "anchor": "top_c",
+     "dy": -40,
+     "at": {
+      "in": "12:about-0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "$1,414 A WEEK",
+     "size": 23,
+     "color": "dim",
+     "fx": "fade",
+     "font": "bold",
+     "anchor": "top_d",
+     "dy": -86,
+     "at": {
+      "in": "13:one-0.1"
+     }
+    },
+    {
+     "t": "count",
+     "count_to": 73500,
+     "decimals": 0,
+     "prefix": "$",
+     "suffix": "",
+     "size": 40,
+     "color": "white",
+     "fx": "pop",
+     "dur": 0.6,
+     "anchor": "top_d",
+     "dy": -40,
+     "at": {
+      "in": "13:about-0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "$1,407 A WEEK",
+     "size": 23,
+     "color": "dim",
+     "fx": "fade",
+     "font": "bold",
+     "anchor": "top_e",
+     "dy": -86,
+     "at": {
+      "in": "14:one-0.1"
+     }
+    },
+    {
+     "t": "count",
+     "count_to": 73200,
+     "decimals": 0,
+     "prefix": "$",
+     "suffix": "",
+     "size": 40,
+     "color": "white",
+     "fx": "pop",
+     "dur": 0.6,
+     "anchor": "top_e",
+     "dy": -40,
+     "at": {
+      "in": "14:about-0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "$1,376 A WEEK",
+     "size": 23,
+     "color": "dim",
+     "fx": "fade",
+     "font": "bold",
+     "anchor": "top_f",
+     "dy": -86,
+     "at": {
+      "in": "15:one-0.1"
+     }
+    },
+    {
+     "t": "count",
+     "count_to": 71600,
+     "decimals": 0,
+     "prefix": "$",
+     "suffix": "",
+     "size": 40,
+     "color": "white",
+     "fx": "pop",
+     "dur": 0.6,
+     "anchor": "top_f",
+     "dy": -40,
+     "at": {
+      "in": "15:about-0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "$1,165 A WEEK",
+     "size": 23,
+     "color": "dim",
+     "fx": "fade",
+     "font": "bold",
+     "anchor": "top_g",
+     "dy": -86,
+     "at": {
+      "in": "16:one-0.1"
+     }
+    },
+    {
+     "t": "count",
+     "count_to": 60600,
+     "decimals": 0,
+     "prefix": "$",
+     "suffix": "",
+     "size": 40,
+     "color": "white",
+     "fx": "pop",
+     "dur": 0.6,
+     "anchor": "top_g",
+     "dy": -40,
+     "at": {
+      "in": "16:about-0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "FEWER THAN [2 MILLION]\nTEENS WORK FULL-TIME",
+     "size": 32,
+     "color": "white",
+     "fx": "rise",
+     "x": 420,
+     "y": 330,
+     "maxw": 440,
+     "at": {
+      "in": "10:fewer-0.1",
+      "out": "11:eight-0.1"
+     }
+    },
+    {
+     "t": "line",
+     "pts": [
+      {
+       "anchor": "top_b",
+       "dx": 76,
+       "dy": 8
+      },
+      {
+       "anchor": "top_c",
+       "dx": -76,
+       "dy": 8
+      }
+     ],
+     "color": "green",
+     "width": 8,
+     "arrow": true,
+     "dur": 0.5,
+     "fx": "none",
+     "at": {
+      "in": "12:that's-0.1",
+      "out": "13-0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "[+46%] VS. AGES 20–24\nTHE BIGGEST STEP",
+     "size": 34,
+     "color": "white",
+     "fx": "rise",
+     "x": 420,
+     "y": 330,
+     "hi": "green",
+     "maxw": 440,
+     "at": {
+      "in": "12:that's-0.1",
+      "out": "13-0.1"
+     }
+    },
+    {
+     "t": "chip",
+     "text": "HIGHEST",
+     "size": 28,
+     "color": "navy",
+     "fx": "pop",
+     "anchor": "top_d",
+     "dy": -136,
+     "at": {
+      "in": "13:highest-0.1"
+     },
+     "fill": "green"
+    },
+    {
+     "t": "text",
+     "text": "[$7 A WEEK] LESS\nBASICALLY A TIE",
+     "size": 34,
+     "color": "white",
+     "fx": "rise",
+     "x": 420,
+     "y": 330,
+     "maxw": 440,
+     "at": {
+      "in": "14:that's-0.1",
+      "out": "15-0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "NEARLY [6 MILLION]\nSTILL WORK FULL-TIME",
+     "size": 32,
+     "color": "white",
+     "fx": "rise",
+     "x": 400,
+     "y": 330,
+     "maxw": 400,
+     "at": {
+      "in": "16:nearly-0.1",
+      "out": "17-0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "MORE THAN YOUR GROUP'S NUMBER:",
+     "size": 24,
+     "color": "dim",
+     "fx": "fade",
+     "x": 420,
+     "y": 250,
+     "font": "bold",
+     "maxw": 440,
+     "at": {
+      "in": "17:earn-0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "[TOP HALF] FOR YOUR AGE",
+     "size": 34,
+     "color": "white",
+     "fx": "pop",
+     "x": 420,
+     "y": 298,
+     "hi": "green",
+     "maxw": 440,
+     "at": {
+      "in": "17:top-0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "LESS:",
+     "size": 24,
+     "color": "dim",
+     "fx": "fade",
+     "x": 420,
+     "y": 366,
+     "font": "bold",
+     "maxw": 440,
+     "at": {
+      "in": "17:earn#2-0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "BOTTOM HALF",
+     "size": 34,
+     "color": "white",
+     "fx": "pop",
+     "x": 420,
+     "y": 412,
+     "maxw": 440,
+     "at": {
+      "in": "17:earn#2+0.15"
+     }
+    }
+   ],
+   "tag": "Source: U.S. Bureau of Labor Statistics, Usual Weekly Earnings, third quarter 2026 (USDL-26-1604), Table 3. Yearly = weekly × 52 (MoneyScope math)."
+  },
+  {
+   "id": "shape",
+   "plate_from": "ages",
+   "at": {
+    "start": "18-0.08"
+   },
+   "drift": 0.0,
+   "overlays": [
+    {
+     "t": "text",
+     "text": "EVERY AGE GROUP: [MEDIAN] FULL-TIME PAY",
+     "size": 56,
+     "color": "white",
+     "fx": "none",
+     "x": 90,
+     "y": 124,
+     "align": "left",
+     "hi": "gold"
+    },
+    {
+     "t": "text",
+     "text": "median pay per year (weekly pay × 52) · full-time workers · July–September 2026",
+     "size": 26,
+     "color": "dim",
+     "fx": "none",
+     "x": 90,
+     "y": 182,
+     "align": "left",
+     "font": "semi"
+    },
+    {
+     "t": "text",
+     "text": "16–19",
+     "size": 34,
+     "color": "white",
+     "fx": "none",
+     "anchor": "base_a",
+     "dy": 38
+    },
+    {
+     "t": "text",
+     "text": "20–24",
+     "size": 34,
+     "color": "white",
+     "fx": "none",
+     "anchor": "base_b",
+     "dy": 38
+    },
+    {
+     "t": "text",
+     "text": "25–34",
+     "size": 34,
+     "color": "white",
+     "fx": "none",
+     "anchor": "base_c",
+     "dy": 38
+    },
+    {
+     "t": "text",
+     "text": "35–44",
+     "size": 34,
+     "color": "white",
+     "fx": "none",
+     "anchor": "base_d",
+     "dy": 38
+    },
+    {
+     "t": "text",
+     "text": "45–54",
+     "size": 34,
+     "color": "white",
+     "fx": "none",
+     "anchor": "base_e",
+     "dy": 38
+    },
+    {
+     "t": "text",
+     "text": "55–64",
+     "size": 34,
+     "color": "white",
+     "fx": "none",
+     "anchor": "base_f",
+     "dy": 38
+    },
+    {
+     "t": "text",
+     "text": "65+",
+     "size": 34,
+     "color": "white",
+     "fx": "none",
+     "anchor": "base_g",
+     "dy": 38
+    },
+    {
+     "t": "line",
+     "pts": [
+      {
+       "anchor": "top_a"
+      },
+      {
+       "anchor": "top_b"
+      },
+      {
+       "anchor": "top_c"
+      },
+      {
+       "anchor": "top_d"
+      },
+      {
+       "anchor": "top_e"
+      },
+      {
+       "anchor": "top_f"
+      },
+      {
+       "anchor": "top_g"
+      }
+     ],
+     "color": "white",
+     "width": 7,
+     "arrow": false,
+     "dur": 1.6,
+     "fx": "none",
+     "at": {
+      "in": "18:shape-0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "$35,500",
+     "size": 40,
+     "color": "white",
+     "fx": "none",
+     "anchor": "top_a",
+     "dy": -40
+    },
+    {
+     "t": "text",
+     "text": "$41,700",
+     "size": 40,
+     "color": "white",
+     "fx": "none",
+     "anchor": "top_b",
+     "dy": -40
+    },
+    {
+     "t": "text",
+     "text": "$61,000",
+     "size": 40,
+     "color": "white",
+     "fx": "none",
+     "anchor": "top_c",
+     "dy": -40
+    },
+    {
+     "t": "text",
+     "text": "$73,500",
+     "size": 40,
+     "color": "white",
+     "fx": "none",
+     "anchor": "top_d",
+     "dy": -40
+    },
+    {
+     "t": "text",
+     "text": "$73,200",
+     "size": 40,
+     "color": "white",
+     "fx": "none",
+     "anchor": "top_e",
+     "dy": -40
+    },
+    {
+     "t": "text",
+     "text": "$71,600",
+     "size": 40,
+     "color": "white",
+     "fx": "none",
+     "anchor": "top_f",
+     "dy": -40
+    },
+    {
+     "t": "text",
+     "text": "$60,600",
+     "size": 40,
+     "color": "white",
+     "fx": "none",
+     "anchor": "top_g",
+     "dy": -40
+    },
+    {
+     "t": "text",
+     "text": "[STEEP CLIMB]\nTO AGES 35–44",
+     "size": 36,
+     "color": "white",
+     "fx": "rise",
+     "x": 420,
+     "y": 330,
+     "hi": "green",
+     "maxw": 440,
+     "at": {
+      "in": "18:steep-0.1",
+      "out": "19-0.1"
+     }
+    },
+    {
+     "t": "chip",
+     "text": "ALMOST FLAT",
+     "size": 28,
+     "color": "navy",
+     "fx": "pop",
+     "anchor": "top_d",
+     "dx": 112,
+     "dy": -112,
+     "at": {
+      "in": "18:almost-0.1",
+      "out": "20-0.1"
+     },
+     "fill": "gold"
+    },
+    {
+     "t": "chip",
+     "text": "LOWER",
+     "size": 28,
+     "color": "navy",
+     "fx": "pop",
+     "anchor": "top_g",
+     "dy": -112,
+     "at": {
+      "in": "18:then-0.1",
+      "out": "20-0.1"
+     },
+     "fill": "steel"
+    },
+    {
+     "t": "chip",
+     "text": "ONE CAUTION",
+     "size": 26,
+     "color": "navy",
+     "fx": "pop",
+     "x": 420,
+     "y": 258,
+     "maxw": 440,
+     "at": {
+      "in": "19-0.05"
+     },
+     "fill": "gold"
+    },
+    {
+     "t": "text",
+     "text": "A [SNAPSHOT],\nNOT A FORECAST",
+     "size": 40,
+     "color": "white",
+     "fx": "pop",
+     "x": 420,
+     "y": 352,
+     "maxw": 440,
+     "at": {
+      "in": "19:snapshot-0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "different people, same 3 months",
+     "size": 23,
+     "color": "dim",
+     "fx": "fade",
+     "x": 420,
+     "y": 440,
+     "font": "semi",
+     "maxw": 440,
+     "at": {
+      "in": "19:different-0.1"
+     }
+    },
+    {
+     "t": "line",
+     "pts": [
+      {
+       "anchor": "top_d",
+       "dy": -70
+      },
+      {
+       "anchor": "top_d",
+       "dy": -86
+      },
+      {
+       "anchor": "top_e",
+       "dy": -86
+      },
+      {
+       "anchor": "top_e",
+       "dy": -70
+      }
+     ],
+     "color": "gold",
+     "width": 6,
+     "arrow": false,
+     "dur": 0.5,
+     "fx": "none",
+     "at": {
+      "in": "20:says"
+     }
+    },
+    {
+     "t": "chip",
+     "text": "ABOUT THE SAME PAY, 10 YEARS APART",
+     "size": 26,
+     "color": "navy",
+     "fx": "pop",
+     "anchor": "top_e",
+     "dx": 20,
+     "dy": -126,
+     "maxw": 640,
+     "at": {
+      "in": "20:says+0.2"
+     },
+     "fill": "gold"
+    }
+   ],
+   "tag": "Source: U.S. Bureau of Labor Statistics, Usual Weekly Earnings, third quarter 2026 (USDL-26-1604), Table 3. Yearly = weekly × 52. A snapshot, not a forecast."
+  },
+  {
+   "id": "edu",
+   "plate_from": "ages",
+   "at": {
+    "start": "21-0.08"
+   },
+   "bg": {
+    "blur": 7,
+    "dim": 0.62
+   },
+   "overlays": [
+    {
+     "t": "text",
+     "text": "AGE IS [NOT] THE BIGGEST DIVIDER",
+     "size": 64,
+     "color": "white",
+     "fx": "settle",
+     "y": 146,
+     "hi": "gold"
+    },
+    {
+     "t": "text",
+     "text": "median weekly pay · full-time workers age 25 and older",
+     "size": 27,
+     "color": "dim",
+     "fx": "fade",
+     "y": 214,
+     "font": "semi"
+    },
+    {
+     "t": "text",
+     "text": "BACHELOR'S DEGREE\nOR MORE",
+     "size": 26,
+     "color": "white",
+     "fx": "fade",
+     "x": 440,
+     "y": 330,
+     "align": "right",
+     "font": "bold",
+     "maxw": 400,
+     "at": {
+      "in": "21:those-0.1"
+     }
+    },
+    {
+     "t": "rect",
+     "x": 920.0,
+     "y": 330,
+     "w": 900,
+     "h": 78,
+     "fill": "green",
+     "fill_alpha": 1.0,
+     "outline": "",
+     "fx": "none",
+     "radius": 10,
+     "grow": "x",
+     "dur": 0.8,
+     "at": {
+      "in": "21:one-0.1"
+     }
+    },
+    {
+     "t": "count",
+     "count_to": 1752,
+     "decimals": 0,
+     "prefix": "$",
+     "suffix": " A WEEK",
+     "size": 50,
+     "color": "white",
+     "fx": "fade",
+     "dur": 0.7,
+     "x": 1400,
+     "y": 330,
+     "align": "left",
+     "at": {
+      "in": "21:one-0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "HIGH SCHOOL\nDIPLOMA ONLY",
+     "size": 26,
+     "color": "white",
+     "fx": "fade",
+     "x": 440,
+     "y": 440,
+     "align": "right",
+     "font": "bold",
+     "maxw": 400,
+     "at": {
+      "in": "21:against-0.1"
+     }
+    },
+    {
+     "t": "rect",
+     "x": 725.0,
+     "y": 440,
+     "w": 510,
+     "h": 78,
+     "fill": "gold",
+     "fill_alpha": 1.0,
+     "outline": "",
+     "fx": "none",
+     "radius": 10,
+     "grow": "x",
+     "dur": 0.8,
+     "at": {
+      "in": "21:nine-0.1"
+     }
+    },
+    {
+     "t": "count",
+     "count_to": 993,
+     "decimals": 0,
+     "prefix": "$",
+     "suffix": " A WEEK",
+     "size": 50,
+     "color": "white",
+     "fx": "fade",
+     "dur": 0.7,
+     "x": 1010,
+     "y": 440,
+     "align": "left",
+     "at": {
+      "in": "21:nine-0.1"
+     }
+    },
+    {
+     "t": "rect",
+     "x": 960,
+     "y": 526,
+     "w": 1500,
+     "h": 3,
+     "fill": "dim",
+     "fill_alpha": 0.5,
+     "outline": "",
+     "fx": "fade",
+     "radius": 1,
+     "at": {
+      "in": "22-0.05"
+     }
+    },
+    {
+     "t": "text",
+     "text": "THE GAPS, SIDE BY SIDE",
+     "size": 24,
+     "color": "dim",
+     "fx": "fade",
+     "x": 440,
+     "y": 572,
+     "align": "right",
+     "font": "bold",
+     "maxw": 400,
+     "at": {
+      "in": "22-0.05"
+     }
+    },
+    {
+     "t": "text",
+     "text": "DEGREE VS.\nHIGH SCHOOL",
+     "size": 26,
+     "color": "white",
+     "fx": "fade",
+     "x": 440,
+     "y": 650,
+     "align": "right",
+     "font": "bold",
+     "maxw": 400,
+     "at": {
+      "in": "22:gap-0.1"
+     }
+    },
+    {
+     "t": "rect",
+     "x": 665.0,
+     "y": 650,
+     "w": 390,
+     "h": 78,
+     "fill": "green",
+     "fill_alpha": 1.0,
+     "outline": "",
+     "fx": "none",
+     "radius": 10,
+     "grow": "x",
+     "dur": 0.8,
+     "at": {
+      "in": "22:seven-0.1"
+     }
+    },
+    {
+     "t": "count",
+     "count_to": 759,
+     "decimals": 0,
+     "prefix": "$",
+     "suffix": " A WEEK",
+     "size": 50,
+     "color": "white",
+     "fx": "fade",
+     "dur": 0.7,
+     "x": 890,
+     "y": 650,
+     "align": "left",
+     "at": {
+      "in": "22:seven-0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "WIDEST GAP BETWEEN\nAGE GROUPS OVER 25",
+     "size": 26,
+     "color": "white",
+     "fx": "fade",
+     "x": 440,
+     "y": 770,
+     "align": "right",
+     "font": "bold",
+     "maxw": 400,
+     "at": {
+      "in": "22:widest-0.1"
+     }
+    },
+    {
+     "t": "rect",
+     "x": 534.0,
+     "y": 770,
+     "w": 128,
+     "h": 78,
+     "fill": "gold",
+     "fill_alpha": 1.0,
+     "outline": "",
+     "fx": "none",
+     "radius": 10,
+     "grow": "x",
+     "dur": 0.8,
+     "at": {
+      "in": "22:widest-0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "$249 A WEEK",
+     "size": 50,
+     "color": "white",
+     "fx": "fade",
+     "x": 628,
+     "y": 770,
+     "align": "left",
+     "at": {
+      "in": "22:widest+0.2"
+     }
+    },
+    {
+     "t": "chip",
+     "text": "ABOUT 3× WIDER",
+     "size": 32,
+     "color": "navy",
+     "fx": "pop",
+     "x": 1530,
+     "y": 650,
+     "at": {
+      "in": "22:three-0.1"
+     },
+     "fill": "gold"
+    }
+   ],
+   "tag": "Source: U.S. Bureau of Labor Statistics, Usual Weekly Earnings, third quarter 2026 (USDL-26-1604), text and Table 3. The two gaps: MoneyScope math."
+  },
+  {
+   "id": "sex",
+   "plate": "sexbars",
+   "at": {
+    "start": "23-0.08",
+    "men": "24:highest",
+    "women": "25:highest"
+   },
+   "rows": [
+    {
+     "label": "men 16–19",
+     "value": 704,
+     "sex": "men",
+     "age": "a"
+    },
+    {
+     "label": "women 16–19",
+     "value": 621,
+     "sex": "women",
+     "age": "a"
+    },
+    {
+     "label": "men 20–24",
+     "value": 843,
+     "sex": "men",
+     "age": "b"
+    },
+    {
+     "label": "women 20–24",
+     "value": 740,
+     "sex": "women",
+     "age": "b"
+    },
+    {
+     "label": "men 25–34",
+     "value": 1228,
+     "sex": "men",
+     "age": "c"
+    },
+    {
+     "label": "women 25–34",
+     "value": 1103,
+     "sex": "women",
+     "age": "c"
+    },
+    {
+     "label": "men 35–44",
+     "value": 1536,
+     "sex": "men",
+     "age": "d"
+    },
+    {
+     "label": "women 35–44",
+     "value": 1263,
+     "sex": "women",
+     "age": "d"
+    },
+    {
+     "label": "men 45–54",
+     "value": 1563,
+     "sex": "men",
+     "age": "e"
+    },
+    {
+     "label": "women 45–54",
+     "value": 1230,
+     "sex": "women",
+     "age": "e"
+    },
+    {
+     "label": "men 55–64",
+     "value": 1545,
+     "sex": "men",
+     "age": "f"
+    },
+    {
+     "label": "women 55–64",
+     "value": 1177,
+     "sex": "women",
+     "age": "f"
+    },
+    {
+     "label": "men 65+",
+     "value": 1278,
+     "sex": "men",
+     "age": "g"
+    },
+    {
+     "label": "women 65+",
+     "value": 1042,
+     "sex": "women",
+     "age": "g"
+    }
+   ],
+   "drift": 0.0,
+   "overlays": [
+    {
+     "t": "text",
+     "text": "MEN AND WOMEN, BY AGE",
+     "size": 56,
+     "color": "white",
+     "fx": "settle",
+     "x": 90,
+     "y": 124,
+     "align": "left",
+     "hi": "gold"
+    },
+    {
+     "t": "text",
+     "text": "median weekly pay · full-time workers · July–September 2026",
+     "size": 26,
+     "color": "dim",
+     "fx": "settle",
+     "x": 90,
+     "y": 182,
+     "align": "left",
+     "font": "semi"
+    },
+    {
+     "t": "chip",
+     "text": "MEN",
+     "size": 28,
+     "color": "white",
+     "fx": "settle",
+     "x": 1516,
+     "y": 124,
+     "fill": "blue"
+    },
+    {
+     "t": "chip",
+     "text": "WOMEN",
+     "size": 28,
+     "color": "navy",
+     "fx": "settle",
+     "x": 1706,
+     "y": 124,
+     "fill": "teal"
+    },
+    {
+     "t": "text",
+     "text": "16–19",
+     "size": 34,
+     "color": "white",
+     "fx": "settle",
+     "anchor": "base_a",
+     "dy": 42
+    },
+    {
+     "t": "text",
+     "text": "20–24",
+     "size": 34,
+     "color": "white",
+     "fx": "settle",
+     "anchor": "base_b",
+     "dy": 42
+    },
+    {
+     "t": "text",
+     "text": "25–34",
+     "size": 34,
+     "color": "white",
+     "fx": "settle",
+     "anchor": "base_c",
+     "dy": 42
+    },
+    {
+     "t": "text",
+     "text": "35–44",
+     "size": 34,
+     "color": "white",
+     "fx": "settle",
+     "anchor": "base_d",
+     "dy": 42
+    },
+    {
+     "t": "text",
+     "text": "45–54",
+     "size": 34,
+     "color": "white",
+     "fx": "settle",
+     "anchor": "base_e",
+     "dy": 42
+    },
+    {
+     "t": "text",
+     "text": "55–64",
+     "size": 34,
+     "color": "white",
+     "fx": "settle",
+     "anchor": "base_f",
+     "dy": 42
+    },
+    {
+     "t": "text",
+     "text": "65+",
+     "size": 34,
+     "color": "white",
+     "fx": "settle",
+     "anchor": "base_g",
+     "dy": 42
+    },
+    {
+     "t": "text",
+     "text": "$704",
+     "size": 22,
+     "color": "white",
+     "fx": "fade",
+     "font": "bold",
+     "anchor": "m_a",
+     "dx": -10,
+     "dy": -24,
+     "at": {
+      "in": "23+1.00",
+      "out": "26:women's-0.25"
+     }
+    },
+    {
+     "t": "text",
+     "text": "$621",
+     "size": 22,
+     "color": "white",
+     "fx": "fade",
+     "font": "bold",
+     "anchor": "w_a",
+     "dx": 10,
+     "dy": -24,
+     "at": {
+      "in": "23+1.00",
+      "out": "26:women's-0.25"
+     }
+    },
+    {
+     "t": "text",
+     "text": "$843",
+     "size": 22,
+     "color": "white",
+     "fx": "fade",
+     "font": "bold",
+     "anchor": "m_b",
+     "dx": -10,
+     "dy": -24,
+     "at": {
+      "in": "23+1.06",
+      "out": "26:women's-0.25"
+     }
+    },
+    {
+     "t": "text",
+     "text": "$740",
+     "size": 22,
+     "color": "white",
+     "fx": "fade",
+     "font": "bold",
+     "anchor": "w_b",
+     "dx": 10,
+     "dy": -24,
+     "at": {
+      "in": "23+1.06",
+      "out": "26:women's-0.25"
+     }
+    },
+    {
+     "t": "text",
+     "text": "$1,228",
+     "size": 22,
+     "color": "white",
+     "fx": "fade",
+     "font": "bold",
+     "anchor": "m_c",
+     "dx": -10,
+     "dy": -24,
+     "at": {
+      "in": "23+1.12",
+      "out": "26:women's-0.25"
+     }
+    },
+    {
+     "t": "text",
+     "text": "$1,103",
+     "size": 22,
+     "color": "white",
+     "fx": "fade",
+     "font": "bold",
+     "anchor": "w_c",
+     "dx": 10,
+     "dy": -24,
+     "at": {
+      "in": "23+1.12",
+      "out": "26:women's-0.25"
+     }
+    },
+    {
+     "t": "text",
+     "text": "$1,536",
+     "size": 22,
+     "color": "white",
+     "fx": "fade",
+     "font": "bold",
+     "anchor": "m_d",
+     "dx": -10,
+     "dy": -24,
+     "at": {
+      "in": "23+1.18",
+      "out": "26:women's-0.25"
+     }
+    },
+    {
+     "t": "text",
+     "text": "$1,263",
+     "size": 22,
+     "color": "white",
+     "fx": "fade",
+     "font": "bold",
+     "anchor": "w_d",
+     "dx": 10,
+     "dy": -24,
+     "at": {
+      "in": "23+1.18",
+      "out": "26:women's-0.25"
+     }
+    },
+    {
+     "t": "text",
+     "text": "$1,563",
+     "size": 22,
+     "color": "white",
+     "fx": "fade",
+     "font": "bold",
+     "anchor": "m_e",
+     "dx": -10,
+     "dy": -24,
+     "at": {
+      "in": "23+1.24",
+      "out": "26:women's-0.25"
+     }
+    },
+    {
+     "t": "text",
+     "text": "$1,230",
+     "size": 22,
+     "color": "white",
+     "fx": "fade",
+     "font": "bold",
+     "anchor": "w_e",
+     "dx": 10,
+     "dy": -24,
+     "at": {
+      "in": "23+1.24",
+      "out": "26:women's-0.25"
+     }
+    },
+    {
+     "t": "text",
+     "text": "$1,545",
+     "size": 22,
+     "color": "white",
+     "fx": "fade",
+     "font": "bold",
+     "anchor": "m_f",
+     "dx": -10,
+     "dy": -24,
+     "at": {
+      "in": "23+1.30",
+      "out": "26:women's-0.25"
+     }
+    },
+    {
+     "t": "text",
+     "text": "$1,177",
+     "size": 22,
+     "color": "white",
+     "fx": "fade",
+     "font": "bold",
+     "anchor": "w_f",
+     "dx": 10,
+     "dy": -24,
+     "at": {
+      "in": "23+1.30",
+      "out": "26:women's-0.25"
+     }
+    },
+    {
+     "t": "text",
+     "text": "$1,278",
+     "size": 22,
+     "color": "white",
+     "fx": "fade",
+     "font": "bold",
+     "anchor": "m_g",
+     "dx": -10,
+     "dy": -24,
+     "at": {
+      "in": "23+1.36",
+      "out": "26:women's-0.25"
+     }
+    },
+    {
+     "t": "text",
+     "text": "$1,042",
+     "size": 22,
+     "color": "white",
+     "fx": "fade",
+     "font": "bold",
+     "anchor": "w_g",
+     "dx": 10,
+     "dy": -24,
+     "at": {
+      "in": "23+1.36",
+      "out": "26:women's-0.25"
+     }
+    },
+    {
+     "t": "rect",
+     "w": 96,
+     "h": 46,
+     "fill": "",
+     "fill_alpha": 0.0,
+     "outline": "blue",
+     "fx": "pop",
+     "outline_w": 5,
+     "anchor": "m_e",
+     "dx": -10,
+     "dy": -24,
+     "at": {
+      "in": "24:highest-0.1",
+      "out": "26:women's-0.25"
+     }
+    },
+    {
+     "t": "chip",
+     "text": "MEN: HIGHEST AT 45–54",
+     "size": 24,
+     "color": "white",
+     "fx": "pop",
+     "x": 420,
+     "y": 236,
+     "maxw": 440,
+     "at": {
+      "in": "24:highest-0.1",
+      "out": "26:women's-0.25"
+     },
+     "fill": "blue"
+    },
+    {
+     "t": "count",
+     "count_to": 1563,
+     "decimals": 0,
+     "prefix": "$",
+     "suffix": " A WEEK",
+     "size": 44,
+     "color": "white",
+     "fx": "pop",
+     "dur": 0.7,
+     "x": 420,
+     "y": 292,
+     "maxw": 440,
+     "at": {
+      "in": "24:one-0.1",
+      "out": "26:women's-0.25"
+     }
+    },
+    {
+     "t": "count",
+     "count_to": 81300,
+     "decimals": 0,
+     "prefix": "ABOUT $",
+     "suffix": " A YEAR",
+     "size": 28,
+     "color": "dim",
+     "fx": "pop",
+     "dur": 0.7,
+     "x": 420,
+     "y": 338,
+     "maxw": 440,
+     "at": {
+      "in": "24:about-0.1",
+      "out": "26:women's-0.25"
+     }
+    },
+    {
+     "t": "rect",
+     "w": 96,
+     "h": 46,
+     "fill": "",
+     "fill_alpha": 0.0,
+     "outline": "teal",
+     "fx": "pop",
+     "outline_w": 5,
+     "anchor": "w_d",
+     "dx": 10,
+     "dy": -24,
+     "at": {
+      "in": "25:highest-0.1",
+      "out": "26:women's-0.25"
+     }
+    },
+    {
+     "t": "chip",
+     "text": "WOMEN: HIGHEST AT 35–44",
+     "size": 24,
+     "color": "navy",
+     "fx": "pop",
+     "x": 420,
+     "y": 400,
+     "maxw": 440,
+     "at": {
+      "in": "25:highest-0.1",
+      "out": "26:women's-0.25"
+     },
+     "fill": "teal"
+    },
+    {
+     "t": "count",
+     "count_to": 1263,
+     "decimals": 0,
+     "prefix": "$",
+     "suffix": " A WEEK",
+     "size": 44,
+     "color": "white",
+     "fx": "pop",
+     "dur": 0.7,
+     "x": 420,
+     "y": 456,
+     "maxw": 440,
+     "at": {
+      "in": "25:one#2-0.1",
+      "out": "26:women's-0.25"
+     }
+    },
+    {
+     "t": "count",
+     "count_to": 65700,
+     "decimals": 0,
+     "prefix": "ABOUT $",
+     "suffix": " A YEAR",
+     "size": 28,
+     "color": "dim",
+     "fx": "pop",
+     "dur": 0.7,
+     "x": 420,
+     "y": 502,
+     "maxw": 440,
+     "at": {
+      "in": "25:about-0.1",
+      "out": "26:women's-0.25"
+     }
+    },
+    {
+     "t": "text",
+     "text": "WOMEN'S MEDIAN\nAS A SHARE OF MEN'S",
+     "size": 34,
+     "color": "white",
+     "fx": "rise",
+     "x": 420,
+     "y": 300,
+     "maxw": 440,
+     "at": {
+      "in": "26:women's-0.1"
+     }
+    },
+    {
+     "t": "count",
+     "count_to": 88,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": "%",
+     "size": 34,
+     "color": "white",
+     "fx": "fade",
+     "dur": 0.5,
+     "anchor": "pair_a",
+     "dy": -40,
+     "at": {
+      "in": "26:women's+0.30"
+     }
+    },
+    {
+     "t": "count",
+     "count_to": 88,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": "%",
+     "size": 34,
+     "color": "white",
+     "fx": "fade",
+     "dur": 0.5,
+     "anchor": "pair_b",
+     "dy": -40,
+     "at": {
+      "in": "26:women's+0.36"
+     }
+    },
+    {
+     "t": "count",
+     "count_to": 90,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": "%",
+     "size": 44,
+     "color": "gold",
+     "fx": "pop",
+     "dur": 0.5,
+     "anchor": "pair_c",
+     "dy": -40,
+     "at": {
+      "in": "26:ninety-0.1"
+     }
+    },
+    {
+     "t": "count",
+     "count_to": 82,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": "%",
+     "size": 34,
+     "color": "white",
+     "fx": "fade",
+     "dur": 0.5,
+     "anchor": "pair_d",
+     "dy": -40,
+     "at": {
+      "in": "26:women's+0.48"
+     }
+    },
+    {
+     "t": "count",
+     "count_to": 79,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": "%",
+     "size": 34,
+     "color": "white",
+     "fx": "fade",
+     "dur": 0.5,
+     "anchor": "pair_e",
+     "dy": -40,
+     "at": {
+      "in": "26:women's+0.54"
+     }
+    },
+    {
+     "t": "count",
+     "count_to": 76,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": "%",
+     "size": 44,
+     "color": "gold",
+     "fx": "pop",
+     "dur": 0.5,
+     "anchor": "pair_f",
+     "dy": -40,
+     "at": {
+      "in": "26:seventy-six-0.1"
+     }
+    },
+    {
+     "t": "count",
+     "count_to": 82,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": "%",
+     "size": 34,
+     "color": "white",
+     "fx": "fade",
+     "dur": 0.5,
+     "anchor": "pair_g",
+     "dy": -40,
+     "at": {
+      "in": "26:women's+0.66"
+     }
+    },
+    {
+     "t": "text",
+     "text": "RAW MEDIANS: NOT ADJUSTED FOR\nOCCUPATION, HOURS OR EXPERIENCE",
+     "size": 25,
+     "color": "gold",
+     "fx": "fade",
+     "x": 400,
+     "y": 420,
+     "font": "bold",
+     "maxw": 400,
+     "at": {
+      "in": "27:raw-0.1"
+     }
+    }
+   ],
+   "tag": "Source: U.S. Bureau of Labor Statistics, Usual Weekly Earnings, third quarter 2026 (USDL-26-1604), Table 3. Percentages: MoneyScope math. Raw medians."
+  },
+  {
+   "id": "ladder",
+   "plate": "ladder",
+   "at": {
+    "start": "28-0.08",
+    "grow": [
+     "29:bottom",
+     "30:quarter",
+     "31:middle",
+     "32:above",
+     "33:top"
+    ]
+   },
+   "rows": [
+    {
+     "label": "10% EARN LESS",
+     "value": 634
+    },
+    {
+     "label": "25% EARN LESS",
+     "value": 849
+    },
+    {
+     "label": "HALF EARN LESS",
+     "value": 1232
+    },
+    {
+     "label": "TOP 25% STARTS",
+     "value": 1908
+    },
+    {
+     "label": "TOP 10% STARTS",
+     "value": 2919
+    }
+   ],
+   "drift": 0.0,
+   "overlays": [
+    {
+     "t": "text",
+     "text": "ALL [122 MILLION] FULL-TIME WORKERS",
+     "size": 56,
+     "color": "white",
+     "fx": "settle",
+     "x": 90,
+     "y": 124,
+     "align": "left",
+     "hi": "gold"
+    },
+    {
+     "t": "text",
+     "text": "usual weekly pay · per year = weekly pay × 52 · July–September 2026",
+     "size": 26,
+     "color": "dim",
+     "fx": "settle",
+     "x": 90,
+     "y": 182,
+     "align": "left",
+     "font": "semi"
+    },
+    {
+     "t": "text",
+     "text": "FORGET AGE.\n[WHERE DO YOU RANK?]",
+     "size": 42,
+     "color": "white",
+     "fx": "pop",
+     "x": 470,
+     "y": 330,
+     "maxw": 560,
+     "at": {
+      "in": "28:rank-0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "10% EARN LESS",
+     "size": 26,
+     "color": "dim",
+     "fx": "fade",
+     "anchor": "base_a",
+     "dy": 40,
+     "maxw": 280,
+     "at": {
+      "in": "28:forget+0.50",
+      "out": "29:bottom-0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "10% EARN LESS",
+     "size": 26,
+     "color": "white",
+     "fx": "fade",
+     "anchor": "base_a",
+     "dy": 40,
+     "maxw": 280,
+     "at": {
+      "in": "29:bottom-0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "$634 A WEEK",
+     "size": 24,
+     "color": "dim",
+     "fx": "fade",
+     "font": "bold",
+     "anchor": "top_a",
+     "dy": -84,
+     "at": {
+      "in": "29:six-0.1"
+     }
+    },
+    {
+     "t": "count",
+     "count_to": 33000,
+     "decimals": 0,
+     "prefix": "$",
+     "suffix": "",
+     "size": 40,
+     "color": "white",
+     "fx": "pop",
+     "dur": 0.6,
+     "anchor": "top_a",
+     "dy": -40,
+     "at": {
+      "in": "29:about-0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "25% EARN LESS",
+     "size": 26,
+     "color": "dim",
+     "fx": "fade",
+     "anchor": "base_b",
+     "dy": 40,
+     "maxw": 280,
+     "at": {
+      "in": "28:forget+0.65",
+      "out": "30:quarter-0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "25% EARN LESS",
+     "size": 26,
+     "color": "white",
+     "fx": "fade",
+     "anchor": "base_b",
+     "dy": 40,
+     "maxw": 280,
+     "at": {
+      "in": "30:quarter-0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "$849 A WEEK",
+     "size": 24,
+     "color": "dim",
+     "fx": "fade",
+     "font": "bold",
+     "anchor": "top_b",
+     "dy": -84,
+     "at": {
+      "in": "30:eight-0.1"
+     }
+    },
+    {
+     "t": "count",
+     "count_to": 44000,
+     "decimals": 0,
+     "prefix": "$",
+     "suffix": "",
+     "size": 40,
+     "color": "white",
+     "fx": "pop",
+     "dur": 0.6,
+     "anchor": "top_b",
+     "dy": -40,
+     "at": {
+      "in": "30:about-0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "HALF EARN LESS",
+     "size": 26,
+     "color": "dim",
+     "fx": "fade",
+     "anchor": "base_c",
+     "dy": 40,
+     "maxw": 280,
+     "at": {
+      "in": "28:forget+0.80",
+      "out": "31:middle-0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "HALF EARN LESS",
+     "size": 26,
+     "color": "white",
+     "fx": "fade",
+     "anchor": "base_c",
+     "dy": 40,
+     "maxw": 280,
+     "at": {
+      "in": "31:middle-0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "$1,232 A WEEK",
+     "size": 24,
+     "color": "dim",
+     "fx": "fade",
+     "font": "bold",
+     "anchor": "top_c",
+     "dy": -84,
+     "at": {
+      "in": "31:one-0.1"
+     }
+    },
+    {
+     "t": "count",
+     "count_to": 64000,
+     "decimals": 0,
+     "prefix": "$",
+     "suffix": "",
+     "size": 40,
+     "color": "white",
+     "fx": "pop",
+     "dur": 0.6,
+     "anchor": "top_c",
+     "dy": -40,
+     "at": {
+      "in": "31:about-0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "TOP 25% STARTS",
+     "size": 26,
+     "color": "dim",
+     "fx": "fade",
+     "anchor": "base_d",
+     "dy": 40,
+     "maxw": 280,
+     "at": {
+      "in": "28:forget+0.95",
+      "out": "32:above-0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "TOP 25% STARTS",
+     "size": 26,
+     "color": "white",
+     "fx": "fade",
+     "anchor": "base_d",
+     "dy": 40,
+     "maxw": 280,
+     "at": {
+      "in": "32:above-0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "$1,908 A WEEK",
+     "size": 24,
+     "color": "dim",
+     "fx": "fade",
+     "font": "bold",
+     "anchor": "top_d",
+     "dy": -84,
+     "at": {
+      "in": "32:one-0.1"
+     }
+    },
+    {
+     "t": "count",
+     "count_to": 99000,
+     "decimals": 0,
+     "prefix": "$",
+     "suffix": "",
+     "size": 40,
+     "color": "white",
+     "fx": "pop",
+     "dur": 0.6,
+     "anchor": "top_d",
+     "dy": -40,
+     "at": {
+      "in": "32:about-0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "TOP 10% STARTS",
+     "size": 26,
+     "color": "dim",
+     "fx": "fade",
+     "anchor": "base_e",
+     "dy": 40,
+     "maxw": 280,
+     "at": {
+      "in": "28:forget+1.10",
+      "out": "33:top-0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "TOP 10% STARTS",
+     "size": 26,
+     "color": "green",
+     "fx": "fade",
+     "anchor": "base_e",
+     "dy": 40,
+     "maxw": 280,
+     "at": {
+      "in": "33:top-0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "$2,919 A WEEK",
+     "size": 24,
+     "color": "dim",
+     "fx": "fade",
+     "font": "bold",
+     "anchor": "top_e",
+     "dy": -106,
+     "at": {
+      "in": "33:two-0.1"
+     }
+    },
+    {
+     "t": "count",
+     "count_to": 152000,
+     "decimals": 0,
+     "prefix": "$",
+     "suffix": "",
+     "size": 56,
+     "color": "green",
+     "fx": "pop",
+     "dur": 0.8,
+     "anchor": "top_e",
+     "dy": -56,
+     "at": {
+      "in": "33:about-0.1"
+     }
+    },
+    {
+     "t": "chip",
+     "text": "THE MEDIAN",
+     "size": 24,
+     "color": "navy",
+     "fx": "pop",
+     "anchor": "top_c",
+     "dy": -140,
+     "at": {
+      "in": "31:middle-0.1"
+     },
+     "fill": "gold"
+    },
+    {
+     "t": "chip",
+     "text": "TOP 10%",
+     "size": 34,
+     "color": "navy",
+     "fx": "pop",
+     "anchor": "top_e",
+     "dy": -170,
+     "at": {
+      "in": "33:top-0.1"
+     },
+     "fill": "green"
+    }
+   ],
+   "tag": "Source: U.S. Bureau of Labor Statistics, Usual Weekly Earnings, third quarter 2026 (USDL-26-1604), Table 5. Yearly = weekly × 52 (MoneyScope math)."
+  },
+  {
+   "id": "prices",
+   "plate_from": "ladder",
+   "at": {
+    "start": "34-0.08"
+   },
+   "bg": {
+    "blur": 7,
+    "dim": 0.62
+   },
+   "overlays": [
+    {
+     "t": "text",
+     "text": "ONE MORE NUMBER: PAY VS. PRICES",
+     "size": 64,
+     "color": "white",
+     "fx": "settle",
+     "y": 146
+    },
+    {
+     "t": "text",
+     "text": "change from July–September 2025 to July–September 2026",
+     "size": 27,
+     "color": "dim",
+     "fx": "fade",
+     "y": 214,
+     "font": "semi"
+    },
+    {
+     "t": "rect",
+     "x": 960,
+     "y": 726,
+     "w": 900,
+     "h": 4,
+     "fill": "dim",
+     "fill_alpha": 0.7,
+     "outline": "",
+     "fx": "settle",
+     "radius": 2
+    },
+    {
+     "t": "text",
+     "text": "MEDIAN WEEKLY PAY",
+     "size": 28,
+     "color": "white",
+     "fx": "settle",
+     "x": 720,
+     "y": 768,
+     "maxw": 420
+    },
+    {
+     "t": "text",
+     "text": "CONSUMER PRICES (CPI-U)",
+     "size": 28,
+     "color": "white",
+     "fx": "settle",
+     "x": 1200,
+     "y": 768,
+     "maxw": 420
+    },
+    {
+     "t": "rect",
+     "x": 720,
+     "y": 649.0,
+     "w": 240,
+     "h": 150,
+     "fill": "gold",
+     "fill_alpha": 1.0,
+     "outline": "",
+     "fx": "none",
+     "radius": 10,
+     "grow": "y",
+     "dur": 0.8,
+     "at": {
+      "in": "34:grew-0.1"
+     }
+    },
+    {
+     "t": "count",
+     "count_to": 1.5,
+     "decimals": 1,
+     "prefix": "+",
+     "suffix": "%",
+     "size": 76,
+     "color": "gold",
+     "fx": "pop",
+     "dur": 0.7,
+     "x": 720,
+     "y": 518,
+     "at": {
+      "in": "34:one#2-0.1"
+     }
+    },
+    {
+     "t": "rect",
+     "x": 1200,
+     "y": 549.0,
+     "w": 240,
+     "h": 350,
+     "fill": "red",
+     "fill_alpha": 1.0,
+     "outline": "",
+     "fx": "none",
+     "radius": 10,
+     "grow": "y",
+     "dur": 0.8,
+     "at": {
+      "in": "34:rose-0.1"
+     }
+    },
+    {
+     "t": "count",
+     "count_to": 3.5,
+     "decimals": 1,
+     "prefix": "+",
+     "suffix": "%",
+     "size": 76,
+     "color": "red",
+     "fx": "pop",
+     "dur": 0.7,
+     "x": 1200,
+     "y": 318,
+     "at": {
+      "in": "34:three-0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "THE TYPICAL PAYCHECK [LOST GROUND] TO PRICES",
+     "size": 40,
+     "color": "white",
+     "fx": "pop",
+     "y": 846,
+     "hi": "red",
+     "at": {
+      "in": "35-0.1"
+     }
+    }
+   ],
+   "tag": "Source: U.S. Bureau of Labor Statistics, USDL-26-1604: median weekly earnings and the CPI-U, third quarter 2025 to third quarter 2026"
+  },
+  {
+   "id": "recap",
+   "plate_from": "ages",
+   "at": {
+    "start": "36-0.08"
+   },
+   "bg": {
+    "blur": 7,
+    "dim": 0.62
+   },
+   "overlays": [
+    {
+     "t": "text",
+     "text": "THE [RECAP]",
+     "size": 72,
+     "color": "white",
+     "fx": "settle",
+     "y": 150,
+     "hi": "green"
+    },
+    {
+     "t": "rect",
+     "x": 960,
+     "y": 420,
+     "w": 1180,
+     "h": 340,
+     "fill": "pill",
+     "fill_alpha": 0.88,
+     "outline": "steel",
+     "fx": "settle"
+    },
+    {
+     "t": "line",
+     "pts": [
+      [
+       445.0,
+       324.5
+      ],
+      [
+       463.75,
+       344.5
+      ],
+      [
+       500.0,
+       297.0
+      ]
+     ],
+     "color": "green",
+     "width": 9,
+     "arrow": false,
+     "dur": 0.3,
+     "fx": "none",
+     "at": {
+      "in": "36:find+0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "FIND YOUR AGE GROUP'S MEDIAN",
+     "size": 42,
+     "color": "white",
+     "fx": "fade",
+     "x": 530,
+     "y": 322,
+     "align": "left",
+     "maxw": 960,
+     "at": {
+      "in": "36:find-0.1"
+     }
+    },
+    {
+     "t": "line",
+     "pts": [
+      [
+       445.0,
+       422.5
+      ],
+      [
+       463.75,
+       442.5
+      ],
+      [
+       500.0,
+       395.0
+      ]
+     ],
+     "color": "green",
+     "width": 9,
+     "arrow": false,
+     "dur": 0.3,
+     "fx": "none",
+     "at": {
+      "in": "36:see+0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "SEE WHICH SIDE OF IT YOU'RE ON",
+     "size": 42,
+     "color": "white",
+     "fx": "fade",
+     "x": 530,
+     "y": 420,
+     "align": "left",
+     "maxw": 960,
+     "at": {
+      "in": "36:see-0.1"
+     }
+    },
+    {
+     "t": "line",
+     "pts": [
+      [
+       445.0,
+       520.5
+      ],
+      [
+       463.75,
+       540.5
+      ],
+      [
+       500.0,
+       493.0
+      ]
+     ],
+     "color": "green",
+     "width": 9,
+     "arrow": false,
+     "dur": 0.3,
+     "fx": "none",
+     "at": {
+      "in": "36:remember+0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "IT MEASURES A PAYCHECK, NOT WEALTH",
+     "size": 42,
+     "color": "white",
+     "fx": "fade",
+     "x": 530,
+     "y": 518,
+     "align": "left",
+     "maxw": 960,
+     "at": {
+      "in": "36:remember-0.1"
+     }
+    },
+    {
+     "t": "rect",
+     "x": 960,
+     "y": 730,
+     "w": 1380,
+     "h": 176,
+     "fill": "gold",
+     "fill_alpha": 0.97,
+     "outline": "",
+     "fx": "fade",
+     "radius": 24,
+     "at": {
+      "in": "37-0.05"
+     }
+    },
+    {
+     "t": "text",
+     "text": "A BIGGER PAYCHECK ONLY BUILDS WEALTH",
+     "size": 40,
+     "color": "navy",
+     "fx": "fade",
+     "x": 960,
+     "y": 690,
+     "font": "black",
+     "stroke": 0,
+     "shadow": false,
+     "maxw": 1300,
+     "at": {
+      "in": "37"
+     }
+    },
+    {
+     "t": "text",
+     "text": "WHEN PART OF IT GETS SAVED AND INVESTED",
+     "size": 44,
+     "color": "navy",
+     "fx": "pop",
+     "x": 960,
+     "y": 760,
+     "font": "black",
+     "stroke": 0,
+     "shadow": false,
+     "maxw": 1300,
+     "at": {
+      "in": "37:when-0.1"
+     }
+    }
+   ],
+   "tag": "Educational content from U.S. Bureau of Labor Statistics data for July–September 2026. Not financial advice."
+  },
+  {
+   "id": "cta",
+   "plate_from": "ages",
+   "at": {
+    "start": "38-0.08"
+   },
+   "drift": 0.0,
+   "overlays": [
+    {
+     "t": "text",
+     "text": "WHERE DO [YOU] STAND?",
+     "size": 56,
+     "color": "white",
+     "fx": "none",
+     "x": 90,
+     "y": 124,
+     "align": "left",
+     "hi": "gold"
+    },
+    {
+     "t": "text",
+     "text": "median pay per year (weekly pay × 52) · full-time workers · July–September 2026",
+     "size": 26,
+     "color": "dim",
+     "fx": "none",
+     "x": 90,
+     "y": 182,
+     "align": "left",
+     "font": "semi"
+    },
+    {
+     "t": "text",
+     "text": "16–19",
+     "size": 34,
+     "color": "white",
+     "fx": "none",
+     "anchor": "base_a",
+     "dy": 38
+    },
+    {
+     "t": "text",
+     "text": "20–24",
+     "size": 34,
+     "color": "white",
+     "fx": "none",
+     "anchor": "base_b",
+     "dy": 38
+    },
+    {
+     "t": "text",
+     "text": "25–34",
+     "size": 34,
+     "color": "white",
+     "fx": "none",
+     "anchor": "base_c",
+     "dy": 38
+    },
+    {
+     "t": "text",
+     "text": "35–44",
+     "size": 34,
+     "color": "white",
+     "fx": "none",
+     "anchor": "base_d",
+     "dy": 38
+    },
+    {
+     "t": "text",
+     "text": "45–54",
+     "size": 34,
+     "color": "white",
+     "fx": "none",
+     "anchor": "base_e",
+     "dy": 38
+    },
+    {
+     "t": "text",
+     "text": "55–64",
+     "size": 34,
+     "color": "white",
+     "fx": "none",
+     "anchor": "base_f",
+     "dy": 38
+    },
+    {
+     "t": "text",
+     "text": "65+",
+     "size": 34,
+     "color": "white",
+     "fx": "none",
+     "anchor": "base_g",
+     "dy": 38
+    },
+    {
+     "t": "text",
+     "text": "$35,500",
+     "size": 40,
+     "color": "white",
+     "fx": "none",
+     "anchor": "top_a",
+     "dy": -40
+    },
+    {
+     "t": "text",
+     "text": "$41,700",
+     "size": 40,
+     "color": "white",
+     "fx": "none",
+     "anchor": "top_b",
+     "dy": -40
+    },
+    {
+     "t": "text",
+     "text": "$61,000",
+     "size": 40,
+     "color": "white",
+     "fx": "none",
+     "anchor": "top_c",
+     "dy": -40
+    },
+    {
+     "t": "text",
+     "text": "$73,500",
+     "size": 40,
+     "color": "white",
+     "fx": "none",
+     "anchor": "top_d",
+     "dy": -40
+    },
+    {
+     "t": "text",
+     "text": "$73,200",
+     "size": 40,
+     "color": "white",
+     "fx": "none",
+     "anchor": "top_e",
+     "dy": -40
+    },
+    {
+     "t": "text",
+     "text": "$71,600",
+     "size": 40,
+     "color": "white",
+     "fx": "none",
+     "anchor": "top_f",
+     "dy": -40
+    },
+    {
+     "t": "text",
+     "text": "$60,600",
+     "size": 40,
+     "color": "white",
+     "fx": "none",
+     "anchor": "top_g",
+     "dy": -40
+    },
+    {
+     "t": "chip",
+     "text": "ABOVE",
+     "size": 38,
+     "color": "navy",
+     "fx": "pop",
+     "x": 310,
+     "y": 286,
+     "at": {
+      "in": "38:above-0.1"
+     },
+     "fill": "green"
+    },
+    {
+     "t": "chip",
+     "text": "BELOW",
+     "size": 38,
+     "color": "navy",
+     "fx": "pop",
+     "x": 530,
+     "y": 286,
+     "at": {
+      "in": "38:below-0.1"
+     },
+     "fill": "steel"
+    },
+    {
+     "t": "text",
+     "text": "COMMENT YOUR AGE GROUP\n+ [ABOVE] OR [BELOW]",
+     "size": 30,
+     "color": "white",
+     "fx": "pop",
+     "x": 420,
+     "y": 404,
+     "maxw": 440,
+     "at": {
+      "in": "39:comment-0.1"
+     }
+    },
+    {
+     "t": "chip",
+     "text": "SEND THIS TO SOMEONE ABOUT TO ASK FOR A RAISE",
+     "size": 26,
+     "color": "white",
+     "fx": "pop",
+     "x": 1400,
+     "y": 252,
+     "maxw": 760,
+     "at": {
+      "in": "39:send-0.1"
+     },
+     "fill": "blue"
+    },
+    {
+     "t": "text",
+     "text": "FOLLOW [MONEYSCOPE]",
+     "size": 50,
+     "color": "white",
+     "fx": "pop",
+     "x": 1470,
+     "y": 122,
+     "maxw": 620,
+     "at": {
+      "in": "39:follow-0.1"
+     }
+    },
+    {
+     "t": "text",
+     "text": "for more money math",
+     "size": 26,
+     "color": "dim",
+     "fx": "fade",
+     "x": 1470,
+     "y": 176,
+     "font": "semi",
+     "maxw": 620,
+     "at": {
+      "in": "39:follow+0.3"
+     }
+    }
+   ],
+   "tag": "Source: U.S. Bureau of Labor Statistics, Usual Weekly Earnings, third quarter 2026 (USDL-26-1604), Table 3. Yearly = weekly × 52. Not financial advice."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Median usual weekly earnings of full-time wage and salary workers age 16 and over, third quarter 2026 (July-September), not seasonally adjusted",
+   "value": "$1,232 a week; 122,190 thousand workers (\"the nation's 122.2 million full-time wage and salary workers\")",
+   "source": "U.S. Bureau of Labor Statistics, Usual Weekly Earnings of Wage and Salary Workers, Third Quarter 2026 (news release USDL-26-1604, Oct. 21, 2026), text and Table 3",
+   "url": "https://www.bls.gov/news.release/archives/wkyeng_10212026.htm"
+  },
+  {
+   "claim": "Median usual weekly earnings by age group (16 to 19, 20 to 24, 25 to 34, 35 to 44, 45 to 54, 55 to 64, 65 and over), both sexes, third quarter 2026",
+   "value": "$682 (1,842 thousand workers) · $802 (9,454 thousand) · $1,173 (30,075 thousand) · $1,414 (29,874 thousand) · $1,407 (25,113 thousand) · $1,376 (20,013 thousand) · $1,165 (5,818 thousand)",
+   "source": "U.S. Bureau of Labor Statistics, Usual Weekly Earnings of Wage and Salary Workers, Third Quarter 2026 (news release USDL-26-1604, Oct. 21, 2026), Table 3",
+   "url": "https://www.bls.gov/news.release/archives/wkyeng_10212026.htm"
+  },
+  {
+   "claim": "Median usual weekly earnings of men by age group (same groups), third quarter 2026",
+   "value": "$704 · $843 · $1,228 · $1,536 · $1,563 · $1,545 · $1,278; all men 16 and over $1,352",
+   "source": "U.S. Bureau of Labor Statistics, Usual Weekly Earnings of Wage and Salary Workers, Third Quarter 2026 (news release USDL-26-1604, Oct. 21, 2026), Table 3",
+   "url": "https://www.bls.gov/news.release/archives/wkyeng_10212026.htm"
+  },
+  {
+   "claim": "Median usual weekly earnings of women by age group (same groups), third quarter 2026",
+   "value": "$621 · $740 · $1,103 · $1,263 · $1,230 · $1,177 · $1,042; all women 16 and over $1,127, or 83.4 percent of the $1,352 median for men",
+   "source": "U.S. Bureau of Labor Statistics, Usual Weekly Earnings of Wage and Salary Workers, Third Quarter 2026 (news release USDL-26-1604, Oct. 21, 2026), text and Table 3",
+   "url": "https://www.bls.gov/news.release/archives/wkyeng_10212026.htm"
+  },
+  {
+   "claim": "Deciles and quartiles of usual weekly earnings, all full-time wage and salary workers age 16 and over, third quarter 2026",
+   "value": "first decile $634 · first quartile $849 · median $1,232 · third quartile $1,908 · ninth decile $2,919",
+   "source": "U.S. Bureau of Labor Statistics, Usual Weekly Earnings of Wage and Salary Workers, Third Quarter 2026 (news release USDL-26-1604, Oct. 21, 2026), Table 5",
+   "url": "https://www.bls.gov/news.release/archives/wkyeng_10212026.htm"
+  },
+  {
+   "claim": "Median usual weekly earnings by education, full-time workers age 25 and over, third quarter 2026",
+   "value": "$819 without a high school diploma · $993 high school graduates (no college) · $1,752 at least a bachelor's degree",
+   "source": "U.S. Bureau of Labor Statistics, Usual Weekly Earnings of Wage and Salary Workers, Third Quarter 2026 (news release USDL-26-1604, Oct. 21, 2026), text",
+   "url": "https://www.bls.gov/news.release/archives/wkyeng_10212026.htm"
+  },
+  {
+   "claim": "Change in median weekly earnings from a year earlier, and consumer prices over the same period",
+   "value": "\"1.5 percent higher than a year earlier, compared with a gain of 3.5 percent in the Consumer Price Index for All Urban Consumers (CPI-U)\"",
+   "source": "U.S. Bureau of Labor Statistics, Usual Weekly Earnings of Wage and Salary Workers, Third Quarter 2026 (news release USDL-26-1604, Oct. 21, 2026), text",
+   "url": "https://www.bls.gov/news.release/archives/wkyeng_10212026.htm"
+  },
+  {
+   "claim": "Median usual weekly earnings of full-time wage and salary workers, third quarter 2025 (for the year-over-year check)",
+   "value": "$1,214",
+   "source": "U.S. Bureau of Labor Statistics, Usual Weekly Earnings of Wage and Salary Workers, Third Quarter 2025 (news release USDL-25-1529, Dec. 4, 2025)",
+   "url": "https://www.bls.gov/news.release/archives/wkyeng_12042025.htm"
+  },
+  {
+   "claim": "What the survey counts: usual weekly earnings, full-time, wage and salary workers",
+   "value": "Earnings before taxes and other deductions, including any overtime pay, commissions or tips usually received, at the main job; full-time = usually 35 hours or more per week; wage and salary workers exclude all self-employed people",
+   "source": "U.S. Bureau of Labor Statistics, Usual Weekly Earnings of Wage and Salary Workers, Third Quarter 2026 (news release USDL-26-1604, Oct. 21, 2026), technical note",
+   "url": "https://www.bls.gov/news.release/archives/wkyeng_10212026.htm"
+  },
+  {
+   "claim": "Average and median net compensation of all wage earners, 2025",
+   "value": "average $69,861.77 · median $46,797.90",
+   "source": "Social Security Administration, Office of the Chief Actuary, Measures of central tendency for wage data (2025 row)",
+   "url": "https://www.ssa.gov/oact/cola/central.html"
+  },
+  {
+   "claim": "Median earnings in 2025 (cross-check, description only)",
+   "value": "full-time, year-round workers $66,620; all workers $52,770",
+   "source": "U.S. Census Bureau, Income in the United States: 2025 (report P60-289, Sept. 15, 2026)",
+   "url": "https://www.census.gov/library/publications/2026/demo/p60-289.html"
+  }
+ ],
+ "checks": [
+  {
+   "expr": "round(annualize(682), -2)",
+   "expect": 35500,
+   "why": "ages 16–19: $682 a week x 52, to the nearest $100"
+  },
+  {
+   "expr": "round(annualize(802), -2)",
+   "expect": 41700,
+   "why": "ages 20–24: $802 a week x 52, to the nearest $100"
+  },
+  {
+   "expr": "round(annualize(1173), -2)",
+   "expect": 61000,
+   "why": "ages 25–34: $1,173 a week x 52, to the nearest $100"
+  },
+  {
+   "expr": "round(annualize(1414), -2)",
+   "expect": 73500,
+   "why": "ages 35–44: $1,414 a week x 52, to the nearest $100"
+  },
+  {
+   "expr": "round(annualize(1407), -2)",
+   "expect": 73200,
+   "why": "ages 45–54: $1,407 a week x 52, to the nearest $100"
+  },
+  {
+   "expr": "round(annualize(1376), -2)",
+   "expect": 71600,
+   "why": "ages 55–64: $1,376 a week x 52, to the nearest $100"
+  },
+  {
+   "expr": "round(annualize(1165), -2)",
+   "expect": 60600,
+   "why": "ages 65+: $1,165 a week x 52, to the nearest $100"
+  },
+  {
+   "expr": "round(annualize(634), -3)",
+   "expect": 33000,
+   "why": "10% earn less: $634 a week x 52, to the nearest $1,000"
+  },
+  {
+   "expr": "round(annualize(849), -3)",
+   "expect": 44000,
+   "why": "25% earn less: $849 a week x 52, to the nearest $1,000"
+  },
+  {
+   "expr": "round(annualize(1232), -3)",
+   "expect": 64000,
+   "why": "half earn less: $1,232 a week x 52, to the nearest $1,000"
+  },
+  {
+   "expr": "round(annualize(1908), -3)",
+   "expect": 99000,
+   "why": "top 25% starts: $1,908 a week x 52, to the nearest $1,000"
+  },
+  {
+   "expr": "round(annualize(2919), -3)",
+   "expect": 152000,
+   "why": "top 10% starts: $2,919 a week x 52, to the nearest $1,000"
+  },
+  {
+   "expr": "round(pct_of(621, 704))",
+   "expect": 88,
+   "why": "ages 16–19: women's median as a percent of men's"
+  },
+  {
+   "expr": "round(pct_of(740, 843))",
+   "expect": 88,
+   "why": "ages 20–24: women's median as a percent of men's"
+  },
+  {
+   "expr": "round(pct_of(1103, 1228))",
+   "expect": 90,
+   "why": "ages 25–34: women's median as a percent of men's"
+  },
+  {
+   "expr": "round(pct_of(1263, 1536))",
+   "expect": 82,
+   "why": "ages 35–44: women's median as a percent of men's"
+  },
+  {
+   "expr": "round(pct_of(1230, 1563))",
+   "expect": 79,
+   "why": "ages 45–54: women's median as a percent of men's"
+  },
+  {
+   "expr": "round(pct_of(1177, 1545))",
+   "expect": 76,
+   "why": "ages 55–64: women's median as a percent of men's"
+  },
+  {
+   "expr": "round(pct_of(1042, 1278))",
+   "expect": 82,
+   "why": "ages 65+: women's median as a percent of men's"
+  },
+  {
+   "expr": "round(annualize(1563), -2)",
+   "expect": 81300,
+   "why": "men 45 to 54: $1,563 a week x 52, to the nearest $100"
+  },
+  {
+   "expr": "round(annualize(1263), -2)",
+   "expect": 65700,
+   "why": "women 35 to 44: $1,263 a week x 52, to the nearest $100"
+  },
+  {
+   "expr": "round(pct_more(1173, 802))",
+   "expect": 46,
+   "why": "ages 25 to 34 vs. ages 20 to 24"
+  },
+  {
+   "expr": "1414 - 1407",
+   "expect": 7,
+   "why": "ages 35 to 44 vs. 45 to 54, dollars a week"
+  },
+  {
+   "expr": "1752 - 993",
+   "expect": 759,
+   "why": "bachelor's degree or more vs. high school diploma only, dollars a week"
+  },
+  {
+   "expr": "spread([1173, 1414, 1407, 1376, 1165])",
+   "expect": 249,
+   "why": "widest gap between two age groups over 25, dollars a week"
+  },
+  {
+   "expr": "round(759 / 249)",
+   "expect": 3,
+   "why": "the education gap is about 3 times that (3.05)"
+  },
+  {
+   "expr": "round(122190 / 1000)",
+   "expect": 122,
+   "why": "122,190 thousand workers = about 122 million"
+  },
+  {
+   "expr": "round(5818 / 1000)",
+   "expect": 6,
+   "why": "5,818 thousand full-time workers age 65 and over = nearly 6 million"
+  },
+  {
+   "expr": "int(1842 / 1000) + 1",
+   "expect": 2,
+   "why": "1,842 thousand full-time workers age 16 to 19 = fewer than 2 million"
+  },
+  {
+   "expr": "round(69861.77)",
+   "expect": 69862,
+   "why": "Social Security average net compensation, 2025, to the dollar"
+  },
+  {
+   "expr": "round(46797.90)",
+   "expect": 46798,
+   "why": "Social Security median net compensation, 2025, to the dollar"
+  },
+  {
+   "expr": "round(69861.77, -2)",
+   "expect": 69900,
+   "why": "the same average as spoken (about $69,900)"
+  },
+  {
+   "expr": "round(46797.90, -2)",
+   "expect": 46800,
+   "why": "the same median as spoken (about $46,800)"
+  },
+  {
+   "expr": "round(pct_more(1232, 1214), 1)",
+   "expect": 1.5,
+   "why": "median weekly pay, third quarter 2025 to third quarter 2026 (BLS says 1.5 percent)"
+  },
+  {
+   "expr": "mean([30000, 40000, 50000, 60000, 70000])",
+   "expect": 50000,
+   "why": "illustration: the 5 made-up paychecks average $50,000 at first"
+  },
+  {
+   "expr": "median([30000, 40000, 50000, 60000, 170000])",
+   "expect": 50000,
+   "why": "illustration: the median stays at $50,000 after the top paycheck jumps to $170,000"
+  },
+  {
+   "expr": "mean([30000, 40000, 50000, 60000, 170000])",
+   "expect": 70000,
+   "why": "illustration: the average after the top paycheck jumps to $170,000"
+  },
+  {
+   "expr": "count_below([30000, 40000, 50000, 60000, 170000], mean([30000, 40000, 50000, 60000, 170000]))",
+   "expect": 4,
+   "why": "illustration: 4 of the 5 paychecks are then below the average"
+  },
+  {
+   "expr": "count_below([30000, 40000, 50000, 60000, 170000], 1000000)",
+   "expect": 5,
+   "why": "illustration: 5 made-up paychecks"
+  }
+ ],
+ "allowed_numbers": [
+  {
+   "n": 2026,
+   "why": "year of the data"
+  },
+  {
+   "n": 2025,
+   "why": "year of the Social Security wage data and of the earlier quarter"
+  },
+  {
+   "n": 52,
+   "why": "weeks in a year (weekly pay x 52)"
+  },
+  {
+   "n": 10,
+   "why": "bottom / top 10% (first and ninth decile); 10 years apart"
+  },
+  {
+   "n": 25,
+   "why": "25% (first quartile) and top 25% (third quartile); age 25 and older"
+  },
+  {
+   "n": 3,
+   "why": "third quarter; same 3 months; Table 3"
+  },
+  {
+   "n": 5,
+   "why": "Table 5"
+  },
+  {
+   "n": 100,
+   "why": "rounding note: nearest $100"
+  },
+  {
+   "n": 1000,
+   "why": "rounding note: nearest $1,000"
+  },
+  {
+   "n": 30000,
+   "why": "made-up paycheck in the median illustration (bar height only)"
+  },
+  {
+   "n": 40000,
+   "why": "made-up paycheck (bar height only)"
+  },
+  {
+   "n": 60000,
+   "why": "made-up paycheck (bar height only)"
+  },
+  {
+   "n": 170000,
+   "why": "made-up top paycheck after the jump (bar height only)"
+  },
+  {
+   "n": 140,
+   "why": "vidIQ credits at the start, internal using_vidiq note (not posted)"
+  },
+  {
+   "n": 20,
+   "why": "vidIQ credits used, internal note; also ages 20 to 24"
+  },
+  {
+   "n": 750,
+   "why": "vidIQ search-volume band, internal using_vidiq note"
+  },
+  {
+   "n": 71800,
+   "why": "vidIQ search volume for 'net worth by age', internal note"
+  },
+  {
+   "n": 537,
+   "why": "views (thousands) of a UK outlier video, internal using_vidiq note"
+  },
+  {
+   "n": 21,
+   "why": "outlier multiple, internal using_vidiq note; Oct. 21"
+  },
+  {
+   "n": 43,
+   "why": "outlier multiple, internal using_vidiq note"
+  },
+  {
+   "n": 95,
+   "why": "vidIQ title score, internal note"
+  },
+  {
+   "n": 89,
+   "why": "vidIQ title score, internal note"
+  },
+  {
+   "n": 8429668,
+   "why": "Metricool brand id, internal using_vidiq note"
+  },
+  {
+   "n": 1044,
+   "why": "YouTube views of the income-rank Short (Metricool), internal note"
+  },
+  {
+   "n": 1028,
+   "why": "TikTok views of the middle-class Short (Metricool), internal note"
+  },
+  {
+   "n": 1,
+   "why": "frame 1, internal using_vidiq note"
+  },
+  {
+   "n": 0,
+   "why": "chapter timestamp"
+  },
+  {
+   "n": 2,
+   "why": "chapter timestamp"
+  },
+  {
+   "n": 4,
+   "why": "chapter timestamp"
+  },
+  {
+   "n": 14,
+   "why": "chapter timestamp"
+  },
+  {
+   "n": 15,
+   "why": "chapter timestamp"
+  },
+  {
+   "n": 29,
+   "why": "chapter timestamp"
+  },
+  {
+   "n": 33,
+   "why": "chapter timestamp"
+  },
+  {
+   "n": 45,
+   "why": "chapter timestamp"
+  },
+  {
+   "n": 55,
+   "why": "chapter timestamp"
+  },
+  {
+   "n": 10212026.0,
+   "why": "part of a source link"
+  },
+  {
+   "n": 60.0,
+   "why": "part of a source link"
+  },
+  {
+   "n": 289.0,
+   "why": "part of a source link"
+  }
+ ],
+ "thumbnail": {
+  "image": "build/thumb_plate.png",
+  "kicker": "2026 DATA · EVERY AGE GROUP",
+  "lines": [
+   [
+    "SALARY",
+    "white",
+    150
+   ],
+   [
+    "BY AGE",
+    "gold",
+    150
+   ],
+   [
+    "WHERE DO",
+    "white",
+    96
+   ],
+   [
+    "YOU STAND?",
+    "green",
+    96
+   ]
+  ],
+  "text_w": 540,
+  "footer": "Median full-time pay · U.S."
+ },
+ "metadata": {
+  "youtube_title": "Salary by Age in America: How Do You Compare? (2026 Data, Every Age)",
+  "pinned_comment": "Where do you stand? Comment your age group + ABOVE or BELOW the median 👇 Median full-time pay per year: 16–19 $35,500 · 20–24 $41,700 · 25–34 $61,000 · 35–44 $73,500 · 45–54 $73,200 · 55–64 $71,600 · 65+ $60,600 (BLS, July–September 2026, weekly pay × 52)",
+  "using_vidiq": "vidIQ had 140 credits and 20 were used (keyword research, outliers, two title scores). Keyword research: 'average salary by age', 'median salary by age' and 'income by age' each show under 750 U.S. searches a month, while 'net worth by age' shows about 71,800, so search demand is small and the video has to earn its clicks from browse. Outliers: the salary-by-age 'how do you compare' format is breaking out in the UK right now (one video at 537K views in three weeks, small channels at 21x to 43x their usual views) with almost no U.S. version. Title scores: 95 for the chosen title, 89 for an 'Average' variant. Metricool (brand 8429668, read-only): the channel's best YouTube video is the income-rank Short (1,044 views) and its best TikTok is the middle-class Short (1,028 views). Chosen because of that: the 'Salary by Age ... How Do You Compare?' title in a U.S. frame, 'where do you stand' on the cover, and every age group on frame 1.",
+  "youtube_tags": [
+   "salary by age",
+   "average salary by age",
+   "median salary by age",
+   "income by age",
+   "average income by age",
+   "salary by age 2026",
+   "how much do americans make",
+   "median income",
+   "average salary",
+   "top 10 percent income",
+   "where do you rank",
+   "wages",
+   "bureau of labor statistics",
+   "personal finance",
+   "moneyscope"
+  ],
+  "hashtags": "#SalaryByAge #Income #Salary #PersonalFinance #MoneyMath",
+  "description": "Salary by age in America, 2026 data: the typical (median) pay of full-time workers in every age group, where pay peaks, men and women by age, and the weekly pay that starts the top 25% and the top 10%. Find your age group and see where you stand.\n\nChapters:\n0:00 Salary by age: the full chart\n0:21 What these numbers are (median vs. average)\n1:14 Every age group, 16-19 to 65+\n2:29 The shape, and one caution\n3:15 Men and women by age\n3:55 Top 25% and top 10%: where the lines are\n4:33 Pay vs. prices\n4:45 Recap\n\nMedian usual weekly pay of full-time wage and salary workers, July–September 2026 (U.S. Bureau of Labor Statistics). Yearly figures are the weekly number × 52, rounded to the nearest $100 (our math):\n• Ages 16–19: $682 a week, about $35,500 a year\n• Ages 20–24: $802 a week, about $41,700 a year\n• Ages 25–34: $1,173 a week, about $61,000 a year\n• Ages 35–44: $1,414 a week, about $73,500 a year (the highest)\n• Ages 45–54: $1,407 a week, about $73,200 a year\n• Ages 55–64: $1,376 a week, about $71,600 a year\n• Ages 65+: $1,165 a week, about $60,600 a year\n\nMen and women, median weekly pay, ages 16–19 to 65+ in the same order:\n• Men: $704 · $843 · $1,228 · $1,536 · $1,563 · $1,545 · $1,278\n• Women: $621 · $740 · $1,103 · $1,263 · $1,230 · $1,177 · $1,042\n• Women's median as a share of men's: 88% · 88% · 90% · 82% · 79% · 76% · 82%. These are raw medians, not adjusted for occupation, hours or experience.\n\nAll 122.2 million full-time workers, any age (yearly figures rounded to the nearest $1,000):\n• 10% earn less than $634 a week (about $33,000 a year) · 25% earn less than $849 (about $44,000)\n• Median: $1,232 (about $64,000) · Top 25% starts at $1,908 (about $99,000) · Top 10% starts at $2,919 (about $152,000)\n\nAlso in the video:\n• Education, full-time workers 25 and older: $1,752 a week with a bachelor's degree or more, $993 with a high school diploma only. That $759 gap is about 3 times the widest gap between two age groups over 25 ($249).\n• Median weekly pay rose 1.5% from a year earlier while consumer prices (CPI-U) rose 3.5%.\n• Average vs. median, Social Security wage data for 2025 (all wage earners, part-time included): average $69,861.77, median $46,797.90.\n\nWhat the numbers mean: usual weekly earnings before taxes and other deductions, with the overtime, tips and commissions a worker usually gets, at the main job. Full-time means 35 or more hours a week. Part-time workers and the self-employed are not included. Not seasonally adjusted. This is a snapshot of different people in the same 3 months, not a forecast of anyone's pay. Cross-check: the Census Bureau's median earnings of full-time, year-round workers for 2025 is $66,620. The 5 paychecks in the median-vs-average animation are made up.\n\nWhere do you stand: ABOVE or BELOW the median for your age? Comment your age group 👇\n\n#SalaryByAge #Income #Salary #PersonalFinance #MoneyMath\n\nSources:\nU.S. Bureau of Labor Statistics, Usual Weekly Earnings of Wage and Salary Workers, Third Quarter 2026 (news release USDL-26-1604, Oct. 21, 2026), text, Tables 3 and 5, technical note. https://www.bls.gov/news.release/archives/wkyeng_10212026.htm\nSocial Security Administration, Measures of central tendency for wage data (2025). https://www.ssa.gov/oact/cola/central.html\nU.S. Census Bureau, Income in the United States: 2025 (P60-289, Sept. 15, 2026). https://www.census.gov/library/publications/2026/demo/p60-289.html\nYearly figures, percentages and gaps: MoneyScope calculation from the BLS weekly medians.\n\nNot financial advice.",
+  "tiktok_caption": "The typical full-time pay at every age in America 📊\n\nMedian full-time pay per year (BLS, July–September 2026, weekly pay × 52): 16–19 $35,500 · 20–24 $41,700 · 25–34 $61,000 · 35–44 $73,500 · 45–54 $73,200 · 55–64 $71,600 · 65+ $60,600. The top 10% of all full-time workers starts at $2,919 a week, about $152,000 a year.\n\nWhere do you stand: above or below the median for your age? 👇\n\n▶ More money math on YouTube: search \"MoneyScope\" 💸\n\n#moneytok #personalfinance #salary #income #salarybyage #moneyscope\n\nFull-time wage and salary workers only (35+ hours a week), before taxes. A snapshot, not a forecast.\n\nSource: U.S. Bureau of Labor Statistics, Usual Weekly Earnings of Wage and Salary Workers, Third Quarter 2026 (USDL-26-1604), Tables 3 and 5. Yearly figures: MoneyScope math.\n\nNot financial advice."
+ }
+}
