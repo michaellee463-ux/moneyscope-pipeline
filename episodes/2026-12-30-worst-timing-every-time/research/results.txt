@@ -1,0 +1,35 @@
+final values, December 29, 2026 close: {'otto': 1389073, 'walt': 660291, 'penny': 1191371, 'cass': 159615} | put in 96000 | months 480
+Walt buys [('1987-08', 1627), ('2000-08', 43774), ('2007-10', 19286), ('2020-01', 30886), ('2021-12', 4605)]
+Penny buys [('1987-12', 2465), ('2003-02', 51481), ('2009-03', 15912), ('2020-03', 27672), ('2022-10', 6292)]
+crash: monthly-average peak 1987-08 329.40 -> low 1987-12 241.00 = -26.8%
+crash: monthly-average peak 2000-08 1485.46 -> low 2003-02 837.03 = -43.7%
+crash: monthly-average peak 2007-10 1539.66 -> low 2009-03 757.13 = -50.8%
+crash: monthly-average peak 2020-01 3278.20 -> low 2020-03 2652.39 = -19.1%
+crash: monthly-average peak 2021-12 4674.77 -> low 2022-10 3726.05 = -20.3%
+March 2009: put in 53400 {'otto': 90779, 'walt': 45303, 'penny': 80626, 'cass': 82388} Cass - Walt 37084
+Walt sells everything in March 2009, then only cash: 111360
+ratios: Walt/Cass 4.14  Otto/Walt 2.10  Otto-Walt 728782  Otto-Cass 1229458  Otto-Penny 197702  Walt/put in 6.88
+annual rate equal to each result (monthly deposits):
+  otto: 10.81% a year
+  walt: 8.09% a year
+  penny: 10.26% a year
+  cass: 2.39% a year
+December 1987 -> February 2003: 182 months, market with dividends x4.95
+same 182 deposits ($36,400) made January 1988 - February 2003: invested every month 69,287; waiting in cash 51,481
+Walt is behind Cass for the last time in 2012-06 | Walt below his own deposits for the last time in 2009-04
+Penny is ahead of Otto for the last time in 1991-01
+months in which Walt is behind Cass: 163 of 480; first 1987-09 last 2012-06
+lowest month of every year (40 purchases): 1,439,472 = +3.6% vs Otto | highest month of every year: 1,282,922 = -7.6%
+stocks fall by half tomorrow: Walt 336,813 (2.11 x Cass); Otto 694,537; Penny 601,142; Walt holds 13,334 in cash
+prices x3.02 since January 1987; all deposits in November 2026 dollars 169,530; Cass 159,615 = -5.8% buying power; Walt +289%, Otto +719%
+cross-check, $1 from end of 1986 to end of 2025: Shiller data 61.86, NYU Stern 62.96
+60 forty-year periods (1928-1967 ... 1987-2026), crash = 17%+ fall of the monthly average: worst timing beats cash in 60; every month beats buying only at crash lows in 30
+60 forty-year periods (1928-1967 ... 1987-2026), crash = 19%+ fall of the monthly average: worst timing beats cash in 60; every month beats buying only at crash lows in 34
+60 forty-year periods (1928-1967 ... 1987-2026), crash = 20%+ fall of the monthly average: worst timing beats cash in 60; every month beats buying only at crash lows in 42
+60 forty-year periods (1928-1967 ... 1987-2026), crash = 25%+ fall of the monthly average: worst timing beats cash in 60; every month beats buying only at crash lows in 47
+closest call for worst timing vs cash (19%): (1930, 200727, 160742, 1694656, 888930) 1.25 x
+best: (1933, 966500, 176891, 1902693, 1890032) 5.46 x
+median worst timing / cash: 3.11
+80 periods of 20 years: worst timing beats cash in 62; loses in 18, starting in [1954, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1988, 1989, 1990, 1991, 1992, 1993]
+70 periods of 30 years: worst timing beats cash in 65; loses in 5, starting in [1945, 1948, 1949, 1950, 1952]
+stacks of $100 bills: {'otto': '13891 bills, 59.7 in, 1.52 m', 'walt': '6603 bills, 28.4 in, 0.72 m', 'penny': '11914 bills, 51.2 in, 1.30 m', 'cass': '1596 bills, 6.9 in, 0.17 m'} put in 4.1 in

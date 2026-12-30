@@ -1,0 +1,5 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:"Archivo Black";src:url(/fonts/ArchivoBlack-Regular.ttf)}@font-face{font-family:Inter;font-weight:700;src:url(/fonts/Inter-Bold.otf)}@font-face{font-family:Inter;font-weight:600;src:url(/fonts/Inter-SemiBold.otf)}body{margin:0;background:#000}</style>
+<script type="importmap">{"imports":{"three":"/three/build/three.module.js","three/addons/":"/three/examples/jsm/","kit":"/kit/kit.js"}}</script></head>
+<body><canvas id="stage" width="1920" height="1080"></canvas><script type="module">
+try{await Promise.all([document.fonts.load('40px "Archivo Black"'),document.fonts.load('700 40px Inter'),document.fonts.load('600 40px Inter')]);await import('/ep/scene/main.js');window.READY=1}catch(e){console.error('LOAD '+e.message+' '+e.stack);window.FAILED=1}</script></body></html>

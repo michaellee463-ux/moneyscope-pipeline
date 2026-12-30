@@ -1,0 +1,1403 @@
+{
+ "sentences": [
+  {
+   "say": "Meet Walt, the unluckiest investor we could invent: in forty years he bought stocks only five times, each time right before a crash.",
+   "caption": "Meet Walt, the unluckiest investor we could invent: in 40 years he bought stocks only 5 times, each time right before a crash.",
+   "kind": "hook"
+  },
+  {
+   "say": "And he still turned ninety-six thousand dollars into about six hundred sixty thousand.",
+   "caption": "And he still turned $96,000 into about $660,000.",
+   "kind": "reveal"
+  },
+  {
+   "say": "How is that possible, and how much did all that bad luck really cost him?",
+   "caption": "How is that possible, and how much did all that bad luck really cost him?",
+   "kind": "question"
+  },
+  {
+   "say": "Walt is made up, but the prices are real: this is the S and P five hundred, about five hundred of America's biggest companies, from nineteen eighty-seven to today, with dividends.",
+   "caption": "Walt is made up, but the prices are real: this is the S&P 500, about 500 of America's biggest companies, from 1987 to today, with dividends.",
+   "kind": "normal"
+  },
+  {
+   "say": "We gave four savers the same two hundred dollars a month for forty years: ninety-six thousand dollars each.",
+   "caption": "We gave 4 savers the same $200 a month for 40 years: $96,000 each.",
+   "kind": "normal"
+  },
+  {
+   "say": "Cass never invests: her money stays in cash and earns the Treasury bill rate.",
+   "caption": "Cass never invests: her money stays in cash and earns the Treasury bill rate.",
+   "kind": "normal"
+  },
+  {
+   "say": "Walt saves in cash too, and buys stocks only at the top, in the very month the market peaks before each crash.",
+   "caption": "Walt saves in cash too, and buys stocks only at the top, in the very month the market peaks before each crash.",
+   "kind": "normal"
+  },
+  {
+   "say": "Penny can see the future: she waits as well, and buys only at the very bottom of each crash.",
+   "caption": "Penny can see the future: she waits as well, and buys only at the very bottom of each crash.",
+   "kind": "normal"
+  },
+  {
+   "say": "And Otto never thinks about it: two hundred dollars goes into stocks every single month, on autopilot.",
+   "caption": "And Otto never thinks about it: $200 goes into stocks every single month, on autopilot.",
+   "kind": "normal"
+  },
+  {
+   "say": "Who do you think ends up with the most money?",
+   "caption": "Who do you think ends up with the most money?",
+   "kind": "question"
+  },
+  {
+   "say": "Walt's first purchase is August nineteen eighty-seven, two months before Black Monday, when the Dow lost more than twenty-two percent in a single day.",
+   "caption": "Walt's first purchase is August 1987, two months before Black Monday, when the Dow lost more than 22% in a single day.",
+   "kind": "normal"
+  },
+  {
+   "say": "That scares him so much that he waits thirteen years, and comes back with forty-four thousand dollars in August two thousand, at the top of the dot-com bubble.",
+   "caption": "That scares him so much that he waits 13 years, and comes back with $44,000 in August 2000, at the top of the dot-com bubble.",
+   "kind": "normal"
+  },
+  {
+   "say": "This time the market falls forty-nine percent.",
+   "caption": "This time the market falls 49%.",
+   "kind": "normal"
+  },
+  {
+   "say": "He waits again, buys in October two thousand seven, and the financial crisis takes fifty-seven percent.",
+   "caption": "He waits again, buys in October 2007, and the financial crisis takes 57%.",
+   "kind": "normal"
+  },
+  {
+   "say": "Then January twenty twenty, right before the pandemic crash, and December twenty twenty-one, right before the slide of twenty twenty-two.",
+   "caption": "Then January 2020, right before the pandemic crash, and December 2021, right before the slide of 2022.",
+   "kind": "normal"
+  },
+  {
+   "say": "His darkest month is March two thousand nine.",
+   "caption": "His darkest month is March 2009.",
+   "kind": "normal"
+  },
+  {
+   "say": "After twenty-two years and more than fifty-three thousand dollars of deposits, Walt has forty-five thousand left, while Cass, who never took a risk, has eighty-two thousand.",
+   "caption": "After 22 years and more than $53,000 of deposits, Walt has $45,000 left, while Cass, who never took a risk, has $82,000.",
+   "kind": "normal"
+  },
+  {
+   "say": "This is the moment that decides everything, and Walt does the hardest thing in investing: nothing.",
+   "caption": "This is the moment that decides everything, and Walt does the hardest thing in investing: nothing.",
+   "kind": "normal"
+  },
+  {
+   "say": "If he had sold it all that month and stayed in cash, he would have about one hundred eleven thousand dollars today.",
+   "caption": "If he had sold it all that month and stayed in cash, he would have about $111,000 today.",
+   "kind": "reveal"
+  },
+  {
+   "say": "But he held on, so here are the results, stacked in hundred-dollar bills.",
+   "caption": "But he held on, so here are the results, stacked in $100 bills.",
+   "kind": "normal"
+  },
+  {
+   "say": "Cass, who never invested, has about one hundred sixty thousand dollars: a stack seven inches tall.",
+   "caption": "Cass, who never invested, has about $160,000: a stack 7 inches tall.",
+   "kind": "normal"
+  },
+  {
+   "say": "Walt, who got it wrong every single time, has about six hundred sixty thousand, more than four times as much.",
+   "caption": "Walt, who got it wrong every single time, has about $660,000, more than 4 times as much.",
+   "kind": "normal"
+  },
+  {
+   "say": "Penny, who got it right every single time, has about one point one nine million.",
+   "caption": "Penny, who got it right every single time, has about $1.19 million.",
+   "kind": "normal"
+  },
+  {
+   "say": "And Otto, who never tried to time anything, beats them all: about one point three nine million dollars, a stack five feet tall.",
+   "caption": "And Otto, who never tried to time anything, beats them all: about $1.39 million, a stack 5 feet tall.",
+   "kind": "reveal"
+  },
+  {
+   "say": "How does autopilot beat someone who can see the future?",
+   "caption": "How does autopilot beat someone who can see the future?",
+   "kind": "question"
+  },
+  {
+   "say": "Because Penny spent most of those forty years waiting.",
+   "caption": "Because Penny spent most of those 40 years waiting.",
+   "kind": "normal"
+  },
+  {
+   "say": "After the crash of nineteen eighty-seven, her next bottom did not come for fifteen years.",
+   "caption": "After the crash of 1987, her next bottom did not come for 15 years.",
+   "kind": "normal"
+  },
+  {
+   "say": "In that time the market, with dividends, grew to almost five times its size, and that is measured at the bottom of the dot-com crash.",
+   "caption": "In that time the market, with dividends, grew to almost 5 times its size, and that is measured at the bottom of the dot-com crash.",
+   "kind": "normal"
+  },
+  {
+   "say": "Her deposits waited in cash and became fifty-one thousand dollars, while the same deposits, invested every month by Otto, became sixty-nine thousand.",
+   "caption": "Her deposits waited in cash and became $51,000, while the same deposits, invested every month by Otto, became $69,000.",
+   "kind": "normal"
+  },
+  {
+   "say": "What if she had picked the cheapest month of every single year instead, forty years in a row?",
+   "caption": "What if she had picked the cheapest month of every single year instead, 40 years in a row?",
+   "kind": "question"
+  },
+  {
+   "say": "Forty perfect guesses would have beaten Otto by less than four percent.",
+   "caption": "40 perfect guesses would have beaten Otto by less than 4%.",
+   "kind": "reveal"
+  },
+  {
+   "say": "Now the honest part: this was one country, in a very good forty years.",
+   "caption": "Now the honest part: this was one country, in a very good 40 years.",
+   "kind": "normal"
+  },
+  {
+   "say": "In Japan, the main stock index peaked at the end of nineteen eighty-nine, and took thirty-four years to get back to that level.",
+   "caption": "In Japan, the main stock index peaked at the end of 1989, and took 34 years to get back to that level.",
+   "kind": "normal"
+  },
+  {
+   "say": "So we ran the same test on every forty-year stretch of American history since nineteen twenty-eight, all sixty of them, and terrible timing beat cash every time.",
+   "caption": "So we ran the same test on every 40-year stretch of American history since 1928, all 60 of them, and terrible timing beat cash every time.",
+   "kind": "normal"
+  },
+  {
+   "say": "Over thirty years, though, it lost to cash in five out of seventy.",
+   "caption": "Over 30 years, though, it lost to cash in 5 out of 70.",
+   "kind": "normal"
+  },
+  {
+   "say": "Cash has a hidden cost too: after inflation, Cass can buy a little less today than the money she put in could buy.",
+   "caption": "Cash has a hidden cost too: after inflation, Cass can buy a little less today than the money she put in could buy.",
+   "kind": "normal"
+  },
+  {
+   "say": "So here is what each mistake cost, compared with Otto.",
+   "caption": "So here is what each mistake cost, compared with Otto.",
+   "kind": "normal"
+  },
+  {
+   "say": "Buying at the top, five times in a row: about seven hundred thirty thousand dollars.",
+   "caption": "Buying at the top, 5 times in a row: about $730,000.",
+   "kind": "normal"
+  },
+  {
+   "say": "Never starting at all: more than one point two million.",
+   "caption": "Never starting at all: more than $1.2 million.",
+   "kind": "reveal"
+  },
+  {
+   "say": "That is history, not a promise: stocks can fall for years, and nobody knows the next forty.",
+   "caption": "That is history, not a promise: stocks can fall for years, and nobody knows the next 40.",
+   "kind": "normal"
+  },
+  {
+   "say": "Which one are you: Walt, Penny, Otto or Cass?",
+   "caption": "Which one are you: Walt, Penny, Otto or Cass?",
+   "kind": "question"
+  },
+  {
+   "say": "Tell me in the comments, and follow MoneyScope for more money math you can see.",
+   "caption": "Tell me in the comments, and follow MoneyScope for more money math you can see.",
+   "kind": "normal"
+  }
+ ],
+ "chapters": [
+  {
+   "title": "The worst timing ever",
+   "start_sentence": 0
+  },
+  {
+   "title": "Four savers, $200 a month",
+   "start_sentence": 3
+  },
+  {
+   "title": "Five crashes",
+   "start_sentence": 10
+  },
+  {
+   "title": "The darkest month",
+   "start_sentence": 15
+  },
+  {
+   "title": "Who ends up with the most?",
+   "start_sentence": 19
+  },
+  {
+   "title": "Why seeing the future lost",
+   "start_sentence": 24
+  },
+  {
+   "title": "The honest part",
+   "start_sentence": 31
+  },
+  {
+   "title": "What each mistake cost",
+   "start_sentence": 36
+  }
+ ],
+ "slug": "2026-12-30-worst-timing-every-time",
+ "format": "long",
+ "renderer": "web3d (three.js + canvas, pipeline/web3d)",
+ "series": "What If You Invested…",
+ "status": "Built 2026-12-30 for the Wednesday long-form (Claude's pick; the queue was empty). Posting details are in posted.md and runs/.",
+ "post_at_et": "2026-12-30T16:00:00-05:00",
+ "topic": "What if you invested at the worst possible time, every time? (Claude's pick.) Angle: four made-up savers put in the same $200 a month for 40 years; one buys only at the top before each crash, one only at the bottom, one every month, one never. Real S&P 500 data, January 1987 to December 29, 2026.",
+ "scenes": [
+  {
+   "id": "The worst timing ever",
+   "t0": 0,
+   "texts": [
+    "BOUGHT ONLY",
+    "BEFORE CRASHES",
+    "$96,000 became",
+    "$660,000",
+    "Source: MoneyScope math from Shiller, NYU Stern and FRED data to Dec 29, 2026; before fees and taxes",
+    "5 PURCHASES",
+    "5 CRASHES",
+    "$96,000 PUT IN",
+    "$660,000",
+    "HOW IS THAT POSSIBLE?",
+    "COST OF BAD LUCK:",
+    "$ ?"
+   ]
+  },
+  {
+   "id": "Four savers, $200 a month",
+   "t0": 18.64,
+   "texts": [
+    "WALT IS MADE UP",
+    "Source: Robert Shiller (Yale), monthly S&P data to Dec 2026, dividends reinvested; before fees and taxes",
+    "THE PRICES ARE REAL",
+    "2x",
+    "4x",
+    "8x",
+    "16x",
+    "32x",
+    "S&P 500",
+    "about 500 of America's biggest companies",
+    "each line up = the money doubled (log scale)",
+    "1990",
+    "1995",
+    "2000",
+    "2005",
+    "2010",
+    "2015",
+    "2020",
+    "2025",
+    "1987 to 2026, WITH DIVIDENDS",
+    "CASS",
+    "WALT",
+    "PENNY",
+    "OTTO",
+    "$200 A MONTH",
+    "480 MONTHS",
+    "$96,000 EACH",
+    "CASS",
+    "NEVER BUYS",
+    "keeps cash, earns the T-bill rate",
+    "WALT",
+    "BUYS AT EVERY TOP",
+    "the month the market peaks",
+    "PENNY",
+    "BUYS AT EVERY BOTTOM",
+    "the month the crash ends",
+    "OTTO",
+    "BUYS EVERY MONTH",
+    "$200, whatever the price",
+    "WHO ENDS UP",
+    "WITH THE MOST?"
+   ]
+  },
+  {
+   "id": "Five crashes",
+   "t0": 62.1,
+   "texts": [
+    "1987",
+    "1988",
+    "1989",
+    "1991",
+    "1992",
+    "1993",
+    "1994",
+    "1996",
+    "1997",
+    "1998",
+    "1999",
+    "WALT'S 5 PURCHASES",
+    "bought",
+    "with",
+    "S&P 500 drop",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "Source: Shiller monthly averages; drops = S&P 500 record close to lowest close (Yardeni Research); Dow: Federal Reserve History",
+    "AUGUST 1987",
+    "AUGUST 2000",
+    "invests $1,627",
+    "invests $43,774",
+    "invests $19,286",
+    "invests $30,886",
+    "invests $4,605",
+    "AUG 1987",
+    "AUG 2000",
+    "$1,627",
+    "$43,774",
+    "$19,286",
+    "$30,886",
+    "$4,605",
+    "−34%",
+    "−49%",
+    "−57%",
+    "−25%",
+    "S&P 500, from record close to lowest close",
+    "Black Monday, Oct 19, 1987: Dow −22.6% in one day",
+    "−34%",
+    "−49%",
+    "−57%",
+    "−25%",
+    "OCTOBER 2007",
+    "OCT 2007",
+    "JANUARY 2020",
+    "JAN 2020",
+    "DECEMBER 2021",
+    "DEC 2021"
+   ]
+  },
+  {
+   "id": "The darkest month",
+   "t0": 96.9,
+   "texts": [
+    "MARCH 2009",
+    "22 years of saving",
+    "EACH PUT IN",
+    "$53,400",
+    "WALT",
+    "$45,303",
+    "$82,388",
+    "CASS (all cash)",
+    "THE HARDEST THING IN INVESTING:",
+    "NOTHING",
+    "IF HE SELLS EVERYTHING",
+    "$ ?",
+    "today, after staying in cash",
+    "HE HOLDS ON",
+    "$660,000",
+    "today",
+    "$111,000"
+   ]
+  },
+  {
+   "id": "Who ends up with the most?",
+   "t0": 122.59,
+   "texts": [
+    "0",
+    "1 ft",
+    "2 ft",
+    "3 ft",
+    "4 ft",
+    "5 ft",
+    "person, 5 ft 9 in tall",
+    "Source: MoneyScope math from Shiller, NYU Stern and FRED data to Dec 29, 2026; before fees and taxes; one bill = 0.0043 in thick",
+    "$100 BILLS, STACKED TO SCALE",
+    "CASS",
+    "$160,000",
+    "a stack 7 inches tall",
+    "WALT",
+    "$660,000",
+    "4x as much as cash",
+    "PENNY",
+    "$1.19 MILLION",
+    "OTTO",
+    "$1.39 MILLION",
+    "a stack 5 feet tall"
+   ]
+  },
+  {
+   "id": "Why seeing the future lost",
+   "t0": 152.76,
+   "texts": [
+    "HOW DOES AUTOPILOT",
+    "BEAT THE FUTURE?",
+    "PENNY WAITS",
+    "for the next crash to hit bottom",
+    "15 YEARS",
+    "Dec 1987 to Feb 2003",
+    "ALMOST 5x",
+    "at the bottom of the crash",
+    "SAME $36,400 OF DEPOSITS, 1988 TO FEB 2003",
+    "PENNY: WAITING IN CASH",
+    "OTTO: INVESTED EVERY MONTH",
+    "$51,481",
+    "$69,287",
+    "THE CHEAPEST MONTH OF EVERY YEAR",
+    "1987",
+    "1988",
+    "1989",
+    "1990",
+    "1991",
+    "1992",
+    "1993",
+    "1994",
+    "1995",
+    "1996",
+    "1997",
+    "1998",
+    "1999",
+    "2000",
+    "2001",
+    "2002",
+    "2003",
+    "2004",
+    "2005",
+    "2006",
+    "2007",
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026",
+    "40 years in a row",
+    "40 PERFECT GUESSES",
+    "OTTO, ON AUTOPILOT",
+    "$1,439,000",
+    "$1,389,000",
+    "+3.6%"
+   ]
+  },
+  {
+   "id": "The honest part",
+   "t0": 190.81,
+   "texts": [
+    "THE HONEST PART",
+    "Source: Robert Shiller (Yale), S&P 500 with dividends",
+    "one country",
+    "one very good 40 years",
+    "JAPAN: NIKKEI 225",
+    "Source: Nikkei Inc. closing levels, Dec 29, 1989 and Feb 22, 2024 (nippon.com); year-end closes between them",
+    "price only, without dividends",
+    "end of 1989: 38,916",
+    "Feb 2024: 39,099",
+    "34 YEARS",
+    "1928",
+    "1929",
+    "1930",
+    "1931",
+    "1932",
+    "1933",
+    "1934",
+    "1935",
+    "1936",
+    "1937",
+    "1938",
+    "1939",
+    "1940",
+    "1941",
+    "1942",
+    "1943",
+    "1944",
+    "1945",
+    "1946",
+    "1947",
+    "1948",
+    "1949",
+    "1950",
+    "1951",
+    "1952",
+    "1953",
+    "1954",
+    "1955",
+    "1956",
+    "1957",
+    "1958",
+    "1959",
+    "1960",
+    "1961",
+    "1962",
+    "1963",
+    "1964",
+    "1965",
+    "1966",
+    "1967",
+    "1968",
+    "1969",
+    "1970",
+    "1971",
+    "1972",
+    "1973",
+    "1974",
+    "1975",
+    "1976",
+    "1977",
+    "1978",
+    "1979",
+    "1980",
+    "1981",
+    "1982",
+    "1983",
+    "1984",
+    "1985",
+    "1986",
+    "1987",
+    "1988",
+    "1989",
+    "1990",
+    "1991",
+    "1992",
+    "1993",
+    "1994",
+    "1995",
+    "1996",
+    "1997",
+    "Source: MoneyScope math from Shiller and NYU Stern data, 1928 to 2026; the periods overlap",
+    "WORST TIMING vs CASH",
+    "every 40-year period since 1928 (square = start year)",
+    "60 of 60 won",
+    "perfect crash timing beat Otto in 26 of these 60",
+    "every 30-year period since 1928",
+    "65 won, 5 lost",
+    "CASH'S HIDDEN COST",
+    "Source: BLS consumer price index (CPI-U), January 1987 to November 2026; MoneyScope math",
+    "$160,000",
+    "what Cass has",
+    "prices are 3 times as high as in January 1987",
+    "$170,000",
+    "her deposits in today's money"
+   ]
+  },
+  {
+   "id": "What each mistake cost",
+   "t0": 222.96,
+   "texts": [
+    "$730,000",
+    "WHAT EACH MISTAKE COST",
+    "compared with Otto",
+    "BUYING AT THE TOP",
+    "NEVER STARTING",
+    "$1.23 MILLION",
+    "HISTORY,",
+    "NOT A PROMISE",
+    "stocks can fall for years",
+    "?",
+    "History and examples, not financial advice",
+    "WHICH ONE ARE YOU?",
+    "comment WALT, PENNY, OTTO or CASS",
+    "FOLLOW MONEYSCOPE"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Value on December 29, 2026 of $200 a month from January 1987 to December 2026 (480 months, $96,000), dividends reinvested, before fees and taxes: every month (Otto), only at crash lows (Penny), only at the peak before each crash (Walt), cash at the T-bill rate (Cass)",
+   "value": "$1,389,073; $1,191,371; $660,291; $159,615 (about $1.39 million, $1.19 million, $660,000, $160,000)",
+   "source": "MoneyScope calculation (research/market_sim.py) from Shiller, NYU Stern and FRED data",
+   "url": "https://github.com/michaellee463-ux/moneyscope-pipeline/blob/main/episodes/2026-12-30-worst-timing-every-time/research/market_sim.py"
+  },
+  {
+   "claim": "Walt's purchases",
+   "value": "Aug 1987 $1,627; Aug 2000 $43,774 (about $44,000); Oct 2007 $19,286; Jan 2020 $30,886; Dec 2021 $4,605",
+   "source": "MoneyScope calculation (research/market_sim.py) from Shiller, NYU Stern and FRED data",
+   "url": "https://github.com/michaellee463-ux/moneyscope-pipeline/blob/main/episodes/2026-12-30-worst-timing-every-time/research/market_sim.py"
+  },
+  {
+   "claim": "March 2009 after $53,400 of deposits (22 years)",
+   "value": "Walt $45,303 (about $45,000), Cass $82,388 (about $82,000), Penny $80,626, Otto $90,779; deposits more than $53,000",
+   "source": "MoneyScope calculation (research/market_sim.py) from Shiller, NYU Stern and FRED data",
+   "url": "https://github.com/michaellee463-ux/moneyscope-pipeline/blob/main/episodes/2026-12-30-worst-timing-every-time/research/market_sim.py"
+  },
+  {
+   "claim": "Walt sells everything in March 2009 and stays in cash",
+   "value": "$111,360 on December 29, 2026 (about $111,000)",
+   "source": "MoneyScope calculation (research/market_sim.py) from Shiller, NYU Stern and FRED data",
+   "url": "https://github.com/michaellee463-ux/moneyscope-pipeline/blob/main/episodes/2026-12-30-worst-timing-every-time/research/market_sim.py"
+  },
+  {
+   "claim": "December 1987 to February 2003 (monthly averages, dividends reinvested)",
+   "value": "182 months, 4.95 times, almost 5x; the same $36,400 of deposits (1988 to Feb 2003) became $51,481 waiting in cash (about $51,000) and $69,287 invested every month (about $69,000); 15 years",
+   "source": "MoneyScope calculation (research/market_sim.py) from Shiller, NYU Stern and FRED data",
+   "url": "https://github.com/michaellee463-ux/moneyscope-pipeline/blob/main/episodes/2026-12-30-worst-timing-every-time/research/market_sim.py"
+  },
+  {
+   "claim": "Lowest month of every year, 40 years in a row",
+   "value": "$1,439,472 (about $1,439,000), 3.6% more than $1,389,073 (about $1,389,000), less than 4%",
+   "source": "MoneyScope calculation (research/market_sim.py) from Shiller, NYU Stern and FRED data",
+   "url": "https://github.com/michaellee463-ux/moneyscope-pipeline/blob/main/episodes/2026-12-30-worst-timing-every-time/research/market_sim.py"
+  },
+  {
+   "claim": "Every 40-year period from 1928-1967 to 1987-2026 (they overlap), crash = a fall of 19% or more in monthly averages",
+   "value": "worst timing beat cash in 60 of 60; every month beat buying at crash lows in 34 of 60",
+   "source": "MoneyScope calculation (research/market_sim.py) from Shiller, NYU Stern and FRED data",
+   "url": "https://github.com/michaellee463-ux/moneyscope-pipeline/blob/main/episodes/2026-12-30-worst-timing-every-time/research/market_sim.py"
+  },
+  {
+   "claim": "Every 30-year period from 1928-1957 to 1997-2026",
+   "value": "worst timing beat cash in 65 of 70, lost 5 (starting 1945, 1948, 1949, 1950, 1952)",
+   "source": "MoneyScope calculation (research/market_sim.py) from Shiller, NYU Stern and FRED data",
+   "url": "https://github.com/michaellee463-ux/moneyscope-pipeline/blob/main/episodes/2026-12-30-worst-timing-every-time/research/market_sim.py"
+  },
+  {
+   "claim": "Every 20-year period from 1928-1947 to 2007-2026",
+   "value": "worst timing beat cash in 62 of 80, lost 18",
+   "source": "MoneyScope calculation (research/market_sim.py) from Shiller, NYU Stern and FRED data",
+   "url": "https://github.com/michaellee463-ux/moneyscope-pipeline/blob/main/episodes/2026-12-30-worst-timing-every-time/research/market_sim.py"
+  },
+  {
+   "claim": "S&P 500 falls from record close to lowest close: 1987, 2000-2002, 2007-2009, 2020, 2022",
+   "value": "-33.5%, -49.1%, -56.8%, -33.9%, -25.4% (34%, 49%, 57%, 34%, 25%)",
+   "source": "Yardeni Research, S&P 500 bear markets and corrections (daily closes)",
+   "url": "https://archive.yardeni.com/pub/sp500corrbeartables.pdf"
+  },
+  {
+   "claim": "Black Monday, October 19, 1987",
+   "value": "Dow Jones Industrial Average fell 22.6% in one day (more than 22%)",
+   "source": "Federal Reserve History, Stock Market Crash of 1987",
+   "url": "https://www.federalreservehistory.org/essays/stock-market-crash-of-1987"
+  },
+  {
+   "claim": "S&P 500 close on December 29, 2026",
+   "value": "7,393.40",
+   "source": "Associated Press market table, Tuesday, December 29, 2026",
+   "url": "https://www.lanacion.com.ar/agencias/how-major-us-stock-indexes-fared-tuesday-12292026-nid29122026/"
+  },
+  {
+   "claim": "Nikkei 225 record close on December 29, 1989 and first higher close on February 22, 2024",
+   "value": "38,915.87 (38,916) and 39,098.68 (39,099); 34 years",
+   "source": "Nippon.com Japan Data, February 22, 2024",
+   "url": "https://www.nippon.com/en/japan-data/h01927/"
+  },
+  {
+   "claim": "Consumer Price Index, all urban consumers, not seasonally adjusted",
+   "value": "111.2 in January 1987, 336.040 in November 2026: 3 times (3.02); all deposits equal $169,530 in November 2026 dollars (about $170,000)",
+   "source": "U.S. Bureau of Labor Statistics, CPI release of December 10, 2026; MoneyScope calculation",
+   "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
+  },
+  {
+   "claim": "Monthly S&P 500 prices and dividends, 1927 to 2026",
+   "value": "Average of daily closes for each month; S&P 500 = about 500 large U.S. companies",
+   "source": "Robert Shiller (Yale), monthly S&P 500 prices, dividends and CPI, via the public dataset s-and-p-500",
+   "url": "https://github.com/datasets/s-and-p-500"
+  },
+  {
+   "claim": "3-month Treasury bill returns by year, 1928 to 2025",
+   "value": "yearly file, January 2026 update",
+   "source": "Aswath Damodaran, NYU Stern, Historical Returns on Stocks, Bonds and Bills",
+   "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histretSP.html"
+  },
+  {
+   "claim": "3-month Treasury bill rate, monthly, 2026",
+   "value": "3.57% in January to 4.12% in November 2026",
+   "source": "Federal Reserve (H.15) via FRED, series TB3MS",
+   "url": "https://fred.stlouisfed.org/series/TB3MS"
+  },
+  {
+   "claim": "Thickness of a U.S. bill; stacks of $100 bills",
+   "value": "0.0043 in: $159,615 = 6.9 in (7 inches), $660,291 = 28.4 in, $1,191,371 = 51.2 in, $1,389,073 = 59.7 in (5 feet)",
+   "source": "U.S. Bureau of Engraving and Printing (0.0043 inch), quoted by The Physics Factbook; MoneyScope calculation",
+   "url": "https://hypertextbook.com/facts/1999/DeneneWilliams.shtml"
+  }
+ ],
+ "checks": [
+  {
+   "expr": "200 * 480",
+   "expect": 96000,
+   "why": "$200 a month for 480 months"
+  },
+  {
+   "expr": "200 * 267",
+   "expect": 53400,
+   "why": "deposits January 1987 to March 2009 (267 months)"
+  },
+  {
+   "expr": "200 * 182",
+   "expect": 36400,
+   "why": "deposits January 1988 to February 2003"
+  },
+  {
+   "expr": "round(1389073 - 660291, -4)",
+   "expect": 730000,
+   "why": "cost of buying at the top, to $10,000"
+  },
+  {
+   "expr": "round((1389073 - 159615) / 1000000, 2)",
+   "expect": 1.23,
+   "why": "cost of never starting, $ million"
+  },
+  {
+   "expr": "int((1389073 - 159615) / 100000) / 10",
+   "expect": 1.2,
+   "why": "more than $1.2 million"
+  },
+  {
+   "expr": "int(660291 / 159615)",
+   "expect": 4,
+   "why": "Walt has more than 4 times as much as Cass"
+  },
+  {
+   "expr": "round(660291, -4)",
+   "expect": 660000,
+   "why": "Walt, to $10,000"
+  },
+  {
+   "expr": "round(159615, -4)",
+   "expect": 160000,
+   "why": "Cass, to $10,000"
+  },
+  {
+   "expr": "round(100 * (1439472 / 1389073 - 1), 1)",
+   "expect": 3.6,
+   "why": "forty perfect guesses vs every month"
+  },
+  {
+   "expr": "round(169530, -4)",
+   "expect": 170000,
+   "why": "deposits in November 2026 dollars"
+  },
+  {
+   "expr": "round(336.040 / 111.2, 2)",
+   "expect": 3.02,
+   "why": "prices since January 1987"
+  },
+  {
+   "expr": "round(1389073 / 100 * 0.0043 / 12, 1)",
+   "expect": 5.0,
+   "why": "stack height of $1,389,073 in feet"
+  },
+  {
+   "expr": "round(159615 / 100 * 0.0043)",
+   "expect": 7,
+   "why": "stack height of $159,615 in inches"
+  },
+  {
+   "expr": "round(111360, -3)",
+   "expect": 111000,
+   "why": "sold in March 2009"
+  },
+  {
+   "expr": "70 - 5",
+   "expect": 65,
+   "why": "30-year periods won"
+  }
+ ],
+ "allowed_numbers": [
+  {
+   "n": 200,
+   "why": "monthly deposit"
+  },
+  {
+   "n": 4,
+   "why": "four savers; 4 times"
+  },
+  {
+   "n": 40,
+   "why": "40 years"
+  },
+  {
+   "n": 5,
+   "why": "five purchases / crashes; 5 ft"
+  },
+  {
+   "n": 100,
+   "why": "$100 bills"
+  },
+  {
+   "n": 500,
+   "why": "S&P 500; about 500 companies"
+  },
+  {
+   "n": 225,
+   "why": "Nikkei 225"
+  },
+  {
+   "n": 13,
+   "why": "August 1987 to August 2000"
+  },
+  {
+   "n": 1,
+   "why": "ruler, ordinals"
+  },
+  {
+   "n": 2,
+   "why": "ruler, axis"
+  },
+  {
+   "n": 3,
+   "why": "ruler, 3-month bill"
+  },
+  {
+   "n": 0,
+   "why": "ruler, chapter times"
+  },
+  {
+   "n": 8,
+   "why": "axis 8x"
+  },
+  {
+   "n": 16,
+   "why": "axis 16x"
+  },
+  {
+   "n": 32,
+   "why": "axis 32x"
+  },
+  {
+   "n": 9,
+   "why": "5 ft 9 in person, for scale"
+  },
+  {
+   "n": 10,
+   "why": "December 10 (release date)"
+  },
+  {
+   "n": 19,
+   "why": "October 19; 19% rule"
+  },
+  {
+   "n": 29,
+   "why": "December 29"
+  },
+  {
+   "n": 22,
+   "why": "February 22"
+  },
+  {
+   "n": 24,
+   "why": "March 24, 2000, the S&P 500 record close day (Yardeni table)"
+  },
+  {
+   "n": 30,
+   "why": "30-year periods"
+  },
+  {
+   "n": 60,
+   "why": "forty-year periods"
+  },
+  {
+   "n": 480,
+   "why": "months"
+  },
+  {
+   "n": 1928,
+   "why": "first year of the return data"
+  },
+  {
+   "n": 26,
+   "why": "60 periods - 34"
+  },
+  {
+   "n": 105,
+   "why": "vidIQ credits"
+  },
+  {
+   "n": 750,
+   "why": "vidIQ searches"
+  },
+  {
+   "n": 574000,
+   "why": "vidIQ searches"
+  },
+  {
+   "n": 51,
+   "why": "vidIQ competition score"
+  },
+  {
+   "n": 4.8,
+   "why": "vidIQ searches, million"
+  },
+  {
+   "n": 0,
+   "why": "chapter time"
+  },
+  {
+   "n": 18,
+   "why": "chapter time"
+  },
+  {
+   "n": 2,
+   "why": "chapter time"
+  },
+  {
+   "n": 36,
+   "why": "chapter time"
+  },
+  {
+   "n": 2,
+   "why": "chapter time"
+  },
+  {
+   "n": 32,
+   "why": "chapter time"
+  },
+  {
+   "n": 10,
+   "why": "December 10 (release date)"
+  },
+  {
+   "n": 42,
+   "why": "chapter time"
+  },
+  {
+   "n": 1927,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1928,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1929,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1930,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1931,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1932,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1933,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1934,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1935,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1936,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1937,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1938,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1939,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1940,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1941,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1942,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1943,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1944,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1945,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1946,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1947,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1948,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1949,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1950,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1951,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1952,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1953,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1954,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1955,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1956,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1957,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1958,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1959,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1960,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1961,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1962,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1963,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1964,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1965,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1966,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1967,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1968,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1969,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1970,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1971,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1972,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1973,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1974,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1975,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1976,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1977,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1978,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1979,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1980,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1981,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1982,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1983,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1984,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1985,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1986,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1987,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1988,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1989,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1990,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1991,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1992,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1993,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1994,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1995,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1996,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1997,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1998,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 1999,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 2000,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 2001,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 2002,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 2003,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 2004,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 2005,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 2006,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 2007,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 2008,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 2009,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 2010,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 2011,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 2012,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 2013,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 2014,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 2015,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 2016,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 2017,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 2018,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 2019,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 2020,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 2021,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 2022,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 2023,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 2024,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 2025,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 2026,
+   "why": "calendar year (axis, start year or date)"
+  },
+  {
+   "n": 2027,
+   "why": "calendar year (axis, start year or date)"
+  }
+ ],
+ "thumbnail": {
+  "image": "drawn by scene/main.js thumb(): Walt on the October 2007 peak",
+  "lines": [
+   "HE BOUGHT",
+   "EVERY TOP",
+   "$96,000 became",
+   "$660,000"
+  ],
+  "size": "long-form, 16:9"
+ },
+ "metadata": {
+  "youtube_title": "What If You Invested at the WORST Possible Time, Every Time?",
+  "pinned_comment": "Which one are you? Comment WALT (buys at the top), PENNY (waits for the crash), OTTO (every month, on autopilot) or CASS (cash only) 👇",
+  "using_vidiq": "vidIQ had 105 credits and 5 were used (one keyword lookup). 'Timing the market' and every market-timing phrase get under 750 U.S. searches a month, while 'investing for beginners' gets about 574,000 (competition 51 of 100), 'personal finance' about 3.0 million, 'stock market' about 4.0 million and 'investing' about 4.8 million. So the title sells the story and the curiosity, and the big phrases go into the tags, the hashtags and the description.",
+  "youtube_tags": [
+   "investing for beginners",
+   "investing",
+   "stock market",
+   "personal finance",
+   "timing the market",
+   "time in the market",
+   "dollar cost averaging",
+   "what if you invested",
+   "s&p 500",
+   "stock market crash",
+   "invest every month",
+   "long term investing",
+   "stock market history",
+   "buy the dip",
+   "moneyscope"
+  ],
+  "hashtags": "#Investing #StockMarket #PersonalFinance #InvestingForBeginners #MoneyMath",
+  "description": "Meet Walt, the unluckiest investor we could invent. In 40 years he buys stocks only 5 times, each time right before a crash, and still turns $96,000 into about $660,000. Four made-up savers, real S&P 500 prices from January 1987 to December 29, 2026.\n\nChapters:\n0:00 The worst timing ever\n0:18 Four savers, $200 a month\n1:02 Five crashes\n1:36 The darkest month\n2:02 Who ends up with the most?\n2:32 Why seeing the future lost\n3:10 The honest part\n3:42 What each mistake cost\n\nSame deposits for everyone: $200 a month for 480 months = $96,000. Value on December 29, 2026:\n• CASS never invests and earns the 3-month Treasury bill rate: $159,615\n• WALT buys only at the top, in the month the market peaks before each crash: $660,291\n• PENNY buys only at the bottom of each crash: $1,191,371\n• OTTO invests $200 every month, whatever the price: $1,389,073\n\nWalt's 5 purchases: Aug 1987 ($1,627), Aug 2000 ($43,774), Oct 2007 ($19,286), Jan 2020 ($30,886), Dec 2021 ($4,605). From record close to lowest close, the S&P 500 then fell 34%, 49%, 57%, 34% and 25%.\n\nMore numbers behind the video:\n• March 2009: after $53,400 of deposits, Walt had $45,303 and Cass $82,388. If he had sold everything that month and stayed in cash, he would have $111,360 today.\n• December 1987 to February 2003: the market with dividends grew 4.95 times. The same $36,400 of deposits became $51,481 waiting in cash and $69,287 invested every month.\n• The cheapest month of every year, 40 years in a row: $1,439,472, only 3.6% more than Otto.\n• All 60 forty-year periods since 1928 (January to December; they overlap): the worst timing beat cash in every one. Perfect crash timing does win sometimes: it beat investing every month in 26 of the 60.\n• All 70 thirty-year periods: cash beat the worst timing in 5, starting in 1945, 1948, 1949, 1950 and 1952. Over 20 years cash won more often: 18 of 80.\n• Prices are 3 times as high as in January 1987. Cass's deposits equal about $170,000 in today's money, and she has about $160,000.\n\nHow the math works: Shiller's monthly S&P 500 prices (averages of daily closes) with dividends reinvested, ending at the close of 7,393.40 on December 29, 2026. Money that waits earns the T-bill rate. No fees or taxes, which would lower every result. A crash here is a fall of 19% or more in the monthly averages; smaller drops (1990, 1998, 2011, 2018, 2025) are not counted. October to December 2026 dividends are assumed equal to September's. Tops and bottoms are the months with the highest and lowest average price, so the 2000 top is August, not the record day of March 24, 2000. After inflation, U.S. stocks did unusually well in these 40 years: Japan's Nikkei 225 needed 34 years to get back to its 1989 record (prices only).\n\nThis is history, not a promise. Stocks can fall for years, and nobody knows the next 40.\n\nWhich one are you: WALT, PENNY, OTTO or CASS? Tell me in the comments 👇\n\n#Investing #StockMarket #PersonalFinance #InvestingForBeginners #MoneyMath\n\nSources:\nRobert Shiller (Yale), monthly S&P 500 prices and dividends: https://github.com/datasets/s-and-p-500\nS&P 500 close, Dec 29, 2026: Associated Press\nAswath Damodaran (NYU Stern), yearly stock and T-bill returns: https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histretSP.html\nFederal Reserve (FRED), 3-month T-bill rate 2026: https://fred.stlouisfed.org/series/TB3MS\nYardeni Research, S&P 500 bear markets: https://archive.yardeni.com/pub/sp500corrbeartables.pdf\nFederal Reserve History, crash of 1987: https://www.federalreservehistory.org/essays/stock-market-crash-of-1987\nBureau of Labor Statistics, CPI, Nov 2026: https://www.bls.gov/news.release/cpi.nr0.htm\nNikkei 225: https://www.nippon.com/en/japan-data/h01927/\nBill thickness (0.0043 inch, Bureau of Engraving and Printing): https://hypertextbook.com/facts/1999/DeneneWilliams.shtml\nAll results: MoneyScope calculation.\n\nNot financial advice.",
+  "tiktok_caption": "He bought stocks only 5 times in 40 years, each time right before a crash. He still turned $96,000 into about $660,000 📉📈\n\nFour made-up savers, the same $200 a month, real S&P 500 prices with dividends (January 1987 to December 29, 2026):\nCASS, only cash: about $160,000\nWALT, only at the top: about $660,000\nPENNY, only at the bottom: about $1.19 million\nOTTO, every month on autopilot: about $1.39 million\n\nWhich one are you? 👇\n\n▶ More money math on YouTube: search \"MoneyScope\" 💸\n\n#moneytok #personalfinance #investing #stockmarket #moneyscope\n\nHistory, not a promise. Before fees and taxes.\n\nSource: MoneyScope calculation from Robert Shiller's monthly S&P 500 data (Yale), NYU Stern and Federal Reserve T-bill rates.\n\nNot financial advice."
+ }
+}
