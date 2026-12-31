@@ -1,0 +1,21 @@
+Speech recognition (Parakeet TDT 0.6b v2) of every sentence, and every difference from the script:
+[0] replace: script 'first' heard 'st'
+[0] Starting January 1st, the government will add up to$1,000 a year to your retirement savings.
+[1] who gets the full thousand and who gets zero.
+[2] replace: script 'saver's' heard 'savers'
+[2] It's called the savers match. For every dollar you put into a 401k or an IRA, you get 50 cents.
+[3] Save 2,000 and the match is 1,000, even if you owe no income tax.
+[4] Where do you land?
+[5] insert: script '' heard 'dollars'
+[5] Single people get all of it up to$20,500 of income and nothing from$35,500.
+[6] insert: script '' heard 'dollars'
+[6] insert: script '' heard 'dollars'
+[6] Married couples get all of it up to$41,000 and nothing from$71,000.
+[7] Full-time students, dependents, and anyone under 18 are out.
+[8] replace: script 'and a half' heard 'point five'
+[8] About 15 million workers would qualify for all of it, but only 3.5 million have an account that can take it.
+[9] One match at age 25 growing 7% a year is about$15,000 at 65.
+[10] 10 of them in a row, about 112,000.
+[11] To get it, save in 2027 and file Form 8880A with your taxes in 2028.
+[12] Where do you land full part or zero?
+[13] Tell me below and follow MoneyScope for Money Math you can see.

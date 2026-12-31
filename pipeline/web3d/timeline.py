@@ -4,7 +4,8 @@ Usage: python3 pipeline/web3d/timeline.py <episode_dir>   (after voice.py and wo
 import json, re, sys
 from pathlib import Path
 EP = Path(sys.argv[1]); B = EP / 'build'; S = json.loads((EP / 'spec.json').read_text()); T = json.loads((B / 'timings.json').read_text()); WD = json.loads((B / 'words.json').read_text())['words']
-TAIL, FPS, MAXC = 2.8, 30, 50
+LONG = S.get('format') == 'long'; VW, VH = (1920, 1080) if LONG else (1080, 1920)   # Shorts are vertical
+TAIL, FPS, MAXC = 2.8, 30, 50 if LONG else 24
 norm = lambda w: re.sub(r"[^a-z0-9']", '', w.lower())
 def caption_words(cap, say):
     """caption word -> time: words that are spelled the same are matched in order; numerals take the time of the spoken words between two matches"""
@@ -28,7 +29,7 @@ def chunks(cw, end):
         for i in range(j):
             ln = sum(len(cw[k][0]) + 1 for k in range(i, j)) - 1
             if ln > MAXC or best[i] is None: continue
-            c = best[i][0] + 1 + max(0, 16 - ln) * .25
+            c = best[i][0] + 1 + max(0, (16 if LONG else 11) - ln) * .25
             if j < n:
                 w, nx = cw[j - 1][0], cw[j][0]
                 if w[-1] not in ',:;.?': c += 2 + (4 if norm(w) in FUNC else 0) + (6 if re.search(r'\d', w) else 0) + (1 if re.search(r'\d', nx) else 0)
@@ -42,6 +43,6 @@ for i, s in enumerate(S['sentences']):
     say = [w for w in WD if w['s'] == i]; t = T['sentences'][i]
     L.append({'i': i, 'start': t['start'], 'end': t['end'], 'words': [[w['w'], w['start'], w['end']] for w in say], 'cap': chunks(caption_words(s['caption'], say), t['end'])})
 total = round(T['sentences'][-1]['end'] + TAIL, 3); nf = int(total * FPS)
-json.dump({'fps': FPS, 'total': nf / FPS, 'frames': nf, 'lines': L, 'chapters': [{'title': c['title'], 't': 0 if c['start_sentence'] == 0 else round(T['sentences'][c['start_sentence']]['start'], 2)} for c in S['chapters']]}, open(B / 'timeline.json', 'w'))
+json.dump({'w': VW, 'h': VH, 'fps': FPS, 'total': nf / FPS, 'frames': nf, 'lines': L, 'chapters': [{'title': c['title'], 't': 0 if c['start_sentence'] == 0 else round(T['sentences'][c['start_sentence']]['start'], 2)} for c in S['chapters']]}, open(B / 'timeline.json', 'w'))
 print(f'{total:.2f} s, {nf} frames, {sum(len(l["cap"]) for l in L)} caption chunks'); m = max((len(' '.join(w for w, _ in c['w'])), ' '.join(w for w, _ in c['w'])) for l in L for c in l['cap']); print('longest caption', m)
 for c in S['chapters']: t = T['sentences'][c['start_sentence']]['start']; print(f'{int(t // 60)}:{int(t % 60):02d} {c["title"]}')

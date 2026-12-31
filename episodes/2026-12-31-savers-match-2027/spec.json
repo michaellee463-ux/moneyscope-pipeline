@@ -1,0 +1,591 @@
+{
+ "sentences": [
+  {
+   "say": "Starting January first, the government will add up to one thousand dollars a year to your retirement savings.",
+   "caption": "Starting January 1, the government will add up to $1,000 a year to your retirement savings.",
+   "kind": "hook"
+  },
+  {
+   "say": "Who gets the full thousand, and who gets zero?",
+   "caption": "Who gets the full $1,000, and who gets zero?",
+   "kind": "question"
+  },
+  {
+   "say": "It's called the Saver's Match: for every dollar you put into a four oh one k or an IRA, you get fifty cents.",
+   "caption": "It's called the Saver's Match: for every dollar you put into a 401(k) or an IRA, you get 50 cents.",
+   "kind": "normal"
+  },
+  {
+   "say": "Save two thousand, and the match is one thousand, even if you owe no income tax.",
+   "caption": "Save $2,000, and the match is $1,000, even if you owe no income tax.",
+   "kind": "normal"
+  },
+  {
+   "say": "Where do you land?",
+   "caption": "Where do you land?",
+   "kind": "question"
+  },
+  {
+   "say": "Single people get all of it up to twenty thousand five hundred dollars of income, and nothing from thirty-five thousand five hundred.",
+   "caption": "Single people get all of it up to $20,500 of income, and nothing from $35,500.",
+   "kind": "normal"
+  },
+  {
+   "say": "Married couples get all of it up to forty-one thousand, and nothing from seventy-one thousand.",
+   "caption": "Married couples get all of it up to $41,000, and nothing from $71,000.",
+   "kind": "normal"
+  },
+  {
+   "say": "Full-time students, dependents, and anyone under eighteen are out.",
+   "caption": "Full-time students, dependents, and anyone under 18 are out.",
+   "kind": "normal"
+  },
+  {
+   "say": "About fifteen million workers would qualify for all of it, but only three and a half million have an account that can take it.",
+   "caption": "About 15 million workers would qualify for all of it, but only 3.5 million have an account that can take it.",
+   "kind": "reveal"
+  },
+  {
+   "say": "One match at age twenty-five, growing seven percent a year, is about fifteen thousand dollars at sixty-five.",
+   "caption": "One match at age 25, growing 7% a year, is about $15,000 at 65.",
+   "kind": "normal"
+  },
+  {
+   "say": "Ten of them in a row: about one hundred twelve thousand.",
+   "caption": "Ten of them in a row: about $112,000.",
+   "kind": "reveal"
+  },
+  {
+   "say": "To get it, save in twenty twenty-seven, and file Form eight eight eight zero eh with your taxes in twenty twenty-eight.",
+   "caption": "To get it, save in 2027, and file Form 8880-A with your taxes in 2028.",
+   "kind": "normal"
+  },
+  {
+   "say": "Where do you land: full, part, or zero?",
+   "caption": "Where do you land: full, part, or zero?",
+   "kind": "question"
+  },
+  {
+   "say": "Tell me below, and follow MoneyScope for money math you can see.",
+   "caption": "Tell me below, and follow MoneyScope for money math you can see.",
+   "kind": "normal"
+  }
+ ],
+ "chapters": [
+  {
+   "title": "The new $1,000 match",
+   "start_sentence": 0
+  },
+  {
+   "title": "How it works",
+   "start_sentence": 2
+  },
+  {
+   "title": "Where do you land?",
+   "start_sentence": 4
+  },
+  {
+   "title": "The catch",
+   "start_sentence": 8
+  },
+  {
+   "title": "What it can grow to",
+   "start_sentence": 9
+  },
+  {
+   "title": "How to get it",
+   "start_sentence": 11
+  }
+ ],
+ "slug": "2026-12-31-savers-match-2027",
+ "renderer": "web3d (three.js + canvas, pipeline/web3d)",
+ "series": "Where Do You Rank?",
+ "status": "Built 2026-12-31 for the Thursday Short (Claude's pick; the queue was empty). Posting details are in posted.md and runs/.",
+ "post_at_et": "2026-12-31T16:00:00-05:00",
+ "topic": "The federal Saver's Match that starts January 1, 2027: who gets the full $1,000 a year, who gets part, who gets zero? (Claude's pick.) Angle: place yourself on to-scale income gauges in one word.",
+ "scenes": [
+  {
+   "id": "The new $1,000 match",
+   "t0": 0,
+   "texts": [
+    "THE GOVERNMENT WILL ADD UP TO",
+    "$1,000",
+    "A YEAR",
+    "STARTS JANUARY 1, 2027",
+    "Source: IRS.gov, Saver's Match page and Notice 2026-48 (2027)",
+    "TO YOUR RETIREMENT SAVINGS",
+    "FULL",
+    "PART",
+    "ZERO",
+    "WHO GETS",
+    "THE FULL $1,000?",
+    "WHO GETS ZERO?"
+   ]
+  },
+  {
+   "id": "How it works",
+   "t0": 9.13,
+   "texts": [
+    "SAVER'S MATCH",
+    "YOU SAVE",
+    "$1",
+    "in a 401(k) or an IRA",
+    "YOU GET",
+    "50¢",
+    "1 coin = $100",
+    "YOU SAVE",
+    "$2,000",
+    "YOU GET",
+    "$1,000",
+    "EVEN IF YOU OWE $0",
+    "INCOME TAX"
+   ]
+  },
+  {
+   "id": "Where do you land?",
+   "t0": 21.32,
+   "texts": [
+    "WHERE DO YOU LAND?",
+    "SINGLE",
+    "HEAD OF HOUSEHOLD",
+    "MARRIED",
+    "Source: IRS.gov, Saver's Match (2027); income = modified AGI",
+    "SINGLE",
+    "INCOME",
+    "$0",
+    "MATCH",
+    "$1,000",
+    "if you save $2,000",
+    "full up to",
+    "$20,500",
+    "zero from",
+    "$35,500",
+    "$20,500",
+    "$35,500",
+    "full up to",
+    "$41,000",
+    "zero from",
+    "$71,000",
+    "MARRIED, FILING JOINTLY",
+    "each, if each of you saves $2,000",
+    "$41,000",
+    "$71,000",
+    "full up to",
+    "$30,750",
+    "zero from",
+    "$53,250",
+    "FULL-TIME STUDENTS",
+    "OUT",
+    "DEPENDENTS",
+    "OUT",
+    "UNDER 18",
+    "OUT"
+   ]
+  },
+  {
+   "id": "The catch",
+   "t0": 39.64,
+   "texts": [
+    "1 figure = 100,000 workers",
+    "Source: Economic Innovation Group, April 2026 (Census survey)",
+    "15.1 MILLION",
+    "workers would qualify for all of it",
+    "ONLY 3.5 MILLION",
+    "have an account that can take it"
+   ]
+  },
+  {
+   "id": "What it can grow to",
+   "t0": 47.03,
+   "texts": [
+    "age 25",
+    "ONE $1,000 MATCH AT 25",
+    "1 coin = $1,000",
+    "Source: MoneyScope math; before inflation, taxes and fees",
+    "$1,000",
+    "35",
+    "at 65, growing 7% a year",
+    "$1,967",
+    "EXAMPLE, NOT GUARANTEED",
+    "at 5%: $7,040   at 9%: $31,409",
+    "45",
+    "$3,870",
+    "55",
+    "$14,974",
+    "$7,612",
+    "65",
+    "$14,974",
+    "TEN MATCHES, AGE 25 TO 34",
+    "at 5%: $57,079   at 9%: $219,717",
+    "$112,537"
+   ]
+  },
+  {
+   "id": "How to get it",
+   "t0": 57.23,
+   "texts": [
+    "HOW TO GET IT",
+    "1",
+    "SAVE IN 2027",
+    "in a 401(k) or an IRA",
+    "2",
+    "FILE FORM 8880-A IN 2028",
+    "with your 2027 tax return",
+    "Source: IRS.gov, Saver's Match page and Notice 2026-48",
+    "3",
+    "IT GOES IN YOUR ACCOUNT",
+    "one that accepts the match, not as cash",
+    "FULL",
+    "PART",
+    "ZERO",
+    "SINGLE",
+    "to $20,500",
+    "between",
+    "from $35,500",
+    "HEAD OF",
+    "HOUSEHOLD",
+    "to $30,750",
+    "from $53,250",
+    "MARRIED",
+    "filing jointly",
+    "to $41,000",
+    "from $71,000",
+    "2027 income (modified AGI)",
+    "Source: IRS.gov; examples, not financial advice",
+    "COMMENT ONE WORD",
+    "FOLLOW MONEYSCOPE"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Saver's Match: size",
+   "value": "50% of up to $2,000 of retirement savings a year, so up to $1,000 per person per year (50 cents for every dollar); starts with contributions made from January 1, 2027",
+   "source": "IRS, Saver's Match page (read Dec 31, 2026)",
+   "url": "https://www.irs.gov/credits-deductions/savers-match"
+  },
+  {
+   "claim": "2027 income limits (modified adjusted gross income)",
+   "value": "single or married filing separately: full up to $20,500, zero from $35,500; head of household: full up to $30,750, zero from $53,250; married filing jointly or surviving spouse: full up to $41,000, zero from $71,000",
+   "source": "IRS, Saver's Match page (read Dec 31, 2026)",
+   "url": "https://www.irs.gov/credits-deductions/savers-match"
+  },
+  {
+   "claim": "Who is out",
+   "value": "anyone under 18 at the end of the year, full-time students, people claimed as a dependent, nonresident aliens",
+   "source": "IRS, Saver's Match page (read Dec 31, 2026)",
+   "url": "https://www.irs.gov/credits-deductions/savers-match"
+  },
+  {
+   "claim": "It is paid even if you owe no income tax",
+   "value": "you can qualify even if you owe $0 in tax",
+   "source": "IRS, Saver's Match page (read Dec 31, 2026)",
+   "url": "https://www.irs.gov/credits-deductions/savers-match"
+  },
+  {
+   "claim": "How to claim it",
+   "value": "with the 2027 tax return, filed in 2028, on Form 8880-A; it is paid into a retirement plan or IRA that accepts it",
+   "source": "IRS, Saver's Match page (read Dec 31, 2026)",
+   "url": "https://www.irs.gov/credits-deductions/savers-match"
+  },
+  {
+   "claim": "Phase-out between the limits",
+   "value": "50% falls in whole percentage points; IRS examples: single, $30,000 income, $1,500 saved = 19% = $285; married filing jointly, $63,000, one spouse saves $1,000 and the other $2,000 = 14% = $140 and $280",
+   "source": "IRS Notice 2026-48, Internal Revenue Bulletin 2026-35",
+   "url": "https://www.irs.gov/irb/2026-35_IRB"
+  },
+  {
+   "claim": "Small print",
+   "value": "a match under $100 can be taken as a refundable credit; Roth IRA savings count but the match can't be paid directly into a Roth IRA; withdrawals can shrink the match; plans choose whether to accept it",
+   "source": "IRS Notice 2026-48, Internal Revenue Bulletin 2026-35",
+   "url": "https://www.irs.gov/irb/2026-35_IRB"
+  },
+  {
+   "claim": "Workers who would qualify for the full match, and how many of them have an account that can take it",
+   "value": "15.1 million and 3.5 million (about 15 million; 23%); SIPP 2024 survey, which covers 2023, incomes not adjusted to 2027",
+   "source": "Economic Innovation Group (Benjamin Glasner), April 30, 2026, from the Census survey SIPP 2024",
+   "url": "https://agglomerations.eig.org/p/fixing-the-us-retirement-system-a"
+  },
+  {
+   "claim": "One $1,000 match at 25, value at 65 (40 years), before inflation, taxes and fees",
+   "value": "at 5%: $7,040; at 7%: $14,974 (about $15,000); at 9%: $31,409; at 7% by age 35, 45, 55, 65: $1,967, $3,870, $7,612, $14,974",
+   "source": "MoneyScope calculation (research/match_math.py)",
+   "url": "https://github.com/michaellee463-ux/moneyscope-pipeline/blob/main/episodes/2026-12-31-savers-match-2027/research/match_math.py"
+  },
+  {
+   "claim": "Ten $1,000 matches at ages 25 to 34, value at 65",
+   "value": "at 5%: $57,079; at 7%: $112,537 (about $112,000); at 9%: $219,717; $112,537 in 40 years at 3% inflation buys what $34,499 buys today",
+   "source": "MoneyScope calculation (research/match_math.py)",
+   "url": "https://github.com/michaellee463-ux/moneyscope-pipeline/blob/main/episodes/2026-12-31-savers-match-2027/research/match_math.py"
+  }
+ ],
+ "checks": [
+  {
+   "expr": "2000 * 50 / 100",
+   "expect": 1000,
+   "why": "the full match"
+  },
+  {
+   "expr": "round(1000 * 1.07 ** 40)",
+   "expect": 14974,
+   "why": "one match, 40 years at 7%"
+  },
+  {
+   "expr": "round(1000 * 1.05 ** 40)",
+   "expect": 7040,
+   "why": "at 5%"
+  },
+  {
+   "expr": "round(1000 * 1.09 ** 40)",
+   "expect": 31409,
+   "why": "at 9%"
+  },
+  {
+   "expr": "round(1000 * 1.07 ** 31 * (1.07 ** 10 - 1) / .07)",
+   "expect": 112537,
+   "why": "ten matches at ages 25 to 34, value at 65, 7%"
+  },
+  {
+   "expr": "round(1000 * 1.05 ** 31 * (1.05 ** 10 - 1) / .05)",
+   "expect": 57079,
+   "why": "at 5%"
+  },
+  {
+   "expr": "round(1000 * 1.09 ** 31 * (1.09 ** 10 - 1) / .09)",
+   "expect": 219717,
+   "why": "at 9%"
+  },
+  {
+   "expr": "round(1000 * 1.07 ** 10)",
+   "expect": 1967,
+   "why": "one match at 35"
+  },
+  {
+   "expr": "round(1000 * 1.07 ** 20)",
+   "expect": 3870,
+   "why": "at 45"
+  },
+  {
+   "expr": "round(1000 * 1.07 ** 30)",
+   "expect": 7612,
+   "why": "at 55"
+  },
+  {
+   "expr": "round(112537 / 1.03 ** 40)",
+   "expect": 34499,
+   "why": "in today's money at 3% inflation"
+  },
+  {
+   "expr": "50 - int(50 * (28000 - 20500) / 15000)",
+   "expect": 25,
+   "why": "single, $28,000: percent"
+  },
+  {
+   "expr": "2000 * 25 / 100",
+   "expect": 500,
+   "why": "single, $28,000, saves $2,000"
+  },
+  {
+   "expr": "round(35 / 151 * 100)",
+   "expect": 23,
+   "why": "35 of 151 figures lit"
+  },
+  {
+   "expr": "round(3.5 / 15.1 * 100)",
+   "expect": 23,
+   "why": "3.5 of 15.1 million"
+  },
+  {
+   "expr": "100 * 20",
+   "expect": 2000,
+   "why": "20 gold coins of $100"
+  },
+  {
+   "expr": "100 * 10",
+   "expect": 1000,
+   "why": "10 green coins of $100"
+  },
+  {
+   "expr": "151 * 100000 / 1000000",
+   "expect": 15.1,
+   "why": "151 figures of 100,000 workers"
+  }
+ ],
+ "allowed_numbers": [
+  {
+   "n": 401,
+   "why": "401(k)"
+  },
+  {
+   "n": 403,
+   "why": "403(b)"
+  },
+  {
+   "n": 457,
+   "why": "457(b)"
+  },
+  {
+   "n": 8880,
+   "why": "Form 8880-A"
+  },
+  {
+   "n": 1,
+   "why": "January 1; step 1; 1 coin; 1 figure"
+  },
+  {
+   "n": 2,
+   "why": "step 2"
+  },
+  {
+   "n": 3,
+   "why": "step 3; 3% inflation example"
+  },
+  {
+   "n": 18,
+   "why": "age 18"
+  },
+  {
+   "n": 25,
+   "why": "age 25"
+  },
+  {
+   "n": 34,
+   "why": "age 34"
+  },
+  {
+   "n": 35,
+   "why": "age 35"
+  },
+  {
+   "n": 45,
+   "why": "age 45"
+  },
+  {
+   "n": 55,
+   "why": "age 55"
+  },
+  {
+   "n": 65,
+   "why": "age 65"
+  },
+  {
+   "n": 100000,
+   "why": "workers per figure"
+  },
+  {
+   "n": 100,
+   "why": "dollars per coin; $100 rule"
+  },
+  {
+   "n": 2026,
+   "why": "year"
+  },
+  {
+   "n": 2027,
+   "why": "year"
+  },
+  {
+   "n": 2028,
+   "why": "year"
+  },
+  {
+   "n": 48,
+   "why": "Notice 2026-48"
+  },
+  {
+   "n": 2023,
+   "why": "survey year"
+  },
+  {
+   "n": 2024,
+   "why": "SIPP survey"
+  },
+  {
+   "n": 28000,
+   "why": "example income"
+  },
+  {
+   "n": 40,
+   "why": "years from 25 to 65"
+  },
+  {
+   "n": 24154,
+   "why": "vidIQ searches"
+  },
+  {
+   "n": 15772,
+   "why": "vidIQ searches"
+  },
+  {
+   "n": 40628,
+   "why": "vidIQ searches"
+  },
+  {
+   "n": 19,
+   "why": "vidIQ competition"
+  },
+  {
+   "n": 71,
+   "why": "vidIQ overall score"
+  },
+  {
+   "n": 15,
+   "why": "vidIQ competition"
+  },
+  {
+   "n": 90,
+   "why": "vidIQ credits"
+  },
+  {
+   "n": 85,
+   "why": "vidIQ credits"
+  },
+  {
+   "n": 5,
+   "why": "vidIQ credits used"
+  },
+  {
+   "n": 70.5,
+   "why": "vidIQ growth"
+  },
+  {
+   "n": 30,
+   "why": "April 30, 2026"
+  }
+ ],
+ "thumbnail": {
+  "image": "drawn by scene/main.js thumb(): the Treasury feeding a glass piggy bank",
+  "lines": [
+   "WHO GETS",
+   "$1,000",
+   "A YEAR?",
+   "NEW: STARTS JAN 1, 2027"
+  ],
+  "size": "vertical cover"
+ },
+ "metadata": {
+  "youtube_title": "Saver's Match 2027: Who Gets $1,000 a Year From the Government?",
+  "pinned_comment": "Where do you land: FULL, PART or ZERO? One word 👇",
+  "using_vidiq": "vidIQ had 90 credits before this video's one keyword lookup and 85 after it. \"Saver's match\" gets 24,154 U.S. searches a month with a competition score of only 19 out of 100 (overall 71), \"saver's match 2027\" gets 15,772 (competition 15), and \"401k match\" gets 40,628 and is up 70.5%. So the title starts with \"Saver's Match 2027\", and the same phrase is in the first line of the description, the tags and the first seconds of the video.",
+  "youtube_tags": [
+   "saver's match",
+   "saver's match 2027",
+   "savers match 2027",
+   "401k match",
+   "government match",
+   "retirement savings",
+   "roth ira",
+   "ira",
+   "401k",
+   "personal finance",
+   "retirement planning",
+   "saver's credit",
+   "tax changes 2027",
+   "money 2027",
+   "moneyscope"
+  ],
+  "hashtags": "#SaversMatch #PersonalFinance #Retirement #401k #MoneyScope",
+  "description": "Starting January 1, 2027, the federal Saver's Match adds up to $1,000 a year to your retirement savings: 50 cents for every dollar you save, on up to $2,000. Who gets the FULL $1,000, who gets PART, and who gets ZERO?\n\n2027 income limits (modified adjusted gross income):\n• Single, or married filing separately: full match up to $20,500, less above that, zero from $35,500\n• Head of household: full match up to $30,750, zero from $53,250\n• Married filing jointly, or qualifying surviving spouse: full match up to $41,000, zero from $71,000. Each spouse can get up to $1,000 on their own savings.\nIn between, the 50% shrinks step by step. Example: single, $28,000 income, $2,000 saved = 25% = $500.\n\nWho can't get it: anyone under 18 at the end of the year, full-time students (full-time in any 5 months of the year), people claimed as a dependent, and most nonresident aliens.\n\nHow to get it:\n1. Save in 2027, in a 401(k), a 403(b), a governmental 457(b), a traditional IRA or a Roth IRA. Savings for 2026 don't count, so tell your IRA company that money you add in early 2027 is for 2027.\n2. File your 2027 tax return in 2028 with Form 8880-A, even if you owe no income tax.\n3. After you file, the Treasury pays the match into a retirement account that accepts it, not to you in cash. So the first matches arrive in 2028.\n\nThe small print:\n• Workplace plans and IRA companies can choose whether to accept the match, so ask yours. If yours says no, your savings there still count: the match can go to another account that accepts it.\n• Roth IRA savings count, but the match can't be paid directly into a Roth IRA.\n• A match under $100 can be taken as a tax credit instead.\n• Taking money out of retirement accounts can shrink the match.\n• It replaces the old Saver's Credit for retirement savings from 2027.\n\n15.1 million and 3.5 million: Economic Innovation Group estimate for U.S. workers 18 and older who are not dependents or full-time students, from the Census Bureau's 2024 SIPP survey, which covers 2023 (incomes not adjusted to 2027; the author gives reasons the counts could be too high or too low). \"An account that can take it\" = a 401(k), 403(b), Thrift Savings Plan, traditional IRA or Keogh.\n\nThe growth examples: one $1,000 match at 25 grows to $14,974 at 65 at 7% a year ($7,040 at 5%, $31,409 at 9%). Ten matches at ages 25 to 34 grow to $112,537 ($57,079 at 5%, $219,717 at 9%). These rates are examples, not guaranteed, and before inflation, taxes and fees. With 3% inflation, $112,537 in 40 years buys what about $34,499 buys today.\n\nWhere do you land: FULL, PART or ZERO? Comment one word 👇\n\n#SaversMatch #PersonalFinance #Retirement #401k #MoneyScope\n\nSources:\nIRS, Saver's Match: https://www.irs.gov/credits-deductions/savers-match\nIRS Notice 2026-48: https://www.irs.gov/irb/2026-35_IRB\nIRS, December 3, 2026: https://www.irs.gov/newsroom/irs-reminder-savers-match-begins-in-2027\nEconomic Innovation Group, April 30, 2026: https://agglomerations.eig.org/p/fixing-the-us-retirement-system-a\nGrowth: MoneyScope calculation.\n\nNot financial advice.",
+  "tiktok_caption": "Starting January 1, 2027, the government will add up to $1,000 a year to your retirement savings 💸 It's called the Saver's Match: 50 cents for every dollar you save in a 401(k) or an IRA, on up to $2,000.\n\nWhere do you land? (2027 income)\n🟢 FULL: single up to $20,500, head of household up to $30,750, married filing jointly up to $41,000\n🟡 PART: anything in between\n🔴 ZERO: single from $35,500, head of household from $53,250, married filing jointly from $71,000\n\nComment one word: FULL, PART or ZERO 👇\n\n▶ More money math on YouTube: search \"MoneyScope\" 💸\n\n#moneytok #personalfinance #moneyscope #saversmatch #retirement #401k\n\nYou claim it with your 2027 tax return, so the first matches arrive in 2028. Full-time students, dependents and anyone under 18 can't get it. Growth rates in the video are examples, not guaranteed.\n\nSource: IRS.gov (Saver's Match page, Notice 2026-48) and Economic Innovation Group (April 2026).\n\nNot financial advice."
+ }
+}

@@ -2,18 +2,19 @@
 //   node pipeline/web3d/render.js <episode_dir> shots 1.0 2.5 ...     single frames  -> <work>/shots/<t>.jpg
 //   node pipeline/web3d/render.js <episode_dir> audit                 every text on screen, 10 times a second -> build/text_audit.json
 //   node pipeline/web3d/render.js <episode_dir> segs <workers> [i..]  the video in pieces -> <work>/segs/seg_XX.mp4
-//   node pipeline/web3d/render.js <episode_dir> thumb                 1280x720 thumbnail  -> thumbnail.jpg
+//   node pipeline/web3d/render.js <episode_dir> thumb                 thumbnail (1080x1920 for a Short, 1280x720 for a long-form) -> thumbnail.jpg
 // Needs: npm three (THREE_DIR, default /tmp/ms_engine/node_modules) and Playwright's Chromium. <work> = MS_WORK or /tmp/ms_work/<slug>.
 const http = require('http'), fs = require('fs'), path = require('path'), { spawn } = require('child_process');
 let pw; for (const m of ['playwright', '/opt/node-tools/node_modules/playwright']) { try { pw = require(m); break; } catch (e) { } }
 const EP = path.resolve(process.argv[2]), MODE = process.argv[3], ARG = process.argv.slice(4), ROOT = path.resolve(__dirname, '../..'), THREE_DIR = process.env.THREE_DIR || '/tmp/ms_engine/node_modules';
 const WORK = process.env.MS_WORK || path.join('/tmp/ms_work', path.basename(EP)), SEG_FRAMES = 150;
+const TLF = path.join(EP, 'build/timeline.json'), TALL = fs.existsSync(TLF) && (JSON.parse(fs.readFileSync(TLF)).h || 1080) > 1080; // a Short is vertical
 const FLAGS = ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist', '--disable-dev-shm-usage'];
 const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.json': 'application/json', '.png': 'image/png', '.jpg': 'image/jpeg', '.ttf': 'font/ttf', '.otf': 'font/otf' };
 const map = u => u === '/' ? path.join(__dirname, 'index.html') : u.startsWith('/three/') ? path.join(THREE_DIR, u) : u.startsWith('/kit/') ? path.join(__dirname, u.slice(5)) : u.startsWith('/fonts/') ? path.join(ROOT, 'assets', u) : path.join(EP, u.replace(/^\/ep\//, ''));
 const serve = () => new Promise(ok => { const s = http.createServer((q, a) => { const f = map(decodeURIComponent(q.url.split('?')[0])); if (!fs.existsSync(f) || fs.statSync(f).isDirectory()) { a.writeHead(404); return a.end(); } a.writeHead(200, { 'content-type': TYPES[path.extname(f)] || 'application/octet-stream' }); fs.createReadStream(f).pipe(a); }); s.listen(0, '127.0.0.1', () => ok(s)); });
 async function page(port) {
-  const b = await pw.chromium.launch({ args: FLAGS }), p = await b.newPage({ viewport: { width: 1920, height: 1080 } });
+  const b = await pw.chromium.launch({ args: FLAGS }), p = await b.newPage({ viewport: TALL ? { width: 1080, height: 1920 } : { width: 1920, height: 1080 } });
   p.on('pageerror', e => console.log('PAGE ERROR', e.message)); p.on('console', m => { if (m.type() === 'error' || m.text().startsWith('LOG')) console.log(m.text().slice(0, 500)); });
   await p.goto(`http://127.0.0.1:${port}/`); await p.waitForFunction('window.READY || window.FAILED', null, { timeout: 90000 }); return [b, p];
 }

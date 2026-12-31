@@ -1,0 +1,58 @@
+{
+ "limits": {
+  "single": {
+   "full_up_to": 20500,
+   "zero_from": 35500
+  },
+  "head of household": {
+   "full_up_to": 30750,
+   "zero_from": 53250
+  },
+  "married filing jointly": {
+   "full_up_to": 41000,
+   "zero_from": 71000
+  }
+ },
+ "half_way": {
+  "single": 25,
+  "match_on_2000": 500.0
+ },
+ "one_match_at_65": {
+  "5%": 7040,
+  "7%": 14974,
+  "9%": 31409
+ },
+ "ten_matches_at_65": {
+  "5%": 57079,
+  "7%": 112537,
+  "9%": 219717
+ },
+ "one_match_7pct_by_age": {
+  "25": 1000,
+  "35": 1967,
+  "45": 3870,
+  "55": 7612,
+  "65": 14974
+ },
+ "ten_matches_7pct_by_age": {
+  "25": 1000,
+  "34": 13816,
+  "35": 14784,
+  "45": 29082,
+  "55": 57208,
+  "65": 112537
+ },
+ "ten_matches_7pct_in_todays_money_at_3pct_inflation": 34499,
+ "eig": {
+  "would_qualify_for_full_match_millions": 15.1,
+  "with_qualifying_account_millions": 3.5,
+  "share": 0.232,
+  "figures": 151,
+  "lit": 35
+ },
+ "coins": {
+  "value_of_one": 100,
+  "yours": 20,
+  "match": 10
+ }
+}

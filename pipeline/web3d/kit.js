@@ -1,10 +1,9 @@
 // MoneyScope animation kit: time helpers, text, captions, three.js helpers (market mountain, savers, bill stacks). Shared by every MoneyScope episode's scene/main.js.
 import * as THREE from 'three';
-export { THREE }; export const W = 1920, H = 1080;
-export const stage = document.getElementById('stage'), ctx = stage.getContext('2d', { alpha: false });
+export { THREE }; export const json = u => fetch(u).then(r => { if (!r.ok) throw new Error('missing ' + u); return r.json(); });
+export const TL = await json('/ep/build/timeline.json'), W = TL.w || 1920, H = TL.h || 1080, TALL = H > W; // a Short is 1080x1920, a long-form 1920x1080 (timeline.py decides)
+export const stage = document.getElementById('stage'); stage.width = W; stage.height = H; export const ctx = stage.getContext('2d', { alpha: false });
 export const C = { bg0: '#101d4d', bg1: '#040714', green: '#2ee6a0', gold: '#ffc83d', red: '#ff4d62', blue: '#86b4ff', white: '#ffffff', mute: '#aab9de', dark: '#060a1c', panel: 'rgba(8,14,38,.86)' };
-export const json = u => fetch(u).then(r => { if (!r.ok) throw new Error('missing ' + u); return r.json(); });
-export const TL = await json('/ep/build/timeline.json');
 export const clamp = (x, a = 0, b = 1) => x < a ? a : x > b ? b : x, lerp = (a, b, u) => a + (b - a) * u, ramp = (t, a, b) => clamp((t - a) / (b - a)), ease = u => u * u * (3 - 2 * u), out = u => 1 - (1 - u) ** 3, pop = u => u <= 0 ? 0 : u >= 1 ? 1 : 1 + 2.2 * (u - 1) ** 3 + 1.2 * (u - 1) ** 2;
 export const mix = (t, a, b) => ease(ramp(t, a, b)), win = (t, a, b, i = .25, o = .25) => Math.min(ramp(t, a, a + i), 1 - ramp(t, b - o, b));
 export const st = i => TL.lines[i].start, en = i => TL.lines[i].end, norm = w => w.toLowerCase().replace(/[^a-z0-9']/g, '');
@@ -21,28 +20,31 @@ export function text(s, x, y, size, col = C.white, o = {}) {
 }
 export function box(x, y, w, h, r, fill, stroke, lw = 3, a = 1) { ctx.save(); ctx.globalAlpha *= a; ctx.beginPath(); ctx.roundRect(x, y, w, h, r); if (fill) { ctx.fillStyle = fill; ctx.fill(); } if (stroke) { ctx.strokeStyle = stroke; ctx.lineWidth = lw; ctx.stroke(); } ctx.restore(); }
 export function chip(s, x, y, size, bg, col = C.dark, o = {}) { const a = (o.a ?? 1); if (a < .012) return; ctx.save(); ctx.font = `400 ${size}px "Archivo Black"`; const w = ctx.measureText(s).width + size * 1.1; ctx.restore(); const h = size * 1.7, k = o.k ?? 1; box(x - w * k / 2, y - h * k / 2, w * k, h * k, h * k * .32, bg, null, 0, a); text(s, x, y + size * .04, size, col, { ...o, st: 0, a, k }); }
-export function sky(c0 = C.bg0, c1 = C.bg1) { const g = ctx.createRadialGradient(W * .5, H * .34, 60, W * .5, H * .5, W * .75); g.addColorStop(0, c0); g.addColorStop(1, c1); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H); }
+export function sky(c0 = C.bg0, c1 = C.bg1) { const g = ctx.createRadialGradient(W * .5, H * .34, 60, W * .5, H * .5, Math.max(W, H) * (TALL ? .62 : .75)); g.addColorStop(0, c0); g.addColorStop(1, c1); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H); }
 export function shade(y0, y1, a0, a1) { const g = ctx.createLinearGradient(0, y0, 0, y1); g.addColorStop(0, `rgba(4,7,20,${a0})`); g.addColorStop(1, `rgba(4,7,20,${a1})`); ctx.fillStyle = g; ctx.fillRect(0, Math.min(y0, y1), W, Math.abs(y1 - y0)); }
 // ---------- captions, chapter name, progress bar, source line
-export function captions(t, y = 978) {
+export function captions(t, y = TALL ? 1492 : 978) {
   for (const l of TL.lines) for (const c of l.cap) if (t >= c.t0 - .02 && t < c.t1) {
-    const size = 42; ctx.save(); ctx.font = `400 ${size}px "Archivo Black"`; const sp = 13, ws = c.w.map(([w]) => ctx.measureText(w).width), tot = ws.reduce((a, b) => a + b, 0) + sp * (ws.length - 1); ctx.restore();
-    box(W / 2 - tot / 2 - 26, y - 35, tot + 52, 70, 18, 'rgba(4,7,20,.74)'); let x = W / 2 - tot / 2; const keep = LOG.on; LOG.on = false;
+    let size = TALL ? 66 : 42; ctx.save(); ctx.font = `400 ${size}px "Archivo Black"`; let sp = size * .31, ws = c.w.map(([w]) => ctx.measureText(w).width); const raw = ws.reduce((a, b) => a + b, 0) + sp * (ws.length - 1), fit = Math.min(1, (TALL ? 940 : 1800) / raw); size *= fit; sp *= fit; ws = ws.map(v => v * fit); const tot = ws.reduce((a, b) => a + b, 0) + sp * (ws.length - 1); ctx.restore();
+    box(W / 2 - tot / 2 - 26, y - size * .83, tot + 52, size * 1.66, 18, 'rgba(4,7,20,.74)'); let x = W / 2 - tot / 2; const keep = LOG.on; LOG.on = false;
     c.w.forEach(([w, a], i) => { const nx = i + 1 < c.w.length ? c.w[i + 1][1] : c.t1, on = t >= a && t < nx; text(w, x + ws[i] / 2, y + 2, size, on ? C.gold : t >= a ? C.white : '#c9d4f2', { st: 0 }); x += ws[i] + sp; }); LOG.on = keep; return;
   }
 }
 export function chrome(t) {
+  if (TALL) { text('MONEYSCOPE', W / 2, 128, 27, C.gold, { st: 5, g: 'chrome', a: .85 }); ctx.fillStyle = 'rgba(255,255,255,.16)'; ctx.fillRect(0, 0, W, 12); ctx.fillStyle = C.gold; ctx.fillRect(0, 0, W * clamp(t / TL.total), 12); ctx.fillStyle = C.dark; for (const q of TL.chapters) if (q.t > 0) ctx.fillRect(W * q.t / TL.total - 2, 0, 4, 12); return; }
   shade(0, 110, .62, 0); const ch = TL.chapters; let c = 0; while (c + 1 < ch.length && t >= ch[c + 1].t - .05) c++;
   text('MONEYSCOPE', 48, 44, 26, C.gold, { al: 'l', st: 5, g: 'chrome' }); text(ch[c].title, 274, 45, 25, C.mute, { al: 'l', st: 5, f: 'in', g: 'chrome', a: c ? mix(t, ch[c].t, ch[c].t + .3) : 1 });
   const y = H - 10; ctx.fillStyle = 'rgba(255,255,255,.15)'; ctx.fillRect(0, y, W, 10); ctx.fillStyle = C.gold; ctx.fillRect(0, y, W * clamp(t / TL.total), 10); ctx.fillStyle = C.dark; for (const q of ch) if (q.t > 0) ctx.fillRect(W * q.t / TL.total - 2, y, 4, 10);
 }
-export const source = (s, a = 1) => { shade(H, 860, .78 * a, 0); text('Source: ' + s, W / 2, 1044, 22, '#c3cfee', { f: 'in', wt: 600, st: 4, a: a * .95, g: 'src' }); };
+export const source = (s, a = 1) => { if (TALL) { text('Source: ' + s, W / 2, 1412, 25, '#c3cfee', { f: 'in', wt: 600, st: 5, a: a * .95, g: 'src', maxw: 900 }); return; } shade(H, 860, .78 * a, 0); text('Source: ' + s, W / 2, 1044, 22, '#c3cfee', { f: 'in', wt: 600, st: 4, a: a * .95, g: 'src' }); };
 // ---------- three.js
 export const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, preserveDrawingBuffer: true }); renderer.setPixelRatio(1); renderer.setSize(W, H, false); renderer.outputColorSpace = THREE.SRGBColorSpace; renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.12; renderer.setClearColor(0, 0);
 export const camera = new THREE.PerspectiveCamera(35, W / H, .1, 600); const V = (a) => new THREE.Vector3(...a);
-export function view(pos, look, fov = 35) { camera.fov = fov; camera.position.set(...pos); camera.lookAt(...look); camera.updateProjectionMatrix(); camera.updateMatrixWorld(); }
+export function view(pos, look, fov = 35, up = 0) { if (up) camera.setViewOffset(W, H, 0, up, W, H); else if (camera.view) camera.clearViewOffset(); camera.fov = fov; camera.position.set(...pos); camera.lookAt(...look); camera.updateProjectionMatrix(); camera.updateMatrixWorld(); }
 export function path(t, K) { let i = 0; while (i + 1 < K.length && t >= K[i + 1][0]) i++; if (t <= K[0][0]) return K[0].slice(1); if (i + 1 >= K.length) return K[K.length - 1].slice(1); const a = K[i], b = K[i + 1], u = ease(ramp(t, a[0], b[0])); return a.slice(1).map((v, j) => Array.isArray(v) ? v.map((q, m) => lerp(q, b[j + 1][m], u)) : lerp(v, b[j + 1], u)); }
 export const cam = (t, K) => view(...path(t, K));
+/** frames a subject: the point [x, y, z] lands on pixel row py, `wide` units fill the picture's width there; pitch and yaw in degrees; made to be animated with path() */
+export function fit(p, wide, py = H / 2, pitch = 6, yaw = 0, fov = 30) { const d = wide / (2 * Math.tan(fov * Math.PI / 360) * W / H), a = pitch * Math.PI / 180, b = yaw * Math.PI / 180; view([p[0] + d * Math.cos(a) * Math.sin(b), p[1] + d * Math.sin(a), p[2] + d * Math.cos(a) * Math.cos(b)], p, fov, H / 2 - py); }
 export function draw(scene) { if (LOG.on) return; renderer.render(scene, camera); ctx.drawImage(renderer.domElement, 0, 0); }
 export function proj(x, y, z) { const v = new THREE.Vector3(x, y, z).project(camera); return [(v.x + 1) * W / 2, (1 - v.y) * H / 2, v.z]; }
 export function lights(scene, o = {}) { const h = new THREE.HemisphereLight('#b9ccff', '#0a1030', o.h ?? 1.15), k = new THREE.DirectionalLight('#fff1d8', o.k ?? 2.6), r = new THREE.DirectionalLight('#5f8dff', o.r ?? 1.6); k.position.set(...(o.kp || [-30, 46, 40])); r.position.set(...(o.rp || [40, 20, -40])); scene.add(h, k, r); return { h, k, r }; }
