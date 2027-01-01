@@ -7,7 +7,7 @@ let ENV; export function studio(scene, o = {}) { // reflections for metal and gl
   const h = new THREE.HemisphereLight('#b9ccff', '#0a1030', o.h ?? .7), k = new THREE.DirectionalLight('#fff0d6', o.k ?? 2.3), r = new THREE.DirectionalLight('#4f86ff', o.r ?? 1.5); k.position.set(...(o.kp || [-8, 14, 12])); r.position.set(...(o.rp || [9, 7, -12])); scene.add(h, k, r); return { h, k, r };
 }
 const rnd = s => { let x = s >>> 0 || 1; return () => { x ^= x << 13; x >>>= 0; x ^= x >>> 17; x ^= x << 5; x >>>= 0; return x / 4294967296; }; };
-export const METAL = { gold: ['#ffb414', '#ffdf80', '#8f5400'], green: ['#08b868', '#6df0b2', '#034a2b'], red: ['#ff4d62', '#ffd0d6', '#7c0c1c'], dim: ['#4a5677', '#8a97bd', '#1d2540'] };
+export const METAL = { gold: ['#ffb414', '#ffdf80', '#8f5400'], green: ['#08b868', '#6df0b2', '#034a2b'], red: ['#ff4d62', '#ffd0d6', '#7c0c1c'], dim: ['#4a5677', '#8a97bd', '#1d2540'], blue: ['#2f7bff', '#b9d4ff', '#08255f'], silver: ['#a9b5d2', '#f3f7ff', '#424e6c'] };
 const faces = {}, tex = (w, h, f, srgb = 1) => { const c = document.createElement('canvas'); c.width = w; c.height = h; f(c.getContext('2d')); const t = new THREE.CanvasTexture(c); if (srgb) t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return t; };
 function face(kind, label = '$') {
   const key = kind + label; if (faces[key]) return faces[key]; const [base, hi, lo] = METAL[kind], S = 512, m = S / 2;

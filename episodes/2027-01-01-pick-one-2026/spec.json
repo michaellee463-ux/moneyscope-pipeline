@@ -1,0 +1,663 @@
+{
+ "sentences": [
+  {
+   "say": "One of these four lost a hundred and seventy-one dollars in twenty twenty-six.",
+   "caption": "One of these four lost $171 in 2026.",
+   "kind": "hook"
+  },
+  {
+   "say": "Which one was it: stocks, gold, bonds, or savings?",
+   "caption": "Which one was it: stocks, gold, bonds, or savings?",
+   "kind": "question"
+  },
+  {
+   "say": "Pick one now: each started the year with a thousand dollars.",
+   "caption": "Pick one now: each started the year with $1,000.",
+   "kind": "normal"
+  },
+  {
+   "say": "The average savings account barely moved: one thousand and four dollars.",
+   "caption": "The average savings account barely moved: $1,004.",
+   "kind": "normal"
+  },
+  {
+   "say": "Bonds slipped to about nine hundred eighty-five, because interest rates went up.",
+   "caption": "Bonds slipped to about $985, because interest rates went up.",
+   "kind": "normal"
+  },
+  {
+   "say": "That leaves two: stocks and gold.",
+   "caption": "That leaves two: stocks and gold.",
+   "kind": "normal"
+  },
+  {
+   "say": "It was gold: down to eight hundred twenty-nine dollars, its worst year since twenty thirteen.",
+   "caption": "It was gold: down to $829, its worst year since 2013.",
+   "kind": "reveal"
+  },
+  {
+   "say": "Stocks came in first, at one thousand seventy-four.",
+   "caption": "Stocks came in first, at $1,074.",
+   "kind": "normal"
+  },
+  {
+   "say": "But prices rose too, so you needed about one thousand thirty-seven just to stand still, and only stocks cleared that line.",
+   "caption": "But prices rose too, so you needed about $1,037 just to stand still, and only stocks cleared that line.",
+   "kind": "normal"
+  },
+  {
+   "say": "Now watch what happens when the clock starts one year earlier.",
+   "caption": "Now watch what happens when the clock starts one year earlier.",
+   "kind": "reveal"
+  },
+  {
+   "say": "In twenty twenty-five, gold jumped sixty-four percent.",
+   "caption": "In 2025, gold jumped 64%.",
+   "kind": "normal"
+  },
+  {
+   "say": "So even after that terrible year, it finishes first over two years, at about thirteen hundred sixty dollars.",
+   "caption": "So even after that terrible year, it finishes first over two years, at about $1,360.",
+   "kind": "normal"
+  },
+  {
+   "say": "The winner of one year came in last the next, and nobody knows who is first in twenty twenty-seven.",
+   "caption": "The winner of one year came in last the next, and nobody knows who is first in 2027.",
+   "kind": "normal"
+  },
+  {
+   "say": "That is why many people own more than one.",
+   "caption": "That is why many people own more than one.",
+   "kind": "normal"
+  },
+  {
+   "say": "What did you pick?",
+   "caption": "What did you pick?",
+   "kind": "question"
+  },
+  {
+   "say": "Tell me in one word, and follow MoneyScope for money math you can see.",
+   "caption": "Tell me in one word, and follow MoneyScope for money math you can see.",
+   "kind": "normal"
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Pick one",
+   "start_sentence": 0
+  },
+  {
+   "title": "What each one did in 2026",
+   "start_sentence": 3
+  },
+  {
+   "title": "The line you had to clear",
+   "start_sentence": 8
+  },
+  {
+   "title": "One year earlier",
+   "start_sentence": 9
+  },
+  {
+   "title": "Nobody knows 2027",
+   "start_sentence": 12
+  },
+  {
+   "title": "What did you pick?",
+   "start_sentence": 14
+  }
+ ],
+ "slug": "2027-01-01-pick-one-2026",
+ "renderer": "web3d (three.js + canvas, pipeline/web3d)",
+ "series": "What If You Invested",
+ "status": "Built 2027-01-01 for the Friday Short (Claude's pick; the queue was empty). Posting details are in posted.md and runs/.",
+ "post_at_et": "2027-01-01T16:00:00-05:00",
+ "topic": "What $1,000 became in 2026 in stocks, gold, bonds and the average savings account, and why the answer flips when you start one year earlier. (Claude's pick.) Angle: pick one before the answers come.",
+ "scenes": [
+  {
+   "id": "Pick one",
+   "t0": 0,
+   "texts": [
+    "ONE OF THESE LOST",
+    "$171",
+    "IN",
+    "2026",
+    "$1,000",
+    "$1,000",
+    "$1,000",
+    "$1,000",
+    "STOCKS",
+    "GOLD",
+    "BONDS",
+    "SAVINGS",
+    "Source: S&P 500, Comex gold, U.S. bond index fund, FDIC savings rate (2026)",
+    "WHICH ONE",
+    "LOST $171?",
+    "PICK ONE NOW",
+    "3",
+    "2",
+    "1",
+    "1 coin = $20"
+   ]
+  },
+  {
+   "id": "What each one did in 2026",
+   "t0": 11.08,
+   "texts": [
+    "Source: FDIC national average savings rate, 2026 (FRED)",
+    "AVERAGE SAVINGS ACCOUNT",
+    "paid about 0.39% a year",
+    "START",
+    "$1,000",
+    "+$4",
+    "$1,004",
+    "BONDS",
+    "Source: Bloomberg U.S. Aggregate bond index fund, 2026; 10-year yield at year-end",
+    "$985",
+    "10-year Treasury yield: 4.2% to 5.2%",
+    "−$15",
+    "STOCKS OR GOLD?",
+    "Source: Comex gold futures, year-end 2025 to year-end 2026",
+    "GOLD",
+    "$829",
+    "−$171",
+    "WORST YEAR SINCE 2013",
+    "1ST: STOCKS",
+    "S&P 500, dividends included",
+    "Source: S&P 500 total return, 2026 (Slickcharts)",
+    "+$74",
+    "$1,074"
+   ]
+  },
+  {
+   "id": "The line you had to clear",
+   "t0": 30.39,
+   "texts": [
+    "$1,074",
+    "$1,004",
+    "Source: BLS consumer price index, November 2026",
+    "PRICES ROSE 3.7%",
+    "12 months to November 2026",
+    "$829",
+    "$985",
+    "TO STAND STILL: $1,037",
+    "$1,037",
+    "ONLY STOCKS CLEARED IT"
+   ]
+  },
+  {
+   "id": "One year earlier",
+   "t0": 38.1,
+   "texts": [
+    "$1,179",
+    "$1,266",
+    "$1,644",
+    "$1,362",
+    "$1,072",
+    "$1,056",
+    "$1,008",
+    "START ONE YEAR EARLIER",
+    "JAN 2026",
+    "JAN 2025",
+    "Source: MoneyScope math from 2025 and 2026 results, dividends and interest included",
+    "2025",
+    "GOLD +64%",
+    "TWO YEARS: 2025 AND 2026",
+    "GOLD FIRST",
+    "$1,362"
+   ]
+  },
+  {
+   "id": "Nobody knows 2027",
+   "t0": 51.38,
+   "texts": [
+    "2025",
+    "1",
+    "2",
+    "3",
+    "4",
+    "FIRST ONE YEAR, LAST THE NEXT",
+    "Past results, not a forecast",
+    "Source: S&P 500, Comex gold, U.S. bond index fund, FDIC average, 2025 and 2026",
+    "STOCKS +17.9%",
+    "GOLD +64.4%",
+    "BONDS +7.2%",
+    "SAVINGS +0.4%",
+    "2026",
+    "STOCKS +7.4%",
+    "GOLD −17.1%",
+    "BONDS −1.5%",
+    "SAVINGS +0.4%",
+    "2027",
+    "NOBODY KNOWS 2027",
+    "WHY MANY PEOPLE OWN",
+    "Source: Investor.gov",
+    "MORE THAN ONE"
+   ]
+  },
+  {
+   "id": "What did you pick?",
+   "t0": 59.3,
+   "texts": [
+    "WHAT DID YOU PICK?",
+    "2026 results, not a forecast. Not financial advice.",
+    "COMMENT ONE WORD",
+    "FOLLOW MONEYSCOPE"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "claim": "S&P 500 total return (dividends included)",
+   "value": "2026: 7.38%; 2025: 17.88%",
+   "source": "Slickcharts, S&P 500 total returns by year (read Jan 1, 2027)",
+   "url": "https://www.slickcharts.com/sp500/returns"
+  },
+  {
+   "claim": "S&P 500 close and price change, 2026",
+   "value": "7,265.61 on December 31, 2026; up 6.1% for the year before dividends",
+   "source": "Yahoo Finance, December 31, 2026",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-notch-single-digit-gains-in-2026-despite-late-year-slump-210149147.html"
+  },
+  {
+   "claim": "Gold, Comex nearby futures, end of 2025",
+   "value": "$4,341.10 an ounce on December 31, 2025, up 64.37% in 2025",
+   "source": "Yahoo Finance / Barchart, Precious Metals in Q4 and 2025",
+   "url": "https://finance.yahoo.com/news/precious-metals-q4-2025-prospects-200002623.html"
+  },
+  {
+   "claim": "Gold, Comex, end of 2026",
+   "value": "$3,596.70 an ounce on December 31, 2026, down 17.14% in 2026; 17.1% by our division of the two closes",
+   "source": "El Fondo, Gold closes at $3,596.70 but ends 2026 down 17.14%",
+   "url": "https://www.el-fondo.com/en/news/gold-closes-at-359670-but-ends-2026-down-1714"
+  },
+  {
+   "claim": "Gold's worst year since",
+   "value": "2013; gold lost over 17% in 2026",
+   "source": "BullionVault, December 31, 2026; Share Talk",
+   "url": "https://www.bullionvault.com/gold-news/gold-price-news/gold-silver-price-2026-123120261"
+  },
+  {
+   "claim": "Total U.S. bond market, a fund that tracks the Bloomberg U.S. Aggregate Bond Index, interest reinvested",
+   "value": "2026: down 1.47% (1.5%); 2025: up 7.19% (7.2%); two similar funds: down 1.38% and 1.59% in 2026, up 7.08% and 7.24% in 2025",
+   "source": "TotalRealReturns (fund prices with dividends reinvested, not adjusted for inflation, through December 31, 2026)",
+   "url": "https://totalrealreturns.com/n/AGG,BIL,SGOV,GLD,IAU,GLDM,SPY,VOO"
+  },
+  {
+   "claim": "10-year Treasury yield",
+   "value": "4.18% (4.2%) at the end of 2025; 5.21% (5.2%) at the end of 2026",
+   "source": "StockTitan, December 31, 2026; Yahoo Finance: up 104 basis points in 2026",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+  },
+  {
+   "claim": "National average savings account rate",
+   "value": "monthly 0.37% to 0.43% in 2026, average 0.39% a year; 2025 average 0.40%",
+   "source": "FDIC national rate via FRED, series SNDR",
+   "url": "https://fred.stlouisfed.org/series/SNDR"
+  },
+  {
+   "claim": "Consumer prices",
+   "value": "up 3.7% in the 12 months to November 2026 (released December 10, 2026); December figure due January 13, 2027",
+   "source": "U.S. Bureau of Labor Statistics, CPI-U",
+   "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
+  },
+  {
+   "claim": "Short-term Treasury bills, 2026",
+   "value": "about 3.74% to 3.80%: $1,037 to $1,038",
+   "source": "TotalRealReturns (two Treasury bill funds)",
+   "url": "https://totalrealreturns.com/n/AGG,BIL,SGOV,GLD,IAU,GLDM,SPY,VOO"
+  },
+  {
+   "claim": "Gold funds and S&P 500 funds after their fees, 2026",
+   "value": "gold funds down 17.52%, 17.37% and 17.31%; S&P 500 funds up 7.26% and 7.29%",
+   "source": "TotalRealReturns (three gold funds, two S&P 500 funds)",
+   "url": "https://totalrealreturns.com/n/AGG,BIL,SGOV,GLD,IAU,GLDM,SPY,VOO"
+  },
+  {
+   "claim": "High-yield savings accounts, 2026",
+   "value": "at least 4.00% (December 21, 2026); up to 4.20% (August 20, 2026)",
+   "source": "FinanceBuzz; Kiplinger, Are High-Yield Savings Accounts Still Outpacing Inflation",
+   "url": "https://financebuzz.com/news/fed-raised-rates-twice-national-average-savings"
+  },
+  {
+   "claim": "Why people hold more than one kind",
+   "value": "People invest in various asset classes in the hope that if one is losing money, the others make up for those losses",
+   "source": "Investor.gov (U.S. Securities and Exchange Commission), Asset Allocation",
+   "url": "https://www.investor.gov/index.php/introduction-investing/getting-started/asset-allocation"
+  }
+ ],
+ "checks": [
+  {
+   "expr": "round(1000 * 1.0738)",
+   "expect": 1074,
+   "why": "stocks, 2026"
+  },
+  {
+   "expr": "round(1000 * .9853)",
+   "expect": 985,
+   "why": "bonds, 2026"
+  },
+  {
+   "expr": "round(1000 * 3596.70 / 4341.10)",
+   "expect": 829,
+   "why": "gold, 2026"
+  },
+  {
+   "expr": "round(1000 - 1000 * 3596.70 / 4341.10)",
+   "expect": 171,
+   "why": "gold lost"
+  },
+  {
+   "expr": "round(1000 * (1 + .003867))",
+   "expect": 1004,
+   "why": "savings, 2026 (average of the 12 monthly rates)"
+  },
+  {
+   "expr": "round(1000 * 1.037)",
+   "expect": 1037,
+   "why": "to stand still"
+  },
+  {
+   "expr": "round(1000 * 1.0738) - 1000",
+   "expect": 74,
+   "why": "stocks gained"
+  },
+  {
+   "expr": "1000 - round(1000 * .9853)",
+   "expect": 15,
+   "why": "bonds lost"
+  },
+  {
+   "expr": "round(1000 * (1 + .003867)) - 1000",
+   "expect": 4,
+   "why": "savings gained"
+  },
+  {
+   "expr": "round(1000 * 1.6437)",
+   "expect": 1644,
+   "why": "gold, end of 2025"
+  },
+  {
+   "expr": "round(1000 * 1.1788)",
+   "expect": 1179,
+   "why": "stocks, end of 2025"
+  },
+  {
+   "expr": "round(1000 * 1.0719)",
+   "expect": 1072,
+   "why": "bonds, end of 2025"
+  },
+  {
+   "expr": "round(1000 * 1.6437 * 3596.70 / 4341.10)",
+   "expect": 1362,
+   "why": "gold, two years"
+  },
+  {
+   "expr": "round(1000 * 1.6437 * 3596.70 / 4341.10 / 10) * 10",
+   "expect": 1360,
+   "why": "gold, two years, as spoken"
+  },
+  {
+   "expr": "round(1000 * 1.1788 * 1.0738)",
+   "expect": 1266,
+   "why": "stocks, two years"
+  },
+  {
+   "expr": "round(1000 * 1.0719 * .9853)",
+   "expect": 1056,
+   "why": "bonds, two years"
+  },
+  {
+   "expr": "round(1000 * 1.00401 * 1.003867)",
+   "expect": 1008,
+   "why": "savings, two years"
+  },
+  {
+   "expr": "round((1073.8 + 828.52 + 985.3 + 1003.87) / 4)",
+   "expect": 973,
+   "why": "even mix, 2026"
+  },
+  {
+   "expr": "round((1265.8 + 1361.84 + 1056.14 + 1007.9) / 4)",
+   "expect": 1173,
+   "why": "even mix, two years"
+  },
+  {
+   "expr": "round(1000 * (1 - .1752))",
+   "expect": 825,
+   "why": "gold fund A, 2026"
+  },
+  {
+   "expr": "round(1000 * (1 - .1737))",
+   "expect": 826,
+   "why": "gold fund B, 2026"
+  },
+  {
+   "expr": "round(1000 * (1 - .1731))",
+   "expect": 827,
+   "why": "gold fund C, 2026"
+  },
+  {
+   "expr": "round(1000 * 1.04)",
+   "expect": 1040,
+   "why": "high-yield savings at 4% all year"
+  },
+  {
+   "expr": "round(1000 * 1.0374)",
+   "expect": 1037,
+   "why": "Treasury bill fund A"
+  },
+  {
+   "expr": "round(1000 * 1.0380)",
+   "expect": 1038,
+   "why": "Treasury bill fund B"
+  },
+  {
+   "expr": "round(1000 * 1.0726)",
+   "expect": 1073,
+   "why": "S&P 500 fund, 2026"
+  },
+  {
+   "expr": "round(64.37)",
+   "expect": 64,
+   "why": "gold, 2025, as spoken"
+  },
+  {
+   "expr": "round(64.37 * 10) / 10",
+   "expect": 64.4,
+   "why": "gold, 2025"
+  },
+  {
+   "expr": "round(17.88 * 10) / 10",
+   "expect": 17.9,
+   "why": "stocks, 2025"
+  },
+  {
+   "expr": "round(7.38 * 10) / 10",
+   "expect": 7.4,
+   "why": "stocks, 2026"
+  },
+  {
+   "expr": "round(.387 * 10) / 10",
+   "expect": 0.4,
+   "why": "savings, 2025 and 2026"
+  },
+  {
+   "expr": "round(1 * 3596.70 / 4341.10 * 10000) / 10000",
+   "expect": 0.8285,
+   "why": "gold factor, 2026"
+  }
+ ],
+ "allowed_numbers": [
+  {
+   "n": 20,
+   "why": "dollars per coin"
+  },
+  {
+   "n": 250,
+   "why": "$1,000 split four ways"
+  },
+  {
+   "n": 1,
+   "why": "rank; January 1; countdown"
+  },
+  {
+   "n": 2,
+   "why": "rank; countdown"
+  },
+  {
+   "n": 3,
+   "why": "rank; countdown"
+  },
+  {
+   "n": 4,
+   "why": "rank"
+  },
+  {
+   "n": 10,
+   "why": "10-year yield"
+  },
+  {
+   "n": 12,
+   "why": "12 months"
+  },
+  {
+   "n": 13,
+   "why": "January 13"
+  },
+  {
+   "n": 31,
+   "why": "December 31"
+  },
+  {
+   "n": 2024,
+   "why": "year"
+  },
+  {
+   "n": 2025,
+   "why": "year"
+  },
+  {
+   "n": 2026,
+   "why": "year"
+  },
+  {
+   "n": 2027,
+   "why": "year"
+  },
+  {
+   "n": 2013,
+   "why": "year"
+  },
+  {
+   "n": 500,
+   "why": "S&P 500"
+  },
+  {
+   "n": 18882,
+   "why": "vidIQ searches"
+  },
+  {
+   "n": 52,
+   "why": "vidIQ competition"
+  },
+  {
+   "n": 51,
+   "why": "vidIQ competition"
+  },
+  {
+   "n": 3.96,
+   "why": "vidIQ searches, millions"
+  },
+  {
+   "n": 75,
+   "why": "vidIQ credits before"
+  },
+  {
+   "n": 70,
+   "why": "vidIQ credits after"
+  },
+  {
+   "n": 5,
+   "why": "vidIQ credits used"
+  },
+  {
+   "n": 1.6437,
+   "why": "gold factor, 2025"
+  },
+  {
+   "n": 0.39,
+   "why": "savings rate"
+  },
+  {
+   "n": 1000,
+   "why": "start"
+  },
+  {
+   "n": 100,
+   "why": "vidIQ competition scale"
+  },
+  {
+   "n": 200002623,
+   "why": "part of a source link"
+  },
+  {
+   "n": 359670,
+   "why": "part of a source link"
+  },
+  {
+   "n": 1714,
+   "why": "part of a source link"
+  },
+  {
+   "n": 123120261,
+   "why": "part of a source link"
+  },
+  {
+   "n": 7,
+   "why": "part of a source link: prices up 3-7 percent"
+  },
+  {
+   "n": 0,
+   "why": "part of a source link (nr0)"
+  }
+ ],
+ "thumbnail": {
+  "image": "drawn by scene/main.js thumb(): four worried game pieces on four equal stacks, a red arrow above them",
+  "lines": [
+   "WHICH ONE",
+   "LOST $171",
+   "IN 2026?",
+   "STOCKS",
+   "GOLD",
+   "BONDS",
+   "SAVINGS"
+  ],
+  "size": "vertical cover"
+ },
+ "metadata": {
+  "youtube_title": "Stocks, Gold, Bonds or Savings: Which One LOST $171 in 2026?",
+  "pinned_comment": "What did you pick: STOCKS, GOLD, BONDS or SAVINGS? One word 👇",
+  "using_vidiq": "one lookup, 5 credits, about 70 left. \"Best investments for 2027\" gets 18,882 U.S. searches a month (competition 52 of 100) and \"stock market\" 3.96 million (51), so people are looking for exactly this at New Year, but a forecast is off limits here. The video answers it with what already happened and says nobody knows 2027.",
+  "youtube_tags": [
+   "stock market 2026",
+   "gold price 2026",
+   "stocks vs gold",
+   "stocks vs bonds",
+   "investment returns 2026",
+   "investing for beginners",
+   "how to invest money",
+   "savings account",
+   "inflation",
+   "personal finance",
+   "s&p 500",
+   "bonds explained",
+   "diversification",
+   "investing 2027",
+   "moneyscope"
+  ],
+  "hashtags": "#Investing #StockMarket #Gold #PersonalFinance #MoneyScope",
+  "description": "Stocks, gold, bonds or savings: one of these turned $1,000 into $829 in 2026. Pick one before the answers come.\n\nWHAT $1,000 BECAME IN 2026 (December 31, 2025 to December 31, 2026)\n• Stocks: $1,074 (S&P 500 with dividends, +7.4%)\n• Average savings account: $1,004 (FDIC national average, about 0.39% a year)\n• Bonds: about $985 (a fund that tracks the Bloomberg U.S. Aggregate Bond Index, interest included, -1.5%)\n• Gold: $829 (Comex futures, -17.1%), its worst year since 2013\n• To stand still: about $1,037. Consumer prices rose 3.7% in the 12 months to November 2026. The December number comes out on January 13, 2027.\nOf these four, only stocks cleared that line. Not in the video: high-yield savings accounts paid around 4%, which is about $1,040 if the rate held all year, and short-term Treasury bills made about $1,037 to $1,038, roughly level with prices.\n\nSTART ONE YEAR EARLIER (December 31, 2024 to December 31, 2026)\n• Gold: $1,362 (+64.4% in 2025, then -17.1%)\n• Stocks: $1,266 (+17.9%, then +7.4%)\n• Bonds: $1,056 (+7.2%, then -1.5%)\n• Average savings account: $1,008\nThe winner of 2025 came in last in 2026. That is history, not a forecast, and two years is still a short time.\n\nHOW THE MATH WORKS\nMultiply $1,000 by 1 plus each year's return. Gold: 1,000 x 1.6437 x 0.8285 = $1,362. Nothing is taken off for taxes, trading costs or, for stocks and gold, fund fees. After their fees, gold funds ended 2026 at about $825 to $827 and S&P 500 funds at about $1,073. An even $250 in each of the four ended 2026 at about $973. Started one year earlier and left alone, it ended at about $1,173: never the best, never the worst.\n\nWHY BONDS FELL\nWhen interest rates rise, older bonds that pay less are worth less. The 10-year Treasury yield went from about 4.2% at the end of 2025 to about 5.2% at the end of 2026.\n\nTO SCALE: every coin is $20, and within each scene the stacks have their exact heights. In the two-year part the coins are drawn thinner so the tall stacks fit.\n\nWhat did you pick? One word 👇\n\n#Investing #StockMarket #Gold #PersonalFinance #MoneyScope\n\nSources:\nS&P 500 total returns: https://www.slickcharts.com/sp500/returns\nGold, end of 2025: https://finance.yahoo.com/news/precious-metals-q4-2025-prospects-200002623.html\nGold, end of 2026: https://www.el-fondo.com/en/news/gold-closes-at-359670-but-ends-2026-down-1714 and https://www.bullionvault.com/gold-news/gold-price-news/gold-silver-price-2026-123120261\nBond, Treasury bill, gold and S&P 500 funds, payouts reinvested, not adjusted for inflation: https://totalrealreturns.com/n/AGG,BIL,SGOV,GLD,IAU,GLDM,SPY,VOO\nAverage savings rate: FDIC via https://fred.stlouisfed.org/series/SNDR\nHigh-yield savings rates: https://financebuzz.com/news/fed-raised-rates-twice-national-average-savings\nPrices: U.S. Bureau of Labor Statistics, https://www.bls.gov/opub/ted/2026/consumer-prices-up-3-7-percent-over-the-year-ended-november-2026.htm\n10-year yield: https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026\nWhy many people own more than one kind: https://www.investor.gov/index.php/introduction-investing/getting-started/asset-allocation\n\nPast results do not tell you future results. Not financial advice.",
+  "tiktok_caption": "One of these lost $171 in 2026: stocks, gold, bonds or savings 💸 Pick one before the answers come.\n\nEach started the year with $1,000. Only one of them beat prices (up 3.7% in the 12 months to November 2026, BLS). Then start the clock one year earlier, and the loser finishes first.\n\nWhat did you pick? One word 👇\n\n▶ More money math on YouTube: search \"MoneyScope\" 💸\n\n#moneytok #personalfinance #moneyscope #investing #gold\n\nSources: S&P 500 with dividends, Comex gold futures, a U.S. bond index fund and the FDIC average savings rate, 2025 and 2026. Past results, not a forecast.\n\nNot financial advice."
+ }
+}

@@ -1,0 +1,84 @@
+{
+ "start": 1000,
+ "one_year_2026": {
+  "stocks": 1073.8,
+  "gold": 828.52,
+  "bonds": 985.3,
+  "savings": 1003.87
+ },
+ "end_2025": {
+  "stocks": 1178.8,
+  "gold": 1643.7,
+  "bonds": 1071.9,
+  "savings": 1004.01
+ },
+ "two_years": {
+  "stocks": 1265.8,
+  "gold": 1361.84,
+  "bonds": 1056.14,
+  "savings": 1007.9
+ },
+ "pct": {
+  "2025": {
+   "stocks": 17.88,
+   "gold": 64.37,
+   "bonds": 7.19,
+   "savings": 0.4
+  },
+  "2026": {
+   "stocks": 7.38,
+   "gold": -17.15,
+   "bonds": -1.47,
+   "savings": 0.39
+  }
+ },
+ "gold_lost": 171.48,
+ "prices_line": 1037.0,
+ "even_mix_2026": 972.87,
+ "even_mix_two_years": 1172.92,
+ "gold_end_2024": 2641.05,
+ "tbills_2026": {
+  "fund A": 1037.4,
+  "fund B": 1038.0
+ },
+ "savings_avg_rate_2026": 0.387,
+ "savings_avg_rate_2025": 0.4,
+ "cross_checks": {
+  "bond_funds_2026": {
+   "fund B": 986.2,
+   "fund C": 984.1
+  },
+  "bond_funds_two_years": {
+   "fund B": 1056.02,
+   "fund C": 1055.35
+  },
+  "gold_funds_2026": {
+   "fund A": 824.8,
+   "fund B": 826.3
+  },
+  "gold_funds_two_years": {
+   "fund A": 1350.03,
+   "fund B": 1354.72
+  }
+ },
+ "rank": {
+  "2025": [
+   "gold",
+   "stocks",
+   "bonds",
+   "savings"
+  ],
+  "2026": [
+   "stocks",
+   "savings",
+   "bonds",
+   "gold"
+  ],
+  "two_years": [
+   "gold",
+   "stocks",
+   "bonds",
+   "savings"
+  ]
+ }
+}

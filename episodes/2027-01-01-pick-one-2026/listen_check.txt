@@ -1,0 +1,24 @@
+Speech recognition (Parakeet TDT 0.6b v2) of every sentence, and every difference from the script:
+[0] replace: script 'a' heard 'one'
+[0] delete: script 'and' heard ''
+[0] One of these four lost$171 in 2026.
+[1] Which one was it? Stocks, gold, bonds, or savings?
+[2] replace: script 'a' heard 'one'
+[2] Pick one now, each started the year with$1,000.
+[3] delete: script 'and' heard ''
+[3] The average savings account barely moved,$1,004.
+[4] Bonds slipped to about 985 because interest rates went up.
+[5] replace: script 'and' heard 'in'
+[5] That leaves two stocks in gold.
+[6] It was gold down to$829, its worst year since 2013.
+[7] Stocks came in first at 1,074.
+[8] But prices rose too so you needed about 1,037 just to stand still, and only stocks cleared that line.
+[9] Now watch what happens when the clock starts one year earlier.
+[10] In 2025, gold jumped 64%.
+[11] replace: script 'thirteen' heard 'one thousand three'
+[11] So even after that terrible year, it finishes first over two years, at about$1,360.
+[12] The winner of one year came in last the next, and nobody knows who is first in 2027.
+[13] That is why many people own more than one.
+[14] What did you pick?
+[15] replace: script 'moneyscope' heard 'money scope'
+[15] Tell me in one word and follow Money Scope for Money Math you can see.

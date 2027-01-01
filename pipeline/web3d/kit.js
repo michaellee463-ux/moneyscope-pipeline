@@ -23,10 +23,11 @@ export function chip(s, x, y, size, bg, col = C.dark, o = {}) { const a = (o.a ?
 export function sky(c0 = C.bg0, c1 = C.bg1) { const g = ctx.createRadialGradient(W * .5, H * .34, 60, W * .5, H * .5, Math.max(W, H) * (TALL ? .62 : .75)); g.addColorStop(0, c0); g.addColorStop(1, c1); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H); }
 export function shade(y0, y1, a0, a1) { const g = ctx.createLinearGradient(0, y0, 0, y1); g.addColorStop(0, `rgba(4,7,20,${a0})`); g.addColorStop(1, `rgba(4,7,20,${a1})`); ctx.fillStyle = g; ctx.fillRect(0, Math.min(y0, y1), W, Math.abs(y1 - y0)); }
 // ---------- captions, chapter name, progress bar, source line
-export function captions(t, y = TALL ? 1492 : 978) {
+/** In a Short the caption box ends above y 1,480 and the words stay left of x 955: the apps cover the rest. */
+export function captions(t, y = TALL ? 1420 : 978, cx = TALL ? 498 : W / 2, maxw = TALL ? 886 : 1800) {
   for (const l of TL.lines) for (const c of l.cap) if (t >= c.t0 - .02 && t < c.t1) {
-    let size = TALL ? 66 : 42; ctx.save(); ctx.font = `400 ${size}px "Archivo Black"`; let sp = size * .31, ws = c.w.map(([w]) => ctx.measureText(w).width); const raw = ws.reduce((a, b) => a + b, 0) + sp * (ws.length - 1), fit = Math.min(1, (TALL ? 940 : 1800) / raw); size *= fit; sp *= fit; ws = ws.map(v => v * fit); const tot = ws.reduce((a, b) => a + b, 0) + sp * (ws.length - 1); ctx.restore();
-    box(W / 2 - tot / 2 - 26, y - size * .83, tot + 52, size * 1.66, 18, 'rgba(4,7,20,.74)'); let x = W / 2 - tot / 2; const keep = LOG.on; LOG.on = false;
+    let size = TALL ? 66 : 42; ctx.save(); ctx.font = `400 ${size}px "Archivo Black"`; let sp = size * .31, ws = c.w.map(([w]) => ctx.measureText(w).width); const raw = ws.reduce((a, b) => a + b, 0) + sp * (ws.length - 1), fit = Math.min(1, maxw / raw); size *= fit; sp *= fit; ws = ws.map(v => v * fit); const tot = ws.reduce((a, b) => a + b, 0) + sp * (ws.length - 1); ctx.restore();
+    box(cx - tot / 2 - 26, y - size * .83, tot + 52, size * 1.66, 18, 'rgba(4,7,20,.74)'); if (LOG.on) LOG.items.push({ s: c.w.map(([w]) => w).join(' '), g: 'cap', a: 1, b: [cx - tot / 2, y - size * .83, cx + tot / 2, y + size * .83].map(v => +v.toFixed(1)) }); let x = cx - tot / 2; const keep = LOG.on; LOG.on = false;
     c.w.forEach(([w, a], i) => { const nx = i + 1 < c.w.length ? c.w[i + 1][1] : c.t1, on = t >= a && t < nx; text(w, x + ws[i] / 2, y + 2, size, on ? C.gold : t >= a ? C.white : '#c9d4f2', { st: 0 }); x += ws[i] + sp; }); LOG.on = keep; return;
   }
 }
@@ -36,7 +37,7 @@ export function chrome(t) {
   text('MONEYSCOPE', 48, 44, 26, C.gold, { al: 'l', st: 5, g: 'chrome' }); text(ch[c].title, 274, 45, 25, C.mute, { al: 'l', st: 5, f: 'in', g: 'chrome', a: c ? mix(t, ch[c].t, ch[c].t + .3) : 1 });
   const y = H - 10; ctx.fillStyle = 'rgba(255,255,255,.15)'; ctx.fillRect(0, y, W, 10); ctx.fillStyle = C.gold; ctx.fillRect(0, y, W * clamp(t / TL.total), 10); ctx.fillStyle = C.dark; for (const q of ch) if (q.t > 0) ctx.fillRect(W * q.t / TL.total - 2, y, 4, 10);
 }
-export const source = (s, a = 1) => { if (TALL) { text('Source: ' + s, W / 2, 1412, 25, '#c3cfee', { f: 'in', wt: 600, st: 5, a: a * .95, g: 'src', maxw: 900 }); return; } shade(H, 860, .78 * a, 0); text('Source: ' + s, W / 2, 1044, 22, '#c3cfee', { f: 'in', wt: 600, st: 4, a: a * .95, g: 'src' }); };
+export const source = (s, a = 1) => { if (TALL) { text('Source: ' + s, W / 2, 1342, 25, '#c3cfee', { f: 'in', wt: 600, st: 5, a: a * .95, g: 'src', maxw: 900 }); return; } shade(H, 860, .78 * a, 0); text('Source: ' + s, W / 2, 1044, 22, '#c3cfee', { f: 'in', wt: 600, st: 4, a: a * .95, g: 'src' }); };
 // ---------- three.js
 export const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, preserveDrawingBuffer: true }); renderer.setPixelRatio(1); renderer.setSize(W, H, false); renderer.outputColorSpace = THREE.SRGBColorSpace; renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.12; renderer.setClearColor(0, 0);
 export const camera = new THREE.PerspectiveCamera(35, W / H, .1, 600); const V = (a) => new THREE.Vector3(...a);

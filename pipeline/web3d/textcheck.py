@@ -14,14 +14,14 @@ import sys
 from pathlib import Path
 
 ep = Path(sys.argv[1]); rows = json.load(open(ep / "build/text_audit.json")); tl = json.load(open(ep / "build/timeline.json")); step = .1
-W, H = tl.get('w', 1920), tl.get('h', 1080); TALL = H > W; CAP = (1437, 1547) if TALL else (943, 1013); norm = lambda w: re.sub(r"[^a-z0-9%$]", "", w.lower())
+W, H = tl.get('w', 1920), tl.get('h', 1080); TALL = H > W; CAP = (1365, 1475) if TALL else (943, 1013); norm = lambda w: re.sub(r"[^a-z0-9%$]", "", w.lower())
 words = [(norm(c[0]), a) for l in tl["lines"] for cap in l["cap"] for c in cap["w"] for a in [c[1]]]
 caps = [(cap["t0"], cap["t1"]) for l in tl["lines"] for cap in l["cap"]]
 items, live = [], {}
 for r in rows:
     t = r["t"]; now = {}
     for it in r["items"]:
-        if it["g"] in ("chrome",): continue
+        if it["g"] in ("chrome", "cap"): continue
         k = (it["g"], re.sub(r"[\d,.]+", "#", it["s"]))
         if it["a"] >= .6: now.setdefault(k, it)
     for k in list(live):
@@ -39,8 +39,8 @@ for r in rows:
     vis = [x for x in r["items"] if x["a"] >= .35 and x["s"].strip() not in ("?",)]
     for a in range(len(vis)):
         A = vis[a]["b"]
-        if A[0] < 4 or A[1] < 4 or A[2] > W - 4 or A[3] > (H - 370 if TALL else 1070): ov.setdefault(("EDGE", vis[a]["s"]), []).append(r["t"])
-        if vis[a]["g"] not in ("src", "chrome") and A[3] > CAP[0] and A[1] < CAP[1] and any(p <= r["t"] < q for p, q in caps): ov.setdefault(("UNDER CAPTION", vis[a]["s"]), []).append(r["t"])
+        if A[0] < 4 or A[1] < 4 or A[2] > W - 4 or A[3] > (1480 if TALL else 1070): ov.setdefault(("EDGE", vis[a]["s"]), []).append(r["t"])
+        if vis[a]["g"] not in ("src", "chrome", "cap") and A[3] > CAP[0] and A[1] < CAP[1] and any(p <= r["t"] < q for p, q in caps): ov.setdefault(("UNDER CAPTION", vis[a]["s"]), []).append(r["t"])
         if TALL and A[2] > 955 and A[3] > 1000 and A[1] < 1650: ov.setdefault(("UNDER THE BUTTONS (x > 955)", vis[a]["s"]), []).append(r["t"])
         for b in range(a + 1, len(vis)):
             B = vis[b]["b"]
