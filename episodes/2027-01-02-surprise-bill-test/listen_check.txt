@@ -1,0 +1,25 @@
+[0] Half of these 100 Americans are about to be knocked out by one bill.
+[1] The rule is simple, pay it right now, using only your savings.
+[2] replace: script 'a' heard 'one'
+[2] Bill 1$100 and 18 people are already out.
+[3] $500, 12 more go down and 70 are still standing.
+[4] $1,000 sixty-one left.
+[5] $2,000 and there it is, half the room is gone.
+[6] One last bill$5,000.
+[7] replace: script 'a' heard 'one'
+[7] Only 38 out of 100 are still standing.
+[8] Which bill knocked you out.
+[9] replace: script 'sixty' heard 'six thousand'
+[9] This isn't a guess the Federal Reserve asked about 6,500 adults in October 2025.
+[10] And surprise bills are normal. In one year, 59% of adults got at least one big one.
+[11] delete: script 'a' heard ''
+[11] Most often it was the car, a major repair or replacement.
+[12] So here's one way back up with an example of$25 a week.
+[13] replace: script 'dollar' heard 'dollars'
+[13] After 20 weeks you can take the$500 hit.
+[14] After 40 the thousand.
+[15] and in about a year and a half the 2000 where half the room went down.
+[16] replace: script 'moneyscope' heard 'money scope'
+[16] Tell me the bill that knocked you out, just the number, and follow Money Scope for Money Math you can see.
+{'words_not_heard': 6, 'mean_shift_s': 0.118, 'max_shift_s': 0.455}
+pe for Money Math you can see.

@@ -1,0 +1,418 @@
+{
+ "sentences": [
+  {
+   "say": "Half of these one hundred Americans are about to be knocked out by one bill.",
+   "caption": "Half of these 100 Americans are about to be knocked out by one bill.",
+   "kind": "hook"
+  },
+  {
+   "say": "The rule is simple: pay it right now, using only your savings.",
+   "caption": "The rule is simple: pay it right now, using only your savings.",
+   "kind": "normal"
+  },
+  {
+   "say": "Bill one: a hundred dollars, and eighteen people are already out.",
+   "caption": "Bill one: $100, and 18 people are already out.",
+   "kind": "normal"
+  },
+  {
+   "say": "Five hundred dollars: twelve more go down, and seventy are still standing.",
+   "caption": "$500: 12 more go down, and 70 are still standing.",
+   "kind": "normal"
+  },
+  {
+   "say": "One thousand dollars: sixty-one left.",
+   "caption": "$1,000: 61 left.",
+   "kind": "normal"
+  },
+  {
+   "say": "Two thousand dollars, and there it is: half the room is gone.",
+   "caption": "$2,000, and there it is: half the room is gone.",
+   "kind": "reveal"
+  },
+  {
+   "say": "One last bill: five thousand dollars.",
+   "caption": "One last bill: $5,000.",
+   "kind": "normal"
+  },
+  {
+   "say": "Only thirty-eight out of a hundred are still standing.",
+   "caption": "Only 38 out of 100 are still standing.",
+   "kind": "reveal"
+  },
+  {
+   "say": "Which bill knocked you out?",
+   "caption": "Which bill knocked you out?",
+   "kind": "question"
+  },
+  {
+   "say": "This isn't a guess: the Federal Reserve asked about sixty-five hundred adults in October twenty twenty-five.",
+   "caption": "This isn't a guess: the Federal Reserve asked about 6,500 adults in October 2025.",
+   "kind": "normal"
+  },
+  {
+   "say": "And surprise bills are normal: in one year, fifty-nine percent of adults got at least one big one.",
+   "caption": "And surprise bills are normal: in one year, 59% of adults got at least one big one.",
+   "kind": "normal"
+  },
+  {
+   "say": "Most often, it was the car: a major repair, or a replacement.",
+   "caption": "Most often, it was the car: a major repair, or a replacement.",
+   "kind": "normal"
+  },
+  {
+   "say": "So here's one way back up, with an example of twenty-five dollars a week.",
+   "caption": "So here's one way back up, with an example of $25 a week.",
+   "kind": "normal"
+  },
+  {
+   "say": "After twenty weeks, you can take the five-hundred-dollar hit.",
+   "caption": "After 20 weeks, you can take the $500 hit.",
+   "kind": "normal"
+  },
+  {
+   "say": "After forty, the thousand.",
+   "caption": "After 40, the $1,000.",
+   "kind": "normal"
+  },
+  {
+   "say": "And in about a year and a half, the two thousand, where half the room went down.",
+   "caption": "And in about a year and a half, the $2,000, where half the room went down.",
+   "kind": "reveal"
+  },
+  {
+   "say": "Tell me the bill that knocked you out, just the number, and follow MoneyScope for money math you can see.",
+   "caption": "Tell me the bill that knocked you out, just the number, and follow MoneyScope for money math you can see.",
+   "kind": "normal"
+  }
+ ],
+ "chapters": [
+  {
+   "title": "100 people, one rule",
+   "start_sentence": 0
+  },
+  {
+   "title": "The bills",
+   "start_sentence": 2
+  },
+  {
+   "title": "Which one got you?",
+   "start_sentence": 8
+  },
+  {
+   "title": "Where the numbers come from",
+   "start_sentence": 9
+  },
+  {
+   "title": "The way back up",
+   "start_sentence": 12
+  },
+  {
+   "title": "Your number",
+   "start_sentence": 16
+  }
+ ],
+ "slug": "2027-01-02-surprise-bill-test",
+ "renderer": "web3d (three.js + canvas, pipeline/web3d)",
+ "series": "One-off",
+ "status": "Built 2027-01-02 for the Saturday Short (Claude's pick; the queue was empty). Posting details are in posted.md and runs/.",
+ "post_at_et": "2027-01-02T16:00:00-05:00",
+ "topic": "How many of 100 U.S. adults could pay a surprise bill of $100, $500, $1,000, $2,000 or $5,000 from savings alone, and how $25 a week gets you back up. (Claude's pick.) Angle: a knock-out game.",
+ "scenes": [
+  {
+   "id": "100 people, one rule",
+   "t0": 0,
+   "texts": [
+    "HALF GET KNOCKED OUT",
+    "BY ONE BILL",
+    "100 people = 100 U.S. adults",
+    "Source: Federal Reserve, SHED survey, October 2025",
+    "SAVINGS ONLY",
+    "no credit card, no loan, no family",
+    "$100",
+    "?",
+    "$500",
+    "?",
+    "$1,000",
+    "?",
+    "$2,000",
+    "?",
+    "$5,000",
+    "?"
+   ]
+  },
+  {
+   "id": "The bills",
+   "t0": 8.26,
+   "texts": [
+    "Source: Federal Reserve, SHED survey, October 2025. Savings only",
+    "STILL",
+    "STANDING",
+    "82",
+    "70",
+    "61",
+    "50",
+    "38",
+    "82 LEFT",
+    "70 LEFT",
+    "61 LEFT",
+    "50 LEFT",
+    "HALF ARE GONE",
+    "50 of 100 can’t cover $2,000",
+    "38 LEFT",
+    "ONLY 38 LEFT",
+    "at $5,000"
+   ]
+  },
+  {
+   "id": "Which one got you?",
+   "t0": 27.05,
+   "texts": [
+    "WHICH BILL GOT YOU?"
+   ]
+  },
+  {
+   "id": "Where the numbers come from",
+   "t0": 28.52,
+   "texts": [
+    "NOT A GUESS",
+    "Source: Federal Reserve, Economic Well-Being of U.S. Households in 2025",
+    "ABOUT 6,500",
+    "ADULTS ASKED",
+    "October 2025",
+    "SURPRISES ARE NORMAL",
+    "had a major unexpected expense",
+    "in 12 months",
+    "59 OF 100",
+    "NO. 1: THE CAR",
+    "30% OF ADULTS",
+    "major repair or replacement"
+   ]
+  },
+  {
+   "id": "The way back up",
+   "t0": 44.48,
+   "texts": [
+    "$500",
+    "THE WAY BACK UP",
+    "Source: MoneyScope math: $25 x weeks",
+    "Example. 1 coin = $25. No interest counted.",
+    "$25 A WEEK",
+    "$100",
+    "$500",
+    "WEEK 20",
+    "WEEK 40",
+    "WEEK 80",
+    "$1,000",
+    "$1,000",
+    "$2,000",
+    "$2,000"
+   ]
+  },
+  {
+   "id": "Your number",
+   "t0": 58.09,
+   "texts": [
+    "WHICH BILL GOT YOU?",
+    "Survey of U.S. adults, October 2025. Not financial advice.",
+    "COMMENT THE NUMBER",
+    "FOLLOW MONEYSCOPE"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Largest emergency expense adults could handle right now using only savings (Table 26)",
+   "value": "under $100: 18%; $100 to $499: 12%; $500 to $999: 9%; $1,000 to $1,999: 11%; $2,000 to $4,999: 12%; $5,000 or more: 38%",
+   "source": "Federal Reserve Board, Economic Well-Being of U.S. Households in 2025 (SHED, fielded October 17 to 28, 2025; published May 2026)",
+   "url": "https://www.federalreserve.gov/publications/2026-economic-well-being-of-us-households-in-2025-savings-investments.htm"
+  },
+  {
+   "claim": "Respondents to that question (EF7A)",
+   "value": "6,481 adults, about 6,500",
+   "source": "Federal Reserve Board, Economic Well-Being of U.S. Households in 2025 (SHED, fielded October 17 to 28, 2025; published May 2026), supplement",
+   "url": "https://www.federalreserve.gov/publications/files/2025-supplement-economic-well-being-us-households-202605.pdf"
+  },
+  {
+   "claim": "At least one major unexpected expense in the prior 12 months",
+   "value": "59% of adults; major vehicle repair or replacement 30%, house or appliance repair 22%, medical 21%",
+   "source": "Federal Reserve Board, Economic Well-Being of U.S. Households in 2025 (SHED, fielded October 17 to 28, 2025; published May 2026)",
+   "url": "https://www.federalreserve.gov/publications/files/2025-report-economic-well-being-us-households-202605.pdf"
+  },
+  {
+   "claim": "Three months of expenses set aside",
+   "value": "55% of adults; 37% of ages 18 to 29, 71% of ages 60 and over",
+   "source": "Federal Reserve Board, Economic Well-Being of U.S. Households in 2025 (SHED, fielded October 17 to 28, 2025; published May 2026)",
+   "url": "https://www.federalreserve.gov/publications/2026-economic-well-being-of-us-households-in-2025-savings-investments.htm"
+  },
+  {
+   "claim": "Hypothetical $400 expense",
+   "value": "63% would pay with cash or its equivalent, 12% could not pay by any means",
+   "source": "Federal Reserve Board, Economic Well-Being of U.S. Households in 2025 (SHED, fielded October 17 to 28, 2025; published May 2026)",
+   "url": "https://www.federalreserve.gov/publications/2026-economic-well-being-of-us-households-in-2025-savings-investments.htm"
+  }
+ ],
+ "checks": [
+  {
+   "expr": "100 - 18",
+   "expect": 82,
+   "why": "left after $100"
+  },
+  {
+   "expr": "100 - 18 - 12",
+   "expect": 70,
+   "why": "left after $500"
+  },
+  {
+   "expr": "100 - 18 - 12 - 9",
+   "expect": 61,
+   "why": "left after $1,000"
+  },
+  {
+   "expr": "100 - 18 - 12 - 9 - 11",
+   "expect": 50,
+   "why": "left after $2,000"
+  },
+  {
+   "expr": "100 - 18 - 12 - 9 - 11 - 12",
+   "expect": 38,
+   "why": "left after $5,000"
+  },
+  {
+   "expr": "500 / 25",
+   "expect": 20,
+   "why": "weeks to $500"
+  },
+  {
+   "expr": "1000 / 25",
+   "expect": 40,
+   "why": "weeks to $1,000"
+  },
+  {
+   "expr": "2000 / 25",
+   "expect": 80,
+   "why": "weeks to $2,000"
+  },
+  {
+   "expr": "round(80 / 52, 1)",
+   "expect": 1.5,
+   "why": "years"
+  }
+ ],
+ "allowed_numbers": [
+  {
+   "n": 25,
+   "why": "example dollars a week"
+  },
+  {
+   "n": 1,
+   "why": "coin; No. 1"
+  },
+  {
+   "n": 100,
+   "why": "100 adults"
+  },
+  {
+   "n": 2025,
+   "why": "year"
+  },
+  {
+   "n": 2026,
+   "why": "year"
+  },
+  {
+   "n": 2027,
+   "why": "year"
+  },
+  {
+   "n": 202605,
+   "why": "part of a source link"
+  },
+  {
+   "n": 400,
+   "why": "Fed question"
+  },
+  {
+   "n": 17,
+   "why": "October 17"
+  },
+  {
+   "n": 28,
+   "why": "October 28"
+  },
+  {
+   "n": 13,
+   "why": "May 13"
+  },
+  {
+   "n": 3,
+   "why": "three months"
+  },
+  {
+   "n": 344567,
+   "why": "vidIQ searches"
+  },
+  {
+   "n": 114,
+   "why": "vidIQ growth"
+  },
+  {
+   "n": 64,
+   "why": "vidIQ competition"
+  },
+  {
+   "n": 41210,
+   "why": "vidIQ searches"
+  },
+  {
+   "n": 37,
+   "why": "vidIQ competition"
+  },
+  {
+   "n": 5,
+   "why": "vidIQ credits used; January 5"
+  },
+  {
+   "n": 31,
+   "why": "December 31"
+  },
+  {
+   "n": 43,
+   "why": "vidIQ credits after"
+  }
+ ],
+ "thumbnail": {
+  "image": "drawn by scene/main.js thumb(): 100 game pieces, half of them knocked over, under a $2,000 surprise bill",
+  "lines": [
+   "HALF ARE OUT",
+   "AT $2,000",
+   "WHERE ARE YOU?"
+  ],
+  "size": "vertical cover"
+ },
+ "metadata": {
+  "youtube_title": "Emergency Fund Test: Half of Us Are Out at $2,000. Are You?",
+  "pinned_comment": "Which bill knocked you out: $100, $500, $1,000, $2,000 or $5,000? Or are you still standing? 👇",
+  "using_vidiq": "\"emergency fund\" gets 344,567 searches a month (competition 64) and jumped 114% on December 31; \"how much emergency fund\" 41,210 (37). One lookup, 5 credits, about 43 left. So the title starts with \"Emergency Fund Test\".",
+  "youtube_tags": [
+   "emergency fund",
+   "how much emergency fund",
+   "build emergency fund",
+   "savings",
+   "how to save money",
+   "average savings",
+   "emergency savings",
+   "personal finance",
+   "money tips",
+   "federal reserve survey",
+   "unexpected expenses",
+   "saving money 2027",
+   "budgeting",
+   "financial literacy",
+   "moneyscope"
+  ],
+  "hashtags": "#EmergencyFund #Savings #PersonalFinance #MoneyTips #MoneyScope",
+  "description": "100 Americans get a surprise bill. The rule: pay it right now, using only your savings. Which bill knocks you out?\n\nSTILL STANDING OUT OF 100 U.S. ADULTS\n• $100 bill: 82\n• $500 bill: 70\n• $1,000 bill: 61\n• $2,000 bill: 50\n• $5,000 bill: 38\nEach bill is its own test; they are not added together.\n\nWHERE THE NUMBERS COME FROM\nThe Federal Reserve asked adults in October 2025 for the largest emergency expense they could handle right now using only their savings. 6,481 people answered this version of the question. 18% said under $100, 12% said $100 to $499, 9% $500 to $999, 11% $1,000 to $1,999, 12% $2,000 to $4,999 and 38% $5,000 or more. Each piece in the video is 1 percent of adults.\n\nSAVINGS ONLY\nBeing \"out\" here does not mean someone could not pay at all. Many people would use a credit card, a loan or family. In the same survey, 63% said they would cover a $400 expense with cash or its equivalent, and 12% could not pay it by any means. And 55% said they had three months of expenses set aside. That is more than the 50% who could handle $2,000 \"right now\", and the report suggests those two words may explain the gap. These are people's own answers, not their bank records.\n\nSURPRISES ARE NORMAL\n59% of adults had at least one major unexpected expense in the prior 12 months: major vehicle repair or replacement (30%), major house or appliance repair (22%), major medical expense (21%).\n\nONE WAY BACK UP (an example, not a recommendation)\n$25 a week, no interest counted: $500 after 20 weeks, $1,000 after 40 weeks, $2,000 after 80 weeks, about a year and a half. Each coin in the stack is $25, and the stack is drawn to scale.\n\nWhich bill got you? Just the number 👇\n\n#EmergencyFund #Savings #PersonalFinance #MoneyTips #MoneyScope\n\nSources (Federal Reserve Board, Economic Well-Being of U.S. Households in 2025, published May 2026):\nSavings and the five bills, Table 26: https://www.federalreserve.gov/publications/2026-economic-well-being-of-us-households-in-2025-savings-investments.htm\nUnexpected expenses: https://www.federalreserve.gov/publications/files/2025-report-economic-well-being-us-households-202605.pdf\nQuestion wording and number of answers: https://www.federalreserve.gov/publications/files/2025-supplement-economic-well-being-us-households-202605.pdf\n\nNot financial advice.",
+  "tiktok_caption": "100 Americans get a surprise bill. Savings only. Which one knocks you out? 💸\n\nHalf are out at $2,000, and only 38 are still standing at $5,000 (Federal Reserve survey, October 2025).\n\nWhich bill got you? Just the number 👇\n\n▶ More money math on YouTube: search \"MoneyScope\" 💸\n\n#moneytok #personalfinance #moneyscope #emergencyfund #savings\n\nSource: Federal Reserve, Economic Well-Being of U.S. Households in 2025.\n\nNot financial advice."
+ }
+}
